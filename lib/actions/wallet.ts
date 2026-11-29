@@ -4,6 +4,7 @@ import { revalidatePath } from "next/cache";
 import { auth } from "@/auth";
 import { prisma } from "@/lib/db";
 import { getResendClient } from "@/lib/resend";
+import { getMinCashoutAmount } from "@/lib/rewards";
 import { CashoutStatus } from "@prisma/client";
 
 /**
@@ -36,7 +37,7 @@ export async function requestCashout(formData: FormData) {
     };
   }
 
-  const minAmount = parseFloat(process.env.MIN_CASHOUT_AMOUNT || "500") || 500;
+  const minAmount = getMinCashoutAmount();
 
   // Načteme aktuální stav uživatele z databáze
   const user = await prisma.user.findUnique({

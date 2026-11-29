@@ -1,6 +1,7 @@
 import { prisma } from "@/lib/db";
 import { calculateCashbackSplit } from "@/lib/cashback";
 import { getResendClient } from "@/lib/resend";
+import { evaluateUserBonusUnlocks, getMinCashoutAmount } from "@/lib/rewards";
 import { TransactionStatus } from "@prisma/client";
 
 const EHUB_API_BASE = "https://api.ehub.cz/v3";
@@ -373,6 +374,14 @@ export async function syncEhubTransactions(options?: {
     if (actionResult.action === "created") createdCount++;
     else updatedCount++;
 
+    if (actionResult.newlyApproved) {
+      try {
+        await evaluateUserBonusUnlocks(user.id);
+      } catch (unlockErr) {
+        console.warn("[eHUB Sync] Chyba při vyhodnocení vstupního/referral bonusu:", unlockErr);
+      }
+    }
+
     if (actionResult.newlyApproved && user.email && split.userCashback > 0) {
       approvedEmailsToSend.push({
         email: user.email,
@@ -384,6 +393,7 @@ export async function syncEhubTransactions(options?: {
 
   // Odeslání e-mailů o schváleném cashbacku (neblokuje sync při chybě)
   const resend = getResendClient();
+  const minCashout = getMinCashoutAmount();
   if (resend && approvedEmailsToSend.length > 0) {
     for (const notice of approvedEmailsToSend) {
       try {
@@ -396,7 +406,7 @@ export async function syncEhubTransactions(options?: {
               <h2 style="color: #10B981;">Váš cashback byl schválen 🎉</h2>
               <p>Dobrý den,</p>
               <p>partner <strong>${notice.offerName}</strong> potvrdil vaši transakci a do vaší peněženky BONUSLY jsme právě připsali <strong>${notice.amount.toLocaleString("cs-CZ")} Kč</strong>.</p>
-              <p>Jakmile váš schválený zůstatek dosáhne 500 Kč, můžete si peníze nechat kdykoliv vyplatit na svůj bankovní účet v sekci Moje peněženka.</p>
+              <p>Jakmile váš schválený zůstatek dosáhne ${minCashout.toLocaleString("cs-CZ")} Kč, můžete si peníze nechat kdykoliv vyplatit na svůj bankovní účet v sekci Moje peněženka.</p>
               <hr style="border: none; border-top: 1px solid #E2E8F0; margin: 24px 0;" />
               <p style="color: #94A3B8; font-size: 12px;">Tým BONUSLY.cz</p>
             </div>

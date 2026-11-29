@@ -56,7 +56,16 @@ export default async function Home() {
       prisma.offerPromo.findMany({
         where: { active: true, offer: { active: true } },
         include: {
-          offer: { select: { slug: true, name: true, logo: true, featured: true } },
+          offer: {
+            select: {
+              slug: true,
+              name: true,
+              logo: true,
+              featured: true,
+              cashbackAllowed: true,
+              userCashbackLabel: true,
+            },
+          },
         },
         orderBy: [{ code: "asc" }, { order: "asc" }],
         take: 48,
@@ -203,6 +212,13 @@ export default async function Home() {
                         {promo.title}
                       </Link>
                     </h3>
+                    {promo.offer.cashbackAllowed && promo.offer.userCashbackLabel && (
+                      <div className="mt-2">
+                        <span className="inline-flex items-center gap-1 rounded-full bg-navy px-2.5 py-0.5 text-[11px] font-bold text-amber-300 shadow-xs">
+                          <span aria-hidden="true">💰</span> + {promo.offer.userCashbackLabel}
+                        </span>
+                      </div>
+                    )}
                     {(() => {
                       const validity = formatPromoValidUntil(promo.validUntil);
                       if (!validity) return null;

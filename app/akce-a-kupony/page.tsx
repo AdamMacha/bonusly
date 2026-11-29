@@ -60,6 +60,8 @@ export default async function AkceAKuponyPage() {
           slug: true,
           name: true,
           logo: true,
+          cashbackAllowed: true,
+          userCashbackLabel: true,
           category: { select: { name: true, slug: true } },
         },
       },

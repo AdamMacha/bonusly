@@ -66,6 +66,7 @@ model Offer {
   leads                 Lead[]
   articles              Article[]
   transactions          Transaction[]
+  claims                CashbackClaim[]
   createdAt             DateTime   @default(now())
   updatedAt             DateTime   @updatedAt
 
@@ -219,22 +220,38 @@ enum CashoutStatus {
   REJECTED
 }
 
+enum ClaimStatus {
+  PENDING
+  REVIEWING
+  APPROVED
+  REJECTED
+}
+
 model User {
-  id            String           @id @default(cuid())
-  name          String?
-  email         String           @unique
-  emailVerified DateTime?
-  image         String?
-  role          Role             @default(USER)
-  balance       Float            @default(0)
-  bankAccount   String?
-  accounts      Account[]
-  sessions      Session[]
-  transactions  Transaction[]
-  cashouts      CashoutRequest[]
-  clicks        Click[]
-  createdAt     DateTime         @default(now())
-  updatedAt     DateTime         @updatedAt
+  id                    String           @id @default(cuid())
+  name                  String?
+  email                 String           @unique
+  emailVerified         DateTime?
+  image                 String?
+  role                  Role             @default(USER)
+  balance               Float            @default(0)
+  bankAccount           String?
+  referralCode          String?          @unique
+  referredById          String?
+  referredBy            User?            @relation("UserReferrals", fields: [referredById], references: [id], onDelete: SetNull)
+  referrals             User[]           @relation("UserReferrals")
+  welcomeBonusUnlocked  Boolean          @default(false)
+  referralBonusUnlocked Boolean          @default(false)
+  accounts              Account[]
+  sessions              Session[]
+  transactions          Transaction[]
+  cashouts              CashoutRequest[]
+  clicks                Click[]
+  claims                CashbackClaim[]
+  createdAt             DateTime         @default(now())
+  updatedAt             DateTime         @updatedAt
+
+  @@index([referredById])
 }
 
 model Account {
@@ -331,4 +348,25 @@ model CashoutRequest {
 
   @@index([userId])
   @@index([status])
+}
+
+model CashbackClaim {
+  id          String      @id @default(cuid())
+  userId      String
+  user        User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  offerId     String
+  offer       Offer       @relation(fields: [offerId], references: [id], onDelete: Cascade)
+  orderDate   DateTime
+  orderNumber String
+  orderAmount Float
+  note        String?
+  status      ClaimStatus @default(PENDING)
+  adminNote   String?
+  createdAt   DateTime    @default(now())
+  updatedAt   DateTime    @updatedAt
+
+  @@index([userId])
+  @@index([offerId])
+  @@index([status])
+  @@index([createdAt])
 }

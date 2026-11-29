@@ -519,6 +519,11 @@ export default async function OfferPage({ params }: Props) {
                               {promo.badge}
                             </span>
                           )}
+                          {cashbackDisplayLabel && (
+                            <span className="inline-flex items-center gap-1 rounded-full bg-navy px-2.5 py-0.5 text-[11px] font-bold text-amber-300 shadow-xs">
+                              <span aria-hidden="true">💰</span> Kombinovatelné s cashbackem ({cashbackDisplayLabel})
+                            </span>
+                          )}
                           {(() => {
                             const validity = formatPromoValidUntil(promo.validUntil);
                             if (!validity) return null;

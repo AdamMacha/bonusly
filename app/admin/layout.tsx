@@ -13,6 +13,7 @@ const adminLinks = [
   { href: "/admin/provize", label: "Provize & Cashback", icon: "📈" },
   { href: "/admin/uzivatele", label: "Uživatelé & Peněženka", icon: "👥" },
   { href: "/admin/vybery", label: "Žádosti o výběr", icon: "💸" },
+  { href: "/admin/reklamace", label: "Reklamace", icon: "🛡️" },
   { href: "/admin/nabidky", label: "Nabídky", icon: "🎯" },
   { href: "/admin/clanky", label: "Články", icon: "📝" },
   { href: "/admin/leady", label: "Zájemci (Leady)", icon: "📋" },

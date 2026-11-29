@@ -20,6 +20,8 @@ export interface PromoHubItem {
     slug: string;
     name: string;
     logo: string | null;
+    cashbackAllowed?: boolean;
+    userCashbackLabel?: string | null;
     category: {
       name: string;
       slug: string;
@@ -279,6 +281,14 @@ export function PromosHubClient({ promos }: PromosHubClientProps) {
                         {promo.description}
                       </p>
                     )}
+                    {promo.offer.cashbackAllowed && promo.offer.userCashbackLabel && (
+                      <div className="mt-3">
+                        <span className="inline-flex items-center gap-1 rounded-full bg-navy px-2.5 py-0.5 text-[11px] font-bold text-amber-300 shadow-xs">
+                          <span aria-hidden="true">💰</span>
+                          Kombinovatelné s cashbackem ({promo.offer.userCashbackLabel})
+                        </span>
+                      </div>
+                    )}
                     {validity && (
                       <p className="mt-3 text-xs text-slate-400">
                         {validity.isLongTerm ? (
@@ -388,6 +398,14 @@ export function PromosHubClient({ promos }: PromosHubClientProps) {
                       <p className="mt-1.5 text-sm text-slate-600 leading-relaxed line-clamp-3">
                         {promo.description}
                       </p>
+                    )}
+                    {promo.offer.cashbackAllowed && promo.offer.userCashbackLabel && (
+                      <div className="mt-3">
+                        <span className="inline-flex items-center gap-1 rounded-full bg-navy px-2.5 py-0.5 text-[11px] font-bold text-amber-300 shadow-xs">
+                          <span aria-hidden="true">💰</span>
+                          + {promo.offer.userCashbackLabel}
+                        </span>
+                      </div>
                     )}
                   </div>
 

@@ -51,9 +51,14 @@ const cashbackFaqs = [
       "Slevové kódy uvedené přímo na BONUSLY můžete u většiny e-shopů bez problémů použít. Použití cizího (nepartnerského) kódu z jiného portálu, newsletteru nebo influencer kampaně ale může způsobit, že e-shop provizi nepřipíše, případně sníží cashback sazbu podle podmínek programu.",
   },
   {
+    question: "Jak funguje vstupní bonus +100 Kč a odměna za doporučení kamaráda?",
+    answer:
+      "Každý nově registrovaný uživatel získá do peněženky čekající vstupní bonus +100 Kč. Jakmile nasbíráte prvních 100 Kč schváleného cashbacku z nákupů, vstupní bonus se automaticky uvolní k výplatě. Stejně funguje i program Pozvi kamaráda — oba získáte navíc +100 Kč.",
+  },
+  {
     question: "Jak si vyplatím nasbírané peníze na bankovní účet?",
     answer:
-      "Jakmile máte v BONUSLY peněžence schválený zůstatek, stačí na stránce Moje peněženka zadat své číslo českého bankovního účtu a požádat o výplatu. Převod je zcela zdarma bez jakýchkoliv poplatků.",
+      "Jakmile máte v BONUSLY peněžence schválený zůstatek alespoň 250 Kč, stačí na stránce Moje peněženka zadat své číslo českého bankovního účtu a požádat o výplatu. Převod je zcela zdarma bez jakýchkoliv poplatků.",
   },
 ];
 
@@ -101,8 +106,8 @@ export default function JakFungujeCashbackPage() {
       <Breadcrumbs items={[{ label: "Jak funguje cashback 50/50" }]} />
 
       <header className="mb-10">
-        <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-100 px-3 py-1 text-xs font-bold text-amber-900 mb-3">
-          <span aria-hidden="true">💰</span> Férový model 50/50 · 330+ českých e-shopů
+        <span className="inline-flex items-center gap-1.5 rounded-full bg-navy px-3.5 py-1 text-xs font-bold text-amber-300 mb-3 shadow-xs">
+          <span aria-hidden="true">💰</span> Férový model 50/50 · +100 Kč vstupní bonus · výplata od 250 Kč
         </span>
         <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-navy tracking-tight">
           Jak funguje cashback na BONUSLY
@@ -232,6 +237,9 @@ export default function JakFungujeCashbackPage() {
       </div>
 
       <div className="pt-6 border-t border-slate-100 flex flex-wrap gap-4 text-sm">
+        <Link href="/reklamace" className="font-semibold text-navy hover:text-green-dark">
+          🛡️ Nepřipsal se cashback? Reklamace objednávky →
+        </Link>
         <Link href="/kalkulacka-bonusu" className="font-semibold text-green-dark hover:text-green">
           🧮 Spočítat roční cashback v kalkulačce →
         </Link>

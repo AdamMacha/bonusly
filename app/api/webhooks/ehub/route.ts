@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { prisma } from "@/lib/db";
 import { calculateCashbackSplit } from "@/lib/cashback";
 import { normalizeEhubStatus } from "@/lib/ehub-api";
+import { evaluateUserBonusUnlocks } from "@/lib/rewards";
 import { TransactionStatus } from "@prisma/client";
 
 function parseAmount(rawAmount: unknown): number {
@@ -219,6 +220,14 @@ async function handleWebhook(request: NextRequest) {
 
       return { transaction: newTx, action: "created" };
     });
+
+    if (status === TransactionStatus.APPROVED && split.userCashback > 0) {
+      try {
+        await evaluateUserBonusUnlocks(user.id);
+      } catch (unlockErr) {
+        console.warn("[eHUB Webhook] Chyba při vyhodnocení vstupního/referral bonusu:", unlockErr);
+      }
+    }
 
     return NextResponse.json(
       {

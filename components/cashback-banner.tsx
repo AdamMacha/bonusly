@@ -191,13 +191,13 @@ export function CashbackBanner({
 
           <ul className="flex flex-wrap items-center gap-x-4 gap-y-1.5 pt-0.5 text-xs font-medium text-slate-300">
             <li className="inline-flex items-center gap-1">
-              <span aria-hidden="true" className="text-green-light font-bold">✓</span> Zdarma bez závazku
+              <span aria-hidden="true" className="text-amber-300 font-bold">🎁</span> +100 Kč vstupní bonus
             </li>
             <li className="inline-flex items-center gap-1">
-              <span aria-hidden="true" className="text-green-light font-bold">✓</span> Výplata na bankovní účet
+              <span aria-hidden="true" className="text-green-light font-bold">✓</span> Výplata na účet už od 250 Kč
             </li>
             <li className="inline-flex items-center gap-1">
-              <span aria-hidden="true" className="text-green-light font-bold">✓</span> Platí i s akční cenou partnera
+              <span aria-hidden="true" className="text-green-light font-bold">✓</span> Platí i se slevou u partnera
             </li>
           </ul>
         </div>

@@ -6,6 +6,7 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { GaTracker } from "@/components/ga-tracker";
+import { ReferralTracker } from "@/components/referral-tracker";
 import { GA_MEASUREMENT_ID, GTM_CONTAINER_ID } from "@/lib/analytics";
 import { getBaseUrl } from "@/lib/seo";
 import "./globals.css";
@@ -86,6 +87,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 })();`}
         </Script>
         <GaTracker />
+        <ReferralTracker />
         <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />
