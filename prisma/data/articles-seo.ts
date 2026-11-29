@@ -788,4 +788,114 @@ Ano! Všechny slevové kódy uvedené v tomto článku a v sekci [Akce a kupóny
 ### Kdy si budu moct vyplatit cashback z vánočních dárků na svůj účet?
 Samotný proklik a objednávku vidíte v peněžence téměř okamžitě (synchronizace probíhá každých 30 minut). Finální schválení transakce e-shopem trvá obvykle 30 až 60 dní po uplynutí lhůty pro vrácení zboží. Peníze si pak vyplatíte na svůj bankovní účet jako příjemnou povánoční odměnu.`,
   },
+  {
+    slug: "hracky-a-vanocni-darky-pro-deti-2026-cashback",
+    title: "Hračky a vánoční dárky pro děti 2026: 16 tipů pod stromeček s cashbackem až 6 %",
+    excerpt:
+      "Nákup vánočních dárků pro děti dokáže před svátky pořádně zatížit rodinný rozpočet. Přinášíme 16 ověřených tipů na hračky, stavebnice, knihy, tvoření i dětskou elektroniku podle věku — s platnými prosincovými kódy a 50/50 cashbackem přes BONUSLY.",
+    featuredImage: "/blog/hracky-a-vanocni-darky-pro-deti-2026.jpg",
+    categorySlug: "nakupy-a-volny-cas",
+    authorSlug: "adam-macha",
+    offerSlug: "bambule",
+    publishedAt: "2026-11-29",
+    featured: true,
+    draft: false,
+    keywords: [
+      "vánoční dárky pro děti 2026",
+      "hračky pod stromeček cashback",
+      "bambule slevový kód a cashback",
+      "tipy na hračky pro děti k vánocům",
+      "pompo 4kids cashback bonusly",
+      "vánoční dárky pro teenagery 2026",
+    ],
+    seoTitle: "Hračky a dárky pro děti 2026: Tipy + cashback 6 %",
+    seoDescription:
+      "Nejlepší hračky a vánoční dárky pro děti 2026 podle věku: BAMBULE (5 %), Pompo, 4kids, knihy i tvoření. Aktuální prosincové kódy a 50/50 cashback.",
+    content: `
+První adventní neděle je tady a s ní i chvíle, kdy většina českých rodin začíná naplno řešit dopisy Ježíškovi. Ať už doma máte batole, které objevuje první dřevěné kostky, předškoláka píšícího si o velké LEGO, nebo teenagera toužícího po nových bezdrátových sluchátkách, nákup dárků pro děti se snadno vyšplhá na pět až patnáct tisíc korun.
+
+Na rozdíl od impulzivního pobíhání po přeplněných nákupních centrech můžete většinu hraček, kreativních sad, knih i sportovní výbavy objednat z pohodlí domova přes **BONUSLY.cz**. Z každého takového nákupu u našich ověřených partnerů získáte **50 % z naší partnerské provize zpět jako cashback** přímo do své peněženky (podrobnosti si přečtěte v průvodci [Jak funguje cashback 50/50](/jak-funguje-cashback)).
+
+V tomto velkém předvánočním průvodci jsme vybrali **16 konkrétních a ověřených e-shopů pro děti všech věkových kategorií**, přidali aktuální prosincové akce a spočítali, kolik korun vám rodinný nákup reálně vrátí zpět.
+
+## Rozpočet na vánoční dárky pro děti 2026: Kolik ušetříte podle věku?
+
+Každý věk má své favority i jinou cenovou hladinu. Podívejte se na orientační tabulku rodinných nákupů v korunách, kde kombinujeme ověřené e-shopy na BONUSLY a aktuální akce platné na přelomu listopadu a prosince 2026:
+
+| Věk dítěte | Nejoblíbenější vánoční dárky | Ověřený e-shop přes BONUSLY | Aktuální akce / kód | Odhad cashbacku zpět |
+| :--- | :--- | :--- | :--- | :--- |
+| **0–3 roky** | Pleny, výživa, první hračky, dřevěné vkládačky, lahve B.BOX | [Feedo.cz](/nabidky/feedo), [MinisterstvoHraček.cz](/nabidky/ministerstvo-hracek), [Lékárna.cz](/nabidky/lekarna) | \`B13BOX\` (-13 %), \`DOPRAVA12\` | **75–180 Kč** (až 3 %) |
+| **4–7 let** | Stavebnice LEGO, panenky, razítka, dětské knihy | [BAMBULE.cz](/nabidky/bambule), [Pompo.cz](/nabidky/pompo), [Aladine.cz](/nabidky/aladine), [4kids.cz](/nabidky/4kids) | prosincové akce | **150–350 Kč** (až 5 %) |
+| **8–11 let** | Školní batohy, deskové hry, výtvarné sady, dětská kola | [Bagmaster.cz](/nabidky/bagmaster), [Davona.cz](/nabidky/davona), [Martinus.cz](/nabidky/martinus), [Olpran.cz](/nabidky/olpran) | Black Friday do 30. 11. | **140–320 Kč** (až 4 %) |
+| **12–17 let** | Sluchátka JBL, Apple AirPods/iPad, herní židle, čokoláda | [JBL.cz](/nabidky/jbl), [iStyle.cz](/nabidky/istyle), [DXRacer.cz](/nabidky/dxracer), [Moonchocolate.eu](/nabidky/moonchocolate) | \`5hJC8X\` (-20 %), \`Sleva5\` | **250–650 Kč** (až 6 %) |
+
+> **Příklad z praxe pro rodinu se dvěma dětmi:** Pokud nakoupíte dárky celkem za **10 000 Kč** — například stavebnice a deskové hry na [BAMBULE.cz](/nabidky/bambule) za 4 000 Kč (cashback 200 Kč), kreativní sadu a knihy na [Aladine.cz](/nabidky/aladine) a [Martinus.cz](/nabidky/martinus) za 2 500 Kč (cashback ~105 Kč) a sluchátka či batoh za 3 500 Kč — vrátí se vám zpět **přes 400 Kč** čistého cashbacku, a to ještě před započtením samotných slevových kódů. Přesnou částku pro váš seznam spočítáte v [Kalkulačce bonusů a cashbacku](/kalkulacka-bonusu).
+
+## 1. Hlavní hračkářství pod stromeček: Stavebnice, panenky i deskové hry
+
+Pokud chcete mít jistotu širokého výběru hraček skladem od LEGO, Barbie, Hot Wheels, Schleich nebo Albi Kouzelného čtení, začněte u největších specializovaných obchodů v Česku. Právě tady navíc běží nejštědřejší cashbackové sazby:
+
+- **[BAMBULE.cz](/nabidky/bambule) (cashback 5 %):** Největší česká síť hračkářství nabízí kompletní sortiment od stavebnic LEGO Technic a City přes společenské deskové hry pro celou rodinu až po interaktivní roboty a panenky. Pětiprocentní cashback je v kategorii hraček nadstandardně vysoký — při objednávce za 4 000 Kč dostanete **200 Kč zpět**.
+- **[Pompo.cz](/nabidky/pompo) (cashback 2 %):** Skvělá alternativa ve chvíli, kdy hledáte konkrétní vyprodanou stavebnici nebo limitovanou sérii sběratelských figurek. I při kombinaci s předvánočními cenami vám nákup přes BONUSLY vrátí 2 % zpět do peněženky.
+- **[4kids.cz](/nabidky/4kids) (cashback až 1,75 %):** Oblíbený český e-shop s hračkami, dětským nábytkem do pokojíčku, odrážedly i deskovými hrami. Vyplatí se zejména při větším nákupu na jednom místě, kde ušetříte i na poštovném.
+- **[MinisterstvoHraček.cz](/nabidky/ministerstvo-hracek) (cashback 2,8 %):** Specialista na výraznější dárky, které pod stromečkem okamžitě vzbudí nadšení — od licencovaných elektrických autíček pro malé řidiče až po ručně zpracované dřevěné a Montessori hračky, které vydrží mladším sourozencům.
+
+## 2. Pro miminka a batolata (0–3 roky): Bezpečné hraní i praktická výbava
+
+U nejmenších dětí ocení rodiče kombinaci rozvíjejících hraček a praktických věcí, které se doma stejně musí koupit. Místo zbytečných plastových lapačů prachu proto skvěle fungují dárky, které podporují motoriku nebo usnadní každodenní péči:
+
+- **[Feedo.cz](/nabidky/feedo) (cashback až 2,5 %):** Jeden z největších českých e-shopů pro maminky a miminka. Kromě plenek a příkrmů tu pohodlně vyberete i hrací deky, chrastítka, dřevěná odrážedla, autosedačky nebo kočárky. U dražší výbavy typu kočárek či sedačka za 12 000 Kč vám cashback vrátí až **300 Kč zpět**.
+- **[Lékárna.cz](/nabidky/lekarna) (cashback až 3 % + kódy \`B13BOX\` a \`YUMEARTH20\`):** Možná překvapivý, ale v praxi jeden z nejpraktičtějších vánočních tipů pro batolata i předškoláky. Do **9. 12. 2026** platí partnerský kód **\`B13BOX\`** na **13 % slevu na produkty B.BOX a Jellystone** (legendární netekoucí lahvičky s brčkem, svačinové boxy do školky a senzorická kousátka). Pro sladkou tečku do mikulášské nebo vánoční punčochy můžete do **2. 12. 2026** využít i kód **\`YUMEARTH20\`** na **20 % slevu na bio lízátka a bonbony YumEarth**, a ještě do **30. 11. 2026** kód **\`DOPRAVA12\`** na dopravu zdarma nad 500 Kč.
+- **[Dětskéboty.cz](/nabidky/detskeboty) (cashback 4 %):** Zdravotně nezávadné zimní boty, první capáčky a kvalitní domácí bačkůrky do školky — dárek, který babičky kupují nejraději, a s 4 % cashbackem výrazně levnější.
+
+## 3. Kreativní tvoření, knihy a školní výbava (4–11 let)
+
+Děti ve školkovém a mladším školním věku milují tvoření rukama, příběhy a vlastní „dospělácké“ vybavení do školy či na kroužky. Tyto obchody nabízejí na BONUSLY jedny z nejvyšších odměn v celé kategorii:
+
+- **[Aladine.cz](/nabidky/aladine) (cashback 5 %):** Skvělý český obchod s kreativními potřebami pro malé i větší umělce — pěnová razítka, prstové barvy, zažehlovací korálky i sady na malování na textil. S **5 % cashbackem** a prosincovými akcemi snadno poskládáte kreativní box pod stromeček pod 1 000 Kč.
+- **[Davona.cz](/nabidky/davona) (cashback 4 %)** a **[Manumi.cz](/nabidky/manumi) (cashback 2,5 %):** Ráj pro malé tvůrce od 7 let výše. Najdete tu kompletní sady na výrobu náramků z minerálů, svíček, mýdel, scrapbooking nebo malování podle čísel — ideální aktivita na dlouhé vánoční prázdniny bez obrazovek.
+- **[Bagmaster.cz](/nabidky/bagmaster) (cashback 1,5 %)** a **[Activa.cz](/nabidky/activa) (cashback až 5 %):** Pokud chcete darovat ergonomický školní batoh pro budoucího prvňáčka nebo stylovou aktovku s motivem pro staršího školáka, podívejte se na české certifikované batohy Bagmaster (navíc s Black Friday akcí až do 30. 11. 2026) nebo širokou nabídku školních potřeb na Activa.cz s cashbackem až **5 %**.
+- **[SEVT.cz](/nabidky/sevt) (cashback 2 %):** Tradiční papírnictví a obchod s výtvarnými potřebami, deskovkami a knihami — při nákupu nad 1 500 Kč máte navíc dopravu po ČR zdarma (do 31. 12. 2026).
+- **[Martinus.cz](/nabidky/martinus) (cashback 3,5 %)** a **[Kosmas.cz](/nabidky/kosmas) (cashback 2 %):** Knížka pod stromečkem je česká vánoční klasika. Od pohádkových leporel přes sérii o Harrym Potterovi až po komiksy a moderní deskové hry pro celou rodinu. Na Kosmas.cz navíc ještě do **30. 11. 2026** běží **20 % sleva na tituly Velkého knižního čtvrtku**.
+
+## 4. Pro větší děti a teenagery (12+ let): Sport, audio a pohoda v pokoji
+
+Jakmile děti vyrostou z klasických hraček, výběr se přesouvá ke sportovnímu vybavení, módě a chytré elektronice. Právě u dražších položek pro teenagery dělá BONUSLY cashback v korunách největší rozdíl:
+
+- **[JBL.cz](/nabidky/jbl) (cashback 2,4 % + kód \`5hJC8X\`):** Bezdrátová sluchátka nebo voděodolný Bluetooth reproduktor jsou u teenagerů dlouhodobě dárek číslo jedna. Pokud objednáváte ještě do **30. 11. 2026**, nezapomeňte v košíku zadat kód **\`5hJC8X\`**, který sníží cenu všech nezlevněných sluchátek o **20 %** — a k tomu dostanete 2,4 % cashback.
+- **[iStyle.cz](/nabidky/istyle) (cashback až 3,2 %):** Pro starší školáky a studenty, kteří dostávají společný větší dárek od celé rodiny — například iPad do školy, AirPods nebo první Apple Watch SE. U nákupu za 10 000 Kč získáte zpět až **320 Kč**.
+- **[DXRacer.cz](/nabidky/dxracer) (cashback až 4 %):** Pokud vaše dítě tráví hodiny u počítače při studiu i hraní, ergonomická herní a studijní židle šetří záda mnohem lépe než obyčejná kancelářská židle. Při ceně kolem 7 500 Kč vrátí 4 % cashback plných **300 Kč**.
+- **[Olpran.cz](/nabidky/olpran) (cashback 4 %)** a **[Honzovy-longboardy.cz](/nabidky/honzovy-longboardy) (cashback až 2 %):** Dětská a juniorská kola, koloběžky, skateboardy nebo longboardy na jaro. Právě v zimě bývají modely z letošní sezóny ve výprodeji za výrazně lepší ceny.
+- **[Modadeti.cz](/nabidky/modadeti) (cashback 3,5 %)** a **[Promalédobrodruhy.cz](/nabidky/promaledobrodruhy) (cashback 0,4 %):** Zimní kombinézy, merino termoprádlo na lyžák a outdoorové bundy do lesní školky či na hory.
+- **[Moonchocolate.eu](/nabidky/moonchocolate) (cashback 6 % + kód \`Sleva5\`):** Poctivá česká bean-to-bar čokoláda z Hrabyně bez palmového oleje — skvělý doplněk k hlavnímu dárku nebo degustační adventní kalendář pro starší děti. S kódem **\`Sleva5\`** (od 500 Kč) získáte okamžitou slevu 5 % a k tomu **6 % cashback**.
+
+## Jak na dětských dárcích ušetřit maximum: 4 praktické kroky
+
+Aby se vám cashback ze všech objednávek spolehlivě načetl a zbytečně jste nepřišli ani o jednu korunu, držte se před každým nákupem tohoto jednoduchého postupu:
+
+1. **Nejdřív se přihlaste na BONUSLY.cz:** Každý proklik do e-shopu musí začít z vašeho přihlášeného účtu na BONUSLY.cz (jinak systém nepozná, komu odměnu připsat).
+2. **Vypněte AdBlock a povolte cookies:** Blokátory reklam umí zablokovat měřicí cookie mezi BONUSLY a e-shopem. Po prokliku na obchod přijměte na cílovém e-shopu cookies a objednávku dokončete rovnou v tom samém okně prohlížeče.
+3. **Používejte jen ověřené kódy ze sekce [Akce a kupóny](/akce-a-kupony):** Náhodný kupón z cizího slevového agregátu často přepíše partnerské měření a zruší nárok na cashback. Kódy uvedené na BONUSLY (například \`B13BOX\` nebo \`5hJC8X\`) jsou oficiální partnerské kupóny a s cashbackem se sčítají.
+4. **Propojte úsporu s dalšími vánočními průvodci:** Chystáte-li dárky pro celou rodinu, podívejte se i na náš výběr **[Vánoční dárky pro ženy 2026](/blog/vanocni-darky-pro-zeny-2026-cashback)**, **[Vánoční dárky pro muže 2026](/blog/vanocni-darky-pro-muze-2026-cashback)** nebo na velký rozcestník **[Cashback na vánoční dárky 2026](/blog/cashback-na-vanocni-darky-2026-bonusly)**. A pokud chcete část rodinného rozpočtu pokrýt bez sahání do rezerv či půjček, přečtěte si i návod **[Jak si přivydělat na vánoční dárky díky BONUSLY](/blog/jak-si-privydelat-na-vanocni-darky-diky-bonusly)**.
+
+## Často kladené otázky
+
+### Který obchod s hračkami má na BONUSLY nejvyšší cashback?
+Nejvyšší procentní odměnu mezi dětskými obchody aktuálně nabízí BAMBULE.cz a kreativní e-shop Aladine.cz (shodně 5 % cashback), případně Activa.cz (až 5 %) a pro sladké balíčky Moonchocolate.eu (6 %). Z dalších dětských kategorií pak vyniká Dětskéboty.cz, Davona.cz a Olpran.cz se 4 % cashbackem.
+
+### Platí cashback na BAMBULE.cz a Pompo.cz i na stavebnice LEGO?
+Ano, u obou hračkářství se cashback standardně započítává z výsledné zaplacené ceny objednávky bez DPH a dopravy, včetně stavebnic LEGO, deskových her a akčního zboží. Stačí se před nákupem prokliknout z BONUSLY.cz a nepoužít nepartnerský slevový kód.
+
+### Jaké prosincové slevové kódy lze na dětské dárky využít hned teď?
+Na Lékárna.cz platí do 9. 12. 2026 kód B13BOX na 13 % slevu na dětské lahve a boxy B.BOX a Jellystone, a do 2. 12. 2026 kód YUMEARTH20 na 20 % slevu na bio bonbony. Na JBL.cz běží do 30. 11. 2026 kód 5hJC8X na 20 % slevu na nezlevněná sluchátka a na Moonchocolate.eu dlouhodobě funguje kód Sleva5 na 5 % slevu nad 500 Kč.
+
+### Kdy nejpozději objednat hračky online, aby dorazily do Štědrého dne?
+Pro bezproblémové doručení do Vánoc doporučujeme objednat hračky označené jako skladem nejpozději mezi 16. a 18. prosincem 2026. U větších položek jako kola, elektrická autíčka nebo herní židle si raději nechte rezervu alespoň do 14. prosince, protože nadrozměrná přeprava mívá před svátky delší časy doručení.
+
+### Co když dítě dostane stejnou hračku dvakrát a budu ji po Vánocích vracet?
+Pokud nerozbalenou hračku vrátíte e-shopu v zákonné lhůtě nebo v rámci prodloužené vánoční výměny a obchod vám vrátí peníze, provize za danou položku se stornuje a cashback se nepřipíše. Jestliže ji ale v obchodě pouze vyměníte za jiné zboží v rámci původní objednávky, většina partnerů cashback ponechá.
+
+### Za jak dlouho uvidím cashback z vánočních nákupů na svém účtu BONUSLY?
+Samotný nákup se ve vaší peněžence na BONUSLY.cz zaznamená obvykle do 30 minut po dokončení objednávky (přes eHUB synchronizaci). Následně běží standardní schvalovací lhůta e-shopu (zpravidla 30 až 60 dní po uplynutí lhůty pro vrácení zboží), po které si peníze můžete vyplatit na bankovní účet.`,
+  },
 ];
