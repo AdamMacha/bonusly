@@ -54,13 +54,18 @@ function StatusBadge({ status }: { status: TransactionStatus | CashoutStatus }) 
   }
 }
 
-interface PendingReferralTracker {
-  key: string;
-  roleLabel: string;
+interface ReferrerStage1Item {
+  id: string;
   peerLabel: string;
-  amount: number;
-  myCashback: number;
-  peerCashback: number;
+  friendCashback: number;
+  registeredAt: Date;
+}
+
+interface ReferrerStage2Item {
+  id: string;
+  peerLabel: string;
+  earnedSinceUnlock: number;
+  completedAt: Date;
 }
 
 export default async function DashboardPage() {
@@ -76,10 +81,17 @@ export default async function DashboardPage() {
         select: { id: true, name: true, email: true },
       },
       referrals: {
-        where: { referralBonusUnlocked: false },
-        select: { id: true, name: true, email: true },
+        where: { referralReferrerUnlockedAt: null },
+        select: {
+          id: true,
+          name: true,
+          email: true,
+          createdAt: true,
+          referralFriendCompletedAt: true,
+          referralReferrerBaseline: true,
+        },
         orderBy: { createdAt: "desc" },
-        take: 10,
+        take: 15,
       },
     },
   });
@@ -105,7 +117,7 @@ export default async function DashboardPage() {
     pendingRefAgg,
     approvedRefAgg,
     pendingWelcomeTx,
-    pendingReferralTxs,
+    pendingFriendRefTx,
     approvedPartnerCashback,
     openClaimsCount,
   ] = await Promise.all([
@@ -159,13 +171,14 @@ export default async function DashboardPage() {
       },
       select: { id: true, amount: true },
     }),
-    prisma.transaction.findMany({
+    prisma.transaction.findFirst({
       where: {
         userId: user.id,
         source: "REFERRAL_BONUS",
+        affiliateId: `ref-friend-${user.id}`,
         status: TransactionStatus.PENDING,
       },
-      select: { affiliateId: true, amount: true },
+      select: { id: true, amount: true },
     }),
     getUserApprovedPartnerCashback(user.id),
     prisma.cashbackClaim.count({
@@ -173,50 +186,25 @@ export default async function DashboardPage() {
     }),
   ]);
 
-  // Sestavíme živé progress bary pro oba účastníky každé čekající referral dvojice
-  const pendingRefMap = new Map(
-    pendingReferralTxs
-      .filter((t) => Boolean(t.affiliateId))
-      .map((t) => [t.affiliateId!, t.amount])
+  // Rozdělíme pozvané kamarády uživatele A na Krok 1 (kamarád sbírá 100 Kč) a Krok 2 (uživatel A sbírá 100 Kč od odemknutí)
+  const stage1Raw = user.referrals.filter((r) => !r.referralFriendCompletedAt);
+  const stage2Raw = user.referrals.filter((r) => Boolean(r.referralFriendCompletedAt));
+
+  const referrerStage1Items: ReferrerStage1Item[] = await Promise.all(
+    stage1Raw.map(async (friend) => ({
+      id: friend.id,
+      peerLabel: maskUserLabel(friend.name, friend.email),
+      friendCashback: await getUserApprovedPartnerCashback(friend.id),
+      registeredAt: friend.createdAt,
+    }))
   );
 
-  const pendingReferralTrackers: PendingReferralTracker[] = [];
-  const peerJobs: Promise<PendingReferralTracker>[] = [];
-
-  if (user.referredBy && !user.referralBonusUnlocked && pendingRefMap.has(`ref-friend-${user.id}`)) {
-    const referrer = user.referredBy;
-    const amount = pendingRefMap.get(`ref-friend-${user.id}`) ?? REFERRAL_BONUS_AMOUNT;
-    peerJobs.push(
-      getUserApprovedPartnerCashback(referrer.id).then((peerCashback) => ({
-        key: `friend-${referrer.id}`,
-        roleLabel: "Pozval tě kamarád",
-        peerLabel: maskUserLabel(referrer.name, referrer.email),
-        amount,
-        myCashback: approvedPartnerCashback,
-        peerCashback,
-      }))
-    );
-  }
-
-  for (const friend of user.referrals) {
-    const affId = `ref-owner-${friend.id}`;
-    if (!pendingRefMap.has(affId)) continue;
-    const amount = pendingRefMap.get(affId) ?? REFERRAL_BONUS_AMOUNT;
-    peerJobs.push(
-      getUserApprovedPartnerCashback(friend.id).then((peerCashback) => ({
-        key: `owner-${friend.id}`,
-        roleLabel: "Pozvaný kamarád",
-        peerLabel: maskUserLabel(friend.name, friend.email),
-        amount,
-        myCashback: approvedPartnerCashback,
-        peerCashback,
-      }))
-    );
-  }
-
-  if (peerJobs.length > 0) {
-    pendingReferralTrackers.push(...(await Promise.all(peerJobs)));
-  }
+  const referrerStage2Items: ReferrerStage2Item[] = stage2Raw.map((friend) => ({
+    id: friend.id,
+    peerLabel: maskUserLabel(friend.name, friend.email),
+    earnedSinceUnlock: Math.max(0, approvedPartnerCashback - (friend.referralReferrerBaseline ?? 0)),
+    completedAt: friend.referralFriendCompletedAt!,
+  }));
 
   const pendingBalance = pendingAgg._sum.amount || 0;
   const totalPaid = paidAgg._sum.amount || 0;
@@ -225,6 +213,10 @@ export default async function DashboardPage() {
   const welcomeProgressPct = Math.min(
     100,
     Math.max(0, (approvedPartnerCashback / WELCOME_BONUS_THRESHOLD) * 100)
+  );
+  const friendRefProgressPct = Math.min(
+    100,
+    Math.max(0, (approvedPartnerCashback / REFERRAL_BONUS_THRESHOLD) * 100)
   );
 
   async function handleLogout() {
@@ -290,123 +282,196 @@ export default async function DashboardPage() {
         </div>
       </div>
 
-      {/* Pending Welcome Bonus Progress Banner */}
-      {pendingWelcomeTx && (
-        <div className="mb-6 rounded-2xl border-2 border-amber-300/80 bg-gradient-to-r from-amber-50 via-white to-emerald-50/40 p-5 shadow-xs">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <div className="space-y-1.5 flex-1">
-              <div className="flex flex-wrap items-center gap-2">
-                <span className="inline-flex items-center gap-1 rounded-full bg-navy px-2.5 py-0.5 text-[11px] font-bold text-amber-300">
-                  🎁 Vstupní bonus +{pendingWelcomeTx.amount.toLocaleString("cs-CZ")} Kč
-                </span>
-                <span className="text-xs font-semibold text-amber-900">
-                  Čeká na uvolnění (stav: pending)
-                </span>
-              </div>
-              <p className="text-xs sm:text-sm text-slate-700">
-                Vstupní bonus <strong>+{WELCOME_BONUS_AMOUNT} Kč</strong> se oficiálně připíše do
-                vaší peněženky, jakmile nasbíráte prvních <strong>{WELCOME_BONUS_THRESHOLD} Kč</strong>{" "}
-                schváleného cashbacku z nákupů.
-              </p>
-              <div className="pt-1 max-w-md">
-                <div className="flex items-center justify-between text-[11px] font-semibold text-slate-600 mb-1">
-                  <span>Splněno z nákupů</span>
-                  <span className="text-navy tabular-nums">
-                    {Math.min(approvedPartnerCashback, WELCOME_BONUS_THRESHOLD).toLocaleString("cs-CZ")} /{" "}
-                    {WELCOME_BONUS_THRESHOLD} Kč
-                  </span>
-                </div>
-                <div className="h-2.5 w-full rounded-full bg-slate-200 overflow-hidden">
-                  <div
-                    className="h-full rounded-full bg-green transition-all duration-500"
-                    style={{ width: `${welcomeProgressPct}%` }}
-                  />
-                </div>
-              </div>
-            </div>
-            <Link
-              href="/nabidky"
-              className="inline-flex shrink-0 items-center justify-center rounded-xl bg-navy px-4 py-2.5 text-xs font-bold text-amber-300 hover:bg-navy-light transition-colors self-start sm:self-center"
-            >
-              Nakoupit s cashbackem →
-            </Link>
-          </div>
-        </div>
-      )}
-
-      {/* Pending Referral Bonus Dual Progress Trackers */}
-      {pendingReferralTrackers.length > 0 && (
-        <div className="mb-8 space-y-3">
-          {pendingReferralTrackers.map((tracker) => {
-            const myPct = Math.min(100, Math.max(0, (tracker.myCashback / REFERRAL_BONUS_THRESHOLD) * 100));
-            const peerPct = Math.min(
-              100,
-              Math.max(0, (tracker.peerCashback / REFERRAL_BONUS_THRESHOLD) * 100)
-            );
-            const myDone = tracker.myCashback >= REFERRAL_BONUS_THRESHOLD;
-            const peerDone = tracker.peerCashback >= REFERRAL_BONUS_THRESHOLD;
-
-            return (
-              <div
-                key={tracker.key}
-                className="rounded-2xl border-2 border-emerald-300/70 bg-gradient-to-r from-emerald-50/60 via-white to-amber-50/40 p-5 shadow-xs space-y-3"
-              >
-                <div className="flex flex-wrap items-center justify-between gap-2">
+      {/* Progress Trackers Stack */}
+      {(pendingWelcomeTx ||
+        pendingFriendRefTx ||
+        referrerStage2Items.length > 0 ||
+        referrerStage1Items.length > 0) && (
+        <div className="mb-8 space-y-4">
+          {/* 1. Pending Welcome Bonus (+50 Kč) */}
+          {pendingWelcomeTx && (
+            <div className="rounded-2xl border-2 border-amber-300/80 bg-gradient-to-r from-amber-50 via-white to-emerald-50/40 p-5 shadow-xs">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div className="space-y-1.5 flex-1">
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="inline-flex items-center gap-1 rounded-full bg-navy px-2.5 py-0.5 text-[11px] font-bold text-amber-300">
-                      🤝 Bonus za pozvání +{tracker.amount.toLocaleString("cs-CZ")} Kč
+                      🎁 Vstupní bonus +{pendingWelcomeTx.amount.toLocaleString("cs-CZ")} Kč
                     </span>
-                    <span className="text-xs font-semibold text-navy">
-                      {tracker.roleLabel}: <strong>{tracker.peerLabel}</strong>
+                    <span className="text-xs font-semibold text-amber-900">
+                      Čeká na uvolnění (pending)
                     </span>
                   </div>
-                  <span className="text-[11px] font-semibold text-amber-800">
-                    Čeká na splnění obou stran (pending)
-                  </span>
+                  <p className="text-xs sm:text-sm text-slate-700">
+                    Vstupní bonus <strong>+{WELCOME_BONUS_AMOUNT} Kč</strong> se oficiálně připíše do
+                    peněženky, jakmile nasbíráte prvních <strong>{WELCOME_BONUS_THRESHOLD} Kč</strong>{" "}
+                    schváleného cashbacku z nákupů.
+                  </p>
+                  <div className="pt-1 max-w-md">
+                    <div className="flex items-center justify-between text-[11px] font-semibold text-slate-600 mb-1">
+                      <span>Tvůj schválený cashback</span>
+                      <span className="text-navy tabular-nums">
+                        {Math.min(approvedPartnerCashback, WELCOME_BONUS_THRESHOLD).toLocaleString("cs-CZ")} /{" "}
+                        {WELCOME_BONUS_THRESHOLD} Kč
+                      </span>
+                    </div>
+                    <div className="h-2.5 w-full rounded-full bg-slate-200 overflow-hidden">
+                      <div
+                        className="h-full rounded-full bg-green transition-all duration-500"
+                        style={{ width: `${welcomeProgressPct}%` }}
+                      />
+                    </div>
+                  </div>
                 </div>
+                <Link
+                  href="/nabidky"
+                  className="inline-flex shrink-0 items-center justify-center rounded-xl bg-navy px-4 py-2.5 text-xs font-bold text-amber-300 hover:bg-navy-light transition-colors self-start sm:self-center"
+                >
+                  Nakoupit s cashbackem →
+                </Link>
+              </div>
+            </div>
+          )}
 
-                <p className="text-xs text-slate-600">
-                  Bonus <strong>+{tracker.amount} Kč</strong> se oběma oficiálně připíše do peněženky ve
-                  chvíli, kdy každý z vás nezávisle získá{" "}
-                  <strong>{REFERRAL_BONUS_THRESHOLD} Kč schváleného cashbacku</strong>.
-                </p>
-
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
-                  {/* My Progress */}
-                  <div className="rounded-xl bg-white/90 border border-slate-200/80 p-3.5">
-                    <div className="flex items-center justify-between text-xs font-semibold mb-1.5">
-                      <span className="text-navy">Tvůj schválený cashback</span>
-                      <span className={`tabular-nums ${myDone ? "text-emerald-700 font-bold" : "text-navy"}`}>
-                        {myDone
-                          ? `✓ Splněno (${REFERRAL_BONUS_THRESHOLD} Kč)`
-                          : `${Math.min(tracker.myCashback, REFERRAL_BONUS_THRESHOLD).toLocaleString("cs-CZ")} / ${REFERRAL_BONUS_THRESHOLD} Kč`}
+          {/* 2. Pozvaný uživatel B — Krok 1 (získat 100 Kč cashbacku -> dostane +100 Kč bonus) */}
+          {pendingFriendRefTx && user.referredBy && (
+            <div className="rounded-2xl border-2 border-emerald-400/70 bg-gradient-to-r from-emerald-50 via-white to-amber-50/40 p-5 shadow-xs">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div className="space-y-1.5 flex-1">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <span className="inline-flex items-center gap-1 rounded-full bg-navy px-2.5 py-0.5 text-[11px] font-bold text-amber-300">
+                      🤝 Bonus za pozvání +{pendingFriendRefTx.amount.toLocaleString("cs-CZ")} Kč
+                    </span>
+                    <span className="text-xs font-semibold text-emerald-800">
+                      Pozval tě {maskUserLabel(user.referredBy.name, user.referredBy.email)} · Čeká na splnění (pending)
+                    </span>
+                  </div>
+                  <p className="text-xs sm:text-sm text-slate-700">
+                    Získej z nákupů souhrnný schválený cashback alespoň{" "}
+                    <strong>{REFERRAL_BONUS_THRESHOLD} Kč</strong> a ihned ti oficiálně připíšeme{" "}
+                    <strong>+{REFERRAL_BONUS_AMOUNT} Kč bonus</strong> do peněženky (celkem tedy minimálně{" "}
+                    <strong>200 Kč</strong>) — a zároveň odemkneš bonus svému kamarádovi!
+                  </p>
+                  <div className="pt-1 max-w-md">
+                    <div className="flex items-center justify-between text-[11px] font-semibold text-slate-600 mb-1">
+                      <span>Tvůj schválený cashback</span>
+                      <span className="text-navy tabular-nums">
+                        {Math.min(approvedPartnerCashback, REFERRAL_BONUS_THRESHOLD).toLocaleString("cs-CZ")} /{" "}
+                        {REFERRAL_BONUS_THRESHOLD} Kč
                       </span>
                     </div>
                     <div className="h-2.5 w-full rounded-full bg-slate-200 overflow-hidden">
                       <div
-                        className={`h-full rounded-full transition-all duration-500 ${myDone ? "bg-emerald-500" : "bg-green"}`}
-                        style={{ width: `${myPct}%` }}
+                        className="h-full rounded-full bg-emerald-500 transition-all duration-500"
+                        style={{ width: `${friendRefProgressPct}%` }}
                       />
                     </div>
                   </div>
+                </div>
+                <Link
+                  href="/nabidky"
+                  className="inline-flex shrink-0 items-center justify-center rounded-xl bg-green px-4 py-2.5 text-xs font-bold text-navy hover:bg-green-light transition-colors self-start sm:self-center"
+                >
+                  Splnit nákupem →
+                </Link>
+              </div>
+            </div>
+          )}
 
-                  {/* Peer Progress */}
-                  <div className="rounded-xl bg-white/90 border border-slate-200/80 p-3.5">
-                    <div className="flex items-center justify-between text-xs font-semibold mb-1.5">
-                      <span className="text-navy">Cashback: {tracker.peerLabel}</span>
-                      <span className={`tabular-nums ${peerDone ? "text-emerald-700 font-bold" : "text-navy"}`}>
-                        {peerDone
-                          ? `✓ Splněno (${REFERRAL_BONUS_THRESHOLD} Kč)`
-                          : `${Math.min(tracker.peerCashback, REFERRAL_BONUS_THRESHOLD).toLocaleString("cs-CZ")} / ${REFERRAL_BONUS_THRESHOLD} Kč`}
+          {/* 3. Doporučitel A — Krok 2 ODEMČEN (kamarád B splnil -> uživatel A teď sbírá 100 Kč od této doby!) */}
+          {referrerStage2Items.map((item) => {
+            const pct = Math.min(100, Math.max(0, (item.earnedSinceUnlock / REFERRAL_BONUS_THRESHOLD) * 100));
+            return (
+              <div
+                key={`stage2-${item.id}`}
+                className="rounded-2xl border-2 border-green bg-gradient-to-r from-green/10 via-white to-amber-50/40 p-5 shadow-sm"
+              >
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                  <div className="space-y-1.5 flex-1">
+                    <div className="flex flex-wrap items-center gap-2">
+                      <span className="inline-flex items-center gap-1 rounded-full bg-green px-2.5 py-0.5 text-[11px] font-extrabold text-navy">
+                        🎯 Odemčeno · Krok 2 z 2
+                      </span>
+                      <span className="inline-flex items-center gap-1 rounded-full bg-navy px-2.5 py-0.5 text-[11px] font-bold text-amber-300">
+                        +{REFERRAL_BONUS_AMOUNT} Kč za pozvání ({item.peerLabel})
                       </span>
                     </div>
-                    <div className="h-2.5 w-full rounded-full bg-slate-200 overflow-hidden">
-                      <div
-                        className={`h-full rounded-full transition-all duration-500 ${peerDone ? "bg-emerald-500" : "bg-amber-400"}`}
-                        style={{ width: `${peerPct}%` }}
-                      />
+                    <p className="text-xs sm:text-sm text-slate-700">
+                      Kamarád <strong>{item.peerLabel}</strong> splnil podmínku a získal svůj bonus!
+                      Teď získej od{" "}
+                      <strong>{new Date(item.completedAt).toLocaleDateString("cs-CZ")}</strong> nový
+                      schválený cashback ve výši <strong>{REFERRAL_BONUS_THRESHOLD} Kč</strong> a oficiálně
+                      ti připíšeme <strong>+{REFERRAL_BONUS_AMOUNT} Kč</strong> do peněženky.
+                    </p>
+                    <div className="pt-1 max-w-md">
+                      <div className="flex items-center justify-between text-[11px] font-semibold text-slate-600 mb-1">
+                        <span>Tvůj nový schválený cashback od odemknutí</span>
+                        <span className="text-navy tabular-nums">
+                          {Math.min(item.earnedSinceUnlock, REFERRAL_BONUS_THRESHOLD).toLocaleString("cs-CZ")} /{" "}
+                          {REFERRAL_BONUS_THRESHOLD} Kč
+                        </span>
+                      </div>
+                      <div className="h-2.5 w-full rounded-full bg-slate-200 overflow-hidden">
+                        <div
+                          className="h-full rounded-full bg-green transition-all duration-500"
+                          style={{ width: `${pct}%` }}
+                        />
+                      </div>
                     </div>
                   </div>
+                  <Link
+                    href="/nabidky"
+                    className="inline-flex shrink-0 items-center justify-center rounded-xl bg-green px-4 py-2.5 text-xs font-bold text-navy hover:bg-green-light transition-colors self-start sm:self-center shadow-xs"
+                  >
+                    Získat cashback →
+                  </Link>
+                </div>
+              </div>
+            );
+          })}
+
+          {/* 4. Doporučitel A — Krok 1 (pozvání proběhlo úspěšně, čekáme až kamarád B nasbírá 100 Kč) */}
+          {referrerStage1Items.map((item) => {
+            const pct = Math.min(100, Math.max(0, (item.friendCashback / REFERRAL_BONUS_THRESHOLD) * 100));
+            return (
+              <div
+                key={`stage1-${item.id}`}
+                className="rounded-2xl border border-slate-200 bg-slate-50/80 p-5 shadow-xs"
+              >
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                  <div className="space-y-1.5 flex-1">
+                    <div className="flex flex-wrap items-center gap-2">
+                      <span className="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-2.5 py-0.5 text-[11px] font-bold text-emerald-800">
+                        ✓ Pozvání úspěšně zaregistrováno · Krok 1 z 2
+                      </span>
+                      <span className="text-xs font-semibold text-navy">
+                        Kamarád: <strong>{item.peerLabel}</strong>
+                      </span>
+                    </div>
+                    <p className="text-xs sm:text-sm text-slate-600">
+                      Pozvání proběhlo úspěšně! Kamarád <strong>{item.peerLabel}</strong> nyní musí
+                      získat minimální schválený cashback ve výši{" "}
+                      <strong>{REFERRAL_BONUS_THRESHOLD} Kč</strong>, aby se ti odemkla možnost získat
+                      tvůj bonus <strong>+{REFERRAL_BONUS_AMOUNT} Kč</strong>.
+                    </p>
+                    <div className="pt-1 max-w-md">
+                      <div className="flex items-center justify-between text-[11px] font-semibold text-slate-500 mb-1">
+                        <span>Postup kamaráda ({item.peerLabel})</span>
+                        <span className="text-navy tabular-nums">
+                          {Math.min(item.friendCashback, REFERRAL_BONUS_THRESHOLD).toLocaleString("cs-CZ")} /{" "}
+                          {REFERRAL_BONUS_THRESHOLD} Kč
+                        </span>
+                      </div>
+                      <div className="h-2.5 w-full rounded-full bg-slate-200 overflow-hidden">
+                        <div
+                          className="h-full rounded-full bg-amber-400 transition-all duration-500"
+                          style={{ width: `${pct}%` }}
+                        />
+                      </div>
+                    </div>
+                  </div>
+                  <span className="inline-flex shrink-0 items-center rounded-xl bg-white border border-slate-200 px-3.5 py-2 text-xs font-semibold text-slate-500 self-start sm:self-center">
+                    ⏳ Čeká na splnění kamaráda
+                  </span>
                 </div>
               </div>
             );

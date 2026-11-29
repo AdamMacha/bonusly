@@ -53,7 +53,7 @@ const cashbackFaqs = [
   {
     question: "Jak funguje vstupní bonus +50 Kč a odměna +100 Kč za doporučení kamaráda?",
     answer:
-      "Každý nově registrovaný uživatel získá do peněženky čekající vstupní bonus +50 Kč, který se automaticky uvolní k výplatě hned po získání prvních 50 Kč schváleného cashbacku. U programu Pozvi kamaráda (+100 Kč pro oba) vidíte oba průběh plnění ve své peněžence — odměna +100 Kč se připíše oběma ve chvíli, kdy každý z vás nezávisle nasbírá 100 Kč schváleného cashbacku.",
+      "Každý nově registrovaný uživatel získá čekající vstupní bonus +50 Kč, který se automaticky uvolní po získání prvních 50 Kč schváleného cashbacku. U programu Pozvi kamaráda (+100 Kč pro oba) nejdříve pozvaný kamarád nasbírá 100 Kč schváleného cashbacku a ihned dostane +100 Kč do peněženky; tím se doporučiteli odemkne v profilu možnost získat +100 Kč po nasbírání 100 Kč nového cashbacku od tohoto okamžiku.",
   },
   {
     question: "Jak si vyplatím nasbírané peníze na bankovní účet?",

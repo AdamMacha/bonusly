@@ -240,9 +240,12 @@ model User {
   referredById          String?
   referredBy            User?            @relation("UserReferrals", fields: [referredById], references: [id], onDelete: SetNull)
   referrals             User[]           @relation("UserReferrals")
-  welcomeBonusUnlocked  Boolean          @default(false)
-  referralBonusUnlocked Boolean          @default(false)
-  accounts              Account[]
+  welcomeBonusUnlocked       Boolean          @default(false)
+  referralBonusUnlocked      Boolean          @default(false)
+  referralFriendCompletedAt  DateTime?
+  referralReferrerBaseline   Float?
+  referralReferrerUnlockedAt DateTime?
+  accounts                   Account[]
   sessions              Session[]
   transactions          Transaction[]
   cashouts              CashoutRequest[]

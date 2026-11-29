@@ -81,9 +81,10 @@ export default async function PrihlaseniPage({ searchParams }: Props) {
           <div className="mb-5 rounded-xl bg-emerald-50 border border-emerald-300/80 p-4 text-xs sm:text-sm text-emerald-950 flex items-start gap-2.5">
             <span aria-hidden="true" className="text-lg shrink-0">🤝</span>
             <p className="leading-relaxed">
-              <strong>Pozvánka od kamaráda je aktivní ({activeRefCode}):</strong> jakmile každý z vás
-              nezávisle získá {REFERRAL_BONUS_THRESHOLD} Kč schváleného cashbacku, dostanete oba navíc{" "}
-              <strong className="text-emerald-800">+{REFERRAL_BONUS_AMOUNT} Kč</strong>!
+              <strong>Pozvánka od kamaráda je aktivní ({activeRefCode}):</strong> jakmile z nákupů
+              nasbíráš {REFERRAL_BONUS_THRESHOLD} Kč schváleného cashbacku, připíšeme ti navíc{" "}
+              <strong className="text-emerald-800">+{REFERRAL_BONUS_AMOUNT} Kč</strong> (celkem budeš mít
+              v peněžence min. 200 Kč) a odemkneš bonus i svému kamarádovi!
             </p>
           </div>
         )}
