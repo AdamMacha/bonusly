@@ -182,10 +182,10 @@ export function OfferCatalogClient({ offers, categories = [] }: OfferCatalogClie
                 resetPagination();
               }}
               aria-pressed={onlyWithCashback}
-              className={`inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2.5 text-xs font-semibold border transition-colors cursor-pointer ${
+              className={`inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2.5 text-xs font-bold border transition-colors cursor-pointer ${
                 onlyWithCashback
-                  ? "bg-amber-500 text-white border-amber-500 shadow-xs"
-                  : "bg-amber-50/70 text-amber-900 border-amber-200/80 hover:border-amber-400"
+                  ? "bg-navy text-amber-300 border-amber-400/50 shadow-sm"
+                  : "bg-navy/5 text-navy border-navy/20 hover:bg-navy hover:text-amber-300 hover:border-navy"
               }`}
             >
               <span aria-hidden="true">💰</span>

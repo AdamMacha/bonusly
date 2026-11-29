@@ -87,8 +87,8 @@ export async function ToolPartnerCards({
               <p className="text-sm font-bold text-green-dark leading-snug">{offer.bonus}</p>
 
               {offer.cashbackAllowed && offer.userCashbackLabel && (
-                <span className="mt-2 inline-flex items-center gap-1 rounded-full bg-amber-50 border border-amber-200/80 px-2.5 py-0.5 text-xs font-bold text-amber-900">
-                  💰 {offer.userCashbackLabel}
+                <span className="mt-2 inline-flex items-center gap-1.5 rounded-full bg-navy px-3 py-0.5 text-xs font-bold text-amber-300 shadow-xs">
+                  <span aria-hidden="true">💰</span> {offer.userCashbackLabel}
                 </span>
               )}
 

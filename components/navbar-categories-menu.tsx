@@ -158,7 +158,7 @@ export function NavbarCategoriesMenu() {
               <Link
                 href="/jak-funguje-cashback"
                 onClick={closeMenu}
-                className="inline-flex items-center gap-1.5 rounded-lg bg-amber-50 px-3 py-1.5 text-xs font-bold text-amber-900 hover:bg-amber-100 transition-colors"
+                className="inline-flex items-center gap-1.5 rounded-full bg-navy px-3 py-1.5 text-xs font-bold text-amber-300 hover:bg-navy-light transition-colors shadow-xs"
               >
                 <span aria-hidden="true">💰</span>
                 Jak funguje cashback 50/50

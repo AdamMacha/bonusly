@@ -69,7 +69,7 @@ export function OfferCard({
               {categoryName}
             </span>
             {cashbackLabel && (
-              <span className="inline-flex items-center gap-1 rounded-md bg-amber-50 border border-amber-200/70 px-2 py-0.5 text-[11px] font-bold text-amber-800 whitespace-nowrap">
+              <span className="inline-flex items-center gap-1 rounded-full bg-navy px-2.5 py-0.5 text-[11px] font-bold text-amber-300 shadow-xs whitespace-nowrap">
                 <span aria-hidden="true">💰</span>
                 {cashbackLabel}
               </span>
