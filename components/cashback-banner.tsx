@@ -8,6 +8,7 @@ interface CashbackBannerProps {
   userCashbackLabel?: string | null;
   rewardAmount?: number | null;
   bonusText?: string | null;
+  variant?: "prominent" | "compact";
   className?: string;
 }
 
@@ -15,6 +16,7 @@ export function CashbackBanner({
   cashbackAllowed,
   userCashbackLabel,
   rewardAmount,
+  variant = "prominent",
   className = "",
 }: CashbackBannerProps) {
   const [isAuth, setIsAuth] = useState(false);
@@ -49,58 +51,172 @@ export function CashbackBanner({
     return null;
   }
 
-  if (isAuth) {
+  const normalizedLabel = /^cashback|^bonusly/i.test(displayLabel)
+    ? displayLabel
+    : `Cashback ${displayLabel}`;
+
+  if (variant === "compact") {
+    if (isAuth) {
+      return (
+        <div
+          className={`flex flex-wrap items-center justify-between gap-2.5 rounded-xl bg-emerald-50 border border-emerald-300/80 px-4 py-3 text-sm text-emerald-950 ${className}`}
+        >
+          <div className="flex items-center gap-2.5">
+            <span
+              aria-hidden="true"
+              className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-emerald-600 text-white text-xs font-bold"
+            >
+              ✓
+            </span>
+            <p className="leading-snug">
+              <strong className="font-bold">Cashback aktivní ({displayLabel}):</strong>{" "}
+              <span className="text-emerald-900">
+                Tvůj proklik měříme a odměnu připíšeme do{" "}
+                <Link href="/dashboard" className="font-bold underline underline-offset-2">
+                  peněženky
+                </Link>
+                .
+              </span>
+            </p>
+          </div>
+        </div>
+      );
+    }
+
     return (
       <div
-        className={`flex items-center gap-2.5 rounded-xl bg-emerald-50/80 border border-emerald-200/70 px-3.5 py-2.5 text-xs text-emerald-900 ${className}`}
+        className={`flex flex-col sm:flex-row sm:items-center justify-between gap-3 rounded-xl bg-navy px-4 py-3.5 text-white border border-amber-400/35 shadow-sm ${className}`}
       >
-        <span
-          aria-hidden="true"
-          className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-emerald-500 text-white text-[10px] font-bold"
-        >
-          ✓
-        </span>
-        <div className="flex-1 leading-relaxed">
-          <span className="font-semibold">Cashback aktivní ({displayLabel}):</span> Díky přihlášení tvůj proklik automaticky měříme a po schválení partnerem ti připíšeme odměnu do{" "}
-          <Link href="/dashboard" className="font-bold text-emerald-800 underline underline-offset-2">
-            BONUSLY peněženky
-          </Link>
-          .{" "}
-          <Link href="/jak-funguje-cashback" className="text-emerald-700 hover:text-emerald-950 underline underline-offset-2">
-            Tipy pro správné připsání
-          </Link>
+        <div className="flex items-center gap-3">
+          <span
+            aria-hidden="true"
+            className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-amber-400/15 border border-amber-400/30 text-lg"
+          >
+            💰
+          </span>
+          <div className="text-sm leading-snug">
+            <strong className="font-extrabold text-amber-300">{normalizedLabel} navíc</strong>{" "}
+            <span className="text-slate-200">do tvé BONUSLY peněženky po přihlášení zdarma.</span>
+          </div>
         </div>
-      </div>
-    );
-  }
-
-  return (
-    <div
-      className={`flex flex-col sm:flex-row sm:items-center justify-between gap-2 rounded-xl bg-amber-50/90 border border-amber-200/80 px-3.5 py-2.5 text-xs text-amber-900 ${className}`}
-    >
-      <div className="flex items-center gap-2">
-        <span aria-hidden="true" className="text-base shrink-0">
-          💰
-        </span>
-        <div className="leading-relaxed">
-          <strong className="text-amber-950 font-bold">{displayLabel} navíc</strong>{" "}
-          <span>do tvé BONUSLY peněženky — stačí se před proklikem zdarma přihlásit.</span>
-        </div>
-      </div>
-      <div className="flex items-center gap-3 shrink-0 self-start sm:self-auto">
-        <Link
-          href="/jak-funguje-cashback"
-          className="font-medium text-amber-800/90 hover:text-amber-950 underline underline-offset-2"
-        >
-          Jak to funguje?
-        </Link>
         <Link
           href="/prihlaseni"
-          className="inline-flex items-center gap-1 font-bold text-amber-800 hover:text-amber-950 underline underline-offset-2"
+          className="inline-flex shrink-0 items-center justify-center gap-1 rounded-lg bg-amber-400 px-3.5 py-2 text-xs font-extrabold text-navy hover:bg-amber-300 transition-colors self-start sm:self-auto"
         >
           Aktivovat cashback <span aria-hidden="true">→</span>
         </Link>
       </div>
-    </div>
+    );
+  }
+
+  // Prominent variant for /nabidky/[slug]
+  if (isAuth) {
+    return (
+      <section
+        id="bonusly-cashback"
+        aria-label="Aktivní BONUSLY cashback"
+        className={`relative overflow-hidden rounded-2xl bg-gradient-to-br from-emerald-50 via-green/10 to-white border-2 border-emerald-400/70 p-5 sm:p-6 shadow-sm ${className}`}
+      >
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div className="space-y-2">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-600 px-3 py-0.5 text-xs font-bold uppercase tracking-wider text-white">
+                <span aria-hidden="true" className="h-2 w-2 rounded-full bg-emerald-200 animate-pulse" />
+                Cashback aktivní
+              </span>
+              <span className="inline-flex items-center rounded-full bg-white border border-emerald-300 px-3 py-0.5 text-xs font-extrabold text-emerald-900">
+                💰 {displayLabel}
+              </span>
+            </div>
+            <h2 className="text-lg sm:text-xl font-extrabold text-navy leading-snug">
+              Odměna <span className="text-emerald-700">{normalizedLabel}</span> je pro vás připravena
+            </h2>
+            <p className="text-sm text-slate-700 leading-relaxed max-w-2xl">
+              Jste přihlášeni — po kliknutí na tlačítko výše váš nákup automaticky změříme a po
+              schválení partnerem připíšeme odměnu přímo do vaší{" "}
+              <Link
+                href="/dashboard"
+                className="font-bold text-emerald-800 hover:text-emerald-950 underline underline-offset-2"
+              >
+                BONUSLY peněženky
+              </Link>
+              .
+            </p>
+          </div>
+          <div className="flex flex-row sm:flex-col items-center sm:items-end gap-3 shrink-0">
+            <Link
+              href="/dashboard"
+              className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-emerald-600 px-4 py-2.5 text-sm font-bold text-white hover:bg-emerald-700 transition-colors whitespace-nowrap shadow-xs"
+            >
+              Moje peněženka <span aria-hidden="true">→</span>
+            </Link>
+            <Link
+              href="/jak-funguje-cashback"
+              className="text-xs font-semibold text-emerald-800 hover:text-emerald-950 underline underline-offset-2 whitespace-nowrap"
+            >
+              Tipy pro správné připsání
+            </Link>
+          </div>
+        </div>
+      </section>
+    );
+  }
+
+  return (
+    <section
+      id="bonusly-cashback"
+      aria-label="BONUSLY cashback navíc"
+      className={`relative overflow-hidden rounded-2xl bg-gradient-to-br from-navy via-navy-light to-[#152238] border border-amber-400/40 p-5 sm:p-6 text-white shadow-lg ${className}`}
+    >
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -right-12 -top-12 h-40 w-40 rounded-full bg-amber-400/10 blur-2xl"
+      />
+      <div className="relative flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+        <div className="space-y-2.5">
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-400/15 border border-amber-400/35 px-3 py-0.5 text-[11px] font-bold uppercase tracking-wider text-amber-300">
+              <span aria-hidden="true">💰</span> BONUSLY Cashback 50/50 · Odměna navíc
+            </span>
+          </div>
+
+          <h2 className="text-xl sm:text-2xl font-extrabold tracking-tight leading-snug text-white">
+            Získejte <span className="text-amber-300">{normalizedLabel}</span> navíc
+          </h2>
+
+          <p className="text-sm text-slate-300 leading-relaxed max-w-2xl">
+            Kromě samotné nabídky partnera vám vrátíme peníze zpět do vaší BONUSLY peněženky — stačí
+            se před proklikem za 20 sekund zdarma přihlásit.
+          </p>
+
+          <ul className="flex flex-wrap items-center gap-x-4 gap-y-1.5 pt-0.5 text-xs font-medium text-slate-300">
+            <li className="inline-flex items-center gap-1">
+              <span aria-hidden="true" className="text-green-light font-bold">✓</span> Zdarma bez závazku
+            </li>
+            <li className="inline-flex items-center gap-1">
+              <span aria-hidden="true" className="text-green-light font-bold">✓</span> Výplata na bankovní účet
+            </li>
+            <li className="inline-flex items-center gap-1">
+              <span aria-hidden="true" className="text-green-light font-bold">✓</span> Platí i s akční cenou partnera
+            </li>
+          </ul>
+        </div>
+
+        <div className="flex flex-col items-stretch sm:items-end gap-2.5 shrink-0">
+          <Link
+            href="/prihlaseni"
+            className="inline-flex items-center justify-center gap-2 rounded-xl bg-amber-400 px-5 py-3 text-sm font-extrabold text-navy hover:bg-amber-300 transition-all shadow-md shadow-amber-400/20 whitespace-nowrap"
+          >
+            Aktivovat cashback zdarma <span aria-hidden="true">→</span>
+          </Link>
+          <Link
+            href="/jak-funguje-cashback"
+            className="text-center sm:text-right text-xs font-semibold text-slate-300 hover:text-white underline underline-offset-2 transition-colors"
+          >
+            Jak funguje cashback 50/50?
+          </Link>
+        </div>
+      </div>
+    </section>
   );
 }

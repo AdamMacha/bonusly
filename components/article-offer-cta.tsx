@@ -122,7 +122,7 @@ export function ArticleOfferHeroCta({ offer }: ArticleOfferCtaProps) {
           </Link>
         </div>
       </div>
-      <CashbackBanner rewardAmount={offer.rewardAmount} bonusText={offer.bonus} className="mt-4" />
+      <CashbackBanner rewardAmount={offer.rewardAmount} bonusText={offer.bonus} variant="compact" className="mt-4" />
     </aside>
   );
 }
@@ -209,7 +209,7 @@ export function ArticleOfferBottomCta({ offer }: ArticleOfferCtaProps) {
           </div>
         </div>
 
-        <CashbackBanner rewardAmount={offer.rewardAmount} bonusText={offer.bonus} className="mt-6" />
+        <CashbackBanner rewardAmount={offer.rewardAmount} bonusText={offer.bonus} variant="compact" className="mt-6" />
       </div>
     </section>
   );

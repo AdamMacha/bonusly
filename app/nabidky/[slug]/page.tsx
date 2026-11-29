@@ -290,6 +290,13 @@ export default async function OfferPage({ params }: Props) {
     createdAt: r.createdAt.toISOString(),
   }));
 
+  const cashbackDisplayLabel = offer.cashbackAllowed
+    ? offer.userCashbackLabel?.trim() ||
+      (offer.rewardAmount && offer.rewardAmount > 0
+        ? `${offer.rewardAmount.toLocaleString("cs-CZ")} Kč`
+        : null)
+    : null;
+
   return (
     <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10 lg:py-14 pb-24 lg:pb-14">
       <JsonLd data={entitySchema} />
@@ -376,6 +383,15 @@ export default async function OfferPage({ params }: Props) {
                   >
                     <span aria-hidden="true">★</span> {(userRatingAvg ?? offer.rating).toFixed(1)} / 5
                     {userReviewCount > 0 && ` (${userReviewCount})`}
+                  </a>
+                )}
+                {cashbackDisplayLabel && (
+                  <a
+                    href="#bonusly-cashback"
+                    className="inline-flex items-center gap-1.5 rounded-full bg-navy px-3 py-0.5 text-xs font-bold text-amber-300 hover:bg-navy-light transition-colors shadow-xs"
+                  >
+                    <span aria-hidden="true">💰</span>
+                    {cashbackDisplayLabel}
                   </a>
                 )}
               </div>
@@ -747,6 +763,24 @@ export default async function OfferPage({ params }: Props) {
               {offer.bonus && (
                 <p className="text-sm text-green-dark font-semibold mb-4">{offer.bonus}</p>
               )}
+              {cashbackDisplayLabel && (
+                <div className="mb-4 rounded-xl bg-navy px-3.5 py-2.5 text-white border border-amber-400/35">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="inline-flex items-center gap-1.5 text-xs font-extrabold text-amber-300">
+                      <span aria-hidden="true">💰</span> {cashbackDisplayLabel}
+                    </span>
+                    <Link
+                      href="/jak-funguje-cashback"
+                      className="text-[11px] font-medium text-slate-300 hover:text-white underline underline-offset-2 shrink-0"
+                    >
+                      Jak to funguje?
+                    </Link>
+                  </div>
+                  <p className="mt-0.5 text-[11px] text-slate-300">
+                    Navíc do BONUSLY peněženky po přihlášení zdarma
+                  </p>
+                </div>
+              )}
               {offer.promoCode && (
                 <div className="mb-4">
                   <p className="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mb-1.5">
@@ -838,6 +872,7 @@ export default async function OfferPage({ params }: Props) {
         offerSlug={offer.slug}
         categorySlug={offer.category.slug}
         hasCashback={offer.cashbackAllowed}
+        cashbackLabel={cashbackDisplayLabel}
         bonus={offer.bonus}
         promoCode={offer.promoCode}
         ctaLabel={offer.ctaLabel}

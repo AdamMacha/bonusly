@@ -8,6 +8,7 @@ interface OfferStickyBarProps {
   offerSlug?: string;
   categorySlug?: string;
   hasCashback?: boolean;
+  cashbackLabel?: string | null;
   bonus?: string | null;
   promoCode?: string | null;
   ctaLabel?: string | null;
@@ -19,6 +20,7 @@ export function OfferStickyBar({
   offerSlug,
   categorySlug,
   hasCashback,
+  cashbackLabel,
   bonus,
   promoCode,
   ctaLabel,
@@ -35,7 +37,14 @@ export function OfferStickyBar({
     <div className="fixed bottom-0 inset-x-0 z-40 border-t border-slate-200 bg-white/95 backdrop-blur-md px-3 py-2.5 shadow-2xl lg:hidden">
       <div className="mx-auto flex max-w-5xl items-center justify-between gap-2">
         <div className="min-w-0 flex-1">
-          <p className="truncate text-xs font-bold text-navy">{name}</p>
+          <div className="flex items-center gap-1.5 min-w-0">
+            <p className="truncate text-xs font-bold text-navy">{name}</p>
+            {hasCashback && cashbackLabel && (
+              <span className="shrink-0 rounded-full bg-navy px-2 py-0.5 text-[10px] font-bold text-amber-300">
+                💰 {cashbackLabel}
+              </span>
+            )}
+          </div>
           {bonus && (
             <p className="truncate text-[11px] font-medium text-green-dark">{bonus}</p>
           )}
