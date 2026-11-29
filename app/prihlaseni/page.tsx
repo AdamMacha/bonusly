@@ -14,9 +14,9 @@ import {
 } from "@/lib/rewards";
 
 export const metadata: Metadata = {
-  title: "Přihlášení a registrace (+100 Kč vstupní bonus)",
+  title: "Přihlášení a registrace (+50 Kč vstupní bonus)",
   description:
-    "Přihlaste se do BONUSLY, získejte vstupní bonus +100 Kč do peněženky a 50 % z naší provize zpět u více než 330 českých e-shopů.",
+    "Přihlaste se do BONUSLY, získejte vstupní bonus +50 Kč do peněženky a 50 % z naší provize zpět u více než 330 českých e-shopů.",
   robots: { index: false, follow: false },
 };
 
@@ -81,8 +81,8 @@ export default async function PrihlaseniPage({ searchParams }: Props) {
           <div className="mb-5 rounded-xl bg-emerald-50 border border-emerald-300/80 p-4 text-xs sm:text-sm text-emerald-950 flex items-start gap-2.5">
             <span aria-hidden="true" className="text-lg shrink-0">🤝</span>
             <p className="leading-relaxed">
-              <strong>Pozvánka od kamaráda je aktivní ({activeRefCode}):</strong> po získání prvních{" "}
-              {REFERRAL_BONUS_THRESHOLD} Kč schváleného cashbacku dostanete oba navíc{" "}
+              <strong>Pozvánka od kamaráda je aktivní ({activeRefCode}):</strong> jakmile každý z vás
+              nezávisle získá {REFERRAL_BONUS_THRESHOLD} Kč schváleného cashbacku, dostanete oba navíc{" "}
               <strong className="text-emerald-800">+{REFERRAL_BONUS_AMOUNT} Kč</strong>!
             </p>
           </div>

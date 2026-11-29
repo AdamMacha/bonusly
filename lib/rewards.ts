@@ -3,8 +3,8 @@ import { prisma } from "@/lib/db";
 import { TransactionStatus } from "@prisma/client";
 
 export const DEFAULT_MIN_CASHOUT_AMOUNT = 250;
-export const WELCOME_BONUS_AMOUNT = 100;
-export const WELCOME_BONUS_THRESHOLD = 100;
+export const WELCOME_BONUS_AMOUNT = 50;
+export const WELCOME_BONUS_THRESHOLD = 50;
 export const REFERRAL_BONUS_AMOUNT = 100;
 export const REFERRAL_BONUS_THRESHOLD = 100;
 export const REFERRAL_COOKIE_NAME = "bonusly_ref";
@@ -12,7 +12,9 @@ export const REFERRAL_COOKIE_NAME = "bonusly_ref";
 export const BONUS_TRANSACTION_SOURCES = ["WELCOME_BONUS", "REFERRAL_BONUS"] as const;
 
 export function getMinCashoutAmount(): number {
-  const parsed = Number.parseFloat(process.env.MIN_CASHOUT_AMOUNT || String(DEFAULT_MIN_CASHOUT_AMOUNT));
+  const parsed = Number.parseFloat(
+    process.env.MIN_CASHOUT_AMOUNT || String(DEFAULT_MIN_CASHOUT_AMOUNT)
+  );
   return Number.isFinite(parsed) && parsed > 0 ? parsed : DEFAULT_MIN_CASHOUT_AMOUNT;
 }
 
@@ -27,9 +29,21 @@ export function generateReferralCode(length = 8): string {
   return code;
 }
 
+export function maskUserLabel(name: string | null | undefined, email: string): string {
+  if (name && name.trim().length >= 2) {
+    return name.trim().split(/\s+/)[0];
+  }
+  const [local, domain] = email.split("@");
+  if (!local || !domain) return "Kamarád";
+  const visible = local.slice(0, Math.min(2, local.length));
+  return `${visible}***@${domain}`;
+}
+
 /**
  * Zajistí, že uživatel má unikátní referralCode, případně naváže pozvání (referredById)
- * a připíše novému uživateli čekající vstupní bonus +100 Kč (uvolní se po získání 100 Kč schváleného cashbacku).
+ * a připíše novému uživateli čekající vstupní bonus +50 Kč (uvolní se po 50 Kč schváleného cashbacku).
+ * U referral programu (+100 Kč pro oba) se obě transakce vytvoří ve stavu PENDING
+ * a uvolní se až ve chvíli, kdy KAŽDÝ z obou uživatelů nezávisle získá 100 Kč schváleného cashbacku.
  */
 export async function ensureUserRewardsSetup(
   userId: string,
@@ -92,7 +106,7 @@ export async function ensureUserRewardsSetup(
               status: TransactionStatus.PENDING,
               source: "REFERRAL_BONUS",
               affiliateId: friendAffiliateId,
-              description: `Bonus za pozvání kamarádem (uvolní se po ${REFERRAL_BONUS_THRESHOLD} Kč schváleného cashbacku)`,
+              description: `Bonus za pozvání kamarádem +${REFERRAL_BONUS_AMOUNT} Kč (uvolní se, až oba získáte po ${REFERRAL_BONUS_THRESHOLD} Kč cashbacku)`,
             },
           });
         }
@@ -109,7 +123,7 @@ export async function ensureUserRewardsSetup(
               status: TransactionStatus.PENDING,
               source: "REFERRAL_BONUS",
               affiliateId: ownerAffiliateId,
-              description: `Odměna za doporučení kamaráda (uvolní se po jeho ${REFERRAL_BONUS_THRESHOLD} Kč schváleného cashbacku)`,
+              description: `Odměna za doporučení kamaráda +${REFERRAL_BONUS_AMOUNT} Kč (uvolní se, až oba získáte po ${REFERRAL_BONUS_THRESHOLD} Kč cashbacku)`,
             },
           });
         }
@@ -117,7 +131,7 @@ export async function ensureUserRewardsSetup(
     }
   }
 
-  // Vstupní bonus +100 Kč jako PENDING transakce (uvolní se po 100 Kč schváleného cashbacku)
+  // Vstupní bonus +50 Kč jako PENDING transakce (uvolní se po 50 Kč schváleného cashbacku)
   if (options.grantWelcomeIfMissing) {
     const welcomeAffiliateId = `welcome-${user.id}`;
     const existingWelcome = await prisma.transaction.findFirst({
@@ -160,12 +174,92 @@ export async function getUserApprovedPartnerCashback(userId: string): Promise<nu
 }
 
 /**
- * Zkontroluje, zda uživatel dosáhl prahu schváleného cashbacku (100 Kč),
- * a pokud ano, automaticky uvolní čekající vstupní bonus (+100 Kč) i referral bonusy (+100 Kč pro oba).
+ * Pomocná funkce: pokusí se uvolnit referral bonus (+100 Kč oběma) pro dvojici (referrerId, friendId).
+ * Uvolní se výhradně tehdy, když OBĚ strany nezávisle získaly alespoň 100 Kč schváleného cashbacku.
+ */
+async function tryUnlockReferralPair(referrerId: string, friendId: string): Promise<boolean> {
+  const [referrerCashback, friendCashback] = await Promise.all([
+    getUserApprovedPartnerCashback(referrerId),
+    getUserApprovedPartnerCashback(friendId),
+  ]);
+
+  if (
+    referrerCashback < REFERRAL_BONUS_THRESHOLD ||
+    friendCashback < REFERRAL_BONUS_THRESHOLD
+  ) {
+    return false;
+  }
+
+  const friendAffiliateId = `ref-friend-${friendId}`;
+  const ownerAffiliateId = `ref-owner-${friendId}`;
+
+  await prisma.$transaction(async (tx) => {
+    const friendRecord = await tx.user.findUnique({
+      where: { id: friendId },
+      select: { referralBonusUnlocked: true },
+    });
+    if (!friendRecord || friendRecord.referralBonusUnlocked) return;
+
+    const friendTx = await tx.transaction.findFirst({
+      where: {
+        userId: friendId,
+        source: "REFERRAL_BONUS",
+        affiliateId: friendAffiliateId,
+        status: TransactionStatus.PENDING,
+      },
+    });
+    if (friendTx) {
+      await tx.transaction.update({
+        where: { id: friendTx.id },
+        data: {
+          status: TransactionStatus.APPROVED,
+          description: `Bonus za pozvání kamarádem +${friendTx.amount} Kč (uvolněno — oba jste splnili ${REFERRAL_BONUS_THRESHOLD} Kč)`,
+        },
+      });
+      await tx.user.update({
+        where: { id: friendId },
+        data: { balance: { increment: friendTx.amount } },
+      });
+    }
+
+    const ownerTx = await tx.transaction.findFirst({
+      where: {
+        userId: referrerId,
+        source: "REFERRAL_BONUS",
+        affiliateId: ownerAffiliateId,
+        status: TransactionStatus.PENDING,
+      },
+    });
+    if (ownerTx) {
+      await tx.transaction.update({
+        where: { id: ownerTx.id },
+        data: {
+          status: TransactionStatus.APPROVED,
+          description: `Odměna za doporučení kamaráda +${ownerTx.amount} Kč (uvolněno — oba jste splnili ${REFERRAL_BONUS_THRESHOLD} Kč)`,
+        },
+      });
+      await tx.user.update({
+        where: { id: referrerId },
+        data: { balance: { increment: ownerTx.amount } },
+      });
+    }
+
+    await tx.user.update({
+      where: { id: friendId },
+      data: { referralBonusUnlocked: true },
+    });
+  });
+
+  return true;
+}
+
+/**
+ * Zkontroluje uvolnění vstupního bonusu (+50 Kč po 50 Kč schváleného cashbacku)
+ * a všech čekajících referral dvojic (+100 Kč pro oba, až když KAŽDÝ nezávisle získá 100 Kč schváleného cashbacku).
  */
 export async function evaluateUserBonusUnlocks(userId: string): Promise<{
   welcomeUnlocked: boolean;
-  referralUnlocked: boolean;
+  referralUnlockedCount: number;
 }> {
   const user = await prisma.user.findUnique({
     where: { id: userId },
@@ -174,16 +268,20 @@ export async function evaluateUserBonusUnlocks(userId: string): Promise<{
       referredById: true,
       welcomeBonusUnlocked: true,
       referralBonusUnlocked: true,
+      referrals: {
+        where: { referralBonusUnlocked: false },
+        select: { id: true },
+      },
     },
   });
 
-  if (!user) return { welcomeUnlocked: false, referralUnlocked: false };
+  if (!user) return { welcomeUnlocked: false, referralUnlockedCount: 0 };
 
   const approvedPartnerCashback = await getUserApprovedPartnerCashback(user.id);
   let welcomeUnlocked = false;
-  let referralUnlocked = false;
+  let referralUnlockedCount = 0;
 
-  // 1. Uvolnění vstupního bonusu +100 Kč
+  // 1. Uvolnění vstupního bonusu +50 Kč (až po dosažení 50 Kč schváleného cashbacku)
   if (!user.welcomeBonusUnlocked && approvedPartnerCashback >= WELCOME_BONUS_THRESHOLD) {
     const pendingWelcome = await prisma.transaction.findFirst({
       where: {
@@ -199,7 +297,7 @@ export async function evaluateUserBonusUnlocks(userId: string): Promise<{
           where: { id: pendingWelcome.id },
           data: {
             status: TransactionStatus.APPROVED,
-            description: `Vstupní bonus +${pendingWelcome.amount} Kč (uvolněno za první nákupy)`,
+            description: `Vstupní bonus +${pendingWelcome.amount} Kč (uvolněno po dosažení ${WELCOME_BONUS_THRESHOLD} Kč cashbacku)`,
           },
         });
         await tx.user.update({
@@ -219,68 +317,23 @@ export async function evaluateUserBonusUnlocks(userId: string): Promise<{
     }
   }
 
-  // 2. Uvolnění referral bonusu +100 Kč pro oba (pozvaného i doporučitele)
+  // 2a. Pokud byl tento uživatel pozván, ověříme dvojici (referredById, user.id)
   if (
     user.referredById &&
     !user.referralBonusUnlocked &&
     approvedPartnerCashback >= REFERRAL_BONUS_THRESHOLD
   ) {
-    const friendAffiliateId = `ref-friend-${user.id}`;
-    const ownerAffiliateId = `ref-owner-${user.id}`;
-
-    await prisma.$transaction(async (tx) => {
-      const friendTx = await tx.transaction.findFirst({
-        where: {
-          userId: user.id,
-          source: "REFERRAL_BONUS",
-          affiliateId: friendAffiliateId,
-          status: TransactionStatus.PENDING,
-        },
-      });
-      if (friendTx) {
-        await tx.transaction.update({
-          where: { id: friendTx.id },
-          data: {
-            status: TransactionStatus.APPROVED,
-            description: `Bonus za pozvání kamarádem +${friendTx.amount} Kč (uvolněno)`,
-          },
-        });
-        await tx.user.update({
-          where: { id: user.id },
-          data: { balance: { increment: friendTx.amount } },
-        });
-      }
-
-      const ownerTx = await tx.transaction.findFirst({
-        where: {
-          userId: user.referredById!,
-          source: "REFERRAL_BONUS",
-          affiliateId: ownerAffiliateId,
-          status: TransactionStatus.PENDING,
-        },
-      });
-      if (ownerTx) {
-        await tx.transaction.update({
-          where: { id: ownerTx.id },
-          data: {
-            status: TransactionStatus.APPROVED,
-            description: `Odměna za doporučení kamaráda +${ownerTx.amount} Kč (uvolněno)`,
-          },
-        });
-        await tx.user.update({
-          where: { id: user.referredById! },
-          data: { balance: { increment: ownerTx.amount } },
-        });
-      }
-
-      await tx.user.update({
-        where: { id: user.id },
-        data: { referralBonusUnlocked: true },
-      });
-    });
-
-    referralUnlocked = true;
+    const unlocked = await tryUnlockReferralPair(user.referredById, user.id);
+    if (unlocked) referralUnlockedCount++;
   }
 
-  return { welcomeUnlocked, referralUnlocked };
+  // 2b. Pokud tento uživatel sám pozval kamarády, ověříme všechny jeho čekající pozvané
+  if (user.referrals.length > 0 && approvedPartnerCashback >= REFERRAL_BONUS_THRESHOLD) {
+    for (const friend of user.referrals) {
+      const unlocked = await tryUnlockReferralPair(user.id, friend.id);
+      if (unlocked) referralUnlockedCount++;
+    }
+  }
+
+  return { welcomeUnlocked, referralUnlockedCount };
 }

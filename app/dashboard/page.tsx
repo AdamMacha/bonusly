@@ -11,6 +11,9 @@ import {
   ensureUserRewardsSetup,
   getMinCashoutAmount,
   getUserApprovedPartnerCashback,
+  maskUserLabel,
+  REFERRAL_BONUS_AMOUNT,
+  REFERRAL_BONUS_THRESHOLD,
   WELCOME_BONUS_AMOUNT,
   WELCOME_BONUS_THRESHOLD,
 } from "@/lib/rewards";
@@ -51,6 +54,15 @@ function StatusBadge({ status }: { status: TransactionStatus | CashoutStatus }) 
   }
 }
 
+interface PendingReferralTracker {
+  key: string;
+  roleLabel: string;
+  peerLabel: string;
+  amount: number;
+  myCashback: number;
+  peerCashback: number;
+}
+
 export default async function DashboardPage() {
   const session = await auth();
   if (!session?.user?.id) {
@@ -59,6 +71,17 @@ export default async function DashboardPage() {
 
   const user = await prisma.user.findUnique({
     where: { id: session.user.id },
+    include: {
+      referredBy: {
+        select: { id: true, name: true, email: true },
+      },
+      referrals: {
+        where: { referralBonusUnlocked: false },
+        select: { id: true, name: true, email: true },
+        orderBy: { createdAt: "desc" },
+        take: 10,
+      },
+    },
   });
 
   if (!user) {
@@ -82,6 +105,7 @@ export default async function DashboardPage() {
     pendingRefAgg,
     approvedRefAgg,
     pendingWelcomeTx,
+    pendingReferralTxs,
     approvedPartnerCashback,
     openClaimsCount,
   ] = await Promise.all([
@@ -135,11 +159,64 @@ export default async function DashboardPage() {
       },
       select: { id: true, amount: true },
     }),
+    prisma.transaction.findMany({
+      where: {
+        userId: user.id,
+        source: "REFERRAL_BONUS",
+        status: TransactionStatus.PENDING,
+      },
+      select: { affiliateId: true, amount: true },
+    }),
     getUserApprovedPartnerCashback(user.id),
     prisma.cashbackClaim.count({
       where: { userId: user.id, status: { in: ["PENDING", "REVIEWING"] } },
     }),
   ]);
+
+  // Sestavíme živé progress bary pro oba účastníky každé čekající referral dvojice
+  const pendingRefMap = new Map(
+    pendingReferralTxs
+      .filter((t) => Boolean(t.affiliateId))
+      .map((t) => [t.affiliateId!, t.amount])
+  );
+
+  const pendingReferralTrackers: PendingReferralTracker[] = [];
+  const peerJobs: Promise<PendingReferralTracker>[] = [];
+
+  if (user.referredBy && !user.referralBonusUnlocked && pendingRefMap.has(`ref-friend-${user.id}`)) {
+    const referrer = user.referredBy;
+    const amount = pendingRefMap.get(`ref-friend-${user.id}`) ?? REFERRAL_BONUS_AMOUNT;
+    peerJobs.push(
+      getUserApprovedPartnerCashback(referrer.id).then((peerCashback) => ({
+        key: `friend-${referrer.id}`,
+        roleLabel: "Pozval tě kamarád",
+        peerLabel: maskUserLabel(referrer.name, referrer.email),
+        amount,
+        myCashback: approvedPartnerCashback,
+        peerCashback,
+      }))
+    );
+  }
+
+  for (const friend of user.referrals) {
+    const affId = `ref-owner-${friend.id}`;
+    if (!pendingRefMap.has(affId)) continue;
+    const amount = pendingRefMap.get(affId) ?? REFERRAL_BONUS_AMOUNT;
+    peerJobs.push(
+      getUserApprovedPartnerCashback(friend.id).then((peerCashback) => ({
+        key: `owner-${friend.id}`,
+        roleLabel: "Pozvaný kamarád",
+        peerLabel: maskUserLabel(friend.name, friend.email),
+        amount,
+        myCashback: approvedPartnerCashback,
+        peerCashback,
+      }))
+    );
+  }
+
+  if (peerJobs.length > 0) {
+    pendingReferralTrackers.push(...(await Promise.all(peerJobs)));
+  }
 
   const pendingBalance = pendingAgg._sum.amount || 0;
   const totalPaid = paidAgg._sum.amount || 0;
@@ -215,7 +292,7 @@ export default async function DashboardPage() {
 
       {/* Pending Welcome Bonus Progress Banner */}
       {pendingWelcomeTx && (
-        <div className="mb-8 rounded-2xl border-2 border-amber-300/80 bg-gradient-to-r from-amber-50 via-white to-emerald-50/40 p-5 shadow-xs">
+        <div className="mb-6 rounded-2xl border-2 border-amber-300/80 bg-gradient-to-r from-amber-50 via-white to-emerald-50/40 p-5 shadow-xs">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div className="space-y-1.5 flex-1">
               <div className="flex flex-wrap items-center gap-2">
@@ -223,23 +300,23 @@ export default async function DashboardPage() {
                   🎁 Vstupní bonus +{pendingWelcomeTx.amount.toLocaleString("cs-CZ")} Kč
                 </span>
                 <span className="text-xs font-semibold text-amber-900">
-                  Čeká na uvolnění do schváleného zůstatku
+                  Čeká na uvolnění (stav: pending)
                 </span>
               </div>
               <p className="text-xs sm:text-sm text-slate-700">
-                Vstupní bonus <strong>+{WELCOME_BONUS_AMOUNT} Kč</strong> se automaticky uvolní k výplatě,
-                jakmile nasbíráte prvních <strong>{WELCOME_BONUS_THRESHOLD} Kč</strong> schváleného
-                cashbacku z nákupů u našich partnerů.
+                Vstupní bonus <strong>+{WELCOME_BONUS_AMOUNT} Kč</strong> se oficiálně připíše do
+                vaší peněženky, jakmile nasbíráte prvních <strong>{WELCOME_BONUS_THRESHOLD} Kč</strong>{" "}
+                schváleného cashbacku z nákupů.
               </p>
               <div className="pt-1 max-w-md">
                 <div className="flex items-center justify-between text-[11px] font-semibold text-slate-600 mb-1">
                   <span>Splněno z nákupů</span>
-                  <span className="text-navy">
+                  <span className="text-navy tabular-nums">
                     {Math.min(approvedPartnerCashback, WELCOME_BONUS_THRESHOLD).toLocaleString("cs-CZ")} /{" "}
                     {WELCOME_BONUS_THRESHOLD} Kč
                   </span>
                 </div>
-                <div className="h-2 w-full rounded-full bg-slate-200 overflow-hidden">
+                <div className="h-2.5 w-full rounded-full bg-slate-200 overflow-hidden">
                   <div
                     className="h-full rounded-full bg-green transition-all duration-500"
                     style={{ width: `${welcomeProgressPct}%` }}
@@ -254,6 +331,86 @@ export default async function DashboardPage() {
               Nakoupit s cashbackem →
             </Link>
           </div>
+        </div>
+      )}
+
+      {/* Pending Referral Bonus Dual Progress Trackers */}
+      {pendingReferralTrackers.length > 0 && (
+        <div className="mb-8 space-y-3">
+          {pendingReferralTrackers.map((tracker) => {
+            const myPct = Math.min(100, Math.max(0, (tracker.myCashback / REFERRAL_BONUS_THRESHOLD) * 100));
+            const peerPct = Math.min(
+              100,
+              Math.max(0, (tracker.peerCashback / REFERRAL_BONUS_THRESHOLD) * 100)
+            );
+            const myDone = tracker.myCashback >= REFERRAL_BONUS_THRESHOLD;
+            const peerDone = tracker.peerCashback >= REFERRAL_BONUS_THRESHOLD;
+
+            return (
+              <div
+                key={tracker.key}
+                className="rounded-2xl border-2 border-emerald-300/70 bg-gradient-to-r from-emerald-50/60 via-white to-amber-50/40 p-5 shadow-xs space-y-3"
+              >
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <span className="inline-flex items-center gap-1 rounded-full bg-navy px-2.5 py-0.5 text-[11px] font-bold text-amber-300">
+                      🤝 Bonus za pozvání +{tracker.amount.toLocaleString("cs-CZ")} Kč
+                    </span>
+                    <span className="text-xs font-semibold text-navy">
+                      {tracker.roleLabel}: <strong>{tracker.peerLabel}</strong>
+                    </span>
+                  </div>
+                  <span className="text-[11px] font-semibold text-amber-800">
+                    Čeká na splnění obou stran (pending)
+                  </span>
+                </div>
+
+                <p className="text-xs text-slate-600">
+                  Bonus <strong>+{tracker.amount} Kč</strong> se oběma oficiálně připíše do peněženky ve
+                  chvíli, kdy každý z vás nezávisle získá{" "}
+                  <strong>{REFERRAL_BONUS_THRESHOLD} Kč schváleného cashbacku</strong>.
+                </p>
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
+                  {/* My Progress */}
+                  <div className="rounded-xl bg-white/90 border border-slate-200/80 p-3.5">
+                    <div className="flex items-center justify-between text-xs font-semibold mb-1.5">
+                      <span className="text-navy">Tvůj schválený cashback</span>
+                      <span className={`tabular-nums ${myDone ? "text-emerald-700 font-bold" : "text-navy"}`}>
+                        {myDone
+                          ? `✓ Splněno (${REFERRAL_BONUS_THRESHOLD} Kč)`
+                          : `${Math.min(tracker.myCashback, REFERRAL_BONUS_THRESHOLD).toLocaleString("cs-CZ")} / ${REFERRAL_BONUS_THRESHOLD} Kč`}
+                      </span>
+                    </div>
+                    <div className="h-2.5 w-full rounded-full bg-slate-200 overflow-hidden">
+                      <div
+                        className={`h-full rounded-full transition-all duration-500 ${myDone ? "bg-emerald-500" : "bg-green"}`}
+                        style={{ width: `${myPct}%` }}
+                      />
+                    </div>
+                  </div>
+
+                  {/* Peer Progress */}
+                  <div className="rounded-xl bg-white/90 border border-slate-200/80 p-3.5">
+                    <div className="flex items-center justify-between text-xs font-semibold mb-1.5">
+                      <span className="text-navy">Cashback: {tracker.peerLabel}</span>
+                      <span className={`tabular-nums ${peerDone ? "text-emerald-700 font-bold" : "text-navy"}`}>
+                        {peerDone
+                          ? `✓ Splněno (${REFERRAL_BONUS_THRESHOLD} Kč)`
+                          : `${Math.min(tracker.peerCashback, REFERRAL_BONUS_THRESHOLD).toLocaleString("cs-CZ")} / ${REFERRAL_BONUS_THRESHOLD} Kč`}
+                      </span>
+                    </div>
+                    <div className="h-2.5 w-full rounded-full bg-slate-200 overflow-hidden">
+                      <div
+                        className={`h-full rounded-full transition-all duration-500 ${peerDone ? "bg-emerald-500" : "bg-amber-400"}`}
+                        style={{ width: `${peerPct}%` }}
+                      />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            );
+          })}
         </div>
       )}
 
@@ -428,7 +585,9 @@ export default async function DashboardPage() {
                           {tx.source && (
                             <span className="text-[11px] text-slate-400">
                               Zdroj: {tx.source}
-                              {tx.affiliateId && !tx.affiliateId.startsWith("welcome-") && !tx.affiliateId.startsWith("ref-")
+                              {tx.affiliateId &&
+                              !tx.affiliateId.startsWith("welcome-") &&
+                              !tx.affiliateId.startsWith("ref-")
                                 ? ` (#${tx.affiliateId})`
                                 : ""}
                             </span>

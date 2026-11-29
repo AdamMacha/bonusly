@@ -45,9 +45,11 @@ export function ReferralCard({
             <span className="text-amber-300">+{REFERRAL_BONUS_AMOUNT} Kč</span> za každého kamaráda
           </h2>
           <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-            Pošli kamarádovi svůj unikátní odkaz. Jakmile se registruje a nasbírá prvních{" "}
-            <strong className="text-white">{REFERRAL_BONUS_THRESHOLD} Kč schváleného cashbacku</strong>,
-            připíšeme <strong className="text-amber-300">+{REFERRAL_BONUS_AMOUNT} Kč tobě i jemu</strong>{" "}
+            Pošli kamarádovi svůj unikátní odkaz. Odměna je připravená pro oba — jakmile{" "}
+            <strong className="text-white">
+              každý z vás nezávisle získá {REFERRAL_BONUS_THRESHOLD} Kč schváleného cashbacku
+            </strong>
+            , automaticky připíšeme <strong className="text-amber-300">+{REFERRAL_BONUS_AMOUNT} Kč tobě i jemu</strong>{" "}
             přímo do peněženky.
           </p>
         </div>
