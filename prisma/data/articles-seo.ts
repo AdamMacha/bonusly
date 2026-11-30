@@ -898,4 +898,126 @@ Pokud nerozbalenou hračku vrátíte e-shopu v zákonné lhůtě nebo v rámci p
 ### Za jak dlouho uvidím cashback z vánočních nákupů na svém účtu BONUSLY?
 Samotný nákup se ve vaší peněžence na BONUSLY.cz zaznamená obvykle do 30 minut po dokončení objednávky (přes eHUB synchronizaci). Následně běží standardní schvalovací lhůta e-shopu (zpravidla 30 až 60 dní po uplynutí lhůty pro vrácení zboží), po které si peníze můžete vyplatit na bankovní účet.`,
   },
+  {
+    slug: "apple-a-elektronika-pod-stromecek-2026-cashback",
+    title:
+      "Apple a elektronika pod stromeček 2026: Jak ušetřit tisíce na iPhonu, audiu i spotřebičích",
+    excerpt:
+      "Elektronika a produkty Apple patří pod stromečkem k nejdražším vánočním dárkům. Zjistěte, jak v prosinci 2026 ušetřit tisíce korun na iPhonu, AirPodech, sluchátkách JBL, repasovaných noteboocích i domácích spotřebičích díky 50/50 cashbacku a ověřeným slevovým kódům přes BONUSLY.",
+    featuredImage: "/blog/apple-a-elektronika-pod-stromecek-2026-cashback.jpg",
+    categorySlug: "elektro",
+    authorSlug: "adam-macha",
+    offerSlug: "istyle",
+    publishedAt: "2026-11-30",
+    featured: true,
+    draft: false,
+    keywords: [
+      "apple pod stromeček cashback",
+      "levnější iphone vánoce 2026",
+      "elektronika vánoční dárky slevy",
+      "istyle iphonemarket jbl cashback",
+      "repasovaný notebook pod stromeček",
+      "slevové kódy elektro prosinec 2026",
+    ],
+    seoTitle: "Apple a elektronika pod stromeček 2026: Slevy + cashback",
+    seoDescription:
+      "Kupte Apple, sluchátka JBL, repasované notebooky i spotřebiče pod stromeček levněji. Slevové kódy na prosinec 2026 a až 20 % cashback přes BONUSLY.",
+    content: `
+Elektronika, chytré hodinky, sluchátka a produkty Apple se v českých domácnostech každoročně drží na špici vánočních přání — a zároveň představují nejvyšší položku na prosincovém účtu. Zatímco u drobného dárku za pětistovku znamená pár procent úspory jen desítky korun, u iPhonu, MacBooku, notebooku do školy nebo kuchyňského robota dokáže chytrý postup ušetřit **několik tisíc korun z jediné objednávky**.
+
+Právě dnes, na Cyber Monday 30. listopadu 2026, vrcholí podzimní výprodeje a plynule přecházejí v hlavní předvánoční vlnu nákupů. Pokud před objednávkou projdete přes **BONUSLY.cz**, získáte u partnerů v kategorii Elektro & Apple **férový 50/50 cashback** (polovinu naší partnerské provize vracíme v korunách do vaší peněženky — podrobnosti najdete na stránce [Jak funguje cashback 50/50](/jak-funguje-cashback)) a u vybraných obchodů navíc okamžité prosincové slevové kódy.
+
+V tomto průvodci najdete přehled ověřených českých e-shopů s elektronikou, přesné částky v korunách, které se vám vrátí, i konkrétní tipy, kdy se vyplatí nový Apple, kdy prověřený zánovní iPhone nebo repasovaný notebook a jak ušetřit na spotřebičích pro celou domácnost.
+
+## Kolik reálně ušetříte na elektronice pod stromeček? (Tabulka v Kč)
+
+U elektroniky se ceny pohybují v tisících až desítkách tisíc korun, takže i zdánlivě nízké procento dělá v peněžence zásadní rozdíl. Podívejte se na modelové příklady podle vánočního rozpočtu:
+
+| Cenová hladina | Typický vánoční dárek | Ověřený e-shop přes BONUSLY | Kód nebo prosincová akce | Odhad cashbacku zpět |
+| :--- | :--- | :--- | :--- | :--- |
+| **1 000 – 2 500 Kč** | MagSafe nabíječka 3v1, tvrzené sklo, zabezpečení dat | [Cubenest.cz](/nabidky/cubenest), [TvrzenáSkla.eu](/nabidky/tvrzenaskla), [NordVPN](/nabidky/nordvpn) | Dnes 30. 11. na Cubenest slevy až -50 % | **40–450 Kč** (2–20 %) |
+| **2 500 – 6 000 Kč** | Sluchátka JBL, tyčový vysavač, kuchyňské elektro | [JBL.cz](/nabidky/jbl), [Sencor.cz](/nabidky/sencor), [Concept.cz](/nabidky/concept), [Gorenje.cz](/nabidky/gorenje) | \`5hJC8X\` (-20 % dnes), \`MALESPOTREBICE30-AFF\` (-30 %) | **85–220 Kč** (1,5–4 %) |
+| **6 000 – 15 000 Kč** | Zánovní iPhone, repasovaný notebook, wapka, bateriová stanice | [iPhoneMarket.cz](/nabidky/iphonemarket), [Počítače24.cz](/nabidky/pocitace24), [KÄRCHER.cz](/nabidky/karcher), [EcoFlow EU](/nabidky/ecoflow) | \`SLEVA400\` (-400 Kč), \`mamslevu600\` (-600 Kč) | **150–380 Kč** (2–2,5 %) |
+| **15 000 – 35 000 Kč** | Nový iPhone, MacBook Air, iPad Pro, dron DJI | [iStyle.cz](/nabidky/istyle), [DronPro.cz](/nabidky/dronpro) | Výkup na protiúčet Easy Upgrade / ISIC | **350–900+ Kč** (2,4–3,2 %) |
+
+> **Rychlý příklad:** Pořídíte-li zánovní iPhone za 14 000 Kč na iPhoneMarket.cz s kódem **\`SLEVA400\`** (-400 Kč), repasovaný notebook za 11 000 Kč na Počítače24.cz s kódem **\`mamslevu600\`** (-600 Kč) a malý spotřebič za 3 500 Kč (po slevě 30 % s kódem \`MALESPOTREBICE30-AFF\`) na Gorenje.cz, ušetříte okamžitě na slevách přes **2 500 Kč** a k tomu se vám na BONUSLY vrátí zhruba **550 Kč** zpět. Vlastní seznam si spočítejte v [Kalkulačce bonusů a cashbacku](/kalkulacka-bonusu).
+
+## 1. Apple pod stromeček: Nové kousky, zánovní iPhony i MagSafe doplňky
+
+Produkty Apple mají jednu známou vlastnost — oficiální ceny se před Vánoci prakticky nehýbou. O to větší smysl má nakupovat tam, kde dostanete buď oficiální záruku s cashbackem, nebo výrazně nižší cenu prověřeného zánovního kusu:
+
+- **iStyle.cz (cashback až 3,2 %):** Největší síť prodejen **Apple Premium Partner** v Česku. Pokud chcete darovat zbrusu nový iPhone, MacBook, iPad, Apple Watch nebo AirPods se 100% jistotou oficiální distribuce a autorizovaného servisu, nakupujte přes proklik z BONUSLY. Navíc tu můžete rovnou využít **výkup starého Apple zařízení na protiúčet (Easy Upgrade)** nebo studentské slevy **ISIC/ITIC**.
+- **iPhoneMarket.cz (cashback 2 % + kód \`SLEVA400\`):** Skvělá volba pro teenagery, studenty nebo každého, kdo nechce platit plnou cenu za nejnovější generaci. E-shop prodává důkladně otestované zánovní a použité iPhony se zárukou. S partnerským kódem **\`SLEVA400\`** (platným do **31. 12. 2026** při nákupu nad 2 000 Kč) odečtete rovnou **400 Kč** v košíku a navíc získáte **2 % cashback**.
+- **[Jabkolevně.cz](/nabidky/jabkolevne) (přímá sleva 600 Kč s kódem \`sleva600\`):** Další oblíbený český specialista na nové, rozbalené i zánovní iPhony a Apple příslušenství se zárukou. Tento partner nabízí jeden z nejvyšších přímých kupónů na trhu — po zadání kódu **\`sleva600\`** v košíku dostanete **okamžitou slevu 600 Kč** na jakýkoli nákup nad 2 000 Kč bez DPH (platí až do 31. 12. 2027).
+- **Cubenest.cz (cashback 2 %):** Česká značka, která vyrábí prémiové skládací MagSafe nabíječky 3v1 pro iPhone, Apple Watch i AirPods, hliníkové stojánky a powerbanky. Jako samostatný dárek pod stromeček do 2 000 Kč vypadá skvěle — a pokud nakoupíte ještě dnes **30. 11. 2026**, stihnete na Cubenest vrcholící Black Friday slevy až **50 %** (včetně slevy 900 Kč na skládací nabíječku Qi2.2).
+- **TvrzenáSkla.eu (cashback 3 %) & Ochranná-skla.cz (cashback 2 %):** K novému telefonu rovnou přidejte tvrzené sklo a kryt, ať je dárek připravený k okamžitému používání. Na Ochranná-skla.cz navíc platí doprava zdarma nad 400 Kč do konce roku.
+
+## 2. Notebooky, herní koutek a audio: Nejlepší poměr ceny a výkonu
+
+Na školní práci, studium nebo domácí kancelář často lépe než nový plastový notebook ze supermarketu poslouží odolný manažerský stroj z firemního leasingu nebo kvalitní bezdrátové audio:
+
+- **Počítače24.cz (cashback 2 % + kódy \`mamslevu200\` až \`mamslevu600\`):** Repasované notebooky (Lenovo ThinkPad, Dell Latitude, HP EliteBook), PC a monitory se zárukou. Do **31. 12. 2026** platí kódy: **\`mamslevu200\`** (-200 Kč při 2 000–4 999 Kč), **\`mamslevu400\`** (-400 Kč při 5 000–9 999 Kč) a **\`mamslevu600\`** (-600 Kč nad 10 000 Kč), plus **2 % cashback**.
+- **JBL.cz (cashback 2,4 % + kód \`5hJC8X\` ještě dnes!):** Bezdrátová sluchátka i přenosné reproduktory Charge a Flip patří k nejspolehlivějším dárkům. Jen dnes **30. 11. 2026** platí kód **\`5hJC8X\`** na **20 % slevu na nezlevněná sluchátka** — plus **2,4 % cashback**.
+- **[DXRacer.cz](/nabidky/dxracer) (cashback až 4 %):** Ergonomická herní či kancelářská židle šetří záda každý den. Při ceně kolem 8 000 Kč vám 4 % cashback vrátí zhruba **320 Kč zpět**.
+- **[Smartyhodinky.cz](/nabidky/smartyhodinky) (cashback 5 %):** Chytré hodinky, dětské GPS hodinky a příslušenství s nadstandardním 5 % cashbackem.
+
+## 3. Domácí spotřebiče a pomocníci do domácnosti
+
+Kuchyňské roboty, kávovary, vysavače nebo velké spotřebiče bývají nejčastějším společným dárkem pro rodiče i do vlastní domácnosti. Právě tady v prosinci běží nejštědřejší oficiální kódy:
+
+- **Gorenje.cz (cashback 1,5 % + prosincové kódy 15–30 %):** Do **31. 12. 2026** uplatníte kódy kombinovatelné s cashbackem: **\`MALESPOTREBICE30-AFF\`** (-30 % na malé spotřebiče), **\`ODSAVACE30-AFF\`** (-30 % na odsavače), **\`MIKROVLNY25-AFF\`** (-25 % na mikrovlnky), **\`LEDNICE20-AFF\`** / **\`MYCKY20-AFF\`** / **\`SPORAKY20-AFF\`** (-20 % na velké spotřebiče) a **\`PRACKY15-AFF\`** (-15 % na pračky).
+- **Concept.cz (cashback 4 %):** Česká značka tyčových vysavačů, čističek vzduchu i kávovarů. Ještě dnes **30. 11. 2026** dobíhají Cyber Monday slevy až 55 % a kódy \`BLACK30\` (-30 % na vybrané malé spotřebiče) či \`BF20\` (-20 % na audio). Po celý prosinec pak platí **4 % cashback**.
+- **Sencor.cz (cashback 3,4 %) & Salente (cashback 4 %):** Oficiální e-shop Sencor nabízí kuchyňské roboty, espressovače i vysavače přímo od výrobce; česká značka Salente přidává multifunkční hrnce a kávovary.
+- **KÄRCHER.cz (cashback 2,5 %):** Praktický dárek pro majitele domů a aut — okenní aku stěrky, tepovače koberců a sedaček nebo vysokotlaké čističe (wapky).
+
+## 4. Drony, záložní energie a digitální dárky na poslední chvíli
+
+Chcete-li darovat technologickou špičku nebo potřebujete vyřešit dárek těsně před Štědrým dnem, sáhněte po těchto partnerech:
+
+- **DronPro.cz (cashback 2,4 %):** Největší český specialista na drony DJI (včetně lehkých modelů Mini do 249 g pro začátečníky), akční kamery a stabilizátory. U dronu za 18 000 Kč dostanete přes **430 Kč zpět**.
+- **EcoFlow EU (cashback 2,5 %):** Přenosné bateriové stanice a solární panely pro karavan, chatu nebo jako záložní zdroj domu. U větší stanice vrátí cashback **500 až 1 000 Kč**.
+- **[KVelektro.cz](/nabidky/kvelektro) (cashback až 5 % + kódy \`AFP05N26\` / \`AFP10N26\`):** Pro kutily a chytré osvětlení do dílny — do **7. 12. 2026** platí **\`AFP05N26\`** (-5 % nad 1 500 Kč) a **\`AFP10N26\`** (-10 % nad 3 000 Kč).
+- **NordVPN (cashback 20 %) & [NordPass](/nabidky/nordpass) (cashback 15 %):** Digitální dárek doručený do 2 minut na e-mail i 24. prosince ráno — bezpečná VPN a správce hesel pro celou rodinu s odměnou 15–20 % zpět.
+
+## Přehled platných prosincových slevových kódů na elektro (2026)
+
+Všechny níže uvedené kódy najdete v naší sekci [Akce a ověřené kupóny](/akce-a-kupony). U partnerů podporujících vrácení peněz se navíc obě výhody sčítají:
+
+| E-shop | Aktivní slevový kód | Výše slevy | Platnost do | Cashback přes BONUSLY |
+| :--- | :--- | :--- | :--- | :--- |
+| **Gorenje.cz** | \`MALESPOTREBICE30-AFF\` | **30 % sleva** na malé spotřebiče | 31. 12. 2026 | **+ 1,5 %** |
+| **JBL.cz** | \`5hJC8X\` | **20 % sleva** na nezlevněná sluchátka | **30. 11. 2026** (jen dnes!) | **+ 2,4 %** |
+| **Concept.cz** | \`BLACK30\` / \`BF20\` | **30 %** malé spotřebiče / **20 %** audio | **30. 11. 2026** (jen dnes!) | **+ 4 %** |
+| **KVelektro.cz** | \`AFP10N26\` / \`AFP05N26\` | **10 %** nad 3 000 Kč / **5 %** nad 1 500 Kč | 7. 12. 2026 | **+ až 5 %** |
+| **Počítače24.cz** | \`mamslevu600\` / \`mamslevu400\` | **600 Kč** nad 10 000 Kč / **400 Kč** nad 5 000 Kč | 31. 12. 2026 | **+ 2 %** |
+| **iPhoneMarket.cz** | \`SLEVA400\` | **400 Kč sleva** nad 2 000 Kč | 31. 12. 2026 | **+ 2 %** |
+| **Jabkolevně.cz** | \`sleva600\` | **600 Kč sleva** nad 2 000 Kč bez DPH | 31. 12. 2027 | Přímá sleva v košíku |
+
+## 4 pravidla, jak u elektroniky nepřijít ani o korunu
+
+1. **Vždy nakupujte přihlášení na BONUSLY.cz:** Přihlaste se, proklikněte se přímo na vybraný e-shop a objednávku dokončete v tom samém okně bez odskakování na cenové srovnávače.
+2. **Vypněte AdBlock a povolte cookies:** Blokátory reklam mohou zablokovat měřicí cookie, kvůli které by obchod objednávku nespároval.
+3. **Používejte jen oficiální kódy z BONUSLY:** Nepartnerské kupóny z cizích webů mohou nárok na odměnu zrušit.
+4. **Propojte úsporu s dalšími průvodci:** Mrkněte i na rozcestník [Cashback na vánoční dárky 2026](/blog/cashback-na-vanocni-darky-2026-bonusly), tipy na [Vánoční dárky pro muže 2026](/blog/vanocni-darky-pro-muze-2026-cashback), [Vánoční dárky pro ženy 2026](/blog/vanocni-darky-pro-zeny-2026-cashback) nebo návod [Jak si přivydělat na vánoční dárky díky BONUSLY](/blog/jak-si-privydelat-na-vanocni-darky-diky-bonusly) pomocí uvítacích bankovních bonusů.
+
+## Často kladené otázky
+
+### Který obchod s Apple produkty a elektronikou má na BONUSLY nejvyšší cashback?
+Nejvyšší procentní sazbu v elektro kategorii nabízí digitální služby NordVPN (20 %) a NordPass (15 %), z fyzické elektroniky pak Smartyhodinky.cz (5 %) a KVelektro.cz (až 5 %). U Apple produktů je nejvýhodnější oficiální iStyle.cz (až 3,2 %) nebo iPhoneMarket.cz (2 % + sleva 400 Kč s kódem \`SLEVA400\`).
+
+### Platí cashback na iStyle.cz i při využití výkupu na protiúčet nebo studentské slevy?
+Cashback se vždy počítá z konečné ceny reálně zaplacené v e-shopu bez DPH a ceny dopravy. Pokud uplatníte slevu nebo cenu ponížíte výkupním bonusem, e-shop schválí odměnu z výsledné uhrazené částky v dané objednávce.
+
+### Jaký je rozdíl mezi iPhoneMarket.cz a Jabkolevně.cz při nákupu zánovního iPhonu?
+Oba e-shopy se specializují na prověřené zánovní iPhony se zárukou. Na iPhoneMarket.cz zkombinujete slevu 400 Kč (kód \`SLEVA400\` nad 2 000 Kč) s 2 % odměnou do vaší BONUSLY peněženky. Na Jabkolevně.cz naproti tomu získáte rovnou vyšší okamžitou slevu 600 Kč přímo v košíku po zadání kódu \`sleva600\` (nad 2 000 Kč bez DPH).
+
+### Funguje cashback i při koupi elektroniky na IČO nebo s platbou na prodejně?
+U většiny partnerů je podmínkou dokončení online objednávky přímo v prohlížeči po prokliku z BONUSLY.cz. U objednávek na IČO mohou mít některé obchody omezení, proto nakupujte jako běžný spotřebitel a zkontrolujte detail nabídky.
+
+### Kdy nejpozději objednat elektroniku před Vánoci, aby dorazila do 24. prosince?
+Menší elektroniku, sluchátka, telefony a repasované notebooky skladem objednejte nejpozději do **16.–18. prosince 2026**. U velkých spotřebičů jako lednice či pračky (např. na Gorenje.cz) si nechte rezervu alespoň do **11.–14. prosince 2026**. Digitální dárky typu NordVPN či NordPass doručíte okamžitě i na Štědrý den.
+
+### Co když budu muset nevhodnou elektroniku po Vánocích vrátit ve 14denní lhůtě?
+Pokud zboží po svátcích vrátíte a obchod vám vrátí peníze, partnerská provize za objednávku se zruší a cashback se nepřipíše. Při vrácení jen části objednávky (např. obalu) se odměna přepočítá ze zboží, které si ponecháte.`,
+  },
 ];
