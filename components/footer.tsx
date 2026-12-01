@@ -39,6 +39,7 @@ const footerLinks = {
   ],
   oblibene: [
     { href: "/nabidky/lounge-by-zalando", label: "Lounge by Zalando" },
+    { href: "/nabidky/aliexpress", label: "AliExpress" },
     { href: "/nabidky/raiffeisenbank", label: "Raiffeisenbank" },
     { href: "/nabidky/eobuv", label: "eObuv.cz" },
     { href: "/nabidky/lg-cz", label: "LG.cz" },
@@ -47,7 +48,6 @@ const footerLinks = {
     { href: "/nabidky/revolut", label: "Revolut" },
     { href: "/nabidky/vodafone", label: "Vodafone" },
     { href: "/nabidky/zonky-pujcka", label: "Zonky půjčka" },
-    { href: "/nabidky/lekarna", label: "Lékárna.cz" },
     { href: "/nabidky/vivantis", label: "Vivantis.cz" },
     { href: "/nabidky/epojisteni", label: "ePojištění.cz" },
   ],
