@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { LoanCalculator } from "@/components/tools/loan-calculator";
 import { ToolPartnerCards } from "@/components/tools/tool-partner-cards";
@@ -108,11 +109,20 @@ export default function KalkulackaPujckyPage() {
       <LoanCalculator />
 
       <ToolPartnerCards
-        slugs={["raiffeisenbank-pujcka", "raiffeisenbank", "flowpay"]}
-        title="Ověřené bankovní půjčky a financování"
-        subtitle="Porovnejte aktuální podmínky úvěrů pro fyzické osoby i podnikatele (OSVČ a s.r.o.)."
+        slugs={["zonky-pujcka", "home-credit", "raiffeisenbank-pujcka", "flexifin", "provident", "razdvapujcka"]}
+        title="Ověřené bankovní i rychlé online půjčky (s cashbackem až 950 Kč)"
+        subtitle="Porovnejte licencované poskytovatele půjček v ČR a získejte u vybraných partnerů férový cashback do BONUSLY peněženky."
         gaLocation="tool_loan_partners"
       />
+
+      <div className="mt-6">
+        <Link
+          href="/srovnani-rychlych-pujcek-2026"
+          className="inline-flex items-center gap-2 rounded-xl border border-green/40 bg-green/10 px-5 py-3 text-sm font-bold text-green-dark hover:bg-green/20 transition-colors"
+        >
+          💳 Zobrazit kompletní srovnání rychlých půjček 2026 →
+        </Link>
+      </div>
 
       <div className="mt-14 max-w-3xl">
         <Faq items={loanFaqs} title="Často kladené otázky k půjčkám a RPSN" />

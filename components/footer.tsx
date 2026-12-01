@@ -26,6 +26,7 @@ const footerLinks = {
     { href: "/reklamace", label: "Reklamace cashbacku" },
     { href: "/nejlepsi-bankovni-bonusy-2026", label: "Bankovní bonusy 2026" },
     { href: "/investicni-bonusy-2026", label: "Investiční bonusy 2026" },
+    { href: "/srovnani-rychlych-pujcek-2026", label: "Srovnání rychlých půjček 2026" },
     { href: "/porovnani", label: "Srovnání nabídek" },
     { href: "/blog", label: "Blog & Magazín" },
   ],
