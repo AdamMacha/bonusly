@@ -6,6 +6,8 @@ import {
   appendEhubTracking,
   isCjUrl,
   appendCjTracking,
+  isEspolupraceUrl,
+  appendEspolupraceTracking,
 } from "@/lib/affiliate";
 
 export async function GET(
@@ -76,6 +78,11 @@ export async function GET(
     });
   } else if (isCjUrl(targetUrl, offer.partnerNetwork)) {
     targetUrl = appendCjTracking(targetUrl, {
+      userId: offer.cashbackAllowed ? userId : null,
+      clickId,
+    });
+  } else if (isEspolupraceUrl(targetUrl, offer.partnerNetwork)) {
+    targetUrl = appendEspolupraceTracking(targetUrl, {
       userId: offer.cashbackAllowed ? userId : null,
       clickId,
     });

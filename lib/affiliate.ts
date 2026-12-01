@@ -108,6 +108,54 @@ export function appendCjTracking(
 }
 
 /**
+ * Detekuje, zda URL patří do affiliate sítě eSpolupráce.cz (HasOffers / TUNE).
+ */
+export function isEspolupraceUrl(
+  url: string,
+  partnerNetwork?: string | null
+): boolean {
+  if (partnerNetwork?.toLowerCase() === "espoluprace") return true;
+  try {
+    const parsed = new URL(url);
+    const host = parsed.hostname.toLowerCase();
+    return (
+      host === "go2cloud.org" ||
+      host.endsWith(".go2cloud.org") ||
+      host === "espoluprace.cz" ||
+      host.endsWith(".espoluprace.cz")
+    );
+  } catch {
+    return false;
+  }
+}
+
+/**
+ * Připojí oficiální eSpolupráce.cz (HasOffers/TUNE) SubID parametry
+ * `aff_sub` (uživatel pro cashback) a `aff_click_id` (clickId pro analytiku a reklamace).
+ */
+export function appendEspolupraceTracking(
+  url: string,
+  params: { userId?: string | null; clickId?: string | null }
+): string {
+  const affSub = params.userId?.trim();
+  const affClickId = params.clickId?.trim();
+  if (!affSub && !affClickId) return url;
+
+  try {
+    const parsed = new URL(url);
+    if (affSub) parsed.searchParams.set("aff_sub", affSub);
+    if (affClickId) parsed.searchParams.set("aff_click_id", affClickId);
+    return parsed.toString();
+  } catch {
+    const parts: string[] = [];
+    if (affSub) parts.push(`aff_sub=${encodeURIComponent(affSub)}`);
+    if (affClickId) parts.push(`aff_click_id=${encodeURIComponent(affClickId)}`);
+    const separator = url.includes("?") ? "&" : "?";
+    return `${url}${separator}${parts.join("&")}`;
+  }
+}
+
+/**
  * Sestaví interní přesměrovací odkaz /go/[trackingSlug].
  */
 export function getOutboundLink(trackingSlug: string): string {
