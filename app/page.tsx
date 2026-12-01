@@ -131,6 +131,11 @@ export default async function Home() {
           url: baseUrl,
           description:
             "Porovnáváme ověřené bankovní bonusy, investice, pojištění, slevové kódy a možnosti extra příjmu v ČR.",
+          creator: {
+            "@type": "Organization",
+            name: "Technologio",
+            url: "https://www.technologio.eu/",
+          },
           potentialAction: {
             "@type": "SearchAction",
             target: `${baseUrl}/hledani?q={search_term_string}`,

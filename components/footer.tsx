@@ -154,9 +154,20 @@ export function Footer() {
         </div>
 
         {/* Copyright */}
-        <div className="mt-6 flex flex-col sm:flex-row justify-between items-center gap-4">
+        <div className="mt-6 flex flex-col sm:flex-row justify-between items-center gap-3">
           <p className="text-xs text-slate-500">
             © {new Date().getFullYear()} BONUSLY. Všechna práva vyhrazena.
+          </p>
+          <p className="text-xs text-slate-500">
+            Vývoj a tvorba webu:{" "}
+            <a
+              href="https://www.technologio.eu/"
+              target="_blank"
+              rel="noopener"
+              className="font-medium text-slate-300 hover:text-green transition-colors"
+            >
+              Technologio
+            </a>
           </p>
         </div>
       </div>
