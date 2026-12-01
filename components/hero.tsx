@@ -72,12 +72,12 @@ export function Hero({ articles = [], totalOfferCount = 355 }: HeroProps) {
             <div className="mt-8 flex flex-wrap items-center gap-2 text-xs text-slate-400">
               <span className="font-medium text-slate-500">Populární:</span>
               {[
-                { label: "Slevové kódy", href: "/akce-a-kupony" },
+                { label: "Lounge by Zalando", href: "/nabidky/lounge-by-zalando" },
                 { label: "Raiffeisenbank 3 000 Kč", href: "/nabidky/raiffeisenbank" },
-                { label: "Wolt kurýr", href: "/nabidky/wolt-kuryr" },
+                { label: "eObuv.cz", href: "/nabidky/eobuv" },
+                { label: "LG.cz", href: "/nabidky/lg-cz" },
                 { label: "ČSOB Pojišťovna -20 %", href: "/nabidky/csob-pojistovna" },
-                { label: "Vodafone akce", href: "/nabidky/vodafone" },
-                { label: "Jabkolevně -600 Kč", href: "/nabidky/jabkolevne" },
+                { label: "Slevové kódy", href: "/akce-a-kupony" },
               ].map((tag) => (
                 <Link
                   key={tag.label}

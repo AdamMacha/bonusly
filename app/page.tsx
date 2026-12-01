@@ -28,25 +28,26 @@ export const metadata: Metadata = {
     absolute: "BONUSLY — Ověřené bonusy, slevové kódy a cashback 2026",
   },
   description:
-    "Porovnáváme přes 420 ověřených nabídek a 180+ akcí a kupónů v ČR: bankovní bonusy až 3 000 Kč, investice, pojištění -20 % i cashback z nákupů.",
+    "Porovnáváme přes 450 ověřených nabídek a 190+ akcí a kupónů v ČR: Zalando, Raiffeisenbank až 3 000 Kč, LG, eObuv, Douglas, ČSOB i cashback z nákupů.",
   alternates: { canonical },
   openGraph: {
     type: "website",
     url: canonical,
     title: "BONUSLY — Ověřené bonusy, slevové kódy a cashback 2026",
     description:
-      "Porovnáváme přes 420 ověřených nabídek a 180+ akcí a kupónů v ČR: bankovní bonusy až 3 000 Kč, investice bez poplatků, pojištění -20 % a cashback z nákupů.",
+      "Porovnáváme přes 450 ověřených nabídek a 190+ akcí a kupónů v ČR: Zalando, Raiffeisenbank až 3 000 Kč, LG, eObuv, Douglas, ČSOB a cashback z nákupů.",
     images: [{ url: `${canonical}opengraph-image`, width: 1200, height: 630, alt: "BONUSLY" }],
   },
 };
 
 export default async function Home() {
-  const [featuredOffers, categories, rawActivePromos, latestArticles, heroArticles] =
+  const now = new Date();
+  const [topOffers, categories, rawActivePromos, latestArticles, heroArticles] =
     await Promise.all([
       prisma.offer.findMany({
         where: { active: true },
         include: { category: true },
-        take: 9,
+        take: 12,
         orderBy: [{ priority: "desc" }, { featured: "desc" }, { rating: "desc" }],
       }),
       prisma.category.findMany({
@@ -54,21 +55,26 @@ export default async function Home() {
         orderBy: { order: "asc" },
       }),
       prisma.offerPromo.findMany({
-        where: { active: true, offer: { active: true } },
+        where: {
+          active: true,
+          offer: { active: true },
+          OR: [{ validUntil: null }, { validUntil: { gte: now } }],
+        },
         include: {
           offer: {
             select: {
               slug: true,
               name: true,
               logo: true,
+              priority: true,
               featured: true,
               cashbackAllowed: true,
               userCashbackLabel: true,
             },
           },
         },
-        orderBy: [{ code: "asc" }, { order: "asc" }],
-        take: 48,
+        orderBy: [{ offer: { priority: "desc" } }, { order: "asc" }],
+        take: 60,
       }),
       prisma.article.findMany({
         where: { draft: false },
@@ -84,10 +90,16 @@ export default async function Home() {
       }),
     ]);
 
-  // Max 1 promo na značku na homepage, přednost mají slevové kódy a pestrost e-shopů
+  const topBrands = topOffers.slice(0, 12);
+  const featuredOffers = topOffers.slice(0, 9);
+
+  // Max 1 promo na značku na homepage, přednost mají největší značky (priority) a platné slevové kódy
   const seenBrands = new Set<string>();
   const activePromos: typeof rawActivePromos = [];
   const sortedCandidates = [...rawActivePromos].sort((a, b) => {
+    if (b.offer.priority !== a.offer.priority) {
+      return b.offer.priority - a.offer.priority;
+    }
     const aHasCode = a.code ? 1 : 0;
     const bHasCode = b.code ? 1 : 0;
     if (bHasCode !== aHasCode) return bHasCode - aHasCode;
@@ -152,6 +164,67 @@ export default async function Home() {
       />
 
       <Hero articles={carouselArticles} totalOfferCount={totalOfferCount} />
+
+      {/* Top Trusted Brands Showcase Strip */}
+      {topBrands.length > 0 && (
+        <section className="bg-white border-b border-slate-200/70">
+          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-9 lg:py-11">
+            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
+              <div>
+                <span className="inline-flex items-center gap-1.5 rounded-full bg-navy/5 px-3 py-0.5 text-[11px] font-bold uppercase tracking-wider text-navy/80 mb-1.5">
+                  ✓ Ověření partneři
+                </span>
+                <h2 className="text-xl sm:text-2xl font-extrabold text-navy tracking-tight">
+                  Nakupujte a šetřete u předních značek
+                </h2>
+              </div>
+              <Link
+                href="/nabidky"
+                className="inline-flex items-center gap-1 text-sm font-semibold text-green-dark hover:text-green transition-colors whitespace-nowrap"
+              >
+                Všech {totalOfferCount} partnerů →
+              </Link>
+            </div>
+
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3">
+              {topBrands.map((brand) => {
+                const isCashback = brand.cashbackAllowed && Boolean(brand.userCashbackLabel);
+                const shortBadge = isCashback
+                  ? brand.userCashbackLabel!
+                  : brand.slug === "raiffeisenbank"
+                    ? "Bonus až 3 000 Kč"
+                    : brand.slug === "revolut"
+                      ? "Odměna 500 Kč"
+                      : brand.bonus;
+
+                return (
+                  <Link
+                    key={brand.id}
+                    href={`/nabidky/${brand.slug}`}
+                    className="group flex flex-col items-center justify-between rounded-xl border border-slate-200/90 bg-white px-3 py-4 text-center shadow-2xs hover:border-green/45 hover:shadow-md hover:-translate-y-0.5 transition-all"
+                  >
+                    <div className="h-11 w-full flex items-center justify-center mb-2.5">
+                      <OfferLogo logo={brand.logo} name={brand.name} size="card" />
+                    </div>
+                    <span className="text-xs font-bold text-navy group-hover:text-green-dark transition-colors line-clamp-1 w-full">
+                      {brand.name}
+                    </span>
+                    <span
+                      className={
+                        isCashback
+                          ? "mt-2 inline-flex max-w-full items-center gap-1 rounded-full bg-navy px-2.5 py-0.5 text-[10px] font-bold text-amber-300 truncate"
+                          : "mt-2 inline-flex max-w-full items-center rounded-full bg-green/15 px-2.5 py-0.5 text-[10px] font-bold text-green-dark truncate"
+                      }
+                    >
+                      {shortBadge}
+                    </span>
+                  </Link>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* Hot Active Promos & Discount Codes from Sheet 2 */}
       {activePromos.length > 0 && (

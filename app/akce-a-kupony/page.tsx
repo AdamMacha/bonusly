@@ -52,8 +52,13 @@ const hubFaqs = [
 ];
 
 export default async function AkceAKuponyPage() {
+  const now = new Date();
   const promos = await prisma.offerPromo.findMany({
-    where: { active: true, offer: { active: true } },
+    where: {
+      active: true,
+      offer: { active: true },
+      OR: [{ validUntil: null }, { validUntil: { gte: now } }],
+    },
     include: {
       offer: {
         select: {
@@ -66,7 +71,7 @@ export default async function AkceAKuponyPage() {
         },
       },
     },
-    orderBy: [{ code: "asc" }, { order: "asc" }, { createdAt: "desc" }],
+    orderBy: [{ offer: { priority: "desc" } }, { code: "asc" }, { order: "asc" }, { createdAt: "desc" }],
   });
 
   const serializedPromos = promos.map((p) => ({
