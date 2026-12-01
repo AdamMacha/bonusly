@@ -7,7 +7,8 @@ export function getBaseUrl(): string {
         ? `https://${process.env.VERCEL_URL}`
         : "https://bonusly.cz");
 
-  return raw.replace(/\/+$/, "");
+  // Vždy kanonická apex doména (bez www.) pro sjednocení SEO signálů v GSC
+  return raw.replace(/^https?:\/\/www\./i, "https://").replace(/\/+$/, "");
 }
 
 export function buildCanonical(path: string): string {

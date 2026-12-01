@@ -32,13 +32,17 @@ interface Props {
 }
 
 const getOfferBySlug = cache(async (slug: string) => {
+  const now = new Date();
   return prisma.offer.findUnique({
     where: { slug },
     include: {
       category: true,
       faq: { orderBy: { order: "asc" } },
       promos: {
-        where: { active: true },
+        where: {
+          active: true,
+          OR: [{ validUntil: null }, { validUntil: { gte: now } }],
+        },
         orderBy: { order: "asc" },
       },
       reviews: {
@@ -105,30 +109,60 @@ export default async function OfferPage({ params }: Props) {
     ? [offer.slug]
     : [offer.slug, ...ADULT_OFFER_SLUGS];
 
-  const [sameCategoryOffers, relatedArticles] = await Promise.all([
-    prisma.offer.findMany({
-      where: {
-        categoryId: offer.categoryId,
-        active: true,
-        slug: { notIn: excludedRelatedSlugs },
-      },
-      include: { category: true },
-      orderBy: [{ priority: "desc" }, { featured: "desc" }, { rating: "desc" }],
-      take: 3,
-    }),
-    prisma.article.findMany({
-      where: {
-        draft: false,
-        OR: [{ offerId: offer.id }, { categoryId: offer.categoryId }],
-      },
-      include: { category: true, author: true },
-      orderBy: { publishedAt: "desc" },
-      take: 3,
-    }),
-  ]);
+  const [topCategoryOffers, nextCategoryOffers, prevCategoryOffers, relatedArticles] =
+    await Promise.all([
+      prisma.offer.findMany({
+        where: {
+          categoryId: offer.categoryId,
+          active: true,
+          slug: { notIn: excludedRelatedSlugs },
+        },
+        include: { category: true },
+        orderBy: [{ priority: "desc" }, { featured: "desc" }, { rating: "desc" }],
+        take: 3,
+      }),
+      // Deterministické sousední nabídky v kategorii (zajišťuje interní prolinkování napříč všemi 450+ nabídkami pro Googlebota)
+      prisma.offer.findMany({
+        where: {
+          categoryId: offer.categoryId,
+          active: true,
+          slug: { gt: offer.slug, notIn: excludedRelatedSlugs },
+        },
+        include: { category: true },
+        orderBy: { slug: "asc" },
+        take: 3,
+      }),
+      prisma.offer.findMany({
+        where: {
+          categoryId: offer.categoryId,
+          active: true,
+          slug: { lt: offer.slug, notIn: excludedRelatedSlugs },
+        },
+        include: { category: true },
+        orderBy: { slug: "desc" },
+        take: 3,
+      }),
+      prisma.article.findMany({
+        where: {
+          draft: false,
+          OR: [{ offerId: offer.id }, { categoryId: offer.categoryId }],
+        },
+        include: { category: true, author: true },
+        orderBy: { publishedAt: "desc" },
+        take: 3,
+      }),
+    ]);
 
-  let relatedOffers = sameCategoryOffers;
-  if (relatedOffers.length < 3) {
+  const seenRelated = new Set<string>();
+  let relatedOffers: typeof topCategoryOffers = [];
+  for (const candidate of [...topCategoryOffers, ...nextCategoryOffers, ...prevCategoryOffers]) {
+    if (seenRelated.has(candidate.slug)) continue;
+    seenRelated.add(candidate.slug);
+    relatedOffers.push(candidate);
+    if (relatedOffers.length >= 6) break;
+  }
+
+  if (relatedOffers.length < 6) {
     const fallbackOffers = await prisma.offer.findMany({
       where: {
         active: true,
@@ -141,7 +175,7 @@ export default async function OfferPage({ params }: Props) {
       },
       include: { category: true },
       orderBy: [{ priority: "desc" }, { featured: "desc" }, { rating: "desc" }],
-      take: 3 - relatedOffers.length,
+      take: 6 - relatedOffers.length,
     });
     relatedOffers = [...relatedOffers, ...fallbackOffers];
   }
