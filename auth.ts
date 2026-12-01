@@ -7,6 +7,7 @@ import Resend from "next-auth/providers/resend";
 import Google from "next-auth/providers/google";
 import Credentials from "next-auth/providers/credentials";
 import { ensureUserRewardsSetup, REFERRAL_COOKIE_NAME } from "@/lib/rewards";
+import { sendWelcomeActionPlanEmail } from "@/lib/email";
 
 export const isGoogleAuthConfigured = Boolean(
   process.env.GOOGLE_CLIENT_ID && process.env.GOOGLE_CLIENT_SECRET
@@ -62,6 +63,7 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
             referralCodeFromCookie: refCode,
             grantWelcomeIfMissing: true,
           });
+          await sendWelcomeActionPlanEmail({ email: user.email!, name: user.name });
         }
         return user;
       },
@@ -75,6 +77,9 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
         referralCodeFromCookie: refCode,
         grantWelcomeIfMissing: true,
       });
+      if (user.email) {
+        await sendWelcomeActionPlanEmail({ email: user.email, name: user.name });
+      }
     },
   },
 });

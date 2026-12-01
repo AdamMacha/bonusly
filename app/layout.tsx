@@ -4,6 +4,7 @@ import Script from "next/script";
 import { Analytics } from "@vercel/analytics/react";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Navbar } from "@/components/navbar";
+import { ChristmasBanner } from "@/components/christmas-banner";
 import { Footer } from "@/components/footer";
 import { GaTracker } from "@/components/ga-tracker";
 import { ReferralTracker } from "@/components/referral-tracker";
@@ -89,6 +90,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <GaTracker />
         <ReferralTracker />
         <Navbar />
+        <ChristmasBanner />
         <main className="flex-1">{children}</main>
         <Footer />
         <Analytics />
