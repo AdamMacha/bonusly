@@ -1020,4 +1020,133 @@ Menší elektroniku, sluchátka, telefony a repasované notebooky skladem objedn
 ### Co když budu muset nevhodnou elektroniku po Vánocích vrátit ve 14denní lhůtě?
 Pokud zboží po svátcích vrátíte a obchod vám vrátí peníze, partnerská provize za objednávku se zruší a cashback se nepřipíše. Při vrácení jen části objednávky (např. obalu) se odměna přepočítá ze zboží, které si ponecháte.`,
   },
+  {
+    slug: "vanocni-darky-pro-rodice-a-prarodice-2026-cashback",
+    title:
+      "Vánoční dárky pro rodiče a prarodiče 2026: 18 praktických tipů s cashbackem až 7,5 %",
+    excerpt:
+      "Vybrat dárek pro rodiče nebo babičku s dědou bývá nejtěžší část Vánoc. Přinášíme 18 ověřených tipů na zdraví, domácnost, knihy, kávu i kvalitní spánek — vše se slevovými kódy na prosinec 2026 a 50/50 cashbackem přes BONUSLY.",
+    featuredImage: "/blog/vanocni-darky-pro-rodice-a-prarodice-2026-cashback.jpg",
+    categorySlug: "zvirata-a-darky",
+    authorSlug: "adam-macha",
+    offerSlug: "lekarna",
+    publishedAt: "2026-12-01",
+    featured: true,
+    draft: false,
+    keywords: [
+      "vánoční dárky pro rodiče 2026",
+      "vánoční dárky pro prarodiče",
+      "dárek pro babičku a dědu k vánocům",
+      "praktické vánoční dárky s cashbackem",
+      "lékárna gorenje martinus cashback",
+      "slevové kódy vánoce prosinec 2026",
+    ],
+    seoTitle: "Dárky pro rodiče a prarodiče 2026: Tipy + cashback",
+    seoDescription:
+      "Praktické vánoční dárky pro rodiče i prarodiče na prosinec 2026. Zdraví, káva, knihy a elektro se slevovými kódy až -30 % a cashbackem přes BONUSLY.",
+    content: `
+Když se zeptáte rodičů nebo prarodičů, co si přejí pod stromeček, v devíti z deseti případů uslyšíte: *„Nic nepotřebujeme, hlavně ať jste zdraví.“* Právě proto bývá výběr dárků pro mámu, tátu, babičku a dědu nejtěžší částí Vánoc. Místo zbytečných lapačů prachu ale vždy potěší **praktické věci pro zdraví, pohodlnější domácnost, dobrý spánek nebo chvíle u kávy a knihy**.
+
+Začátkem prosince navíc nemusíte platit plné ceny. Přes **BONUSLY.cz** získáte u ověřených českých e-shopů **50/50 cashback** (polovinu partnerské provize vracíme do vaší peněženky — více na [Jak funguje cashback 50/50](/jak-funguje-cashback)) a u vybraných partnerů rovnou uplatníte prosincové slevové kódy.
+
+Připravili jsme **18 konkrétních tipů na vánoční dárky pro rodiče a prarodiče 2026** od drobností do tisícovky až po společné rodinné dárky.
+
+## Kolik ušetříte na dárcích pro rodiče a prarodiče? (Rozpočet v Kč)
+
+U rodinných nákupů se jednotlivé položky rychle nasčítají. Podívejte se na reálný modelový rozpočet pro dvě generace — rodiče a prarodiče — při nákupu přes BONUSLY v prosinci 2026:
+
+| Kategorie dárku | Pro koho se hodí | Ověřený e-shop přes BONUSLY | Prosincová akce / slevový kód | Příklad útraty & odhad cashbacku |
+| :--- | :--- | :--- | :--- | :--- |
+| **Zdraví, klouby & imunita** | Babička, děda, rodiče | [Lékárna.cz](/nabidky/lekarna), [KlubZdraví.cz](/nabidky/klubzdravi), [Enori.cz](/nabidky/enori) | \`DYNE20\` (vánoční edice), \`AFFIL5\` (-5 %) | 2 500 Kč → **75–125 Kč zpět** (3–5 %) |
+| **Káva, sypané čaje & víno** | Rodiče, dědeček, babička | [Čajová-zahrada.cz](/nabidky/cajova-zahrada), [vinisto.cz](/nabidky/vinisto), [OceněnáVína.cz](/nabidky/ocenenavina) | \`20-necas\` (-20 % vína), \`alkohol\` (-5 %) | 2 200 Kč → **80–105 Kč zpět** (3–4,8 %) |
+| **Knihy & klidné čtení** | Maminka, tatínek, babička | [Martinus.cz](/nabidky/martinus), [Kosmas.cz](/nabidky/kosmas) | Předvánoční knižní balíčky | 1 800 Kč → **45–63 Kč zpět** (2–3,5 %) |
+| **Zdravotní obuv & úleva zad** | Prarodiče, aktivní rodiče | [Zdravá obuv](/nabidky/zdrava-obuv), [Svetfyzioterapie.cz](/nabidky/svetfyzioterapie) | \`dárky\` (-6 % na vše do 16. 12.) | 3 500 Kč → **105–140 Kč zpět** (3–4 %) |
+| **Kuchyně & chytrý úklid** | Celá domácnost rodičů | [Gorenje.cz](/nabidky/gorenje), [Concept.cz](/nabidky/concept), [KÄRCHER.cz](/nabidky/karcher) | \`MALESPOTREBICE30-AFF\` (-30 %) | 6 000 Kč → **150–240 Kč zpět** (1,5–4 %) |
+| **Zdravý spánek & textil** | Rodiče i prarodiče | [TopProstěradla.cz](/nabidky/topprosteradla), [Fajnspánek.cz](/nabidky/fajnspanek) | \`AF8542\` (-6 % nad 10 000 Kč) | 8 000 Kč → **240–560 Kč zpět** (3–7 %) |
+
+> **Tip pro sourozence:** Skládáte-li se na větší dárek (čistič oken, spotřebič nebo matraci), zaplaťte objednávku přes jeden účet na BONUSLY. Celý cashback i sleva z kupónu vám zůstanou pohromadě. Výši odměny si spočítáte v [Kalkulačce bonusů a cashbacku](/kalkulacka-bonusu).
+
+## 1. Zdraví, kloubní výživa a každodenní pohoda (Tipy 1–5)
+
+S přibývajícími lety se zdraví mění z fráze v nejcennější dárek. Skvěle fungují dárkové balíčky vitamínů, přírodní masti nebo pomůcky, které uleví od bolesti zad.
+
+1. **Vánoční balíčky imunity na [KlubZdraví.cz](/nabidky/klubzdravi) (cashback 3 %):** Oficiální e-shop Walmark nabízí vánoční kazety pro seniory, kloubní výživu i multivitamíny. Do **20. 12. 2026** platí kód **\`DYNE20\`** na limitované vánoční edice.
+2. **Dermokosmetika a tlakoměry na [Lékárna.cz](/nabidky/lekarna) (cashback až 3 %):** Krémy Eucerin či Vichy pro maminku, hořčík, omega-3 i bezdotykové teploměry nebo přípravky na klouby (do **16. 12. 2026** platí kód **\`FLECTOR10\`** na 10% slevu).
+3. **Doplňky stravy bez plnidel z [Enori.cz](/nabidky/enori) (cashback 5 % + kód \`AFFIL5\`):** Pro aktivní rodiče, kteří hlídají čisté složení. Kód **\`AFFIL5\`** odečte **5 % v košíku** a dalších **5 %** se vrátí zpět.
+4. **Bylinné tinktury z [PřírodníLékárna.cz](/nabidky/prirodnilekarna) (cashback 3,2 %) a [Bylík.cz](/nabidky/bylik) (cashback 5 %):** České bylinné kapky, hořčíkové oleje a masti pro babičku a dědu, kteří volí přírodní cestu.
+5. **Úleva pro záda a sluch z [Svetfyzioterapie.cz](/nabidky/svetfyzioterapie) (cashback 4 %), [Unizdrav.cz](/nabidky/unizdrav) (cashback 2,5 %) a [Naslouchátko.cz](/nabidky/naslouchatko) (cashback 2 %):** Masážní pistole, bederní opěrky do auta, inhalátory, tlakoměry nebo diskrétní naslouchátka pro větší pohodu u rodinného stolu.
+
+## 2. Káva, výběrový čaj a poctivé moravské víno (Tipy 6–9)
+
+Jedlé a pitné dárky nezabírají místo ve skříni a rodiče si je vychutnají o svátcích i při vašich návštěvách.
+
+6. **Čerstvě pražená káva z [Manucafe.cz](/nabidky/manucafe) (cashback 2,5 %):** Výběrová zrnková káva z rodinných farem v Brazílii či Etiopii v dárkovém balení potěší každého milovníka ranního espressa.
+7. **Sypané čaje z [Čajová-zahrada.cz](/nabidky/cajova-zahrada) (cashback 4,8 %) a [Manutea.cz](/nabidky/manutea) (cashback 2,5 %):** Voňavé bylinné, ovocné i pravé čaje se sítkem nebo konvičkou jsou sázkou na jistotu od 400 do 1 500 Kč.
+8. **Moravská vína a destiláty z [vinisto.cz](/nabidky/vinisto) (cashback 3 % + kódy \`20-necas\` a \`alkohol\`):** Přímo od vinařů v jedné pojištěné zásilce. S kódem **\`20-necas\`** pořídíte Vinařství Nečas o **20 % levněji**, s **\`alkohol\`** ušetříte **5 % na destiláty** a v prosinci běží slevy až 44 % na vybraná vína.
+9. **Degustační sety z [OceněnáVína.cz](/nabidky/ocenenavina) (cashback 4 %):** Medailová vína s průvodními kartičkami, díky kterým vyberete skvěle i bez znalosti odrůd.
+
+## 3. Praktická domácnost a pomocníci bez námahy (Tipy 10–13)
+
+Nejlepší spotřebič pro rodiče je ten, který jim **ušetří fyzickou námahu** — lehčí vysávání, rychlé mytí oken nebo jednoduché vaření.
+
+10. **Aku stěrka na okna z [KÄRCHER.cz](/nabidky/karcher) (cashback 2,5 %):** Bateriová stěrka Kärcher zkrátí mytí oken na třetinu času bez šmouh. Pro tatínky na zahradu či do dílny se hodí kompaktní vysokotlaká wapka.
+11. **Spotřebiče z [Gorenje.cz](/nabidky/gorenje) (cashback 1,5 % + kód \`MALESPOTREBICE30-AFF\`):** Do **31. 12. 2026** uplatníte kód **\`MALESPOTREBICE30-AFF\`** na **30 % slevu na malé spotřebiče** (roboty, konvice, mixéry) nebo **\`MIKROVLNY25-AFF\`** (-25 %). Na velké spotřebiče platí 20% kódy \`MYCKY20-AFF\` a \`LEDNICE20-AFF\`.
+12. **Tyčové vysavače z [Concept.cz](/nabidky/concept) (cashback 4 %) a [Sencor.cz](/nabidky/sencor) (cashback 3,4 %):** Lehký akumulátorový vysavač šetří seniorům záda a horkovzdušná fritéza zjednoduší každodenní vaření.
+13. **Prémiové nádobí a čističky [Zepter.cz](/nabidky/zepter) (cashback 2,5 %):** Reprezentativní společný dar od celé rodiny, který vydrží desítky let.
+
+## 4. Zdravý spánek a pohodlné boty (Tipy 14–16)
+
+14. **Zdravotní obuv z [Zdravá obuv](/nabidky/zdrava-obuv) (cashback až 3 % + kód \`dárky\`):** Pohodlné zimní boty se širokou špičkou nebo zdravotní přezůvky. Do **16. 12. 2026** platí vánoční kód **\`dárky\`** na **6 % slevu na vše**.
+15. **Lůžkoviny z [TopProstěradla.cz](/nabidky/topprosteradla) (cashback 7 %):** Hřejivá froté prostěradla a kvalitní bavlněné povlečení s jedním z nejvyšších cashbacků pro domácnost.
+16. **České matrace z [Fajnspánek.cz](/nabidky/fajnspanek) (cashback 3 % + kódy \`AF4587\` / \`AF8542\`) a [Spíme.cz](/nabidky/spime) (cashback 1,6 %):** S kódem **\`AF4587\`** získáte **4 % slevu nad 5 000 Kč**, s **\`AF8542\`** rovnou **6 % nad 10 000 Kč** plus 3 % cashback. Na Spíme.cz pak pořídíte masivní postele a anatomické polštáře přímo od českého výrobce.
+
+## 5. Knihy, minerály a kytice až ke dveřím (Tipy 17–18)
+
+17. **Knihy a křížovky z [Martinus.cz](/nabidky/martinus) (cashback 3,5 %) a [Kosmas.cz](/nabidky/kosmas) (cashback 2 %):** Historický román, kuchařka, životopis nebo desková hra na sváteční večery potěší pokaždé.
+18. **Přírodní šperky a květiny — [Nefertitis.cz](/nabidky/nefertitis) (cashback 5 % + kód \`NCZ20AF\`) & [KvětinyExpres.cz](/nabidky/kvetinyexpres) (cashback 7,5 % + kód \`VANOCECJ26\`):** Na Nefertitis.cz platí do konce roku **20 % sleva na vše** s kódem **\`NCZ20AF\`**. A pokud jste daleko, pošlete prarodičům vánoční kytici nebo dárkový koš přes KvětinyExpres.cz se **slevou 15 %** (\`VANOCECJ26\`) a **cashbackem 7,5 %**.
+
+## Přehled platných prosincových slevových kódů pro dárky rodičům (2026)
+
+Všechny aktuální kupóny průběžně aktualizujeme na stránce [Akce a ověřené slevové kódy](/akce-a-kupony). U následujících e-shopů se sleva v košíku kombinuje s 50/50 cashbackem na BONUSLY:
+
+| E-shop | Slevový kód | Výše slevy | Platnost do | Cashback přes BONUSLY |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Gorenje.cz](/nabidky/gorenje)** | \`MALESPOTREBICE30-AFF\` | **30 % sleva** na malé spotřebiče | 31. 12. 2026 | **+ 1,5 %** |
+| **[Nefertitis.cz](/nabidky/nefertitis)** | \`NCZ20AF\` | **20 % sleva** na celý sortiment | 31. 12. 2026 | **+ 5 %** |
+| **[vinisto.cz](/nabidky/vinisto)** | \`20-necas\` / \`alkohol\` | **20 %** vinařství Nečas / **5 %** destiláty | 31. 1. 2027 | **+ 3 %** |
+| **[KvětinyExpres.cz](/nabidky/kvetinyexpres)** | \`VANOCECJ26\` | **15 % sleva** na kytice a dárkové koše | 31. 12. 2026 | **+ 7,5 %** |
+| **[Zdravá obuv](/nabidky/zdrava-obuv)** | \`dárky\` | **6 % sleva** na celý sortiment | 16. 12. 2026 | **+ až 3 %** |
+| **[Fajnspánek.cz](/nabidky/fajnspanek)** | \`AF8542\` / \`AF4587\` | **6 %** nad 10 000 Kč / **4 %** nad 5 000 Kč | Dlouhodobě | **+ 3 %** |
+| **[Enori.cz](/nabidky/enori)** | \`AFFIL5\` | **5 % sleva** na doplňky stravy | 31. 12. 2027 | **+ 5 %** |
+| **[KlubZdraví.cz](/nabidky/klubzdravi)** | \`DYNE20\` | Akční vánoční edice Walmark | 20. 12. 2026 | **+ 3 %** |
+
+## Jak nakoupit dárky pro celou rodinu bez ztráty jediné koruny cashbacku
+
+Aby se každá objednávka správně spárovala s vaším účtem na BONUSLY, držte se čtyř jednoduchých zásad:
+
+1. **Vždy začínejte přihlášení na BONUSLY.cz:** Vyberte si obchod, klikněte na tlačítko pro přechod do e-shopu a nákup dokončete v tom samém okně prohlížeče.
+2. **Vypněte AdBlock a potvrďte cookies:** Blokátory reklam mohou zablokovat sledovací cookie, kvůli které e-shop objednávku nepřiřadí.
+3. **Nepoužívejte náhodné cizí kupóny:** Držte se kódů uvedených přímo u nabídky na BONUSLY nebo v sekci [Akce a kupóny](/akce-a-kupony).
+4. **Kombinujte s dalšími vánočními průvodci:** Sháníte-li dárky i pro další členy rodiny, projděte si také přehled [Cashback na vánoční dárky 2026](/blog/cashback-na-vanocni-darky-2026-bonusly), tipy pro [tátu a partnera](/blog/vanocni-darky-pro-muze-2026-cashback), [maminku a partnerku](/blog/vanocni-darky-pro-zeny-2026-cashback), [děti a teenagery](/blog/hracky-a-vanocni-darky-pro-deti-2026-cashback) nebo [elektroniku a Apple pod stromeček](/blog/apple-a-elektronika-pod-stromecek-2026-cashback). A pokud chcete vánoční rozpočet posílit bez půjček, mrkněte na návod [Jak si přivydělat na vánoční dárky díky BONUSLY](/blog/jak-si-privydelat-na-vanocni-darky-diky-bonusly).
+
+## Často kladené otázky
+
+### Jaký vánoční dárek pro babičku a dědu má nejlepší poměr ceny a užitku?
+Dlouhodobě nejvíce radosti udělají praktické dárky, které prarodiče využijí každý den, aniž by se jich museli bát používat. Patří sem kvalitní sypané čaje a čerstvá káva (např. Čajová-zahrada.cz nebo Manucafe.cz), certifikované pohodlné přezůvky ze Zdravé obuvi, vánoční balíčky kloubní výživy z KlubZdraví.cz nebo lehký okenní čistič KÄRCHER.
+
+### Mohu při nákupu na Gorenje.cz nebo Nefertitis.cz spojit slevový kód s cashbackem?
+Ano. Všechny slevové kódy uvedené v tabulce výše (např. \`MALESPOTREBICE30-AFF\` na Gorenje.cz nebo \`NCZ20AF\` na Nefertitis.cz) jsou oficiální partnerské kódy, které jsou s 50/50 cashbackem na BONUSLY plně kompatibilní. Cashback se vypočítá z výsledné uhrazené částky po odečtení slevy (bez DPH a dopravy).
+
+### Do kdy nejpozději objednat dárky pro rodiče, aby dorazily do Štědrého dne?
+Většinu menších zásilek (knihy z Martinus.cz a Kosmas.cz, doplňky z Lékárna.cz, kávu, čaje či víno z vinisto.cz) objednejte nejpozději do **16.–18. prosince 2026**. U větších položek, jako jsou zdravotní matrace na Fajnspánek.cz nebo velké spotřebiče na Gorenje.cz, doporučujeme nákup vyřídit už do **10.–13. prosince 2026**. Expresní doručení kytic a dárkových košů přes KvětinyExpres.cz funguje i těsně před Vánoci.
+
+### Co dělat, když rodičům netrefím velikost zdravotní obuvi nebo povlečení?
+Při online nákupu máte ze zákona 14 dní na vrácení či výměnu nepoužitého zboží. Pokud měníte velikost u téhož e-shopu v rámci výměny, původní objednávka většinou zůstává platná; při úplném vrácení peněz se partnerská provize i cashback za vrácené zboží stornují.
+
+### Kde získat další peníze na vánoční dárky, pokud nechci sahat na rezervy?
+Pokud nechcete platit dárky ze spoření ani na splátky, můžete využít uvítací bankovní bonusy u účtů s vedením zdarma (např. Raiffeisenbank Chytrý účet nebo mBank mKonto), které podrobně popisujeme v článku [Jak si přivydělat na vánoční dárky](/blog/jak-si-privydelat-na-vanocni-darky-diky-bonusly). Kombinací bankovních bonusů a cashbacku z nákupů tak pokryjete velkou část prosincových výdajů.
+
+### Jak rychle se připíše cashback z prosincových nákupů do mé BONUSLY peněženky?
+Nákup se v přehledu zobrazí obvykle během několika minut až 48 hodin po dokončení objednávky jako čekající na schválení. Po uplynutí zákonné lhůty pro vrácení zboží a potvrzení partnerem se odměna připíše k výplatě na váš bankovní účet.`,
+  },
 ];
