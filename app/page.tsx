@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { prisma } from "@/lib/db";
 import { Hero } from "@/components/hero";
+import { MobileHomeView } from "@/components/mobile-home-view";
 import { OfferGrid } from "@/components/offer-grid";
 import { CategoryGrid } from "@/components/category-grid";
 import { ArticleGrid } from "@/components/article-grid";
@@ -47,7 +48,7 @@ export default async function Home() {
       prisma.offer.findMany({
         where: { active: true },
         include: { category: true },
-        take: 12,
+        take: 80,
         orderBy: [{ priority: "desc" }, { featured: "desc" }, { rating: "desc" }],
       }),
       prisma.category.findMany({
@@ -163,11 +164,35 @@ export default async function Home() {
         }}
       />
 
-      <Hero articles={carouselArticles} totalOfferCount={totalOfferCount} />
+      {/* Mobilní zobrazení inspirované přehlednými cashback aplikacemi (desktop beze změny) */}
+      <MobileHomeView
+        offers={topOffers.map((o) => ({
+          slug: o.slug,
+          name: o.name,
+          logo: o.logo,
+          cashbackLabel: o.cashbackAllowed ? o.userCashbackLabel : null,
+          bonus: o.bonus,
+          promoCode: o.promoCode,
+          categorySlug: o.category.slug,
+        }))}
+        categories={categories
+          .filter((c) => c._count.offers > 0)
+          .map((c) => ({
+            slug: c.slug,
+            name: c.name,
+            count: c._count.offers,
+          }))}
+        totalOfferCount={totalOfferCount}
+      />
 
-      {/* Top Trusted Brands Showcase Strip */}
+      {/* Desktop Hero (na mobilu nahrazeno kompaktním MobileHomeView výše) */}
+      <div className="hidden md:block">
+        <Hero articles={carouselArticles} totalOfferCount={totalOfferCount} />
+      </div>
+
+      {/* Top Trusted Brands Showcase Strip (desktop — na mobilu je již 2sloupcová mřížka výše) */}
       {topBrands.length > 0 && (
-        <section className="bg-white border-b border-slate-200/70">
+        <section className="hidden md:block bg-white border-b border-slate-200/70">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-9 lg:py-11">
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
               <div>
@@ -387,8 +412,8 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* Featured Offers */}
-      <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
+      {/* Featured Offers (desktop — na mobilu je interaktivní mřížka obchodů již nahoře) */}
+      <section className="hidden md:block mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
         <div className="flex items-end justify-between mb-8">
           <div>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-navy tracking-tight">

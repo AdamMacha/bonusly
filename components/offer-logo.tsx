@@ -7,7 +7,8 @@ export type OfferLogoSize =
   | "search"
   | "comparison"
   | "cta"
-  | "sticky";
+  | "sticky"
+  | "mobile-tile";
 
 interface OfferLogoProps {
   logo?: string | null;
@@ -92,6 +93,14 @@ const SIZE_CONFIG: Record<
     wideSizes: "(max-width: 640px) 96px, 112px",
     fallbackBox: "h-10 w-10 rounded-xl",
     fallbackText: "text-xs font-extrabold",
+  },
+  "mobile-tile": {
+    square: "h-14 w-14 rounded-2xl p-1.5",
+    wide: "h-12 w-32 rounded-xl px-1.5 py-1",
+    squareSizes: "56px",
+    wideSizes: "128px",
+    fallbackBox: "h-14 w-14 rounded-2xl",
+    fallbackText: "text-lg font-extrabold",
   },
 };
 

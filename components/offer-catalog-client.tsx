@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import { OfferCard } from "./offer-card";
+import { MobileShopCard } from "./mobile-shop-card";
 import {
   extractBonusValue,
   extractCashbackValue,
@@ -312,7 +313,26 @@ export function OfferCatalogClient({ offers, categories = [] }: OfferCatalogClie
         </div>
       ) : (
         <>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          {/* Mobilní 2sloupcové přehledné karty (desktop zůstává beze změny) */}
+          <div className="grid grid-cols-2 gap-3 md:hidden">
+            {displayedOffers.map((offer) => (
+              <MobileShopCard
+                key={offer.slug}
+                item={{
+                  slug: offer.slug,
+                  name: offer.name,
+                  logo: offer.logo,
+                  cashbackLabel: offer.cashbackLabel,
+                  bonus: offer.bonus,
+                  promoCode: offer.promoCode,
+                  categorySlug: offer.category.slug,
+                }}
+              />
+            ))}
+          </div>
+
+          {/* Desktop 2–3sloupcové detailní karty */}
+          <div className="hidden md:grid md:grid-cols-2 lg:grid-cols-3 gap-5">
             {displayedOffers.map((offer) => (
               <OfferCard
                 key={offer.slug}

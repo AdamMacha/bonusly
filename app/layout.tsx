@@ -5,6 +5,7 @@ import { Analytics } from "@vercel/analytics/react";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Navbar } from "@/components/navbar";
 import { ChristmasBanner } from "@/components/christmas-banner";
+import { MobileBottomNav } from "@/components/mobile-bottom-nav";
 import { Footer } from "@/components/footer";
 import { GaTracker } from "@/components/ga-tracker";
 import { ReferralTracker } from "@/components/referral-tracker";
@@ -24,6 +25,7 @@ export const viewport: Viewport = {
   themeColor: "#0B1220",
   width: "device-width",
   initialScale: 1,
+  viewportFit: "cover",
 };
 
 // DŮLEŽITÉ: V root layoutu NENASTAVUJEME alternates.canonical ani openGraph.url,
@@ -92,7 +94,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Navbar />
         <ChristmasBanner />
         <main className="flex-1">{children}</main>
-        <Footer />
+        <div className="pb-20 md:pb-0 bg-navy">
+          <Footer />
+        </div>
+        <MobileBottomNav />
         <Analytics />
         <SpeedInsights />
       </body>
