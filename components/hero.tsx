@@ -87,7 +87,7 @@ export function Hero({ articles = [], totalOfferCount = 355 }: HeroProps) {
                     <span className="text-amber-300 font-extrabold">+50 Kč</span> za registraci zdarma
                   </p>
                   <p className="text-xs text-slate-300/90 truncate">
-                    Připíšeme do peněženky · Výplata na účet už od 250 Kč
+                    Připíšeme do peněženky
                   </p>
                 </div>
               </div>
