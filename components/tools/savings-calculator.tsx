@@ -13,8 +13,10 @@ export function SavingsCalculator() {
   const [applyTax, setApplyTax] = useState(true);
 
   const result = useMemo(() => {
+    const inflationRate = 0.025;
     let balance = initialAmount;
     let totalContributed = initialAmount;
+    let realContributed = initialAmount;
     let totalGrossInterest = 0;
     let totalTaxPaid = 0;
     let accruedAnnualInterest = 0;
@@ -39,22 +41,27 @@ export function SavingsCalculator() {
         }
       }
       totalContributed += monthlyDeposit;
+      // Každý budoucí měsíční vklad má v dnešních cenách nižší kupní sílu (diskontováno inflací)
+      realContributed += monthlyDeposit / Math.pow(1 + inflationRate, m / 12);
     }
 
     const totalNetInterest = Math.max(0, totalGrossInterest - totalTaxPaid);
     const avgNetMonthlyInterest = months > 0 ? totalNetInterest / months : 0;
     const effectiveNetRate = applyTax ? annualRate * 0.85 : annualRate;
-    const realBalanceAt25Inflation = balance / Math.pow(1.025, months / 12);
+    const realBalanceAt25Inflation = balance / Math.pow(1 + inflationRate, months / 12);
+    const realNetGain = realBalanceAt25Inflation - realContributed;
 
     return {
       finalBalance: balance,
       totalContributed,
+      realContributed,
       totalGrossInterest,
       totalTaxPaid,
       totalNetInterest,
       avgNetMonthlyInterest,
       effectiveNetRate,
       realBalanceAt25Inflation,
+      realNetGain,
     };
   }, [initialAmount, monthlyDeposit, annualRate, months, compounding, applyTax]);
 
@@ -221,13 +228,37 @@ export function SavingsCalculator() {
           </dl>
         </div>
 
-        <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs text-xs text-slate-600 leading-relaxed space-y-1.5">
+        <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs text-xs text-slate-600 leading-relaxed space-y-2.5">
+          <p className="font-bold text-navy">Vliv inflace (2,5 % p.a.) v dnešních cenách:</p>
+          <dl className="grid grid-cols-2 gap-3 rounded-xl bg-slate-50 p-3">
+            <div>
+              <dt className="text-[11px] text-slate-500">Kupní síla úspor</dt>
+              <dd className="mt-0.5 text-sm font-extrabold text-navy tabular-nums">
+                {formatCzk(result.realBalanceAt25Inflation)}
+              </dd>
+            </div>
+            <div>
+              <dt className="text-[11px] text-slate-500">Kupní síla vkladů</dt>
+              <dd className="mt-0.5 text-sm font-bold text-slate-700 tabular-nums">
+                {formatCzk(result.realContributed)}
+              </dd>
+            </div>
+          </dl>
           <p>
-            <strong className="text-navy">Vliv inflace (2,5 % p.a.):</strong> Reálná kupní síla úspor na
-            konci období bude přibližně{" "}
-            <strong className="text-navy">{formatCzk(result.realBalanceAt25Inflation)}</strong>.
+            Reálný výnos nad inflací:{" "}
+            <strong
+              className={
+                result.realNetGain >= 0 ? "text-green-dark font-extrabold" : "text-rose-600 font-extrabold"
+              }
+            >
+              {result.realNetGain >= 0 ? "+" : ""}
+              {formatCzk(result.realNetGain)}
+            </strong>{" "}
+            <span className="text-slate-500">
+              (budoucí měsíční vklady mají v dnešních cenách nižší hodnotu než nominální součet vkladů).
+            </span>
           </p>
-          <p className="text-slate-500">
+          <p className="text-slate-500 pt-1 border-t border-slate-100">
             Spořicí účet je ideální pro finanční rezervu (3–6 měsíčních výdajů). Pro delší horizont nad 5 let zvažte ETF nebo DIP.
           </p>
         </div>
