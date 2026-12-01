@@ -46,65 +46,109 @@ export function MobileHomeView({
 
   return (
     <section className="md:hidden bg-white">
-      {/* Kompaktní, přehledná mobilní Hero sekce */}
-      <div className="relative overflow-hidden bg-navy px-4 pt-5 pb-6 text-white">
-        <div className="pointer-events-none absolute -top-16 right-0 h-44 w-44 rounded-full bg-green/15 blur-3xl" />
+      {/* Moderní, vzdušná mobilní Hero sekce */}
+      <div className="relative overflow-hidden bg-navy px-5 pt-8 pb-9 text-white">
+        {/* Jemný mřížkový vzor sladěný s desktopovým Hero */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 opacity-[0.035]"
+          style={{
+            backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`,
+          }}
+        />
+        {/* Ambientní záře */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -top-20 right-[-3rem] h-56 w-56 rounded-full bg-green/15 blur-3xl"
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -bottom-24 left-[-3rem] h-52 w-52 rounded-full bg-amber-400/10 blur-3xl"
+        />
 
         <div className="relative">
-          <div className="inline-flex items-center gap-1.5 rounded-full bg-white/5 border border-white/10 px-3 py-1 mb-3">
+          <div className="inline-flex items-center gap-2 rounded-full bg-white/[0.06] border border-white/10 px-3.5 py-1.5 mb-4">
             <span className="h-1.5 w-1.5 rounded-full bg-green animate-pulse-green" />
             <span className="text-[11px] font-medium text-slate-300">
-              Přes {roundedOfferCount} ověřených nabídek v ČR
+              Ověřené nabídky · Pravidelně aktualizujeme
             </span>
           </div>
 
-          <h1 className="text-[26px] font-extrabold tracking-tight leading-[1.15] text-white text-balance">
+          <h1 className="text-[32px] font-extrabold tracking-tight leading-[1.12] text-white text-balance">
             Objev bonusy, slevy a výhody, které se{" "}
             <span className="text-green">vyplatí</span>.
           </h1>
 
-          <p className="mt-2.5 text-[13px] text-slate-300 leading-relaxed">
-            Bankovní bonusy až 3 000 Kč, ověřené slevové kódy i férový cashback 50/50 na jednom místě.
+          <p className="mt-3.5 text-[15px] text-slate-300 leading-relaxed">
+            Porovnáváme přes {roundedOfferCount} ověřených nabídek v ČR — bankovní bonusy až 3 000 Kč, slevové kódy i férový cashback 50/50.
           </p>
 
-          {/* Kompaktní +50 Kč vstupní bonus mini-banner */}
+          {/* 3 přehledné důvěryhodnostní metriky */}
+          <div className="mt-5 grid grid-cols-3 gap-2">
+            <div className="rounded-xl border border-white/10 bg-white/[0.04] px-2.5 py-2.5 text-center backdrop-blur-xs">
+              <div className="text-base font-extrabold text-white leading-none">
+                {roundedOfferCount}+
+              </div>
+              <div className="mt-1 text-[10px] font-medium text-slate-400">
+                ověřených značek
+              </div>
+            </div>
+            <div className="rounded-xl border border-white/10 bg-white/[0.04] px-2.5 py-2.5 text-center backdrop-blur-xs">
+              <div className="text-base font-extrabold text-green leading-none">
+                50 / 50
+              </div>
+              <div className="mt-1 text-[10px] font-medium text-slate-400">
+                férový cashback
+              </div>
+            </div>
+            <div className="rounded-xl border border-white/10 bg-white/[0.04] px-2.5 py-2.5 text-center backdrop-blur-xs">
+              <div className="text-base font-extrabold text-amber-300 leading-none">
+                od 250 Kč
+              </div>
+              <div className="mt-1 text-[10px] font-medium text-slate-400">
+                výplata na účet
+              </div>
+            </div>
+          </div>
+
+          {/* Prémiový +50 Kč vstupní bonus banner */}
           <Link
             href="/prihlaseni"
-            className="mt-4 flex items-center justify-between gap-2.5 rounded-xl border border-green/35 bg-gradient-to-r from-green/15 via-white/[0.04] to-amber-400/10 px-3.5 py-2.5 active:scale-[0.99] transition-all"
+            className="mt-5 flex items-center justify-between gap-3 rounded-2xl border border-green/35 bg-gradient-to-r from-green/15 via-white/[0.05] to-amber-400/12 px-4 py-3.5 shadow-md shadow-black/20 active:scale-[0.99] transition-all"
           >
-            <div className="flex items-center gap-2.5 min-w-0">
+            <div className="flex items-center gap-3 min-w-0">
               <span
                 aria-hidden="true"
-                className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-green/20 border border-green/30 text-sm"
+                className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-green/20 border border-green/35 text-lg shadow-inner"
               >
                 🎁
               </span>
               <div className="min-w-0">
-                <p className="text-xs font-bold text-white leading-tight">
-                  Registrace zdarma ={" "}
-                  <span className="text-amber-300 font-extrabold">+50 Kč bonus</span>
+                <p className="text-[13px] font-bold text-white leading-snug">
+                  Vstupní bonus{" "}
+                  <span className="text-amber-300 font-extrabold">+50 Kč</span> za registraci
                 </p>
                 <p className="text-[11px] text-slate-300/90 truncate">
-                  Výplata z peněženky už od 250 Kč
+                  Zdarma za 30 sekund · přes Google i e-mail
                 </p>
               </div>
             </div>
-            <span className="shrink-0 rounded-lg bg-amber-300 px-2.5 py-1 text-[11px] font-extrabold text-navy">
+            <span className="shrink-0 rounded-xl bg-amber-300 px-3 py-2 text-xs font-extrabold text-navy shadow-xs">
               Získat →
             </span>
           </Link>
 
-          {/* Dvě přehledná CTA tlačítka vedle sebe */}
-          <div className="mt-3.5 grid grid-cols-2 gap-2.5">
+          {/* Dvě výrazná moderní CTA tlačítka */}
+          <div className="mt-4 grid grid-cols-2 gap-3">
             <Link
               href="/nabidky"
-              className="inline-flex min-h-[44px] items-center justify-center gap-1 rounded-xl bg-green px-3 py-2.5 text-xs font-bold text-navy shadow-xs hover:bg-green-light transition-colors"
+              className="inline-flex min-h-[48px] items-center justify-center gap-1.5 rounded-xl bg-green px-4 py-3 text-[13px] font-bold text-navy shadow-lg shadow-green/20 hover:bg-green-light transition-all"
             >
-              Všechny nabídky →
+              Prozkoumat nabídky →
             </Link>
             <Link
               href="/akce-a-kupony"
-              className="inline-flex min-h-[44px] items-center justify-center gap-1 rounded-xl border border-white/15 bg-white/5 px-3 py-2.5 text-xs font-semibold text-white hover:bg-white/10 transition-colors"
+              className="inline-flex min-h-[48px] items-center justify-center gap-1.5 rounded-xl border border-white/15 bg-white/[0.06] px-4 py-3 text-[13px] font-semibold text-white hover:bg-white/10 transition-colors"
             >
               🔥 Akce &amp; kódy
             </Link>
