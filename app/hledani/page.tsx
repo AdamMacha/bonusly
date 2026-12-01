@@ -64,9 +64,29 @@ export default async function HledaniPage({ searchParams }: Props) {
     <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10 lg:py-14">
       <Breadcrumbs items={[{ label: "Hledání" }]} />
 
-      <h1 className="text-3xl font-bold text-navy tracking-tight mb-2">
+      <h1 className="text-3xl font-bold text-navy tracking-tight mb-4">
         {query ? `Výsledky pro „${query}“` : "Hledání"}
       </h1>
+
+      <form action="/hledani" method="GET" className="mb-6 flex max-w-xl gap-2">
+        <label htmlFor="search-page-input" className="sr-only">
+          Hledat obchod, bonus nebo článek
+        </label>
+        <input
+          id="search-page-input"
+          name="q"
+          type="search"
+          defaultValue={query}
+          placeholder="Např. AliExpress, Zalando, Raiffeisenbank, Bambule..."
+          className="flex-1 rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm text-navy placeholder:text-slate-400 focus:border-green focus:outline-none focus:ring-2 focus:ring-green/20"
+        />
+        <button
+          type="submit"
+          className="shrink-0 rounded-xl bg-green px-5 py-3 text-sm font-bold text-navy hover:bg-green-light transition-colors cursor-pointer"
+        >
+          Hledat
+        </button>
+      </form>
 
       {query ? (
         <p className="text-slate-500 mb-10">
@@ -75,7 +95,9 @@ export default async function HledaniPage({ searchParams }: Props) {
             : `Nalezeno ${totalResults} ${totalResults === 1 ? "výsledek" : totalResults < 5 ? "výsledky" : "výsledků"}.`}
         </p>
       ) : (
-        <p className="text-slate-500 mb-10">Zadejte hledaný výraz do vyhledávacího pole v navigaci.</p>
+        <p className="text-slate-500 mb-10">
+          Zadejte název obchodu, banky, slevového kódu nebo tématu, které hledáte.
+        </p>
       )}
 
       {offers.length > 0 && (

@@ -39,7 +39,7 @@ export function Search() {
   const router = useRouter();
   const inputRef = useRef<HTMLInputElement>(null);
 
-  // Globální klávesová zkratka Cmd/Ctrl + K a Escape
+  // Globální klávesová zkratka Cmd/Ctrl + K, Escape a custom event z mobilní spodní navigace
   useEffect(() => {
     const handleGlobalKeyDown = (e: KeyboardEvent) => {
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
@@ -49,8 +49,14 @@ export function Search() {
         setIsOpen(false);
       }
     };
+    const handleOpenSearch = () => setIsOpen(true);
+
     document.addEventListener("keydown", handleGlobalKeyDown);
-    return () => document.removeEventListener("keydown", handleGlobalKeyDown);
+    window.addEventListener("bonusly:open-search", handleOpenSearch);
+    return () => {
+      document.removeEventListener("keydown", handleGlobalKeyDown);
+      window.removeEventListener("bonusly:open-search", handleOpenSearch);
+    };
   }, [isOpen]);
 
   // Fokus na input a zamknutí scrollu pozadí při otevřeném modalu

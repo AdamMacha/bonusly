@@ -42,31 +42,89 @@ export function MobileHomeView({
         : "Nejoblíbenější obchody"
       : categories.find((c) => c.slug === selectedCategory)?.name || "Vybraná kategorie";
 
+  const roundedOfferCount = Math.floor(totalOfferCount / 10) * 10;
+
   return (
     <section className="md:hidden bg-white">
-      {/* Compact bright header + horizontally scrollable category pills */}
-      <div className="pt-4 pb-3 border-b border-slate-100">
-        <div className="px-4 text-center">
-          <h1 className="text-[19px] font-extrabold tracking-tight text-navy text-balance">
-            Obchody s cashbackem a bonusy
+      {/* Kompaktní, přehledná mobilní Hero sekce */}
+      <div className="relative overflow-hidden bg-navy px-4 pt-5 pb-6 text-white">
+        <div className="pointer-events-none absolute -top-16 right-0 h-44 w-44 rounded-full bg-green/15 blur-3xl" />
+
+        <div className="relative">
+          <div className="inline-flex items-center gap-1.5 rounded-full bg-white/5 border border-white/10 px-3 py-1 mb-3">
+            <span className="h-1.5 w-1.5 rounded-full bg-green animate-pulse-green" />
+            <span className="text-[11px] font-medium text-slate-300">
+              Přes {roundedOfferCount} ověřených nabídek v ČR
+            </span>
+          </div>
+
+          <h1 className="text-[26px] font-extrabold tracking-tight leading-[1.15] text-white text-balance">
+            Objev bonusy, slevy a výhody, které se{" "}
+            <span className="text-green">vyplatí</span>.
           </h1>
+
+          <p className="mt-2.5 text-[13px] text-slate-300 leading-relaxed">
+            Bankovní bonusy až 3 000 Kč, ověřené slevové kódy i férový cashback 50/50 na jednom místě.
+          </p>
+
+          {/* Kompaktní +50 Kč vstupní bonus mini-banner */}
           <Link
             href="/prihlaseni"
-            className="mt-2 inline-flex items-center justify-center gap-1.5 rounded-full border border-green/35 bg-gradient-to-r from-emerald-50 to-amber-50 px-3.5 py-1.5 text-xs font-semibold text-navy shadow-2xs active:scale-[0.98] transition-all"
+            className="mt-4 flex items-center justify-between gap-2.5 rounded-xl border border-green/35 bg-gradient-to-r from-green/15 via-white/[0.04] to-amber-400/10 px-3.5 py-2.5 active:scale-[0.99] transition-all"
           >
-            <span aria-hidden="true">🎁</span>
-            <span>
-              Registrace zdarma = <strong className="text-green-dark font-extrabold">+50 Kč bonus</strong>
+            <div className="flex items-center gap-2.5 min-w-0">
+              <span
+                aria-hidden="true"
+                className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-green/20 border border-green/30 text-sm"
+              >
+                🎁
+              </span>
+              <div className="min-w-0">
+                <p className="text-xs font-bold text-white leading-tight">
+                  Registrace zdarma ={" "}
+                  <span className="text-amber-300 font-extrabold">+50 Kč bonus</span>
+                </p>
+                <p className="text-[11px] text-slate-300/90 truncate">
+                  Výplata z peněženky už od 250 Kč
+                </p>
+              </div>
+            </div>
+            <span className="shrink-0 rounded-lg bg-amber-300 px-2.5 py-1 text-[11px] font-extrabold text-navy">
+              Získat →
             </span>
-            <span className="font-bold text-green-dark">→</span>
           </Link>
+
+          {/* Dvě přehledná CTA tlačítka vedle sebe */}
+          <div className="mt-3.5 grid grid-cols-2 gap-2.5">
+            <Link
+              href="/nabidky"
+              className="inline-flex min-h-[44px] items-center justify-center gap-1 rounded-xl bg-green px-3 py-2.5 text-xs font-bold text-navy shadow-xs hover:bg-green-light transition-colors"
+            >
+              Všechny nabídky →
+            </Link>
+            <Link
+              href="/akce-a-kupony"
+              className="inline-flex min-h-[44px] items-center justify-center gap-1 rounded-xl border border-white/15 bg-white/5 px-3 py-2.5 text-xs font-semibold text-white hover:bg-white/10 transition-colors"
+            >
+              🔥 Akce &amp; kódy
+            </Link>
+          </div>
+        </div>
+      </div>
+
+      {/* Horizontálně posouvatelné pilulky kategorií hned pod Hero */}
+      <div className="pt-4 pb-3 border-b border-slate-100">
+        <div className="px-4 text-center">
+          <h2 className="text-[17px] font-extrabold tracking-tight text-navy">
+            Obchody s cashbackem a bonusy
+          </h2>
         </div>
 
         {/* Horizontally scrollable category pills with counts */}
         <div
           role="region"
           aria-label="Kategorie obchodů"
-          className="mt-3.5 flex flex-nowrap items-center gap-2 overflow-x-auto px-4 pb-1 snap-x [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+          className="mt-3 flex flex-nowrap items-center gap-2 overflow-x-auto px-4 pb-1 snap-x [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
         >
           <button
             type="button"

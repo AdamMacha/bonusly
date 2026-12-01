@@ -112,11 +112,12 @@ export function MobileBottomNav() {
         </Link>
       </div>
 
-      {/* Dedicated floating Search pill (right side, matching Tipli mobile ergonomics) */}
-      <Link
-        href="/hledani"
-        aria-current={isSearch ? "page" : undefined}
-        className={`pointer-events-auto flex min-h-[54px] min-w-[66px] flex-col items-center justify-center gap-0.5 rounded-full border border-slate-200/90 px-3 py-1.5 text-[11px] shadow-[0_8px_28px_rgba(11,18,32,0.14)] backdrop-blur-xl transition-colors ${
+      {/* Dedicated floating Search button (otevře živý vyhledávací modal okamžitě) */}
+      <button
+        type="button"
+        onClick={() => window.dispatchEvent(new CustomEvent("bonusly:open-search"))}
+        aria-label="Otevřít vyhledávání"
+        className={`pointer-events-auto flex min-h-[54px] min-w-[66px] flex-col items-center justify-center gap-0.5 rounded-full border border-slate-200/90 px-3 py-1.5 text-[11px] shadow-[0_8px_28px_rgba(11,18,32,0.14)] backdrop-blur-xl transition-colors cursor-pointer ${
           isSearch
             ? "bg-navy font-bold text-green-light"
             : "bg-white/92 font-semibold text-navy hover:text-green-dark"
@@ -138,7 +139,7 @@ export function MobileBottomNav() {
           />
         </svg>
         <span>Hledat</span>
-      </Link>
+      </button>
     </nav>
   );
 }
