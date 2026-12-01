@@ -69,7 +69,34 @@ export function Hero({ articles = [], totalOfferCount = 355 }: HeroProps) {
               </Link>
             </div>
 
-            <div className="mt-8 flex flex-wrap items-center gap-2 text-xs text-slate-400">
+            {/* Enticing Welcome Bonus Mini-Banner */}
+            <Link
+              href="/prihlaseni"
+              className="group mt-6 flex items-center justify-between gap-3.5 rounded-xl border border-green/30 bg-gradient-to-r from-green/15 via-white/[0.04] to-amber-400/10 px-4 py-3 backdrop-blur-xs hover:border-green/55 hover:from-green/20 transition-all max-w-xl"
+            >
+              <div className="flex items-center gap-3 min-w-0">
+                <span
+                  aria-hidden="true"
+                  className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-green/20 border border-green/30 text-lg shadow-inner"
+                >
+                  🎁
+                </span>
+                <div className="min-w-0">
+                  <p className="text-sm font-bold text-white leading-snug">
+                    Vstupní bonus{" "}
+                    <span className="text-amber-300 font-extrabold">+50 Kč</span> za registraci zdarma
+                  </p>
+                  <p className="text-xs text-slate-300/90 truncate">
+                    Připíšeme do peněženky · Výplata na účet už od 250 Kč
+                  </p>
+                </div>
+              </div>
+              <span className="shrink-0 inline-flex items-center gap-1 rounded-lg bg-amber-300 px-3 py-1.5 text-xs font-extrabold text-navy group-hover:bg-amber-200 transition-colors">
+                Získat 50 Kč →
+              </span>
+            </Link>
+
+            <div className="mt-7 flex flex-wrap items-center gap-2 text-xs text-slate-400">
               <span className="font-medium text-slate-500">Populární:</span>
               {[
                 { label: "Lounge by Zalando", href: "/nabidky/lounge-by-zalando" },

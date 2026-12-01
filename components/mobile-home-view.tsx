@@ -50,9 +50,16 @@ export function MobileHomeView({
           <h1 className="text-[19px] font-extrabold tracking-tight text-navy text-balance">
             Obchody s cashbackem a bonusy
           </h1>
-          <p className="mt-0.5 text-xs text-slate-500">
-            Přes {totalOfferCount} ověřených značek · <strong className="text-green-dark">+50 Kč vstupní bonus</strong>
-          </p>
+          <Link
+            href="/prihlaseni"
+            className="mt-2 inline-flex items-center justify-center gap-1.5 rounded-full border border-green/35 bg-gradient-to-r from-emerald-50 to-amber-50 px-3.5 py-1.5 text-xs font-semibold text-navy shadow-2xs active:scale-[0.98] transition-all"
+          >
+            <span aria-hidden="true">🎁</span>
+            <span>
+              Registrace zdarma = <strong className="text-green-dark font-extrabold">+50 Kč bonus</strong>
+            </span>
+            <span className="font-bold text-green-dark">→</span>
+          </Link>
         </div>
 
         {/* Horizontally scrollable category pills with counts */}
