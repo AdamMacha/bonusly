@@ -1149,4 +1149,125 @@ Pokud nechcete platit dárky ze spoření ani na splátky, můžete využít uv�
 ### Jak rychle se připíše cashback z prosincových nákupů do mé BONUSLY peněženky?
 Nákup se v přehledu zobrazí obvykle během několika minut až 48 hodin po dokončení objednávky jako čekající na schválení. Po uplynutí zákonné lhůty pro vrácení zboží a potvrzení partnerem se odměna připíše k výplatě na váš bankovní účet.`,
   },
+  {
+    slug: "sportovni-a-fitness-vanocni-darky-2026-cashback",
+    title:
+      "Sportovní a fitness vánoční dárky 2026: 18 tipů s cashbackem až 7,5 %",
+    excerpt:
+      "Hledáte vánoční dárek pro sportovce, lyžaře nebo nadšence do domácího cvičení? Přinášíme 18 ověřených tipů na vybavení, merino vrstvy i fitness výživu — s aktivními prosincovými kódy až -42 % a 50/50 cashbackem na BONUSLY.",
+    featuredImage: "/blog/sportovni-a-fitness-vanocni-darky-2026-cashback.jpg",
+    categorySlug: "nakupy-a-volny-cas",
+    authorSlug: "adam-macha",
+    offerSlug: "insportline",
+    publishedAt: "2026-12-02",
+    featured: true,
+    draft: false,
+    keywords: [
+      "sportovní vánoční dárky 2026",
+      "fitness dárky k vánocům",
+      "vánoční dárky pro sportovce cashback",
+      "insportline swix meatfly cashback",
+      "myprotein slevový kód prosinec 2026",
+      "zimní a lyžařské dárky pod stromeček",
+    ],
+    seoTitle: "Sportovní a fitness dárky 2026: 18 tipů + cashback",
+    seoDescription:
+      "Nejlepší sportovní a fitness vánoční dárky 2026: domácí posilovna, hory, běh i výživa se slevou až 42 % a cashbackem až 7,5 % přes BONUSLY.cz.",
+    content: `
+Sportovní a fitness dárky patří každoročně mezi nejpraktičtější vánoční přání. Na rozdíl od dekoračních drobností nezapadnou prachem — pomáhají obdarovanému cítit se lépe, zvládnout zimní sezónu na horách nebo nastartovat lednové tréninky přímo doma. Zároveň ale jde o kategorii, kde se kvalitní bunda, rotoped, běžecké vybavení nebo zásoba suplementů snadno vyšplhají na několik tisíc korun.
+
+V prosinci 2026 proto nedává smysl platit plné katalogové ceny. Když se před objednávkou prokliknete přes **BONUSLY.cz**, získáte u ověřených sportovních e-shopů **50/50 cashback** zpět na svůj účet (podrobnosti najdete v průvodci [Jak funguje cashback 50/50](/jak-funguje-cashback)) a u vybraných značek navíc uplatníte platné prosincové slevové kódy až **42 %**.
+
+Vybrali jsme **18 konkrétních tipů na sportovní a fitness vánoční dárky 2026** podle typu sportu a rozpočtu — od drobných doplňků pod tisícovku až po stroje do domácí posilovny.
+
+## Kolik ušetříte na sportovních dárcích v prosinci 2026? (Rozpočet v Kč)
+
+U sportovního vybavení hraje procentní úspora velkou roli, protože průměrná hodnota košíku bývá vyšší než u běžných dárků. Podívejte se na modelový rozpočet pěti nejčastějších kategorií:
+
+| Kategorie dárku | Ideální pro koho | Hlavní e-shopy přes BONUSLY | Prosincový kód / výhoda | Příklad košíku & odměna zpět |
+| :--- | :--- | :--- | :--- | :--- |
+| **Domácí fitko & stroje** | Partner, rodiče, domácí cvičení | inSPORTline.cz | Zimní akce na trenažéry a činky | 12 000 Kč → **270 Kč cashback** (2,25 %) |
+| **Lyže, běžky & hory** | Lyžaři, běžkaři, snowboardisté | Swix.cz, Meatfly.cz, Kilpi.cz | Zimní kolekce skladem | 6 500 Kč → **163–260 Kč cashback** (2,5–4 %) |
+| **Sportovní výživa** | Návštěvníci posilovny, běžci | Myprotein CZ SK, Maxxwin.cz, Fitness007.cz | \`MP42EHUB\` (-42 %), \`SMARTMW10\` (-10 %) | 3 000 Kč → **120–180 Kč cashback** (4–6 %) |
+| **Fitness textil & merino** | Běžci, turisté, crossfit | Exalted.com, Eleven-sportswear.cz, Merinoshop.cz | \`AFFIL20\` (-20 % na Exalted) | 3 500 Kč → **182–262 Kč cashback** (5,2–7,5 %) |
+| **Kolo, outdoor & regenerace** | Cyklisté, aktivní mládež | TrailStore.cz, Svetfyzioterapie.cz, Honzovy-longboardy.cz | Výměna dárku na TrailStore až do 31. 1. 2027 | 4 500 Kč → **126–180 Kč cashback** (2,8–4 %) |
+
+> **Spočítejte si přesnou úsporu:** Zadejte odhadovanou prosincovou útratu do naší [Kalkulačky bonusů a cashbacku](/kalkulacka-bonusu) a během deseti sekund uvidíte, kolik korun dostanete zpět.
+
+## 1. Domácí posilovna, kardio a silový trénink (Tipy 1–4)
+
+Ne každý má čas nebo chuť jezdit v lednu po práci do přeplněného fitness centra. Kvalitní vybavení domů je dárek, který šetří čas i peníze za permanentky po celý rok:
+
+- **1. Skládací rotoped, veslovací trenažér nebo běžecký pás:** Největší český specialista **[inSPORTline.cz](/nabidky/insportline) (cashback 2,25 %)** nabízí kompletní škálu strojů od kompaktních chodících pásů pod pracovní stůl až po robustní veslovací trenažéry a eliptikaly. Při nákupu trenažéru za 14 000 Kč získáte zpět **315 Kč** a k tomu máte jistotu dostupných náhradních dílů.
+- **2. Nakládací činky, litinový kettlebell a posilovací lavice:** Pokud má obdarovaný doma méně místa, místo velkého stroje sáhněte po sadě nakládacích jednoruček, kettlebellu nebo bradlech na kliky. Na inSPORTline.cz poskládáte celý základní set do obýváku či garáže v jedné objednávce se stejným **2,25 % cashbackem**.
+- **3. Funkční oblečení do posilovny i na běh:** Česká fitness značka **[Exalted.com](/nabidky/exalted) (cashback až 7,5 % + kód \`AFFIL20\`)** je v prosinci jedním z nejvýhodnějších sportovních partnerů na BONUSLY. V košíku zadáte partnerský kód **\`AFFIL20\`** pro okamžitou **20 % slevu** a k tomu získáte až **7,5 % cashback** zpět. Legíny, sportovní podprsenky, trička nebo mikiny tak vyjdou s kombinovanou úsporou přes čtvrtinu ceny.
+- **4. Masážní válec, odporové gumy a pomůcky pro regeneraci:** Praktický dárek do 1 500 Kč, který ocení začátečníci i zkušení sportovci po těžkém tréninku. Na **[Svetfyzioterapie.cz](/nabidky/svetfyzioterapie) (cashback 4 %)** vyberete rehabilitační pomůcky, masážní pistole, foam rollery, balanční čočky i kineziologické tejpy. Sedavému zaměstnání i sportovcům tak ulevíte od ztuhlých zad.
+
+## 2. Zimní sporty, hory a funkční vrstvy (Tipy 5–9)
+
+Prosinec startuje hlavní sezónu na horách. Vybavení na sjezdovku, snowboard nebo běžky patří k dárkům, které obdarovaný vyzkouší hned mezi svátky:
+
+- **5. Běžkařské hole, rukavice a vosky:** Norská legenda **[Swix.cz](/nabidky/swix) (cashback 2,5 %)** je sázkou na jistotu pro každého běžkaře i vyznavače zimního běhu. Karbonové hole, zateplené rukavice, termoledvinky na pití nebo voskovací sady vydrží mnoho sezón a přes BONUSLY získáte **2,5 % cashback** z celé objednávky.
+- **6. Lyžařská či snowboardová bunda a batoh na hory:** Pro mladší sportovce, snowboardisty a milovníky freeridu se skvěle hodí **[Meatfly.cz](/nabidky/meatfly) (cashback 4 %)** — česká značka s velkým výběrem zimních bund s vysokým vodním sloupcem, lyžařských brýlí i batohů. U zimní bundy za 4 500 Kč se vám vrátí **180 Kč** zpět.
+- **7. Membránové kalhoty, péřovka a skialp vrstvy:** Pro milovníky zimní turistiky, skialpů a alpského lyžování doporučujeme českou značku **[Kilpi.cz](/nabidky/kilpi) (cashback 4 %)**. Najdete tu propracované membránové bundy, zateplené sukně pro ženy, funkční mikiny i rukavice pro děti.
+- **8. Spodní termoprádlo a ponožky ze 100 % merino vlny:** Merino vlna hřeje i ve chvíli, kdy se zpotíte, a přirozeně odolává zápachu při vícedenních výletech. Na **[Merinoshop.cz](/nabidky/merinoshop) (cashback 2 %)** pořídíte trika, spodky, kukly i teplé ponožky, které pod stromečkem nezklamou nikoho od babičky až po skialpinistu.
+- **9. Outdoorové vybavení a spacáky pro celou rodinu:** Potřebujete zkombinovat trekové hole, zimní obuv a mikiny na jednom místě? Mrkněte na **[HS-sport.cz](/nabidky/hs-sport) (cashback 5,5 %)**, případně na Procamping.cz (cashback 3,2 %), kde vyberete spacáky, čelovky a termosky na výpravy.
+
+## 3. Sportovní výživa, proteiny a dárkové fitness boxy (Tipy 10–13)
+
+Pokud kupujete dárek pro někoho, kdo už má plnou skříň oblečení i nářadí, sportovní výživa se nikdy nezkazí a ušetří reálné měsíční výdaje:
+
+- **10. Velký balíček proteinu, kreatinu a shakeru:** Na **[Myprotein CZ SK](/nabidky/myprotein-cz-sk) (sleva 42 % s kódem \`MP42EHUB\` + cashback 4 %)** platí až do **31. 1. 2027** partnerský kód **\`MP42EHUB\`**, který z původních cen (mimo vybrané vyloučené produkty) srazí **42 %**. Přes proklik z BONUSLY navíc získáte ještě **4 % cashback**. Skvělé na syrovátkový či veganský protein, kreatin, oříšková másla i dárkové boxy.
+- **11. Česká sportovní výživa a kloubní doplňky:** Pro příznivce tuzemské výroby je výbornou volbou **[Maxxwin.cz](/nabidky/maxxwin) (cashback 6 % + kód \`SMARTMW10\`)**. S kódem **\`SMARTMW10\`** získáte **10 % slevu** na neakční sortiment (platí do 31. 12. 2027), nad 1 500 Kč máte dopravu zdarma a z nákupu se vrátí **6 %**.
+- **12. Veganské suplementy, zdravé snídaně a SmartFuel:** Široký výběr od proteinů přes hořčík bisglycinát až po tyčinky a ořechové krémy nabízí **[Fitness007.cz](/nabidky/fitness007) (cashback až 5 %)**.
+- **13. Zásoby pro silové i vytrvalostní sportovce:** Pro větší balení na první kvartál 2027 porovnejte nabídku na **[Nejlevnějšíprotein.cz](/nabidky/nejlevnejsiprotein) (cashback až 6,5 %)**, ProfiDoplňkyStravy.cz (cashback 4 %) a u oficiálního e-shopu Amix-store.cz (cashback 3,5 %) s iontovými nápoji a vitamíny.
+
+## 4. Cyklistika, běh, městské sporty a aktivní zábava (Tipy 14–18)
+
+Sportovní dárek nemusí být jen o činkách a sjezdovce. Tady je pět nápadů, které pod stromečkem vykouzlí okamžitý úsměv:
+
+- **14. Cyklistická helma, světlo, nářadí nebo horské kolo:** Cyklisté ocení kvalitní dobíjecí světlo, momentový klíč nebo cyklistický batoh. Na **[TrailStore.cz](/nabidky/trailstore) (cashback 2,8 %)** máte před Vánoci navíc jistotu: u dárků platí **výměna nevhodného zboží za kupón na další nákup až do 31. 1. 2027** a nižší klubové ceny.
+- **15. Česká běžecká čelenka, ponožky a funkční dres:** Hledáte kvalitní český dárek mezi 400 a 1 200 Kč? **[Eleven-sportswear.cz](/nabidky/eleven-sportswear) (cashback 5,2 %)** šije běžecké čelenky, nákrčníky, návleky i cyklistické ponožky přímo v Jablonci nad Nisou.
+- **16. Longboard, surfskate, skateboard nebo koloběžka:** Pro teenagery a mladé dospělé je kultovní adresou pražská speciálka **[Honzovy-longboardy.cz](/nabidky/honzovy-longboardy) (cashback až 2 %)**, kde poradí s výběrem prkna, bruslí i chráničů. Pro menší děti a rekreační cyklisty doplňte výběr o českou značku kol a koloběžek **[Olpran.cz](/nabidky/olpran) (cashback 4 %)**.
+- **17. Terč na šipky do domácí herny:** Zábava, která rozproudí vánoční návštěvy i zimní večery. Na **[E-šipky.cz](/nabidky/e-sipky) (cashback 3,5 %)** pořídíte sisalové terče s wolframovými šipkami i elektronické terče.
+- **18. Oficiální dres nebo kšiltovka pro hokejové fandy:** Má obdarovaný slabost pro zámořský hokej? Na českém fanshopu Fanda-NHL.cz (cashback 1 %) najdete oficiální dresy, mikiny, puky i čepice oblíbených týmů.
+
+## Přehled platných prosincových kódů pro sport a fitness (2026)
+
+Všechny ověřené slevy najdete v sekci [Akce a ověřené kupóny](/akce-a-kupony). U těchto partnerů v prosinci 2026 zkombinujete slevu v košíku s **50/50 cashbackem** přes BONUSLY:
+
+| E-shop | Aktivní slevový kód | Výše slevy / výhoda | Platnost do | Cashback přes BONUSLY |
+| :--- | :--- | :--- | :--- | :--- |
+| **Myprotein CZ SK** | \`MP42EHUB\` | **42 % sleva** z původních cen (mimo vyloučené produkty) | 31. 1. 2027 | **+ 4 %** |
+| **Exalted.com** | \`AFFIL20\` | **20 % sleva** na funkční fitness oblečení | Dlouhodobě | **+ až 7,5 %** |
+| **Maxxwin.cz** | \`SMARTMW10\` | **10 % sleva** na neakční zboží (+ doprava 0 Kč nad 1 500 Kč) | 31. 12. 2027 | **+ 6 %** |
+| **TrailStore.cz** | Akce v e-shopu | Výměna dárku za kupón až do 31. 1. 2027 + klubové ceny | 24. 12. 2026 | **+ 2,8 %** |
+
+## 4 pravidla, jak na sportovních dárcích vydělat maximum
+
+1. **Vždy nakupujte po prokliku z BONUSLY.cz:** Přihlaste se, přejděte do vybraného obchodu a objednávku dokončete ve stejném okně prohlížeče bez odskakování na srovnávače.
+2. **Vypněte AdBlock a potvrďte cookies:** Blokátory reklam mohou zablokovat měřicí cookie, bez které partner objednávku nespáruje.
+3. **Používejte jen oficiální kódy z BONUSLY:** Kódy z cizích webů mohou cashback zrušit — kombinovatelné jsou oficiální kódy jako \`MP42EHUB\`, \`AFFIL20\` nebo \`SMARTMW10\`.
+4. **Propojte nákupy s dalšími průvodci:** Mrkněte na přehled [Cashback na vánoční dárky 2026](/blog/cashback-na-vanocni-darky-2026-bonusly), tipy pro [muže](/blog/vanocni-darky-pro-muze-2026-cashback), [ženy](/blog/vanocni-darky-pro-zeny-2026-cashback) a [rodiče s prarodiči](/blog/vanocni-darky-pro-rodice-a-prarodice-2026-cashback), nebo na návod [Jak si přivydělat na vánoční dárky](/blog/jak-si-privydelat-na-vanocni-darky-diky-bonusly) pomocí uvítacích bankovních bonusů.
+
+## Často kladené otázky
+
+### Který sportovní a fitness obchod na BONUSLY nabízí nejvyšší cashback?
+Nejvyšší procentní odměnu v této kategorii nabízí fitness oblečení Exalted.com (**až 7,5 %** navíc ke kódu \`AFFIL20\` na 20 % slevu), ze sportovní výživy pak Nejlevnějšíprotein.cz (**až 6,5 %**) a Maxxwin.cz (**6 %** + kód \`SMARTMW10\`). U sportovního vybavení a oblečení vyniká také HS-sport.cz (**5,5 %**) a Eleven-sportswear.cz (**5,2 %**).
+
+### Platí slevový kód MP42EHUB na Myprotein i v prosinci 2026 a sčítá se s cashbackem?
+Ano. Kód \`MP42EHUB\` je oficiálně platný až do **31. ledna 2027** a poskytuje slevu 42 % z původních cen (vyjma vybraných vyloučených produktů). Při prokliku z BONUSLY.cz se sleva v košíku kombinuje se **4 % cashbackem** počítaným z výsledné uhrazené částky bez DPH a dopravy.
+
+### Do kdy nejpozději objednat velké fitness stroje a kola, aby stihly Štědrý den?
+U těžších a objemnějších zásilek, jako jsou rotopedy, běžecké pásy, posilovací lavice z inSPORTline.cz nebo jízdní kola z TrailStore.cz a Olpran.cz, doporučujeme objednat nejpozději do **10.–13. prosince 2026** kvůli vytíženosti nadrozměrné přepravy. Menší balíky (suplementy, merino prádlo, čelenky, terče na šipky) stíhají doručení při objednávce do **16.–18. prosince 2026**.
+
+### Co když obdarovanému netrefím velikost lyžařské bundy nebo fitness legín?
+Při online nákupu platí zákonná 14denní lhůta pro odstoupení od smlouvy, přičemž řada e-shopů ji v prosinci dobrovolně prodlužuje do ledna (např. TrailStore.cz umožňuje výměnu nevhodného dárku za kupón na další nákup až do **31. 1. 2027**). Pokud zboží jen vyměníte za jinou velikost v rámci jedné objednávky, cashback zpravidla zůstává zachován; při úplném vrácení peněz se odměna stornuje.
+
+### Získám cashback i při nákupu zlevněného zboží v zimních výprodejích?
+Ano, u většiny partnerských e-shopů (včetně inSPORTline.cz, Swix.cz, Meatfly.cz, Kilpi.cz nebo Fitness007.cz) platí cashback i na zlevněné zboží z výprodejů. Výsledná odměna se vždy vypočítá z reálně zaplacené ceny objednávky bez DPH a ceny dopravy.
+
+### Jak rychle uvidím připsaný cashback ze sportovních nákupů na BONUSLY?
+Po dokončení objednávky se transakce zaznamená ve vašem přehledu obvykle během několika minut až 48 hodin jako čekající na schválení. Jakmile uplyne lhůta pro vrácení zboží a e-shop nákup potvrdí, odměna se uvolní k bezplatné výplatě na váš bankovní účet.`,
+  },
 ];
