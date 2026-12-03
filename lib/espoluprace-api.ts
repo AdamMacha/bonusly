@@ -1,6 +1,7 @@
 import { prisma } from "@/lib/db";
 import { calculateCashbackSplit } from "@/lib/cashback";
 import { getResendClient } from "@/lib/resend";
+import { sendPendingCashbackEmail } from "@/lib/email";
 import { evaluateUserBonusUnlocks, getMinCashoutAmount } from "@/lib/rewards";
 import { TransactionStatus } from "@prisma/client";
 
@@ -200,6 +201,17 @@ export async function upsertEspolupraceConversion(input: EspolupraceConversionIn
         console.warn("[eSpolupráce] E-mail o schválení nebyl odeslán:", mailErr);
       }
     }
+  } else if (
+    txResult.action === "created" &&
+    status === TransactionStatus.PENDING &&
+    user.email &&
+    txResult.transaction.amount > 0
+  ) {
+    await sendPendingCashbackEmail({
+      email: user.email,
+      amount: txResult.transaction.amount,
+      offerName: offer?.name || input.offerName || "partnerská nabídka",
+    });
   }
 
   return {

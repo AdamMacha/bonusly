@@ -225,3 +225,131 @@ export async function sendWelcomeActionPlanEmail({
     return false;
   }
 }
+
+interface PendingCashbackEmailParams {
+  email: string;
+  amount: number;
+  offerName: string;
+}
+
+/**
+ * Odešle uživateli potvrzovací e-mail ve chvíli, kdy affiliate síť (eHUB, CJ, eSpolupráce)
+ * poprvé zaznamená jeho proklik/transakci ve stavu PENDING (čeká na schválení inzerentem).
+ */
+export async function sendPendingCashbackEmail({
+  email,
+  amount,
+  offerName,
+}: PendingCashbackEmailParams): Promise<boolean> {
+  const apiKey = process.env.RESEND_API_KEY;
+  if (!apiKey || !email || amount <= 0) {
+    return false;
+  }
+
+  const from = process.env.EMAIL_FROM || "BONUSLY <onboarding@resend.dev>";
+  const baseUrl = getBaseUrl();
+  const formattedAmount = amount.toLocaleString("cs-CZ");
+
+  const html = `<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zaznamenali jsme vaši odměnu ${formattedAmount} Kč | BONUSLY</title>
+</head>
+<body style="margin:0;padding:0;background-color:#f8fafc;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#0f172a;">
+  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background-color:#f8fafc;padding:24px 12px;">
+    <tr>
+      <td align="center">
+        <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="max-width:600px;background-color:#ffffff;border-radius:16px;overflow:hidden;border:1px solid #e2e8f0;">
+          <tr>
+            <td style="background-color:#0b1220;padding:26px 32px;text-align:left;">
+              <div style="font-size:20px;font-weight:800;letter-spacing:0.5px;color:#ffffff;">
+                BONUSLY<span style="color:#22c55e;">.cz</span>
+              </div>
+              <h1 style="margin:14px 0 6px 0;font-size:22px;line-height:1.3;font-weight:800;color:#ffffff;">
+                Zaznamenali jsme váš proklik u ${offerName} ⏳
+              </h1>
+              <p style="margin:0;font-size:14px;line-height:1.5;color:#cbd5e1;">
+                Očekávaná odměna <strong style="color:#fbbf24;">+${formattedAmount} Kč</strong> je evidována ve vaší peněžence a čeká na schválení inzerentem.
+              </p>
+            </td>
+          </tr>
+
+          <tr>
+            <td style="padding:26px 32px;">
+              <p style="margin:0 0 14px 0;font-size:15px;line-height:1.6;color:#334155;">
+                Dobrý den,
+              </p>
+              <p style="margin:0 0 16px 0;font-size:15px;line-height:1.6;color:#334155;">
+                vše proběhlo v pořádku — právě jsme od partnera <strong>${offerName}</strong> zaznamenali vaši transakci s předběžným cashbackem <strong>${formattedAmount} Kč</strong>.
+              </p>
+
+              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="border:1px solid #fde68a;border-radius:12px;background-color:#fffbeb;margin-bottom:20px;">
+                <tr>
+                  <td style="padding:16px 20px;">
+                    <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;color:#92400e;">
+                      Aktuální stav: Čeká na schválení inzerentem
+                    </div>
+                    <p style="margin:6px 0 0 0;font-size:13px;line-height:1.55;color:#78350f;">
+                      Inzerent nyní ověřuje dokončení objednávky nebo registrace (zpravidla 14–60 dní podle typu služby). Jakmile transakci potvrdí, pošleme vám další e-mail a odměnu převedeme na váš schválený zůstatek k výplatě.
+                    </p>
+                  </td>
+                </tr>
+              </table>
+
+              <a href="${baseUrl}/dashboard" style="display:inline-block;background-color:#22c55e;color:#0b1220;text-decoration:none;font-size:14px;font-weight:700;padding:12px 22px;border-radius:10px;">
+                Zobrazit v BONUSLY peněžence →
+              </a>
+
+              <hr style="border:none;border-top:1px solid #e2e8f0;margin:26px 0 16px 0;" />
+              <p style="margin:0;color:#94a3b8;font-size:12px;line-height:1.5;">
+                Tým BONUSLY.cz · Pokud máte jakýkoli dotaz, napište nám na info@bonusly.cz.
+              </p>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>`;
+
+  const text = [
+    `Zaznamenali jsme váš proklik u ${offerName} (+${formattedAmount} Kč čeká na schválení)`,
+    "",
+    "Dobrý den,",
+    `vše proběhlo v pořádku — od partnera ${offerName} jsme zaznamenali vaši transakci s předběžným cashbackem ${formattedAmount} Kč.`,
+    "",
+    "Momentálně čekáme na schválení ze strany inzerenta (obvykle 14–60 dní). Jakmile partner transakci potvrdí, pošleme vám další e-mail a připíšeme odměnu k výplatě.",
+    "",
+    `Moje BONUSLY peněženka: ${baseUrl}/dashboard`,
+  ].join("\n");
+
+  try {
+    const res = await fetch("https://api.resend.com/emails", {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${apiKey}`,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        from,
+        to: [email],
+        subject: `⏳ Zaznamenali jsme vaši odměnu ${formattedAmount} Kč (${offerName}) | BONUSLY`,
+        html,
+        text,
+      }),
+    });
+
+    if (!res.ok) {
+      const errText = await res.text().catch(() => "");
+      console.error("[pending-cashback-email] Resend API error:", res.status, errText);
+      return false;
+    }
+    return true;
+  } catch (err) {
+    console.error("[pending-cashback-email] Failed to send:", err);
+    return false;
+  }
+}

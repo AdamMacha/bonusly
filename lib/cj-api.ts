@@ -1,6 +1,7 @@
 import { prisma } from "@/lib/db";
 import { calculateCashbackSplit } from "@/lib/cashback";
 import { getResendClient } from "@/lib/resend";
+import { sendPendingCashbackEmail } from "@/lib/email";
 import { evaluateUserBonusUnlocks, getMinCashoutAmount } from "@/lib/rewards";
 import { TransactionStatus } from "@prisma/client";
 
@@ -412,6 +413,17 @@ export async function syncCjTransactions(options?: {
             console.warn("[CJ Sync] E-mail o schválení nebyl odeslán:", mailErr);
           }
         }
+      } else if (
+        txResult.action === "created" &&
+        status === TransactionStatus.PENDING &&
+        user.email &&
+        txResult.amount > 0
+      ) {
+        await sendPendingCashbackEmail({
+          email: user.email,
+          amount: txResult.amount,
+          offerName: offer?.name || row.advertiserName || "partnerský obchod",
+        });
       }
     } catch (err) {
       console.error(`[CJ Sync] Chyba při ukládání ${affiliateId}:`, err);

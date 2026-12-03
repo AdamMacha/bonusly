@@ -1,6 +1,7 @@
 import { prisma } from "@/lib/db";
 import { calculateCashbackSplit } from "@/lib/cashback";
 import { getResendClient } from "@/lib/resend";
+import { sendPendingCashbackEmail } from "@/lib/email";
 import { evaluateUserBonusUnlocks, getMinCashoutAmount } from "@/lib/rewards";
 import { TransactionStatus } from "@prisma/client";
 
@@ -201,10 +202,29 @@ export async function syncEhubTransactions(options?: {
     offerName: string;
   }> = [];
 
+  const pendingEmailsToSend: Array<{
+    email: string;
+    amount: number;
+    offerName: string;
+  }> = [];
+
   for (const row of allRows) {
     const affiliateId = readStringField(row, ["id", "transactionId", "transaction_id"]);
-    const clickData1 = readStringField(row, ["clickData1", "data1", "click_data_1", "sub_id"]);
-    const clickData2 = readStringField(row, ["clickData2", "data2", "click_data_2"]);
+    const clickData1 = readStringField(row, [
+      "lastClickData1",
+      "firstClickData1",
+      "clickData1",
+      "data1",
+      "click_data_1",
+      "sub_id",
+    ]);
+    const clickData2 = readStringField(row, [
+      "lastClickData2",
+      "firstClickData2",
+      "clickData2",
+      "data2",
+      "click_data_2",
+    ]);
     const campaignId = readStringField(row, ["campaignId", "campaign_id"]);
     const campaignName = readStringField(row, ["campaignName", "campaign_name", "program"]);
     const orderId = readStringField(row, ["orderId", "order_id"]);
@@ -387,6 +407,28 @@ export async function syncEhubTransactions(options?: {
         email: user.email,
         amount: split.userCashback,
         offerName: offer?.name || description,
+      });
+    } else if (
+      actionResult.action === "created" &&
+      status === TransactionStatus.PENDING &&
+      user.email &&
+      split.userCashback > 0
+    ) {
+      pendingEmailsToSend.push({
+        email: user.email,
+        amount: split.userCashback,
+        offerName: offer?.name || description,
+      });
+    }
+  }
+
+  // Odeslání e-mailů o nově zaznamenaných čekajících (PENDING) transakcích
+  if (pendingEmailsToSend.length > 0) {
+    for (const notice of pendingEmailsToSend) {
+      await sendPendingCashbackEmail({
+        email: notice.email,
+        amount: notice.amount,
+        offerName: notice.offerName,
       });
     }
   }

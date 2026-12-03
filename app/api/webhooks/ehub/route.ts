@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { prisma } from "@/lib/db";
 import { calculateCashbackSplit } from "@/lib/cashback";
 import { normalizeEhubStatus } from "@/lib/ehub-api";
+import { sendPendingCashbackEmail } from "@/lib/email";
 import { evaluateUserBonusUnlocks } from "@/lib/rewards";
 import { TransactionStatus } from "@prisma/client";
 
@@ -111,7 +112,7 @@ async function handleWebhook(request: NextRequest) {
     where: {
       OR: [{ id: subId }, { email: subId }],
     },
-    select: { id: true },
+    select: { id: true, email: true },
   });
 
   if (!user) {
@@ -132,12 +133,12 @@ async function handleWebhook(request: NextRequest) {
   const offer = matchedClick?.offerId
     ? await prisma.offer.findUnique({
         where: { id: matchedClick.offerId },
-        select: { id: true, cashbackAllowed: true, cashbackSharePct: true },
+        select: { id: true, name: true, cashbackAllowed: true, cashbackSharePct: true },
       })
     : campaignId
       ? await prisma.offer.findFirst({
           where: { ehubCampaignId: campaignId },
-          select: { id: true, cashbackAllowed: true, cashbackSharePct: true },
+          select: { id: true, name: true, cashbackAllowed: true, cashbackSharePct: true },
         })
       : null;
 
@@ -227,6 +228,17 @@ async function handleWebhook(request: NextRequest) {
       } catch (unlockErr) {
         console.warn("[eHUB Webhook] Chyba při vyhodnocení vstupního/referral bonusu:", unlockErr);
       }
+    } else if (
+      result.action === "created" &&
+      status === TransactionStatus.PENDING &&
+      user.email &&
+      split.userCashback > 0
+    ) {
+      await sendPendingCashbackEmail({
+        email: user.email,
+        amount: split.userCashback,
+        offerName: offer?.name || description,
+      });
     }
 
     return NextResponse.json(
