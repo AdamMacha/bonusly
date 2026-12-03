@@ -159,6 +159,33 @@ export const CURATED_COMPARISONS: CuratedComparison[] = [
       "Kde lépe pronajímat byt, pokoj nebo chalupu? Porovnání ochrany AirCover, bonusu 500 Kč a 0% provize na prvních 50 rezervací.",
   },
   {
+    slug: "cedok-vs-fischer",
+    slugA: "cedok",
+    slugB: "fischer",
+    title: "Čedok.cz vs. FISCHER.cz",
+    category: "Dovolená & Cestování",
+    description:
+      "Porovnání dvou největších českých cestovních kanceláří pro rok 2026: First & Last Minute ceny, dětské kluby ČEDOG vs. Funtazie, exotika i cashback 1,9 % u Čedoku.",
+  },
+  {
+    slug: "cedok-vs-blue-style",
+    slugA: "cedok",
+    slugB: "blue-style",
+    title: "Čedok.cz vs. Blue-style.cz",
+    category: "Dovolená & Cestování",
+    description:
+      "Kde pořídíte výhodnější all-inclusive dovolenou u moře? Srovnání Čedoku s cashbackem 1,9 % a Blue Style s Last Minute slevami až 64 %.",
+  },
+  {
+    slug: "fischer-vs-blue-style",
+    slugA: "fischer",
+    slugB: "blue-style",
+    title: "FISCHER.cz vs. Blue-style.cz",
+    category: "Dovolená & Cestování",
+    description:
+      "Rodinné kluby Funtazie nebo Croco Club? Přehledné srovnání destinací, záloh First Minute a Last Minute akcí u CK FISCHER a Blue Style.",
+  },
+  {
     slug: "banggood-vs-aliexpress",
     slugA: "banggood",
     slugB: "aliexpress",

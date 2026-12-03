@@ -95,6 +95,11 @@ export default async function Home() {
   const topBrands = topOffers.slice(0, 12);
   const featuredOffers = topOffers.slice(0, 9);
 
+  const TRAVEL_SPOTLIGHT_SLUGS = ["cedok", "blue-style", "fischer", "tui"] as const;
+  const travelSpotlightOffers = TRAVEL_SPOTLIGHT_SLUGS.map((slug) =>
+    topOffers.find((o) => o.slug === slug)
+  ).filter((o): o is (typeof topOffers)[number] => Boolean(o));
+
   // Max 1 promo na značku na homepage, přednost mají největší značky (priority) a platné slevové kódy
   const seenBrands = new Set<string>();
   const activePromos: typeof rawActivePromos = [];
@@ -226,7 +231,11 @@ export default async function Home() {
                     ? "Bonus až 3 000 Kč"
                     : brand.slug === "revolut"
                       ? "Odměna 500 Kč"
-                      : brand.bonus;
+                      : brand.slug === "blue-style"
+                        ? "Last Minute až -64 %"
+                        : brand.slug === "fischer"
+                          ? "First & Last Minute"
+                          : brand.bonus;
 
                 return (
                   <Link
@@ -252,6 +261,127 @@ export default async function Home() {
                   </Link>
                 );
               })}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* Travel & Vacation 2026 High-Value Spotlight (Čedok, Blue Style, FISCHER, TUI) */}
+      {travelSpotlightOffers.length > 0 && (
+        <section className="bg-gradient-to-b from-sky-50/70 via-white to-white border-b border-slate-200/70">
+          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10 lg:py-12">
+            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
+              <div>
+                <span className="inline-flex items-center gap-1.5 rounded-full bg-sky-100 border border-sky-200/80 px-3 py-0.5 text-[11px] font-extrabold uppercase tracking-wider text-sky-900 mb-1.5">
+                  <span aria-hidden="true">✈️</span> Dovolená 2026 · First &amp; Last Minute
+                </span>
+                <h2 className="text-xl sm:text-2xl font-extrabold text-navy tracking-tight">
+                  Největší cestovní kanceláře v ČR na jednom místě
+                </h2>
+                <p className="mt-1 text-sm text-slate-600">
+                  Srovnejte First Minute, Last Minute slevy až 64 % a získejte u vybraných CK cashback zpět z celé ceny zájezdu.
+                </p>
+              </div>
+              <Link
+                href="/kategorie/nakupy-a-volny-cas"
+                className="inline-flex items-center gap-1 text-sm font-semibold text-green-dark hover:text-green transition-colors whitespace-nowrap"
+              >
+                Všechny cestovní nabídky →
+              </Link>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              {travelSpotlightOffers.map((travel) => {
+                const hasCashback = travel.cashbackAllowed && Boolean(travel.userCashbackLabel);
+                return (
+                  <article
+                    key={travel.id}
+                    className="flex flex-col justify-between rounded-2xl border border-slate-200/90 bg-white p-5 shadow-2xs hover:border-green/45 hover:shadow-md transition-all"
+                  >
+                    <div>
+                      <div className="flex items-center justify-between gap-2 mb-3">
+                        <Link
+                          href={`/nabidky/${travel.slug}`}
+                          className="flex items-center gap-2.5 min-w-0 group"
+                        >
+                          <OfferLogo logo={travel.logo} name={travel.name} size="search" />
+                          <h3 className="text-sm font-extrabold text-navy group-hover:text-green-dark transition-colors truncate">
+                            {travel.name}
+                          </h3>
+                        </Link>
+                      </div>
+
+                      <div className="mb-2.5">
+                        {hasCashback ? (
+                          <span className="inline-flex items-center gap-1 rounded-full bg-navy px-2.5 py-0.5 text-[11px] font-bold text-amber-300 shadow-xs">
+                            <span aria-hidden="true">💰</span> {travel.userCashbackLabel}
+                          </span>
+                        ) : (
+                          <span className="inline-flex items-center rounded-full bg-green/15 px-2.5 py-0.5 text-[11px] font-bold text-green-dark">
+                            {travel.slug === "blue-style"
+                              ? "Last Minute až -64 %"
+                              : "First & Last Minute"}
+                          </span>
+                        )}
+                      </div>
+
+                      <p className="text-xs text-slate-600 leading-relaxed line-clamp-3">
+                        {travel.shortDescription}
+                      </p>
+                    </div>
+
+                    <div className="mt-4 pt-3.5 border-t border-slate-100 flex items-center justify-between gap-2">
+                      <Link
+                        href={`/nabidky/${travel.slug}`}
+                        className="text-xs font-semibold text-slate-500 hover:text-navy transition-colors"
+                      >
+                        Recenze a tipy →
+                      </Link>
+                      <DealRevealButton
+                        offerSlug={travel.slug}
+                        offerName={travel.name}
+                        offerLogo={travel.logo}
+                        promoTitle={
+                          travel.bonus
+                            ? `${travel.name}: ${travel.bonus}`
+                            : `Aktuální zájezdy u ${travel.name}`
+                        }
+                        promoNote={travel.bonusDescription}
+                        cashbackLabel={hasCashback ? travel.userCashbackLabel : null}
+                        revealUrl={`/go/${travel.trackingSlug}`}
+                        revealId={`home-travel-${travel.slug}`}
+                        label="Zobrazit zájezdy"
+                        categorySlug={travel.category.slug}
+                        hasCashback={travel.cashbackAllowed}
+                        gaLocation="home_travel_spotlight"
+                        size="sm"
+                      />
+                    </div>
+                  </article>
+                );
+              })}
+            </div>
+
+            <div className="mt-5 flex flex-wrap items-center gap-2 text-xs">
+              <span className="font-semibold text-slate-500 mr-1">Srovnání CK 2026:</span>
+              <Link
+                href="/porovnani/cedok-vs-fischer"
+                className="rounded-full border border-slate-200 bg-white px-3 py-1 font-semibold text-navy hover:border-green/40 hover:text-green-dark transition-colors"
+              >
+                Čedok vs. FISCHER →
+              </Link>
+              <Link
+                href="/porovnani/cedok-vs-blue-style"
+                className="rounded-full border border-slate-200 bg-white px-3 py-1 font-semibold text-navy hover:border-green/40 hover:text-green-dark transition-colors"
+              >
+                Čedok vs. Blue Style →
+              </Link>
+              <Link
+                href="/porovnani/fischer-vs-blue-style"
+                className="rounded-full border border-slate-200 bg-white px-3 py-1 font-semibold text-navy hover:border-green/40 hover:text-green-dark transition-colors"
+              >
+                FISCHER vs. Blue Style →
+              </Link>
             </div>
           </div>
         </section>
