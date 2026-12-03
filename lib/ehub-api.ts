@@ -235,7 +235,11 @@ export async function syncEhubTransactions(options?: {
     );
     const orderAmount = parseNumber(row.orderAmount ?? row.order_amount ?? row.amount ?? 0);
 
-    if (!affiliateId || grossCommission <= 0) {
+    const status = normalizeEhubStatus(rawStatus);
+
+    // Povolíme i 0 Kč PENDING leadové/bankovní transakce (např. Raiffeisenbank),
+    // kdy inzerent zapíše 0 Kč hned po prokliku a finální provizi doplní při schválení.
+    if (!affiliateId || (grossCommission <= 0 && status !== TransactionStatus.PENDING)) {
       skippedCount++;
       continue;
     }
@@ -295,7 +299,6 @@ export async function syncEhubTransactions(options?: {
     }
 
     const split = calculateCashbackSplit(grossCommission, offer?.cashbackSharePct);
-    const status = normalizeEhubStatus(rawStatus);
     const description =
       campaignName || offer?.name || `eHUB konverze #${affiliateId}`;
 
@@ -411,8 +414,7 @@ export async function syncEhubTransactions(options?: {
     } else if (
       actionResult.action === "created" &&
       status === TransactionStatus.PENDING &&
-      user.email &&
-      split.userCashback > 0
+      user.email
     ) {
       pendingEmailsToSend.push({
         email: user.email,

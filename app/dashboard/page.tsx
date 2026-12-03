@@ -658,8 +658,16 @@ export default async function DashboardPage() {
                             </span>
                           )}
                         </td>
-                        <td className="px-6 py-3.5 whitespace-nowrap text-right font-bold text-emerald-600">
-                          +{tx.amount.toLocaleString("cs-CZ")} Kč
+                        <td className="px-6 py-3.5 whitespace-nowrap text-right font-bold">
+                          {tx.amount <= 0 && tx.status === "PENDING" ? (
+                            <span className="text-xs font-semibold text-amber-600">
+                              Čeká na vyčíslení
+                            </span>
+                          ) : (
+                            <span className="text-emerald-600">
+                              +{tx.amount.toLocaleString("cs-CZ")} Kč
+                            </span>
+                          )}
                         </td>
                         <td className="px-6 py-3.5 whitespace-nowrap text-center">
                           <StatusBadge status={tx.status} />

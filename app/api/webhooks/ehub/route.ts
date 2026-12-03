@@ -231,8 +231,7 @@ async function handleWebhook(request: NextRequest) {
     } else if (
       result.action === "created" &&
       status === TransactionStatus.PENDING &&
-      user.email &&
-      split.userCashback > 0
+      user.email
     ) {
       await sendPendingCashbackEmail({
         email: user.email,

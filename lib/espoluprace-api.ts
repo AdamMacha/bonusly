@@ -204,8 +204,7 @@ export async function upsertEspolupraceConversion(input: EspolupraceConversionIn
   } else if (
     txResult.action === "created" &&
     status === TransactionStatus.PENDING &&
-    user.email &&
-    txResult.transaction.amount > 0
+    user.email
   ) {
     await sendPendingCashbackEmail({
       email: user.email,

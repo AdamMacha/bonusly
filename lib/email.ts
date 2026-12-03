@@ -235,6 +235,8 @@ interface PendingCashbackEmailParams {
 /**
  * Odešle uživateli potvrzovací e-mail ve chvíli, kdy affiliate síť (eHUB, CJ, eSpolupráce)
  * poprvé zaznamená jeho proklik/transakci ve stavu PENDING (čeká na schválení inzerentem).
+ * Podporuje i 0 Kč leadové/bankovní transakce (např. Raiffeisenbank), kdy inzerent částku
+ * doplní až při schválení — v takovém případě částku v e-mailu neuvádí.
  */
 export async function sendPendingCashbackEmail({
   email,
@@ -242,20 +244,33 @@ export async function sendPendingCashbackEmail({
   offerName,
 }: PendingCashbackEmailParams): Promise<boolean> {
   const apiKey = process.env.RESEND_API_KEY;
-  if (!apiKey || !email || amount <= 0) {
+  if (!apiKey || !email) {
     return false;
   }
 
   const from = process.env.EMAIL_FROM || "BONUSLY <onboarding@resend.dev>";
   const baseUrl = getBaseUrl();
+  const hasAmount = amount > 0;
   const formattedAmount = amount.toLocaleString("cs-CZ");
+
+  const subject = hasAmount
+    ? `⏳ Zaznamenali jsme vaši odměnu ${formattedAmount} Kč (${offerName}) | BONUSLY`
+    : `⏳ Zaznamenali jsme váš proklik u ${offerName} | BONUSLY`;
+
+  const headerSubtext = hasAmount
+    ? `Očekávaná odměna <strong style="color:#fbbf24;">+${formattedAmount} Kč</strong> je evidována ve vaší peněžence a čeká na schválení inzerentem.`
+    : `Váš proklik u partnera <strong>${offerName}</strong> je v pořádku zaznamenán a čeká na schválení inzerentem.`;
+
+  const bodyIntro = hasAmount
+    ? `vše proběhlo v pořádku — právě jsme od partnera <strong>${offerName}</strong> zaznamenali vaši transakci s předběžným cashbackem <strong>${formattedAmount} Kč</strong>.`
+    : `vše proběhlo v pořádku — právě jsme zaznamenali váš proklik u partnera <strong>${offerName}</strong>. Odměnu inzerent vyčíslí a schválí po ověření splnění podmínek.`;
 
   const html = `<!DOCTYPE html>
 <html lang="cs">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Zaznamenali jsme vaši odměnu ${formattedAmount} Kč | BONUSLY</title>
+  <title>${subject}</title>
 </head>
 <body style="margin:0;padding:0;background-color:#f8fafc;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#0f172a;">
   <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background-color:#f8fafc;padding:24px 12px;">
@@ -271,7 +286,7 @@ export async function sendPendingCashbackEmail({
                 Zaznamenali jsme váš proklik u ${offerName} ⏳
               </h1>
               <p style="margin:0;font-size:14px;line-height:1.5;color:#cbd5e1;">
-                Očekávaná odměna <strong style="color:#fbbf24;">+${formattedAmount} Kč</strong> je evidována ve vaší peněžence a čeká na schválení inzerentem.
+                ${headerSubtext}
               </p>
             </td>
           </tr>
@@ -282,7 +297,7 @@ export async function sendPendingCashbackEmail({
                 Dobrý den,
               </p>
               <p style="margin:0 0 16px 0;font-size:15px;line-height:1.6;color:#334155;">
-                vše proběhlo v pořádku — právě jsme od partnera <strong>${offerName}</strong> zaznamenali vaši transakci s předběžným cashbackem <strong>${formattedAmount} Kč</strong>.
+                ${bodyIntro}
               </p>
 
               <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="border:1px solid #fde68a;border-radius:12px;background-color:#fffbeb;margin-bottom:20px;">
@@ -292,7 +307,7 @@ export async function sendPendingCashbackEmail({
                       Aktuální stav: Čeká na schválení inzerentem
                     </div>
                     <p style="margin:6px 0 0 0;font-size:13px;line-height:1.55;color:#78350f;">
-                      Inzerent nyní ověřuje dokončení objednávky nebo registrace (zpravidla 14–60 dní podle typu služby). Jakmile transakci potvrdí, pošleme vám další e-mail a odměnu převedeme na váš schválený zůstatek k výplatě.
+                      Inzerent nyní ověřuje dokončení objednávky nebo registrace (zpravidla 14–60 dní podle typu služby). Jakmile partner transakci potvrdí, pošleme vám další e-mail a odměnu převedeme na váš schválený zůstatek k výplatě.
                     </p>
                   </td>
                 </tr>
@@ -316,10 +331,14 @@ export async function sendPendingCashbackEmail({
 </html>`;
 
   const text = [
-    `Zaznamenali jsme váš proklik u ${offerName} (+${formattedAmount} Kč čeká na schválení)`,
+    hasAmount
+      ? `Zaznamenali jsme váš proklik u ${offerName} (+${formattedAmount} Kč čeká na schválení)`
+      : `Zaznamenali jsme váš proklik u ${offerName} (čeká na schválení)`,
     "",
     "Dobrý den,",
-    `vše proběhlo v pořádku — od partnera ${offerName} jsme zaznamenali vaši transakci s předběžným cashbackem ${formattedAmount} Kč.`,
+    hasAmount
+      ? `vše proběhlo v pořádku — od partnera ${offerName} jsme zaznamenali vaši transakci s předběžným cashbackem ${formattedAmount} Kč.`
+      : `vše proběhlo v pořádku — zaznamenali jsme váš proklik u partnera ${offerName}. Odměnu inzerent vyčíslí a schválí po ověření splnění podmínek.`,
     "",
     "Momentálně čekáme na schválení ze strany inzerenta (obvykle 14–60 dní). Jakmile partner transakci potvrdí, pošleme vám další e-mail a připíšeme odměnu k výplatě.",
     "",
@@ -336,7 +355,7 @@ export async function sendPendingCashbackEmail({
       body: JSON.stringify({
         from,
         to: [email],
-        subject: `⏳ Zaznamenali jsme vaši odměnu ${formattedAmount} Kč (${offerName}) | BONUSLY`,
+        subject,
         html,
         text,
       }),

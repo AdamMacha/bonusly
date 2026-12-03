@@ -416,8 +416,7 @@ export async function syncCjTransactions(options?: {
       } else if (
         txResult.action === "created" &&
         status === TransactionStatus.PENDING &&
-        user.email &&
-        txResult.amount > 0
+        user.email
       ) {
         await sendPendingCashbackEmail({
           email: user.email,
