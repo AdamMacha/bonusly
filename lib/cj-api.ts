@@ -1,0 +1,430 @@
+import { prisma } from "@/lib/db";
+import { calculateCashbackSplit } from "@/lib/cashback";
+import { getResendClient } from "@/lib/resend";
+import { evaluateUserBonusUnlocks, getMinCashoutAmount } from "@/lib/rewards";
+import { TransactionStatus } from "@prisma/client";
+
+const CJ_GRAPHQL_ENDPOINT = "https://commissions.api.cj.com/query";
+const DEFAULT_CJ_COMPANY_ID = "7833660";
+
+export interface CjSyncResult {
+  success: boolean;
+  fetchedCount: number;
+  createdCount: number;
+  updatedCount: number;
+  skippedCount: number;
+  message: string;
+}
+
+interface CjCommissionRecord {
+  commissionId?: string | null;
+  orderId?: string | null;
+  advertiserId?: string | null;
+  advertiserName?: string | null;
+  actionStatus?: string | null;
+  actionType?: string | null;
+  shopperId?: string | null;
+  pubCommissionAmountPubCurrency?: string | number | null;
+  pubCommissionAmountUsd?: string | number | null;
+  saleAmountPubCurrency?: string | number | null;
+  saleAmountUsd?: string | number | null;
+  postingDate?: string | null;
+  eventDate?: string | null;
+  isCrossDevice?: boolean | null;
+}
+
+function parseNumber(val: unknown): number {
+  if (typeof val === "number") return Number.isFinite(val) ? val : 0;
+  if (typeof val === "string") {
+    const cleaned = val.replace(",", ".").replace(/[^0-9.-]/g, "");
+    const parsed = parseFloat(cleaned);
+    return Number.isFinite(parsed) ? parsed : 0;
+  }
+  return 0;
+}
+
+/**
+ * Normalizuje stav provize z CJ.com Commission Detail API:
+ * - "locked" / "closed" = inzerent schválil provizi -> APPROVED
+ * - záporná korekce / "reversed" / "declined" -> REJECTED
+ * - "new" / "extended" -> PENDING
+ */
+export function normalizeCjStatus(
+  rawStatus?: string | null,
+  commissionAmount?: number
+): TransactionStatus {
+  if (typeof commissionAmount === "number" && commissionAmount < 0) {
+    return TransactionStatus.REJECTED;
+  }
+  const s = (rawStatus || "").toLowerCase().trim();
+  if (s === "locked" || s === "closed" || s === "approved") {
+    return TransactionStatus.APPROVED;
+  }
+  if (s === "reversed" || s === "declined" || s === "rejected" || s === "cancelled") {
+    return TransactionStatus.REJECTED;
+  }
+  return TransactionStatus.PENDING;
+}
+
+/**
+ * Rozparsuje CJ parametr `sid` (`shopperId`), který generujeme v lib/affiliate.ts:
+ * - `<userId>_<clickId>` (přihlášený uživatel)
+ * - `<userId>` nebo `<clickId>` (pokud byl zkrácen nebo šlo o anonymní klik)
+ */
+export function parseCjSid(sid?: string | null): {
+  userIdCandidate: string | null;
+  clickIdCandidate: string | null;
+} {
+  const cleaned = sid?.trim();
+  if (!cleaned) return { userIdCandidate: null, clickIdCandidate: null };
+
+  if (cleaned.includes("_")) {
+    const [first, ...rest] = cleaned.split("_");
+    return {
+      userIdCandidate: first?.trim() || null,
+      clickIdCandidate: rest.join("_").trim() || null,
+    };
+  }
+
+  return { userIdCandidate: cleaned, clickIdCandidate: cleaned };
+}
+
+async function fetchCjWindow(
+  token: string,
+  companyId: string,
+  sinceIso: string,
+  beforeIso: string
+): Promise<CjCommissionRecord[]> {
+  const query = `
+    query PublisherCommissions($cid: [String!]!, $since: String!, $before: String!) {
+      publisherCommissions(
+        forPublishers: $cid
+        sincePostingDate: $since
+        beforePostingDate: $before
+      ) {
+        count
+        payloadComplete
+        records {
+          commissionId
+          orderId
+          advertiserId
+          advertiserName
+          actionStatus
+          actionType
+          shopperId
+          pubCommissionAmountPubCurrency
+          pubCommissionAmountUsd
+          saleAmountPubCurrency
+          saleAmountUsd
+          postingDate
+          eventDate
+        }
+      }
+    }
+  `;
+
+  const res = await fetch(CJ_GRAPHQL_ENDPOINT, {
+    method: "POST",
+    headers: {
+      Authorization: `Bearer ${token}`,
+      "Content-Type": "application/json",
+      Accept: "application/json",
+    },
+    body: JSON.stringify({
+      query,
+      variables: {
+        cid: [companyId],
+        since: sinceIso,
+        before: beforeIso,
+      },
+    }),
+    cache: "no-store",
+  });
+
+  if (!res.ok) {
+    const errText = await res.text().catch(() => "");
+    throw new Error(`CJ GraphQL HTTP ${res.status}: ${errText.slice(0, 200)}`);
+  }
+
+  const json = (await res.json()) as {
+    data?: {
+      publisherCommissions?: {
+        records?: CjCommissionRecord[];
+      };
+    };
+    errors?: Array<{ message?: string }>;
+  };
+
+  if (json.errors && json.errors.length > 0) {
+    throw new Error(
+      `CJ GraphQL chyba: ${json.errors.map((e) => e.message || "unknown").join("; ")}`
+    );
+  }
+
+  return json.data?.publisherCommissions?.records ?? [];
+}
+
+/**
+ * Stáhne provize z CJ.com Commission Detail GraphQL API za posledních N dní
+ * (rozděleno po 30denních oknech dle limitu CJ API) a idempotentně je propíše
+ * do tabulky Transaction s rozpočtem 50/50.
+ */
+export async function syncCjTransactions(options?: {
+  trigger?: "cron" | "manual";
+  lookbackDays?: number;
+}): Promise<CjSyncResult> {
+  const lookbackDays = Math.min(Math.max(options?.lookbackDays ?? 90, 1), 180);
+  const token = process.env.CJ_PERSONAL_ACCESS_TOKEN?.trim();
+  const companyId = process.env.CJ_COMPANY_ID?.trim() || DEFAULT_CJ_COMPANY_ID;
+  // Výchozí kurz pokud účet v CJ vrací USD místo CZK (lze přepsat env proměnnou CJ_CURRENCY_TO_CZK)
+  const currencyMultiplier = Number(process.env.CJ_CURRENCY_TO_CZK || "1");
+  const safeMultiplier =
+    Number.isFinite(currencyMultiplier) && currencyMultiplier > 0 ? currencyMultiplier : 1;
+
+  if (!token) {
+    return {
+      success: false,
+      fetchedCount: 0,
+      createdCount: 0,
+      updatedCount: 0,
+      skippedCount: 0,
+      message: "Chybí CJ_PERSONAL_ACCESS_TOKEN v proměnných prostředí.",
+    };
+  }
+
+  const allRecords: CjCommissionRecord[] = [];
+  const now = new Date();
+  const chunkDays = 30;
+
+  try {
+    let cursorEnd = new Date(now);
+    let remaining = lookbackDays;
+
+    while (remaining > 0) {
+      const span = Math.min(chunkDays, remaining);
+      const cursorStart = new Date(cursorEnd.getTime() - span * 86_400_000);
+      const records = await fetchCjWindow(
+        token,
+        companyId,
+        cursorStart.toISOString(),
+        cursorEnd.toISOString()
+      );
+      allRecords.push(...records);
+      cursorEnd = cursorStart;
+      remaining -= span;
+    }
+  } catch (err: unknown) {
+    const msg = err instanceof Error ? err.message : "Neznámá chyba CJ API";
+    console.error("[CJ Sync Error]:", err);
+    return {
+      success: false,
+      fetchedCount: allRecords.length,
+      createdCount: 0,
+      updatedCount: 0,
+      skippedCount: 0,
+      message: msg,
+    };
+  }
+
+  let createdCount = 0;
+  let updatedCount = 0;
+  let skippedCount = 0;
+
+  // Deduplikace podle commissionId
+  const uniqueById = new Map<string, CjCommissionRecord>();
+  for (const r of allRecords) {
+    const key = r.commissionId?.trim() || r.orderId?.trim();
+    if (!key) continue;
+    uniqueById.set(key, r);
+  }
+
+  const minCashout = getMinCashoutAmount();
+  const resendClient = getResendClient();
+
+  for (const [affiliateId, row] of uniqueById.entries()) {
+    const { userIdCandidate, clickIdCandidate } = parseCjSid(row.shopperId);
+
+    // 1. Zkusit dohledat proklik (pro přesné napojení offerId i userId)
+    const matchedClick = clickIdCandidate
+      ? await prisma.click.findUnique({
+          where: { id: clickIdCandidate },
+          select: { id: true, offerId: true, userId: true },
+        })
+      : null;
+
+    const resolvedUserId = matchedClick?.userId || userIdCandidate;
+    if (!resolvedUserId) {
+      skippedCount++;
+      continue;
+    }
+
+    const user = await prisma.user.findUnique({
+      where: { id: resolvedUserId },
+      select: { id: true, email: true },
+    });
+
+    if (!user) {
+      skippedCount++;
+      continue;
+    }
+
+    // 2. Dohledat nabídku (přes Click nebo název inzerenta)
+    const offer = matchedClick?.offerId
+      ? await prisma.offer.findUnique({
+          where: { id: matchedClick.offerId },
+          select: { id: true, name: true, cashbackAllowed: true, cashbackSharePct: true },
+        })
+      : row.advertiserName
+        ? await prisma.offer.findFirst({
+            where: {
+              partnerNetwork: "cj",
+              name: { contains: row.advertiserName.split(" ")[0], mode: "insensitive" },
+            },
+            select: { id: true, name: true, cashbackAllowed: true, cashbackSharePct: true },
+          })
+        : null;
+
+    if (offer && !offer.cashbackAllowed) {
+      skippedCount++;
+      continue;
+    }
+
+    const rawPubComm = parseNumber(row.pubCommissionAmountPubCurrency);
+    const rawUsdComm = parseNumber(row.pubCommissionAmountUsd);
+    const grossRaw = rawPubComm !== 0 ? rawPubComm * safeMultiplier : rawUsdComm * 23.5;
+    const status = normalizeCjStatus(row.actionStatus, grossRaw);
+    const grossCommission = Math.max(0, grossRaw);
+
+    const rawPubSale = parseNumber(row.saleAmountPubCurrency);
+    const rawUsdSale = parseNumber(row.saleAmountUsd);
+    const orderAmount = Math.max(
+      0,
+      rawPubSale !== 0 ? rawPubSale * safeMultiplier : rawUsdSale * 23.5
+    );
+
+    const split = calculateCashbackSplit(grossCommission, offer?.cashbackSharePct);
+    const description = row.advertiserName
+      ? `Cashback ${row.advertiserName} (CJ #${affiliateId})`
+      : `CJ.com konverze #${affiliateId}`;
+
+    try {
+      const txResult = await prisma.$transaction(async (tx) => {
+        const existingTx = await tx.transaction.findFirst({
+          where: { affiliateId, source: "CJ" },
+        });
+
+        if (existingTx) {
+          const oldStatus = existingTx.status;
+          const nextAmount = split.userCashback > 0 ? split.userCashback : existingTx.amount;
+          let newlyApproved = false;
+
+          if (oldStatus !== TransactionStatus.APPROVED && status === TransactionStatus.APPROVED) {
+            await tx.user.update({
+              where: { id: user.id },
+              data: { balance: { increment: nextAmount } },
+            });
+            newlyApproved = true;
+          } else if (oldStatus === TransactionStatus.APPROVED && status === TransactionStatus.REJECTED) {
+            await tx.user.update({
+              where: { id: user.id },
+              data: { balance: { decrement: existingTx.amount } },
+            });
+          }
+
+          const updated = await tx.transaction.update({
+            where: { id: existingTx.id },
+            data: {
+              offerId: offer?.id ?? existingTx.offerId,
+              clickId: matchedClick?.id ?? existingTx.clickId,
+              orderId: row.orderId || existingTx.orderId,
+              orderAmount: orderAmount > 0 ? orderAmount : existingTx.orderAmount,
+              grossCommission:
+                split.grossCommission > 0 ? split.grossCommission : existingTx.grossCommission,
+              cashbackSharePct: split.cashbackSharePct,
+              amount: nextAmount,
+              platformProfit: split.platformProfit,
+              status,
+              payoutStatus: row.actionStatus || existingTx.payoutStatus,
+              description,
+            },
+          });
+
+          return { action: "updated" as const, newlyApproved, amount: updated.amount };
+        }
+
+        const created = await tx.transaction.create({
+          data: {
+            userId: user.id,
+            offerId: offer?.id ?? null,
+            clickId: matchedClick?.id ?? null,
+            orderId: row.orderId || null,
+            orderAmount: orderAmount > 0 ? orderAmount : null,
+            grossCommission: split.grossCommission,
+            cashbackSharePct: split.cashbackSharePct,
+            amount: split.userCashback,
+            platformProfit: split.platformProfit,
+            status,
+            payoutStatus: row.actionStatus || null,
+            source: "CJ",
+            affiliateId,
+            description,
+          },
+        });
+
+        let newlyApproved = false;
+        if (status === TransactionStatus.APPROVED && split.userCashback > 0) {
+          await tx.user.update({
+            where: { id: user.id },
+            data: { balance: { increment: split.userCashback } },
+          });
+          newlyApproved = true;
+        }
+
+        return { action: "created" as const, newlyApproved, amount: created.amount };
+      });
+
+      if (txResult.action === "created") createdCount++;
+      else updatedCount++;
+
+      if (txResult.newlyApproved && txResult.amount > 0) {
+        try {
+          await evaluateUserBonusUnlocks(user.id);
+        } catch (unlockErr) {
+          console.warn("[CJ Sync] Chyba při vyhodnocení vstupního/referral bonusu:", unlockErr);
+        }
+
+        if (resendClient && user.email) {
+          try {
+            await resendClient.emails.send({
+              from: process.env.EMAIL_FROM || "BONUSLY <onboarding@resend.dev>",
+              to: user.email,
+              subject: `Cashback +${txResult.amount} Kč byl připsán | BONUSLY`,
+              html: `
+                <div style="font-family: sans-serif; max-width: 600px; margin: 0 auto; color: #0B1220;">
+                  <h2 style="color: #16A34A;">Cashback +${txResult.amount.toLocaleString("cs-CZ")} Kč schválen!</h2>
+                  <p>Dobrý den,</p>
+                  <p>vaše odměna za <strong>${offer?.name || row.advertiserName || "nákup přes CJ partnera"}</strong> byla schválena a připsána do vaší BONUSLY peněženky.</p>
+                  <p>Výplatu na bankovní účet si můžete vyžádat v <a href="https://bonusly.cz/dashboard">peněžence BONUSLY</a> už od ${minCashout} Kč.</p>
+                </div>
+              `,
+            });
+          } catch (mailErr) {
+            console.warn("[CJ Sync] E-mail o schválení nebyl odeslán:", mailErr);
+          }
+        }
+      }
+    } catch (err) {
+      console.error(`[CJ Sync] Chyba při ukládání ${affiliateId}:`, err);
+      skippedCount++;
+    }
+  }
+
+  return {
+    success: true,
+    fetchedCount: uniqueById.size,
+    createdCount,
+    updatedCount,
+    skippedCount,
+    message: `CJ.com sync hotový: staženo ${uniqueById.size}, nově vytvořeno ${createdCount}, aktualizováno ${updatedCount}, přeskočeno ${skippedCount}.`,
+  };
+}

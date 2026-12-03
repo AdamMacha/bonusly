@@ -15,6 +15,8 @@ export default async function AdminProvizePage() {
 
   const defaultSharePct = getDefaultCashbackSharePct();
   const apiConfigured = Boolean(process.env.EHUB_API_KEY?.trim());
+  const cjConfigured = Boolean(process.env.CJ_PERSONAL_ACCESS_TOKEN?.trim());
+  const espolupraceConfigured = Boolean(process.env.ESPOLUPRACE_API_KEY?.trim());
 
   const [offers, transactions, syncLogs] = await Promise.all([
     prisma.offer.findMany({
@@ -81,12 +83,16 @@ export default async function AdminProvizePage() {
       {/* Header */}
       <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
         <div>
-          <h2 className="text-xl font-bold text-navy">Provize partnerů & Cashback marže</h2>
+          <h2 className="text-xl font-bold text-navy">Provize partnerů &amp; Cashback marže</h2>
           <p className="text-sm text-slate-500 mt-0.5">
-            Evidence hrubých provizí z eHUBu, automatického rozdělení ({defaultSharePct} % uživatel / {100 - defaultSharePct} % BONUSLY) a trackování přes <code className="font-mono text-xs bg-slate-100 px-1 py-0.5 rounded">data1=userId</code> &amp; <code className="font-mono text-xs bg-slate-100 px-1 py-0.5 rounded">data2=clickId</code>.
+            Evidence provizí ze všech sítí (eHUB, CJ.com, eSpolupráce.cz), automatického rozdělení ({defaultSharePct} % uživatel / {100 - defaultSharePct} % BONUSLY) a SubID trackingu (<code className="font-mono text-xs bg-slate-100 px-1 py-0.5 rounded">data1/data2</code>, <code className="font-mono text-xs bg-slate-100 px-1 py-0.5 rounded">sid</code>, <code className="font-mono text-xs bg-slate-100 px-1 py-0.5 rounded">aff_sub/aff_click_id</code>).
           </p>
         </div>
-        <SyncEhubButton configured={apiConfigured} />
+        <SyncEhubButton
+          configured={apiConfigured}
+          cjConfigured={cjConfigured}
+          espolupraceConfigured={espolupraceConfigured}
+        />
       </div>
 
       {/* KPI Cards */}

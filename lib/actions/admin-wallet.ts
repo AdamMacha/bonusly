@@ -6,6 +6,8 @@ import { prisma } from "@/lib/db";
 import { getResendClient } from "@/lib/resend";
 import { calculateCashbackSplit } from "@/lib/cashback";
 import { normalizeEhubStatus, syncEhubTransactions } from "@/lib/ehub-api";
+import { syncCjTransactions } from "@/lib/cj-api";
+import { syncEspolupraceTransactions } from "@/lib/espoluprace-api";
 import { TransactionStatus, CashoutStatus } from "@prisma/client";
 
 function getErrorMessage(err: unknown): string {
@@ -19,6 +21,44 @@ export async function triggerEhubSync(lookbackDays = 90) {
   await requireAdminAuth();
 
   const result = await syncEhubTransactions({
+    trigger: "manual",
+    lookbackDays,
+  });
+
+  revalidatePath("/admin");
+  revalidatePath("/admin/provize");
+  revalidatePath("/admin/uzivatele");
+  revalidatePath("/dashboard");
+
+  return result;
+}
+
+/**
+ * Ruční spuštění synchronizace provizí z CJ.com Commission Detail GraphQL API.
+ */
+export async function triggerCjSync(lookbackDays = 90) {
+  await requireAdminAuth();
+
+  const result = await syncCjTransactions({
+    trigger: "manual",
+    lookbackDays,
+  });
+
+  revalidatePath("/admin");
+  revalidatePath("/admin/provize");
+  revalidatePath("/admin/uzivatele");
+  revalidatePath("/dashboard");
+
+  return result;
+}
+
+/**
+ * Ruční spuštění synchronizace konverzí z eSpolupráce.cz (HasOffers/TUNE API V3).
+ */
+export async function triggerEspolupraceSync(lookbackDays = 90) {
+  await requireAdminAuth();
+
+  const result = await syncEspolupraceTransactions({
     trigger: "manual",
     lookbackDays,
   });

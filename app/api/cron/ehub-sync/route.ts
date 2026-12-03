@@ -1,6 +1,8 @@
 import { NextRequest, NextResponse } from "next/server";
 import { revalidatePath } from "next/cache";
 import { syncEhubTransactions } from "@/lib/ehub-api";
+import { syncCjTransactions } from "@/lib/cj-api";
+import { syncEspolupraceTransactions } from "@/lib/espoluprace-api";
 
 export const dynamic = "force-dynamic";
 
@@ -15,19 +17,40 @@ export async function GET(request: NextRequest) {
     );
   }
 
-  const result = await syncEhubTransactions({
+  const ehub = await syncEhubTransactions({
     trigger: "cron",
     lookbackDays: 90,
   });
 
-  if (result.createdCount > 0 || result.updatedCount > 0) {
+  const cj = process.env.CJ_PERSONAL_ACCESS_TOKEN?.trim()
+    ? await syncCjTransactions({ trigger: "cron", lookbackDays: 90 })
+    : { skipped: true, reason: "CJ_PERSONAL_ACCESS_TOKEN not configured" };
+
+  const espoluprace = process.env.ESPOLUPRACE_API_KEY?.trim()
+    ? await syncEspolupraceTransactions({ trigger: "cron", lookbackDays: 90 })
+    : { skipped: true, reason: "ESPOLUPRACE_API_KEY not configured" };
+
+  const changed =
+    ehub.createdCount > 0 ||
+    ehub.updatedCount > 0 ||
+    ("createdCount" in cj && (cj.createdCount > 0 || cj.updatedCount > 0)) ||
+    ("createdCount" in espoluprace &&
+      (espoluprace.createdCount > 0 || espoluprace.updatedCount > 0));
+
+  if (changed) {
     revalidatePath("/dashboard");
     revalidatePath("/admin");
     revalidatePath("/admin/provize");
     revalidatePath("/admin/uzivatele");
   }
 
-  return NextResponse.json(result, {
-    status: result.success ? 200 : 500,
-  });
+  return NextResponse.json(
+    {
+      success: ehub.success,
+      ehub,
+      cj,
+      espoluprace,
+    },
+    { status: ehub.success ? 200 : 500 }
+  );
 }
