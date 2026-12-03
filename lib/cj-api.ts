@@ -7,6 +7,7 @@ import { TransactionStatus } from "@prisma/client";
 
 const CJ_GRAPHQL_ENDPOINT = "https://commissions.api.cj.com/query";
 const DEFAULT_CJ_COMPANY_ID = "7833660";
+const DEFAULT_CJ_WEBSITE_ID = "101942549";
 
 export interface CjSyncResult {
   success: boolean;
@@ -90,39 +91,44 @@ export function parseCjSid(sid?: string | null): {
   return { userIdCandidate: cleaned, clickIdCandidate: cleaned };
 }
 
-async function fetchCjWindow(
+async function runCjCommissionsQuery(
   token: string,
-  companyId: string,
+  publisherId: string,
   sinceIso: string,
   beforeIso: string
-): Promise<CjCommissionRecord[]> {
-  const query = `
-    query PublisherCommissions($cid: [String!]!, $since: String!, $before: String!) {
-      publisherCommissions(
-        forPublishers: $cid
-        sincePostingDate: $since
-        beforePostingDate: $before
-      ) {
-        count
-        payloadComplete
-        records {
-          commissionId
-          orderId
-          advertiserId
-          advertiserName
-          actionStatus
-          actionType
-          shopperId
-          pubCommissionAmountPubCurrency
-          pubCommissionAmountUsd
-          saleAmountPubCurrency
-          saleAmountUsd
-          postingDate
-          eventDate
-        }
+): Promise<{ records: CjCommissionRecord[]; errors?: string[] }> {
+  const safePubId = publisherId.replace(/[^0-9]/g, "");
+  const safeSince = sinceIso.replace(/[^0-9T:.\-Z]/g, "");
+  const safeBefore = beforeIso.replace(/[^0-9T:.\-Z]/g, "");
+
+  // DŮLEŽITÉ: CJ Commission Detail API kontroluje oprávnění forPublishers přímo z query AST
+  // před substitucí GraphQL proměnných — při použití $cid vrací "No authorized publisher ids".
+  // Proto posíláme validované literály přímo v těle dotazu dle oficiální dokumentace CJ.
+  const query = `{
+    publisherCommissions(
+      forPublishers: ["${safePubId}"]
+      sincePostingDate: "${safeSince}"
+      beforePostingDate: "${safeBefore}"
+    ) {
+      count
+      payloadComplete
+      records {
+        commissionId
+        orderId
+        advertiserId
+        advertiserName
+        actionStatus
+        actionType
+        shopperId
+        pubCommissionAmountPubCurrency
+        pubCommissionAmountUsd
+        saleAmountPubCurrency
+        saleAmountUsd
+        postingDate
+        eventDate
       }
     }
-  `;
+  }`;
 
   const res = await fetch(CJ_GRAPHQL_ENDPOINT, {
     method: "POST",
@@ -131,14 +137,7 @@ async function fetchCjWindow(
       "Content-Type": "application/json",
       Accept: "application/json",
     },
-    body: JSON.stringify({
-      query,
-      variables: {
-        cid: [companyId],
-        since: sinceIso,
-        before: beforeIso,
-      },
-    }),
+    body: JSON.stringify({ query }),
     cache: "no-store",
   });
 
@@ -157,12 +156,41 @@ async function fetchCjWindow(
   };
 
   if (json.errors && json.errors.length > 0) {
-    throw new Error(
-      `CJ GraphQL chyba: ${json.errors.map((e) => e.message || "unknown").join("; ")}`
-    );
+    return {
+      records: [],
+      errors: json.errors.map((e) => e.message || "unknown"),
+    };
   }
 
-  return json.data?.publisherCommissions?.records ?? [];
+  return { records: json.data?.publisherCommissions?.records ?? [] };
+}
+
+async function fetchCjWindow(
+  token: string,
+  companyId: string,
+  sinceIso: string,
+  beforeIso: string
+): Promise<CjCommissionRecord[]> {
+  const primary = await runCjCommissionsQuery(token, companyId, sinceIso, beforeIso);
+  if (!primary.errors) {
+    return primary.records;
+  }
+
+  const primaryErr = primary.errors.join("; ");
+  const fallbackPid = process.env.CJ_WEBSITE_ID?.trim() || DEFAULT_CJ_WEBSITE_ID;
+
+  if (
+    /No authorized publisher ids/i.test(primaryErr) &&
+    fallbackPid &&
+    fallbackPid !== companyId
+  ) {
+    const retry = await runCjCommissionsQuery(token, fallbackPid, sinceIso, beforeIso);
+    if (!retry.errors) {
+      return retry.records;
+    }
+  }
+
+  throw new Error(`CJ GraphQL chyba: ${primaryErr}`);
 }
 
 /**
