@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Link from "next/link";
+import Link, { useLinkStatus } from "next/link";
 import { usePathname } from "next/navigation";
 
 interface WalletSummary {
@@ -11,13 +11,46 @@ interface WalletSummary {
   total: number;
 }
 
+function WalletPillContent({ total }: { total: number }) {
+  const { pending } = useLinkStatus();
+
+  return (
+    <>
+      {pending ? (
+        <svg
+          aria-hidden="true"
+          className="h-3.5 w-3.5 animate-spin text-emerald-300 shrink-0"
+          viewBox="0 0 24 24"
+          fill="none"
+        >
+          <circle
+            className="opacity-25"
+            cx="12"
+            cy="12"
+            r="10"
+            stroke="currentColor"
+            strokeWidth="4"
+          />
+          <path
+            className="opacity-90"
+            fill="currentColor"
+            d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z"
+          />
+        </svg>
+      ) : (
+        <span aria-hidden="true">💰</span>
+      )}
+      <span className="whitespace-nowrap">
+        {pending ? "Načítám…" : `${total.toLocaleString("cs-CZ")} Kč`}
+      </span>
+    </>
+  );
+}
+
 export function UserNav() {
   const pathname = usePathname();
   const [wallet, setWallet] = useState<WalletSummary | null>(null);
   const [checked, setChecked] = useState(false);
-  const [navigatingTo, setNavigatingTo] = useState<string | null>(null);
-
-  const isNavigating = navigatingTo !== null && pathname !== navigatingTo;
 
   useEffect(() => {
     let active = true;
@@ -71,42 +104,10 @@ export function UserNav() {
     <div className="flex items-center gap-2">
       <Link
         href="/dashboard"
-        onClick={() => {
-          if (pathname !== "/dashboard") {
-            setNavigatingTo("/dashboard");
-          }
-        }}
         className="inline-flex items-center gap-2 rounded-lg bg-emerald-500/15 border border-emerald-500/30 px-3 py-1.5 text-xs sm:text-sm font-bold text-emerald-300 hover:bg-emerald-500/25 hover:border-emerald-400/50 transition-all shadow-xs"
         title={tooltip}
-        aria-busy={isNavigating}
       >
-        {isNavigating ? (
-          <svg
-            aria-hidden="true"
-            className="h-3.5 w-3.5 animate-spin text-emerald-300 shrink-0"
-            viewBox="0 0 24 24"
-            fill="none"
-          >
-            <circle
-              className="opacity-25"
-              cx="12"
-              cy="12"
-              r="10"
-              stroke="currentColor"
-              strokeWidth="4"
-            />
-            <path
-              className="opacity-90"
-              fill="currentColor"
-              d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z"
-            />
-          </svg>
-        ) : (
-          <span aria-hidden="true">💰</span>
-        )}
-        <span className="whitespace-nowrap">
-          {isNavigating ? "Načítám…" : `${wallet.total.toLocaleString("cs-CZ")} Kč`}
-        </span>
+        <WalletPillContent total={wallet.total} />
       </Link>
     </div>
   );
