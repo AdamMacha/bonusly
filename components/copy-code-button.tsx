@@ -337,50 +337,101 @@ export function CopyCodeButton({
     );
   }
 
-  // Výchozí stav před kliknutím: Tipli-style Peel-Corner "Zobrazit kód" s náhledem posledních 2–3 znaků
+  // Výchozí stav před kliknutím: Tipli-style 3D odlepovací nálepka "Zobrazit kód" s 3D přehnutým rohem
+  const svgGradId = `${titleId.replace(/[^a-zA-Z0-9_-]/g, "")}-peel`;
+  const isSm = size === "sm";
+
   return (
     <a
       href={effectiveRevealUrl}
       rel="nofollow sponsored noopener"
       onClick={handleRevealClick}
       aria-label={`Zobrazit slevový kód${offerName ? ` pro ${offerName}` : ""}`}
-      className={`group relative inline-flex items-stretch overflow-hidden rounded-xl border-2 border-dashed border-green/60 bg-white font-sans transition-all hover:border-green hover:shadow-md active:scale-[0.98] cursor-pointer select-none ${
-        size === "sm" ? "min-h-[38px] text-xs" : "min-h-[44px] text-sm"
+      className={`group relative inline-flex items-center justify-end overflow-hidden rounded-xl border-[1.5px] border-dashed border-slate-300 bg-white font-sans shadow-[inset_0_1px_2px_rgba(15,23,42,0.06)] transition-all hover:border-green hover:shadow-md active:scale-[0.985] cursor-pointer select-none ${
+        isSm ? "h-[40px] min-w-[176px] text-xs" : "h-[46px] min-w-[208px] text-sm"
       } ${className}`}
     >
-      {/* Hlavní zelená "odlepovací" část vlevo */}
-      <span
-        className={`relative z-10 inline-flex flex-1 items-center justify-center gap-1.5 bg-green font-extrabold text-navy group-hover:bg-green-light transition-colors ${
-          size === "sm" ? "px-3 py-1.5 pr-4" : "px-4 py-2 pr-5"
-        }`}
-        style={{
-          clipPath: "polygon(0 0, 100% 0, calc(100% - 10px) 100%, 0 100%)",
-        }}
-      >
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          viewBox="0 0 20 20"
-          fill="currentColor"
-          aria-hidden="true"
-          className={size === "sm" ? "h-3.5 w-3.5 shrink-0" : "h-4 w-4 shrink-0"}
-        >
-          <path
-            fillRule="evenodd"
-            d="M4.5 2A2.5 2.5 0 0 0 2 4.5v2.879a2.5 2.5 0 0 0 .732 1.767l7.5 7.5a2.5 2.5 0 0 0 3.536 0l2.878-2.878a2.5 2.5 0 0 0 0-3.536l-7.5-7.5A2.5 2.5 0 0 0 7.38 2H4.5ZM5 6a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z"
-            clipRule="evenodd"
-          />
-        </svg>
-        <span className="whitespace-nowrap">Zobrazit kód</span>
-      </span>
-
-      {/* Vykukující poslední 2–3 znaky kódu vpravo (stejný psychologický efekt jako Tipli) */}
+      {/* Vykukující konec kódu na bílém "podkladu" pod odlepeným rohem */}
       <span
         aria-hidden="true"
-        className={`inline-flex items-center justify-center bg-slate-50 font-mono font-bold tracking-wider text-slate-600 group-hover:text-navy transition-colors ${
-          size === "sm" ? "pl-1 pr-2.5 text-[11px]" : "pl-1.5 pr-3 text-xs"
+        className={`relative z-0 flex h-full items-center justify-end font-mono font-extrabold tracking-wider text-navy transition-colors ${
+          isSm ? "pr-3 pl-2 text-[12px]" : "pr-3.5 pl-2.5 text-[13px]"
         }`}
       >
         {peekChars}
+      </span>
+
+      {/* Horní 3D odlepovací vrstva (zelená nálepka + zakřivený 3D přehnutý roh se stínem) */}
+      <span
+        className={`pointer-events-none absolute inset-y-0 left-0 z-10 flex items-center transition-[right] duration-200 ease-out ${
+          isSm ? "right-[44px] group-hover:right-[50px]" : "right-[52px] group-hover:right-[58px]"
+        }`}
+      >
+        {/* Hlavní tělo 3D zelené nálepky se šikmým odlepeným okrajem (nahoře o 10 px vlevo oproti spodku — přesně jako Tipli) */}
+        <span
+          className={`relative flex h-full w-full items-center justify-center gap-1.5 rounded-l-[10px] bg-gradient-to-b from-[#2CE06E] via-[#20C95E] to-[#15AE4E] font-extrabold text-navy shadow-[inset_0_1px_0_rgba(255,255,255,0.45)] ${
+            isSm ? "pl-3 pr-6" : "pl-4 pr-7"
+          }`}
+          style={{
+            clipPath: "polygon(0 0, calc(100% - 10px) 0, 100% 100%, 0 100%)",
+          }}
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 20 20"
+            fill="currentColor"
+            aria-hidden="true"
+            className={isSm ? "h-3.5 w-3.5 shrink-0 opacity-90" : "h-4 w-4 shrink-0 opacity-90"}
+          >
+            <path
+              fillRule="evenodd"
+              d="M4.5 2A2.5 2.5 0 0 0 2 4.5v2.879a2.5 2.5 0 0 0 .732 1.767l7.5 7.5a2.5 2.5 0 0 0 3.536 0l2.878-2.878a2.5 2.5 0 0 0 0-3.536l-7.5-7.5A2.5 2.5 0 0 0 7.38 2H4.5ZM5 6a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z"
+              clipRule="evenodd"
+            />
+          </svg>
+          <span className="whitespace-nowrap">Zobrazit kód</span>
+        </span>
+
+        {/* 3D přehnutý odlepený roh (přesná geometrie 30x46 -> hrana ohybu (20,0)->(30,46) lícuje na pixel s clipPath) */}
+        <svg
+          aria-hidden="true"
+          viewBox="0 0 30 46"
+          preserveAspectRatio="none"
+          className="absolute top-0 right-0 h-full w-[30px] overflow-visible"
+        >
+          <defs>
+            <linearGradient id={svgGradId} x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stopColor="#148F42" />
+              <stop offset="55%" stopColor="#0E6F32" />
+              <stop offset="100%" stopColor="#095224" />
+            </linearGradient>
+            <linearGradient id={`${svgGradId}-paper`} x1="0%" y1="50%" x2="100%" y2="50%">
+              <stop offset="0%" stopColor="#0B1220" stopOpacity="0.14" />
+              <stop offset="100%" stopColor="#0B1220" stopOpacity="0" />
+            </linearGradient>
+            <filter id={`${svgGradId}-shadow`} x="-50%" y="-20%" width="200%" height="150%">
+              <feDropShadow dx="-2.2" dy="1.5" stdDeviation="2.2" floodColor="#0B1220" floodOpacity="0.3" />
+            </filter>
+          </defs>
+          {/* Jemný stín vržený doprava na bílý podklad s vykukujícím kódem */}
+          <path
+            d="M20 0 L26 0 L36 46 L30 46 Z"
+            fill={`url(#${svgGradId}-paper)`}
+          />
+          {/* Zakřivený 3D přehnutý cíp nálepky se zaoblenou špičkou (tmavší rub nálepky) */}
+          <path
+            d="M20 0 L6 23.5 C3.5 27.6 4.8 32.2 9.2 35 L30 46 Z"
+            fill={`url(#${svgGradId})`}
+            filter={`url(#${svgGradId}-shadow)`}
+          />
+          {/* Jemný světelný odlesk na hraně ohybu pro plastický 3D efekt */}
+          <path
+            d="M20 0 L30 46"
+            stroke="rgba(255,255,255,0.32)"
+            strokeWidth="0.9"
+            fill="none"
+          />
+        </svg>
       </span>
     </a>
   );

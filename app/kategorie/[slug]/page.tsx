@@ -9,8 +9,8 @@ import { Breadcrumbs } from "@/components/breadcrumbs";
 import { JsonLd } from "@/components/json-ld";
 import { CopyCodeButton } from "@/components/copy-code-button";
 import { DealRevealButton } from "@/components/deal-reveal-button";
-import { CtaButton } from "@/components/cta-button";
 import { buildCanonical, cleanSeoTitle, getBaseUrl } from "@/lib/seo";
+import { getSafePromoBadge } from "@/lib/promo-display";
 
 export const revalidate = 3600;
 
@@ -200,39 +200,32 @@ export default async function CategoryPage({ params }: Props) {
                     >
                       {p.offerName}
                     </Link>
-                    {p.badge && (
-                      <span className="rounded-full bg-green/15 px-2 py-0.5 text-[11px] font-bold text-green-dark">
-                        {p.badge}
-                      </span>
-                    )}
+                    {(() => {
+                      const safeBadge = getSafePromoBadge(p.badge, p.code);
+                      if (!safeBadge) return null;
+                      return (
+                        <span className="rounded-full bg-green/15 px-2 py-0.5 text-[11px] font-bold text-green-dark">
+                          {safeBadge}
+                        </span>
+                      );
+                    })()}
                   </div>
                   <p className="text-sm font-semibold text-navy line-clamp-1">{p.title}</p>
                 </div>
                 <div className="flex items-center gap-2 shrink-0">
                   {p.code ? (
-                    <>
-                      <CopyCodeButton
-                        code={p.code}
-                        offerSlug={p.offerSlug}
-                        offerName={p.offerName}
-                        offerLogo={p.offerLogo}
-                        promoTitle={p.title}
-                        promoNote={p.description}
-                        cashbackLabel={p.cashbackLabel}
-                        revealUrl={`/go/promo/${p.trackingSlug}`}
-                        revealId={p.trackingSlug}
-                        size="sm"
-                      />
-                      <CtaButton
-                        href={`/go/promo/${p.trackingSlug}`}
-                        size="sm"
-                        gaOfferSlug={p.offerSlug}
-                        gaCategory={category.slug}
-                        gaLocation="category_promos"
-                      >
-                        Uplatnit
-                      </CtaButton>
-                    </>
+                    <CopyCodeButton
+                      code={p.code}
+                      offerSlug={p.offerSlug}
+                      offerName={p.offerName}
+                      offerLogo={p.offerLogo}
+                      promoTitle={p.title}
+                      promoNote={p.description}
+                      cashbackLabel={p.cashbackLabel}
+                      revealUrl={`/go/promo/${p.trackingSlug}`}
+                      revealId={p.trackingSlug}
+                      size="sm"
+                    />
                   ) : (
                     <DealRevealButton
                       offerSlug={p.offerSlug}

@@ -5,9 +5,9 @@ import Link from "next/link";
 import { OfferLogo } from "./offer-logo";
 import { CopyCodeButton } from "./copy-code-button";
 import { DealRevealButton } from "./deal-reveal-button";
-import { CtaButton } from "./cta-button";
 import { matchesSearchQuery } from "@/lib/search";
 import { formatPromoValidUntil } from "@/lib/date";
+import { getSafePromoBadge } from "@/lib/promo-display";
 
 export interface PromoHubItem {
   id: string;
@@ -267,11 +267,15 @@ export function PromosHubClient({ promos }: PromosHubClientProps) {
                           </span>
                         </div>
                       </Link>
-                      {promo.badge && (
-                        <span className="inline-flex shrink-0 items-center rounded-full bg-green px-2.5 py-0.5 text-xs font-bold text-navy">
-                          {promo.badge}
-                        </span>
-                      )}
+                      {(() => {
+                        const safeBadge = getSafePromoBadge(promo.badge, promo.code);
+                        if (!safeBadge) return null;
+                        return (
+                          <span className="inline-flex shrink-0 items-center rounded-full bg-green px-2.5 py-0.5 text-xs font-bold text-navy">
+                            {safeBadge}
+                          </span>
+                        );
+                      })()}
                     </div>
                     <h3 className="text-base sm:text-lg font-bold text-navy leading-snug line-clamp-2">
                       <Link href={`/nabidky/${promo.offer.slug}`} className="hover:text-green-dark transition-colors">
@@ -321,7 +325,7 @@ export function PromosHubClient({ promos }: PromosHubClientProps) {
                     )}
                   </div>
 
-                  <div className="mt-5 pt-4 border-t border-slate-100 space-y-3">
+                  <div className="mt-5 pt-4 border-t border-slate-100 space-y-2.5">
                     {promo.code && (
                       <CopyCodeButton
                         code={promo.code}
@@ -338,27 +342,13 @@ export function PromosHubClient({ promos }: PromosHubClientProps) {
                         className="w-full"
                       />
                     )}
-                    <div className="flex items-center justify-between gap-2">
-                      <CtaButton
-                        href={`/go/promo/${promo.trackingSlug}`}
-                        size="sm"
-                        className="flex-1"
-                        gaOfferSlug={promo.offer.slug}
-                        gaCategory={promo.offer.category.slug}
-                        gaHasCashback={promo.offer.cashbackAllowed}
-                        gaLocation="promos_hub_code"
-                        cashbackOfferName={promo.offer.name}
-                        cashbackLabel={
-                          promo.offer.cashbackAllowed ? promo.offer.userCashbackLabel : null
-                        }
-                      >
-                        Přejít a uplatnit kód
-                      </CtaButton>
+                    <div className="flex items-center justify-between text-xs">
+                      <span className="text-slate-400">Kliknutím odhalíte kód a otevřete obchod</span>
                       <Link
                         href={`/nabidky/${promo.offer.slug}`}
-                        className="text-xs font-semibold text-slate-500 hover:text-navy px-2 py-2"
+                        className="font-semibold text-slate-500 hover:text-navy shrink-0"
                       >
-                        Recenze
+                        Recenze →
                       </Link>
                     </div>
                   </div>
@@ -415,11 +405,15 @@ export function PromosHubClient({ promos }: PromosHubClientProps) {
                           </span>
                         </div>
                       </Link>
-                      {promo.badge && (
-                        <span className="inline-flex shrink-0 items-center rounded-full bg-green/15 px-2.5 py-0.5 text-xs font-bold text-green-dark">
-                          {promo.badge}
-                        </span>
-                      )}
+                      {(() => {
+                        const safeBadge = getSafePromoBadge(promo.badge, promo.code);
+                        if (!safeBadge) return null;
+                        return (
+                          <span className="inline-flex shrink-0 items-center rounded-full bg-green/15 px-2.5 py-0.5 text-xs font-bold text-green-dark">
+                            {safeBadge}
+                          </span>
+                        );
+                      })()}
                     </div>
                     <h3 className="text-base sm:text-lg font-bold text-navy leading-snug line-clamp-2">
                       {promo.title}

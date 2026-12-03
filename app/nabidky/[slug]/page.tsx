@@ -25,6 +25,7 @@ import {
   getComparisonsForOffer,
 } from "@/lib/seo";
 import { formatCzDate, formatPromoValidUntil } from "@/lib/date";
+import { getSafePromoBadge } from "@/lib/promo-display";
 
 export const revalidate = 3600;
 
@@ -631,11 +632,15 @@ export default async function OfferPage({ params }: Props) {
                     <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                       <div className="space-y-1.5">
                         <div className="flex flex-wrap items-center gap-2">
-                          {promo.badge && (
-                            <span className="inline-flex items-center rounded-full bg-green/15 px-2.5 py-0.5 text-xs font-bold text-green-dark">
-                              {promo.badge}
-                            </span>
-                          )}
+                          {(() => {
+                            const safeBadge = getSafePromoBadge(promo.badge, promo.code);
+                            if (!safeBadge) return null;
+                            return (
+                              <span className="inline-flex items-center rounded-full bg-green/15 px-2.5 py-0.5 text-xs font-bold text-green-dark">
+                                {safeBadge}
+                              </span>
+                            );
+                          })()}
                           {cashbackDisplayLabel && (
                             <span className="inline-flex items-center gap-1 rounded-full bg-navy px-2.5 py-0.5 text-[11px] font-bold text-amber-300 shadow-xs">
                               <span aria-hidden="true">💰</span> Kombinovatelné s cashbackem ({cashbackDisplayLabel})
@@ -673,30 +678,17 @@ export default async function OfferPage({ params }: Props) {
 
                       <div className="flex flex-col sm:items-end gap-2 shrink-0">
                         {promo.code ? (
-                          <>
-                            <CopyCodeButton
-                              code={promo.code}
-                              offerSlug={offer.slug}
-                              offerName={offer.name}
-                              offerLogo={offer.logo}
-                              promoTitle={promo.title}
-                              promoNote={promo.description}
-                              cashbackLabel={cashbackDisplayLabel}
-                              revealUrl={`/go/promo/${promo.trackingSlug}`}
-                              revealId={promo.trackingSlug}
-                              size="sm"
-                            />
-                            <CtaButton
-                              href={`/go/promo/${promo.trackingSlug}`}
-                              size="sm"
-                              gaOfferSlug={offer.slug}
-                              gaCategory={offer.category.slug}
-                              gaHasCashback={offer.cashbackAllowed}
-                              gaLocation="offer_promo_list"
-                            >
-                              Uplatnit kód
-                            </CtaButton>
-                          </>
+                          <CopyCodeButton
+                            code={promo.code}
+                            offerSlug={offer.slug}
+                            offerName={offer.name}
+                            offerLogo={offer.logo}
+                            promoTitle={promo.title}
+                            promoNote={promo.description}
+                            cashbackLabel={cashbackDisplayLabel}
+                            revealUrl={`/go/promo/${promo.trackingSlug}`}
+                            revealId={promo.trackingSlug}
+                          />
                         ) : (
                           <DealRevealButton
                             offerSlug={offer.slug}

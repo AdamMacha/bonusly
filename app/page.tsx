@@ -10,7 +10,6 @@ import { TrustBadges } from "@/components/trust-badges";
 import { NewsletterForm } from "@/components/newsletter-form";
 import { CopyCodeButton } from "@/components/copy-code-button";
 import { DealRevealButton } from "@/components/deal-reveal-button";
-import { CtaButton } from "@/components/cta-button";
 import { OfferLogo } from "@/components/offer-logo";
 import { JsonLd } from "@/components/json-ld";
 import {
@@ -20,6 +19,7 @@ import {
   SOCIAL_LINKS,
 } from "@/lib/seo";
 import { formatPromoValidUntil } from "@/lib/date";
+import { getSafePromoBadge } from "@/lib/promo-display";
 
 export const revalidate = 3600;
 
@@ -432,11 +432,15 @@ export default async function Home() {
                           {promo.offer.name}
                         </span>
                       </Link>
-                      {promo.badge && (
-                        <span className="inline-flex shrink-0 items-center rounded-full bg-green/15 px-2.5 py-0.5 text-xs font-bold text-green-dark">
-                          {promo.badge}
-                        </span>
-                      )}
+                      {(() => {
+                        const safeBadge = getSafePromoBadge(promo.badge, promo.code);
+                        if (!safeBadge) return null;
+                        return (
+                          <span className="inline-flex shrink-0 items-center rounded-full bg-green/15 px-2.5 py-0.5 text-xs font-bold text-green-dark">
+                            {safeBadge}
+                          </span>
+                        );
+                      })()}
                     </div>
                     <h3 className="text-base font-bold text-navy leading-snug">
                       <Link
@@ -480,34 +484,19 @@ export default async function Home() {
 
                   <div className="mt-4 pt-3.5 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2">
                     {promo.code ? (
-                      <>
-                        <CopyCodeButton
-                          code={promo.code}
-                          offerSlug={promo.offer.slug}
-                          offerName={promo.offer.name}
-                          offerLogo={promo.offer.logo}
-                          promoTitle={promo.title}
-                          cashbackLabel={
-                            promo.offer.cashbackAllowed ? promo.offer.userCashbackLabel : null
-                          }
-                          revealUrl={`/go/promo/${promo.trackingSlug}`}
-                          revealId={promo.trackingSlug}
-                          size="sm"
-                        />
-                        <CtaButton
-                          href={`/go/promo/${promo.trackingSlug}`}
-                          size="sm"
-                          gaOfferSlug={promo.offer.slug}
-                          gaHasCashback={promo.offer.cashbackAllowed}
-                          gaLocation="home_promos"
-                          cashbackOfferName={promo.offer.name}
-                          cashbackLabel={
-                            promo.offer.cashbackAllowed ? promo.offer.userCashbackLabel : null
-                          }
-                        >
-                          Uplatnit
-                        </CtaButton>
-                      </>
+                      <CopyCodeButton
+                        code={promo.code}
+                        offerSlug={promo.offer.slug}
+                        offerName={promo.offer.name}
+                        offerLogo={promo.offer.logo}
+                        promoTitle={promo.title}
+                        cashbackLabel={
+                          promo.offer.cashbackAllowed ? promo.offer.userCashbackLabel : null
+                        }
+                        revealUrl={`/go/promo/${promo.trackingSlug}`}
+                        revealId={promo.trackingSlug}
+                        className="w-full"
+                      />
                     ) : (
                       <>
                         <Link
