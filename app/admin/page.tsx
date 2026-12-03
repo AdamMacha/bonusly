@@ -1,11 +1,18 @@
 import Link from "next/link";
 import { prisma } from "@/lib/db";
 import { CashoutActions } from "./vybery/cashout-actions";
+import { SyncCouponsButton } from "./sync-coupons-button";
 import { CashoutStatus } from "@prisma/client";
 
 export default async function AdminDashboard() {
+  const now = new Date();
+  const couponSyncEnabled = Boolean(
+    process.env.EHUB_API_KEY?.trim() || process.env.CJ_PERSONAL_ACCESS_TOKEN?.trim()
+  );
+
   const [
     offerCount,
+    activeCodeCount,
     articleCount,
     clickCount,
     subscriberCount,
@@ -16,6 +23,14 @@ export default async function AdminDashboard() {
     recentClicks,
   ] = await Promise.all([
     prisma.offer.count({ where: { active: true } }),
+    prisma.offerPromo.count({
+      where: {
+        active: true,
+        offer: { active: true },
+        code: { not: null },
+        OR: [{ validUntil: null }, { validUntil: { gte: now } }],
+      },
+    }),
     prisma.article.count(),
     prisma.click.count(),
     prisma.newsletterSubscriber.count({ where: { unsubscribed: false } }),
@@ -39,6 +54,7 @@ export default async function AdminDashboard() {
 
   const stats = [
     { label: "Aktivní nabídky", value: offerCount, icon: "🎯" },
+    { label: "Aktivní slevové kódy", value: activeCodeCount, icon: "🏷️" },
     { label: "Registrovaní uživatelé", value: userCount, icon: "👥" },
     { label: "Zůstatek v peněženkách", value: `${totalBalance.toLocaleString("cs-CZ")} Kč`, icon: "💰" },
     { label: "Čekající žádosti o výběr", value: pendingCashouts.length, icon: "⏳" },
@@ -50,9 +66,10 @@ export default async function AdminDashboard() {
 
   return (
     <div>
-      <div className="flex items-center justify-between mb-6">
+      <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-3 mb-6">
         <h2 className="text-xl font-bold text-navy">Dashboard</h2>
-        <div className="flex gap-2">
+        <div className="flex flex-wrap items-start justify-end gap-2">
+          <SyncCouponsButton disabled={!couponSyncEnabled} />
           <Link
             href="/admin/uzivatele"
             className="rounded-xl border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-navy hover:bg-slate-50 transition-colors"

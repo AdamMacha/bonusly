@@ -3,6 +3,7 @@ import { revalidatePath } from "next/cache";
 import { syncEhubTransactions } from "@/lib/ehub-api";
 import { syncCjTransactions } from "@/lib/cj-api";
 import { syncEspolupraceTransactions } from "@/lib/espoluprace-api";
+import { syncAllCoupons } from "@/lib/coupon-sync";
 
 export const dynamic = "force-dynamic";
 
@@ -30,12 +31,20 @@ export async function GET(request: NextRequest) {
     ? await syncEspolupraceTransactions({ trigger: "cron", lookbackDays: 90 })
     : { skipped: true, reason: "ESPOLUPRACE_API_KEY not configured" };
 
+  const coupons = await syncAllCoupons({ trigger: "cron" });
+
   const changed =
     ehub.createdCount > 0 ||
     ehub.updatedCount > 0 ||
     ("createdCount" in cj && (cj.createdCount > 0 || cj.updatedCount > 0)) ||
     ("createdCount" in espoluprace &&
       (espoluprace.createdCount > 0 || espoluprace.updatedCount > 0));
+
+  const couponsChanged =
+    coupons.ehub.createdCount > 0 ||
+    coupons.ehub.updatedCount > 0 ||
+    coupons.cj.createdCount > 0 ||
+    coupons.cj.updatedCount > 0;
 
   if (changed) {
     revalidatePath("/dashboard");
@@ -44,12 +53,22 @@ export async function GET(request: NextRequest) {
     revalidatePath("/admin/uzivatele");
   }
 
+  if (couponsChanged) {
+    revalidatePath("/");
+    revalidatePath("/akce-a-kupony");
+    revalidatePath("/nabidky/[slug]", "page");
+    revalidatePath("/kategorie/[slug]", "page");
+    revalidatePath("/admin");
+    revalidatePath("/admin/provize");
+  }
+
   return NextResponse.json(
     {
-      success: ehub.success,
+      success: ehub.success && coupons.success,
       ehub,
       cj,
       espoluprace,
+      coupons,
     },
     { status: ehub.success ? 200 : 500 }
   );

@@ -8,6 +8,7 @@ import { calculateCashbackSplit } from "@/lib/cashback";
 import { normalizeEhubStatus, syncEhubTransactions } from "@/lib/ehub-api";
 import { syncCjTransactions } from "@/lib/cj-api";
 import { syncEspolupraceTransactions } from "@/lib/espoluprace-api";
+import { syncAllCoupons } from "@/lib/coupon-sync";
 import { TransactionStatus, CashoutStatus } from "@prisma/client";
 
 function getErrorMessage(err: unknown): string {
@@ -67,6 +68,24 @@ export async function triggerEspolupraceSync(lookbackDays = 90) {
   revalidatePath("/admin/provize");
   revalidatePath("/admin/uzivatele");
   revalidatePath("/dashboard");
+
+  return result;
+}
+
+/**
+ * Ruční spuštění synchronizace slevových kódů a promo akcí z eHUB Vouchers API + CJ Link Search API.
+ */
+export async function triggerCouponSync() {
+  await requireAdminAuth();
+
+  const result = await syncAllCoupons({ trigger: "manual" });
+
+  revalidatePath("/");
+  revalidatePath("/akce-a-kupony");
+  revalidatePath("/nabidky/[slug]", "page");
+  revalidatePath("/kategorie/[slug]", "page");
+  revalidatePath("/admin");
+  revalidatePath("/admin/provize");
 
   return result;
 }

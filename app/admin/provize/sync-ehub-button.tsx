@@ -5,6 +5,7 @@ import {
   triggerEhubSync,
   triggerCjSync,
   triggerEspolupraceSync,
+  triggerCouponSync,
 } from "@/lib/actions/admin-wallet";
 
 interface SyncButtonsProps {
@@ -23,7 +24,7 @@ export function SyncEhubButton({
   const [feedback, setFeedback] = useState<{ ok: boolean; text: string } | null>(null);
 
   const runSync = (
-    network: "ehub" | "cj" | "espoluprace",
+    network: "ehub" | "cj" | "espoluprace" | "coupons",
     fn: () => Promise<{ success: boolean; message: string }>
   ) => {
     setFeedback(null);
@@ -75,6 +76,21 @@ export function SyncEhubButton({
             {isPending && activeNetwork === "espoluprace"
               ? "Sync eSpolupráce..."
               : "Sync eSpolupráce"}
+          </span>
+        </button>
+
+        <button
+          type="button"
+          onClick={() => runSync("coupons", () => triggerCouponSync())}
+          disabled={isPending || (!configured && !cjConfigured)}
+          title="Stáhnout aktuální slevové kódy a promo akce z eHUB Vouchers API a CJ Link Search API"
+          className="inline-flex items-center gap-1.5 rounded-xl bg-amber-400 px-3.5 py-2 text-xs font-bold text-navy hover:bg-amber-300 transition-colors disabled:opacity-45 cursor-pointer shadow-xs"
+        >
+          <span>{isPending && activeNetwork === "coupons" ? "⏳" : "🏷️"}</span>
+          <span>
+            {isPending && activeNetwork === "coupons"
+              ? "Synchronizuji kupóny..."
+              : "Synchronizovat kupóny"}
           </span>
         </button>
       </div>
