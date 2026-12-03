@@ -206,9 +206,10 @@ export default async function DashboardPage() {
     completedAt: friend.referralFriendCompletedAt!,
   }));
 
-  const pendingBalance = pendingAgg._sum.amount || 0;
+  const stage1ReferralBonus = stage1Raw.length * REFERRAL_BONUS_AMOUNT;
+  const pendingBalance = (pendingAgg._sum.amount || 0) + stage1ReferralBonus;
   const totalPaid = paidAgg._sum.amount || 0;
-  const pendingReferralAmount = pendingRefAgg._sum.amount || 0;
+  const pendingReferralAmount = (pendingRefAgg._sum.amount || 0) + stage1ReferralBonus;
   const approvedReferralAmount = approvedRefAgg._sum.amount || 0;
   const welcomeProgressPct = Math.min(
     100,
