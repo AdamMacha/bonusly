@@ -227,12 +227,17 @@ interface HasOffersRow {
     ad_id?: string;
     offer_id?: string;
     payout?: string | number;
+    amount?: string | number;
     sale_amount?: string | number;
     status?: string;
     affiliate_info1?: string;
+    affiliate_info2?: string;
     aff_sub?: string;
     aff_click_id?: string;
     datetime?: string;
+  };
+  ConversionsMobile?: {
+    affiliate_click_id?: string;
   };
   Offer?: {
     name?: string;
@@ -290,10 +295,11 @@ export async function syncEspolupraceTransactions(options?: {
     "Stat.ad_id",
     "Stat.offer_id",
     "Stat.payout",
-    "Stat.sale_amount",
+    "Stat.amount",
     "Stat.status",
     "Stat.affiliate_info1",
-    "Stat.aff_click_id",
+    "Stat.affiliate_info2",
+    "ConversionsMobile.affiliate_click_id",
     "Stat.datetime",
     "Offer.name",
   ]) {
@@ -363,11 +369,15 @@ export async function syncEspolupraceTransactions(options?: {
     const res = await upsertEspolupraceConversion({
       affiliateId,
       userIdOrEmail: stat.affiliate_info1 || stat.aff_sub || null,
-      clickId: stat.aff_click_id || null,
+      clickId:
+        row.ConversionsMobile?.affiliate_click_id ||
+        stat.affiliate_info2 ||
+        stat.aff_click_id ||
+        null,
       offerIdParam: stat.offer_id ? String(stat.offer_id) : null,
       offerName: row.Offer?.name || null,
       grossCommission: parseNumber(stat.payout),
-      saleAmount: parseNumber(stat.sale_amount),
+      saleAmount: parseNumber(stat.amount ?? stat.sale_amount),
       rawStatus: stat.status || "pending",
     });
 
