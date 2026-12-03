@@ -15,6 +15,7 @@ import { renderMarkdown } from "@/lib/markdown";
 import { TipsportLeadForm } from "@/components/tipsport-lead-form";
 import { CashbackBanner } from "@/components/cashback-banner";
 import { CopyCodeButton } from "@/components/copy-code-button";
+import { DealRevealButton } from "@/components/deal-reveal-button";
 import { OfferStickyBar } from "@/components/offer-sticky-bar";
 import { OfferReviews } from "@/components/offer-reviews";
 import {
@@ -109,7 +110,8 @@ export default async function OfferPage({ params }: Props) {
     ? [offer.slug]
     : [offer.slug, ...ADULT_OFFER_SLUGS];
 
-  const [topCategoryOffers, nextCategoryOffers, prevCategoryOffers, relatedArticles] =
+  const now = new Date();
+  const [topCategoryOffers, nextCategoryOffers, prevCategoryOffers, relatedArticles, expiredPromos] =
     await Promise.all([
       prisma.offer.findMany({
         where: {
@@ -150,6 +152,15 @@ export default async function OfferPage({ params }: Props) {
         include: { category: true, author: true },
         orderBy: { publishedAt: "desc" },
         take: 3,
+      }),
+      prisma.offerPromo.findMany({
+        where: {
+          offerId: offer.id,
+          active: true,
+          validUntil: { lt: now },
+        },
+        orderBy: { validUntil: "desc" },
+        take: 6,
       }),
     ]);
 
@@ -591,9 +602,33 @@ export default async function OfferPage({ params }: Props) {
                       </div>
 
                       <div className="flex flex-col sm:items-end gap-2 shrink-0">
-                        {promo.code && (
-                          <CopyCodeButton
-                            code={promo.code}
+                        {promo.code ? (
+                          <>
+                            <CopyCodeButton
+                              code={promo.code}
+                              offerSlug={offer.slug}
+                              offerName={offer.name}
+                              offerLogo={offer.logo}
+                              promoTitle={promo.title}
+                              promoNote={promo.description}
+                              cashbackLabel={cashbackDisplayLabel}
+                              revealUrl={`/go/promo/${promo.trackingSlug}`}
+                              revealId={promo.trackingSlug}
+                              size="sm"
+                            />
+                            <CtaButton
+                              href={`/go/promo/${promo.trackingSlug}`}
+                              size="sm"
+                              gaOfferSlug={offer.slug}
+                              gaCategory={offer.category.slug}
+                              gaHasCashback={offer.cashbackAllowed}
+                              gaLocation="offer_promo_list"
+                            >
+                              Uplatnit kód
+                            </CtaButton>
+                          </>
+                        ) : (
+                          <DealRevealButton
                             offerSlug={offer.slug}
                             offerName={offer.name}
                             offerLogo={offer.logo}
@@ -601,20 +636,149 @@ export default async function OfferPage({ params }: Props) {
                             promoNote={promo.description}
                             cashbackLabel={cashbackDisplayLabel}
                             revealUrl={`/go/promo/${promo.trackingSlug}`}
-                            revealId={promo.trackingSlug}
+                            revealId={`promo-${promo.trackingSlug}`}
+                            label="Aktivovat akci"
+                            categorySlug={offer.category.slug}
+                            hasCashback={offer.cashbackAllowed}
+                            gaLocation="offer_promo_list_deal"
                             size="sm"
                           />
                         )}
-                        <CtaButton
-                          href={`/go/promo/${promo.trackingSlug}`}
+                      </div>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </section>
+          )}
+
+          {/* Direct No-Code Deal-Reveal Card for partners without active promo codes */}
+          {offer.promos.length === 0 && !offer.promoCode && (
+            <section className="mt-10" aria-labelledby="direct-deal-heading">
+              <div className="flex items-center justify-between mb-4">
+                <h2
+                  id="direct-deal-heading"
+                  className="text-xl font-bold text-navy flex items-center gap-2"
+                >
+                  <span aria-hidden="true">⚡</span>
+                  Aktuální slevy a akce — {offer.name}
+                </h2>
+                <Link
+                  href="/akce-a-kupony"
+                  className="text-xs font-semibold text-green-dark hover:text-green transition-colors"
+                >
+                  Všechny kupóny →
+                </Link>
+              </div>
+              <div className="rounded-2xl border-2 border-green/25 bg-gradient-to-br from-emerald-50/40 via-white to-white p-5 sm:p-6 shadow-xs">
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                  <div className="space-y-1.5">
+                    <div className="flex flex-wrap items-center gap-2">
+                      <span className="inline-flex items-center rounded-full bg-green/15 px-2.5 py-0.5 text-xs font-bold text-green-dark">
+                        Bez nutnosti kódu
+                      </span>
+                      {cashbackDisplayLabel && (
+                        <span className="inline-flex items-center gap-1 rounded-full bg-navy px-2.5 py-0.5 text-[11px] font-bold text-amber-300">
+                          <span aria-hidden="true">💰</span> + {cashbackDisplayLabel}
+                        </span>
+                      )}
+                    </div>
+                    <h3 className="text-base sm:text-lg font-bold text-navy">
+                      {offer.bonus
+                        ? `${offer.name}: ${offer.bonus}`
+                        : `Aktuální akční nabídky a výprodeje na ${offer.name}`}
+                    </h3>
+                    <p className="text-sm text-slate-600 leading-relaxed">
+                      Pro získání aktuálních slev u {offer.name} momentálně není potřeba zadávat
+                      žádný slevový kód — výhody se uplatní přímo po přechodu do obchodu.
+                    </p>
+                  </div>
+                  <div className="shrink-0">
+                    <DealRevealButton
+                      offerSlug={offer.slug}
+                      offerName={offer.name}
+                      offerLogo={offer.logo}
+                      promoTitle={
+                        offer.bonus
+                          ? `${offer.name}: ${offer.bonus}`
+                          : `Aktuální slevy a akce u ${offer.name}`
+                      }
+                      promoNote={offer.bonusDescription}
+                      cashbackLabel={cashbackDisplayLabel}
+                      revealUrl={`/go/${offer.trackingSlug}`}
+                      revealId={`${offer.slug}-direct-deal`}
+                      label="Získat slevu"
+                      categorySlug={offer.category.slug}
+                      hasCashback={offer.cashbackAllowed}
+                      gaLocation="offer_direct_deal_reveal"
+                      size="md"
+                      className="w-full sm:w-auto"
+                    />
+                  </div>
+                </div>
+              </div>
+            </section>
+          )}
+
+          {/* Recently Expired Promos & Coupons (Honest Historical SEO Section) */}
+          {expiredPromos.length > 0 && (
+            <section className="mt-10" aria-labelledby="expired-promos-heading">
+              <div className="mb-3">
+                <h2
+                  id="expired-promos-heading"
+                  className="text-base sm:text-lg font-bold text-slate-600 flex items-center gap-2"
+                >
+                  <span aria-hidden="true">🕒</span>
+                  Nedávno ukončené akce a kupóny ({expiredPromos.length})
+                </h2>
+                <p className="mt-1 text-xs text-slate-500">
+                  Tyto časově omezené akce u {offer.name} již skončily. Podívejte se na aktuální
+                  nabídku přímo u partnera.
+                </p>
+              </div>
+              <div className="space-y-3">
+                {expiredPromos.map((promo) => (
+                  <div
+                    key={promo.id}
+                    className="rounded-xl border border-slate-200/80 bg-slate-50/80 p-4 opacity-85"
+                  >
+                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                      <div className="space-y-1 min-w-0">
+                        <div className="flex flex-wrap items-center gap-2">
+                          <span className="inline-flex items-center rounded-full bg-slate-200 px-2.5 py-0.5 text-[11px] font-bold text-slate-600">
+                            Ukončeno
+                            {promo.validUntil ? ` ${formatCzDate(promo.validUntil)}` : ""}
+                          </span>
+                          {promo.code && (
+                            <span className="inline-flex items-center rounded-md border border-dashed border-slate-300 bg-white px-2 py-0.5 font-mono text-[11px] font-semibold text-slate-400 line-through">
+                              {promo.code}
+                            </span>
+                          )}
+                        </div>
+                        <h3 className="text-sm font-semibold text-slate-600 line-through decoration-slate-400/70">
+                          {promo.title}
+                        </h3>
+                        {promo.description && (
+                          <p className="text-xs text-slate-500 line-clamp-2">{promo.description}</p>
+                        )}
+                      </div>
+                      <div className="shrink-0">
+                        <DealRevealButton
+                          offerSlug={offer.slug}
+                          offerName={offer.name}
+                          offerLogo={offer.logo}
+                          promoTitle={`Aktuální nabídka u ${offer.name}`}
+                          promoNote="Předchozí akce již vypršela — zde můžete přejít přímo na aktuálně platné slevy u partnera."
+                          cashbackLabel={cashbackDisplayLabel}
+                          revealUrl={`/go/${offer.trackingSlug}`}
+                          revealId={`expired-${promo.id}`}
+                          label="Aktuální nabídka"
+                          categorySlug={offer.category.slug}
+                          hasCashback={offer.cashbackAllowed}
+                          gaLocation="offer_expired_promo_fallback"
                           size="sm"
-                          gaOfferSlug={offer.slug}
-                          gaCategory={offer.category.slug}
-                          gaHasCashback={offer.cashbackAllowed}
-                          gaLocation="offer_promo_list"
-                        >
-                          {promo.code ? "Uplatnit kód" : "Aktivovat akci"}
-                        </CtaButton>
+                          variant="subtle"
+                        />
                       </div>
                     </div>
                   </div>

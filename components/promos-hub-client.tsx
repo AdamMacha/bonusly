@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import Link from "next/link";
 import { OfferLogo } from "./offer-logo";
 import { CopyCodeButton } from "./copy-code-button";
+import { DealRevealButton } from "./deal-reveal-button";
 import { CtaButton } from "./cta-button";
 import { matchesSearchQuery } from "@/lib/search";
 import { formatPromoValidUntil } from "@/lib/date";
@@ -442,15 +443,23 @@ export function PromosHubClient({ promos }: PromosHubClientProps) {
                       >
                         Podrobnosti →
                       </Link>
-                      <CtaButton
-                        href={`/go/promo/${promo.trackingSlug}`}
-                        size="sm"
-                        gaOfferSlug={promo.offer.slug}
-                        gaCategory={promo.offer.category.slug}
+                      <DealRevealButton
+                        offerSlug={promo.offer.slug}
+                        offerName={promo.offer.name}
+                        offerLogo={promo.offer.logo}
+                        promoTitle={promo.title}
+                        promoNote={promo.description}
+                        cashbackLabel={
+                          promo.offer.cashbackAllowed ? promo.offer.userCashbackLabel : null
+                        }
+                        revealUrl={`/go/promo/${promo.trackingSlug}`}
+                        revealId={`hub-deal-${promo.trackingSlug}`}
+                        label="Aktivovat akci"
+                        categorySlug={promo.offer.category.slug}
+                        hasCashback={promo.offer.cashbackAllowed}
                         gaLocation="promos_hub_deal"
-                      >
-                        Aktivovat akci
-                      </CtaButton>
+                        size="sm"
+                      />
                     </div>
                   </div>
                 </article>

@@ -9,6 +9,7 @@ import { ArticleGrid } from "@/components/article-grid";
 import { TrustBadges } from "@/components/trust-badges";
 import { NewsletterForm } from "@/components/newsletter-form";
 import { CopyCodeButton } from "@/components/copy-code-button";
+import { DealRevealButton } from "@/components/deal-reveal-button";
 import { CtaButton } from "@/components/cta-button";
 import { OfferLogo } from "@/components/offer-logo";
 import { JsonLd } from "@/components/json-ld";
@@ -342,35 +343,55 @@ export default async function Home() {
 
                   <div className="mt-4 pt-3.5 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2">
                     {promo.code ? (
-                      <CopyCodeButton
-                        code={promo.code}
-                        offerSlug={promo.offer.slug}
-                        offerName={promo.offer.name}
-                        offerLogo={promo.offer.logo}
-                        promoTitle={promo.title}
-                        cashbackLabel={
-                          promo.offer.cashbackAllowed ? promo.offer.userCashbackLabel : null
-                        }
-                        revealUrl={`/go/promo/${promo.trackingSlug}`}
-                        revealId={promo.trackingSlug}
-                        size="sm"
-                      />
+                      <>
+                        <CopyCodeButton
+                          code={promo.code}
+                          offerSlug={promo.offer.slug}
+                          offerName={promo.offer.name}
+                          offerLogo={promo.offer.logo}
+                          promoTitle={promo.title}
+                          cashbackLabel={
+                            promo.offer.cashbackAllowed ? promo.offer.userCashbackLabel : null
+                          }
+                          revealUrl={`/go/promo/${promo.trackingSlug}`}
+                          revealId={promo.trackingSlug}
+                          size="sm"
+                        />
+                        <CtaButton
+                          href={`/go/promo/${promo.trackingSlug}`}
+                          size="sm"
+                          gaOfferSlug={promo.offer.slug}
+                          gaLocation="home_promos"
+                        >
+                          Uplatnit
+                        </CtaButton>
+                      </>
                     ) : (
-                      <Link
-                        href={`/nabidky/${promo.offer.slug}`}
-                        className="text-xs font-semibold text-slate-500 hover:text-navy"
-                      >
-                        Detail nabídky →
-                      </Link>
+                      <>
+                        <Link
+                          href={`/nabidky/${promo.offer.slug}`}
+                          className="text-xs font-semibold text-slate-500 hover:text-navy"
+                        >
+                          Detail nabídky →
+                        </Link>
+                        <DealRevealButton
+                          offerSlug={promo.offer.slug}
+                          offerName={promo.offer.name}
+                          offerLogo={promo.offer.logo}
+                          promoTitle={promo.title}
+                          promoNote={promo.description}
+                          cashbackLabel={
+                            promo.offer.cashbackAllowed ? promo.offer.userCashbackLabel : null
+                          }
+                          revealUrl={`/go/promo/${promo.trackingSlug}`}
+                          revealId={`home-deal-${promo.trackingSlug}`}
+                          label="Aktivovat"
+                          hasCashback={promo.offer.cashbackAllowed}
+                          gaLocation="home_promos_deal"
+                          size="sm"
+                        />
+                      </>
                     )}
-                    <CtaButton
-                      href={`/go/promo/${promo.trackingSlug}`}
-                      size="sm"
-                      gaOfferSlug={promo.offer.slug}
-                      gaLocation="home_promos"
-                    >
-                      {promo.code ? "Uplatnit" : "Aktivovat"}
-                    </CtaButton>
                   </div>
                 </article>
               ))}

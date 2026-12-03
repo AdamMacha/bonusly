@@ -8,6 +8,7 @@ import { ArticleGrid } from "@/components/article-grid";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { JsonLd } from "@/components/json-ld";
 import { CopyCodeButton } from "@/components/copy-code-button";
+import { DealRevealButton } from "@/components/deal-reveal-button";
 import { CtaButton } from "@/components/cta-button";
 import { buildCanonical, cleanSeoTitle, getBaseUrl } from "@/lib/seo";
 
@@ -18,6 +19,7 @@ interface Props {
 }
 
 const getCategoryBySlug = cache(async (slug: string) => {
+  const now = new Date();
   return prisma.category.findUnique({
     where: { slug },
     include: {
@@ -25,7 +27,13 @@ const getCategoryBySlug = cache(async (slug: string) => {
         where: { active: true },
         include: {
           category: true,
-          promos: { where: { active: true }, orderBy: { order: "asc" } },
+          promos: {
+            where: {
+              active: true,
+              OR: [{ validUntil: null }, { validUntil: { gte: now } }],
+            },
+            orderBy: { order: "asc" },
+          },
         },
         orderBy: [{ priority: "desc" }, { featured: "desc" }, { rating: "desc" }, { createdAt: "desc" }],
       },
@@ -97,7 +105,14 @@ export default async function CategoryPage({ params }: Props) {
   const baseUrl = getBaseUrl();
   const pageUrl = buildCanonical(`/kategorie/${category.slug}`);
   const categoryPromos = category.offers.flatMap((o) =>
-    o.promos.map((p) => ({ ...p, offerName: o.name, offerSlug: o.slug }))
+    o.promos.map((p) => ({
+      ...p,
+      offerName: o.name,
+      offerSlug: o.slug,
+      offerLogo: o.logo,
+      cashbackAllowed: o.cashbackAllowed,
+      cashbackLabel: o.cashbackAllowed ? o.userCashbackLabel : null,
+    }))
   );
 
   const countLabel =
@@ -194,26 +209,47 @@ export default async function CategoryPage({ params }: Props) {
                   <p className="text-sm font-semibold text-navy line-clamp-1">{p.title}</p>
                 </div>
                 <div className="flex items-center gap-2 shrink-0">
-                  {p.code && (
-                    <CopyCodeButton
-                      code={p.code}
+                  {p.code ? (
+                    <>
+                      <CopyCodeButton
+                        code={p.code}
+                        offerSlug={p.offerSlug}
+                        offerName={p.offerName}
+                        offerLogo={p.offerLogo}
+                        promoTitle={p.title}
+                        promoNote={p.description}
+                        cashbackLabel={p.cashbackLabel}
+                        revealUrl={`/go/promo/${p.trackingSlug}`}
+                        revealId={p.trackingSlug}
+                        size="sm"
+                      />
+                      <CtaButton
+                        href={`/go/promo/${p.trackingSlug}`}
+                        size="sm"
+                        gaOfferSlug={p.offerSlug}
+                        gaCategory={category.slug}
+                        gaLocation="category_promos"
+                      >
+                        Uplatnit
+                      </CtaButton>
+                    </>
+                  ) : (
+                    <DealRevealButton
                       offerSlug={p.offerSlug}
                       offerName={p.offerName}
+                      offerLogo={p.offerLogo}
                       promoTitle={p.title}
+                      promoNote={p.description}
+                      cashbackLabel={p.cashbackLabel}
                       revealUrl={`/go/promo/${p.trackingSlug}`}
-                      revealId={p.trackingSlug}
+                      revealId={`cat-deal-${p.trackingSlug}`}
+                      label="Aktivovat"
+                      categorySlug={category.slug}
+                      hasCashback={p.cashbackAllowed}
+                      gaLocation="category_promos_deal"
                       size="sm"
                     />
                   )}
-                  <CtaButton
-                    href={`/go/promo/${p.trackingSlug}`}
-                    size="sm"
-                    gaOfferSlug={p.offerSlug}
-                    gaCategory={category.slug}
-                    gaLocation="category_promos"
-                  >
-                    Aktivovat
-                  </CtaButton>
                 </div>
               </div>
             ))}
