@@ -327,16 +327,23 @@ export default async function Home() {
                       const validity = formatPromoValidUntil(promo.validUntil);
                       if (!validity) return null;
                       return (
-                        <p className="mt-2 text-xs text-slate-400">
-                          {validity.isLongTerm ? (
-                            validity.label
-                          ) : (
-                            <>
-                              Platí do{" "}
-                              <time dateTime={validity.iso}>{validity.label}</time>
-                            </>
+                        <div className="mt-2 flex flex-wrap items-center gap-2 text-xs text-slate-400">
+                          {validity.urgencyLabel && (
+                            <span className="inline-flex items-center rounded-full bg-rose-100 border border-rose-200 px-2 py-0.5 text-[11px] font-extrabold text-rose-700">
+                              {validity.urgencyLabel}
+                            </span>
                           )}
-                        </p>
+                          <span>
+                            {validity.isLongTerm ? (
+                              validity.label
+                            ) : (
+                              <>
+                                Platí do{" "}
+                                <time dateTime={validity.iso}>{validity.label}</time>
+                              </>
+                            )}
+                          </span>
+                        </div>
                       );
                     })()}
                   </div>
@@ -361,7 +368,12 @@ export default async function Home() {
                           href={`/go/promo/${promo.trackingSlug}`}
                           size="sm"
                           gaOfferSlug={promo.offer.slug}
+                          gaHasCashback={promo.offer.cashbackAllowed}
                           gaLocation="home_promos"
+                          cashbackOfferName={promo.offer.name}
+                          cashbackLabel={
+                            promo.offer.cashbackAllowed ? promo.offer.userCashbackLabel : null
+                          }
                         >
                           Uplatnit
                         </CtaButton>

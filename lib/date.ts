@@ -19,6 +19,20 @@ export interface PromoValidityDisplay {
   label: string;
   isLongTerm: boolean;
   iso: string;
+  /** Štítek urgence pro akce končící do 7 dnů (např. "🔥 Končí dnes", "⏰ Zbývají 3 dny") */
+  urgencyLabel: string | null;
+  isUrgent: boolean;
+}
+
+function getPragueCalendarDayMs(date: Date): number {
+  const parts = new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Europe/Prague",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  }).format(date);
+  const [y, m, d] = parts.split("-").map(Number);
+  return Date.UTC(y, m - 1, d);
 }
 
 /**
@@ -39,12 +53,31 @@ export function formatPromoValidUntil(
       label: "Dlouhodobá akce",
       isLongTerm: true,
       iso,
+      urgencyLabel: null,
+      isUrgent: false,
     };
+  }
+
+  const targetDayMs = Date.UTC(date.getUTCFullYear(), date.getUTCMonth(), date.getUTCDate());
+  const todayDayMs = getPragueCalendarDayMs(new Date());
+  const daysLeft = Math.round((targetDayMs - todayDayMs) / 86_400_000);
+
+  let urgencyLabel: string | null = null;
+  if (daysLeft === 0) {
+    urgencyLabel = "🔥 Pouze dnes";
+  } else if (daysLeft === 1) {
+    urgencyLabel = "⏰ Končí zítra";
+  } else if (daysLeft >= 2 && daysLeft <= 4) {
+    urgencyLabel = `⏰ Zbývají ${daysLeft} dny`;
+  } else if (daysLeft >= 5 && daysLeft <= 7) {
+    urgencyLabel = `⏰ Zbývá ${daysLeft} dní`;
   }
 
   return {
     label: date.toLocaleDateString("cs-CZ", { timeZone: "UTC" }),
     isLongTerm: false,
     iso,
+    urgencyLabel,
+    isUrgent: urgencyLabel !== null,
   };
 }

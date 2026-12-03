@@ -11,6 +11,9 @@ interface CtaButtonProps {
   gaCategory?: string;
   gaHasCashback?: boolean;
   gaLocation?: string;
+  /** Aktivuje Tipli Guest Click-Out modál pro nepřihlášené návštěvníky (jen pokud gaHasCashback === true) */
+  cashbackOfferName?: string;
+  cashbackLabel?: string | null;
 }
 
 export function CtaButton({
@@ -24,6 +27,8 @@ export function CtaButton({
   gaCategory,
   gaHasCashback,
   gaLocation,
+  cashbackOfferName,
+  cashbackLabel,
 }: CtaButtonProps) {
   const sizeClasses = {
     sm: "px-4 py-2 text-sm",
@@ -59,6 +64,10 @@ export function CtaButton({
     </svg>
   );
 
+  const enableCashbackGate = Boolean(
+    gaHasCashback && cashbackLabel && href.startsWith("/go/")
+  );
+
   // Používáme nativní <a> pro /go/ a externí affiliate odkazy:
   // 1) Next.js <Link> by prefetchoval /go/ a zkresloval statistiku kliků
   // 2) rel="nofollow sponsored noopener" splňuje pravidla Google Search pro affiliate
@@ -73,6 +82,9 @@ export function CtaButton({
         data-ga-category={gaCategory}
         data-ga-cashback={gaHasCashback !== undefined ? String(gaHasCashback) : undefined}
         data-ga-location={gaLocation}
+        data-cashback-gate={enableCashbackGate ? "true" : undefined}
+        data-offer-name={enableCashbackGate ? cashbackOfferName : undefined}
+        data-cashback-label={enableCashbackGate ? cashbackLabel || undefined : undefined}
       >
         {children}
         {icon}

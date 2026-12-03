@@ -28,6 +28,13 @@ import { formatCzDate, formatPromoValidUntil } from "@/lib/date";
 
 export const revalidate = 3600;
 
+function parseCashbackPercent(label?: string | null): number {
+  if (!label) return 0;
+  const match = label.match(/(\d+(?:[.,]\d+)?)\s*%/);
+  if (!match) return 0;
+  return parseFloat(match[1].replace(",", "."));
+}
+
 interface Props {
   params: Promise<{ slug: string }>;
 }
@@ -111,8 +118,16 @@ export default async function OfferPage({ params }: Props) {
     : [offer.slug, ...ADULT_OFFER_SLUGS];
 
   const now = new Date();
-  const [topCategoryOffers, nextCategoryOffers, prevCategoryOffers, relatedArticles, expiredPromos] =
-    await Promise.all([
+  const thirtyDaysAgo = new Date(now.getTime() - 30 * 24 * 60 * 60 * 1000);
+  const [
+    topCategoryOffers,
+    nextCategoryOffers,
+    prevCategoryOffers,
+    relatedArticles,
+    expiredPromos,
+    clicks30d,
+    categoryCashbackCandidates,
+  ] = await Promise.all([
       prisma.offer.findMany({
         where: {
           categoryId: offer.categoryId,
@@ -162,7 +177,45 @@ export default async function OfferPage({ params }: Props) {
         orderBy: { validUntil: "desc" },
         take: 6,
       }),
+      prisma.click.count({
+        where: {
+          offerId: offer.id,
+          createdAt: { gte: thirtyDaysAgo },
+        },
+      }),
+      prisma.offer.findMany({
+        where: {
+          categoryId: offer.categoryId,
+          active: true,
+          cashbackAllowed: true,
+          userCashbackLabel: { not: null },
+          slug: { notIn: excludedRelatedSlugs },
+        },
+        select: {
+          slug: true,
+          name: true,
+          logo: true,
+          userCashbackLabel: true,
+          priority: true,
+        },
+        orderBy: [{ priority: "desc" }, { rating: "desc" }],
+        take: 30,
+      }),
     ]);
+
+  const currentCashbackPercent = offer.cashbackAllowed
+    ? parseCashbackPercent(offer.userCashbackLabel)
+    : 0;
+  const higherCashbackPeers = categoryCashbackCandidates
+    .map((candidate) => ({
+      ...candidate,
+      percent: parseCashbackPercent(candidate.userCashbackLabel),
+    }))
+    .sort((a, b) => b.percent - a.percent || b.priority - a.priority)
+    .slice(0, 4);
+  const hasStrictlyHigherPeer =
+    currentCashbackPercent > 0 &&
+    higherCashbackPeers.some((peer) => peer.percent > currentCashbackPercent);
 
   const seenRelated = new Set<string>();
   let relatedOffers: typeof topCategoryOffers = [];
@@ -439,6 +492,12 @@ export default async function OfferPage({ params }: Props) {
                     {cashbackDisplayLabel}
                   </a>
                 )}
+                {clicks30d >= 3 && (
+                  <span className="inline-flex items-center gap-1 rounded-full bg-slate-100 border border-slate-200 px-2.5 py-0.5 text-xs font-semibold text-slate-700">
+                    <span aria-hidden="true">👥</span>
+                    Využito {clicks30d.toLocaleString("cs-CZ")}× za 30 dní
+                  </span>
+                )}
               </div>
               <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-navy tracking-tight">
                 {offer.name}
@@ -500,6 +559,8 @@ export default async function OfferPage({ params }: Props) {
                     gaCategory={offer.category.slug}
                     gaHasCashback={offer.cashbackAllowed}
                     gaLocation="offer_hero"
+                    cashbackOfferName={offer.name}
+                    cashbackLabel={cashbackDisplayLabel}
                   >
                     {ctaText}
                   </CtaButton>
@@ -527,6 +588,8 @@ export default async function OfferPage({ params }: Props) {
                 gaCategory={offer.category.slug}
                 gaHasCashback={offer.cashbackAllowed}
                 gaLocation="offer_hero_simple"
+                cashbackOfferName={offer.name}
+                cashbackLabel={cashbackDisplayLabel}
               >
                 {ctaText}
               </CtaButton>
@@ -582,16 +645,23 @@ export default async function OfferPage({ params }: Props) {
                             const validity = formatPromoValidUntil(promo.validUntil);
                             if (!validity) return null;
                             return (
-                              <span className="text-xs text-slate-500">
-                                {validity.isLongTerm ? (
-                                  validity.label
-                                ) : (
-                                  <>
-                                    Platí do{" "}
-                                    <time dateTime={validity.iso}>{validity.label}</time>
-                                  </>
+                              <>
+                                {validity.urgencyLabel && (
+                                  <span className="inline-flex items-center rounded-full bg-rose-100 border border-rose-200 px-2.5 py-0.5 text-[11px] font-extrabold text-rose-700">
+                                    {validity.urgencyLabel}
+                                  </span>
                                 )}
-                              </span>
+                                <span className="text-xs text-slate-500">
+                                  {validity.isLongTerm ? (
+                                    validity.label
+                                  ) : (
+                                    <>
+                                      Platí do{" "}
+                                      <time dateTime={validity.iso}>{validity.label}</time>
+                                    </>
+                                  )}
+                                </span>
+                              </>
                             );
                           })()}
                         </div>
@@ -928,6 +998,8 @@ export default async function OfferPage({ params }: Props) {
                 gaCategory={offer.category.slug}
                 gaHasCashback={offer.cashbackAllowed}
                 gaLocation="offer_bottom_cta"
+                cashbackOfferName={offer.name}
+                cashbackLabel={cashbackDisplayLabel}
               >
                 {ctaText}
               </CtaButton>
@@ -1041,13 +1113,67 @@ export default async function OfferPage({ params }: Props) {
                 gaCategory={offer.category.slug}
                 gaHasCashback={offer.cashbackAllowed}
                 gaLocation="offer_sidebar"
+                cashbackOfferName={offer.name}
+                cashbackLabel={cashbackDisplayLabel}
               >
                 {ctaText}
               </CtaButton>
               <p className="mt-3 text-center text-[11px] text-slate-400">
                 Ověřený partnerský odkaz · Bez navýšení ceny
               </p>
+              {clicks30d >= 3 && (
+                <p className="mt-1.5 text-center text-[11px] font-semibold text-slate-500">
+                  👥 Využito {clicks30d.toLocaleString("cs-CZ")}× za posledních 30 dní
+                </p>
+              )}
             </div>
+
+            {higherCashbackPeers.length > 0 && (
+              <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs">
+                <div className="mb-3">
+                  <p className="text-xs font-extrabold uppercase tracking-wider text-navy flex items-center gap-1.5">
+                    <span aria-hidden="true">💰</span>
+                    {hasStrictlyHigherPeer
+                      ? `Vyšší cashback v kategorii ${offer.category.name}`
+                      : `Podobné obchody s cashbackem`}
+                  </p>
+                  <p className="mt-0.5 text-[11px] text-slate-500">
+                    Porovnejte odměny u ověřených alternativ
+                  </p>
+                </div>
+                <ul className="space-y-2.5">
+                  {higherCashbackPeers.map((peer) => {
+                    const isHigher =
+                      currentCashbackPercent > 0 && peer.percent > currentCashbackPercent;
+                    return (
+                      <li key={peer.slug}>
+                        <Link
+                          href={`/nabidky/${peer.slug}`}
+                          className="group flex items-center justify-between gap-2.5 rounded-xl border border-slate-100 bg-slate-50/60 px-3 py-2 hover:border-green/40 hover:bg-emerald-50/30 transition-all"
+                        >
+                          <div className="flex items-center gap-2.5 min-w-0">
+                            <OfferLogo logo={peer.logo} name={peer.name} size="search" />
+                            <div className="min-w-0">
+                              <span className="block truncate text-xs font-bold text-navy group-hover:text-green-dark transition-colors">
+                                {peer.name}
+                              </span>
+                              {isHigher && (
+                                <span className="text-[10px] font-bold text-green-dark">
+                                  ↑ Vyšší odměna
+                                </span>
+                              )}
+                            </div>
+                          </div>
+                          <span className="shrink-0 rounded-full bg-navy px-2.5 py-0.5 text-[11px] font-bold text-amber-300">
+                            {peer.userCashbackLabel}
+                          </span>
+                        </Link>
+                      </li>
+                    );
+                  })}
+                </ul>
+              </div>
+            )}
 
             <Link
               href={`/kategorie/${offer.category.slug}`}

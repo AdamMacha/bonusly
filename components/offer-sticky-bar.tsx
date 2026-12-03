@@ -71,6 +71,9 @@ export function OfferStickyBar({
             data-ga-category={categorySlug}
             data-ga-cashback={hasCashback !== undefined ? String(hasCashback) : undefined}
             data-ga-location="offer_sticky_bar"
+            data-cashback-gate={hasCashback && cashbackLabel && href.startsWith("/go/") ? "true" : undefined}
+            data-offer-name={hasCashback && cashbackLabel ? name : undefined}
+            data-cashback-label={hasCashback && cashbackLabel ? cashbackLabel : undefined}
             className="inline-flex items-center justify-center gap-1 rounded-xl bg-green px-3.5 py-2 text-xs font-bold text-navy shadow-md shadow-green/20 hover:bg-green-light transition-all whitespace-nowrap"
           >
             <span>{shortCta}</span>

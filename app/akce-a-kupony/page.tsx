@@ -53,26 +53,37 @@ const hubFaqs = [
 
 export default async function AkceAKuponyPage() {
   const now = new Date();
-  const promos = await prisma.offerPromo.findMany({
-    where: {
-      active: true,
-      offer: { active: true },
-      OR: [{ validUntil: null }, { validUntil: { gte: now } }],
-    },
-    include: {
-      offer: {
-        select: {
-          slug: true,
-          name: true,
-          logo: true,
-          cashbackAllowed: true,
-          userCashbackLabel: true,
-          category: { select: { name: true, slug: true } },
+  const thirtyDaysAgo = new Date(now.getTime() - 30 * 24 * 60 * 60 * 1000);
+  const [promos, clickCounts] = await Promise.all([
+    prisma.offerPromo.findMany({
+      where: {
+        active: true,
+        offer: { active: true },
+        OR: [{ validUntil: null }, { validUntil: { gte: now } }],
+      },
+      include: {
+        offer: {
+          select: {
+            id: true,
+            slug: true,
+            name: true,
+            logo: true,
+            cashbackAllowed: true,
+            userCashbackLabel: true,
+            category: { select: { name: true, slug: true } },
+          },
         },
       },
-    },
-    orderBy: [{ offer: { priority: "desc" } }, { code: "asc" }, { order: "asc" }, { createdAt: "desc" }],
-  });
+      orderBy: [{ offer: { priority: "desc" } }, { code: "asc" }, { order: "asc" }, { createdAt: "desc" }],
+    }),
+    prisma.click.groupBy({
+      by: ["offerId"],
+      where: { createdAt: { gte: thirtyDaysAgo } },
+      _count: { id: true },
+    }),
+  ]);
+
+  const clicksByOfferId = new Map(clickCounts.map((row) => [row.offerId, row._count.id]));
 
   const serializedPromos = promos.map((p) => ({
     id: p.id,
@@ -82,7 +93,15 @@ export default async function AkceAKuponyPage() {
     badge: p.badge,
     code: p.code,
     validUntil: p.validUntil ? p.validUntil.toISOString() : null,
-    offer: p.offer,
+    clicks30d: clicksByOfferId.get(p.offer.id) ?? 0,
+    offer: {
+      slug: p.offer.slug,
+      name: p.offer.name,
+      logo: p.offer.logo,
+      cashbackAllowed: p.offer.cashbackAllowed,
+      userCashbackLabel: p.offer.userCashbackLabel,
+      category: p.offer.category,
+    },
   }));
 
   const baseUrl = getBaseUrl();

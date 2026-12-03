@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import { fetchClientAuthState } from "@/lib/client-session";
 
 interface CashbackBannerProps {
   cashbackAllowed?: boolean;
@@ -32,14 +33,11 @@ export function CashbackBanner({
   useEffect(() => {
     if (!enabled || !displayLabel) return;
     let active = true;
-    fetch("/api/auth/session", { credentials: "same-origin" })
-      .then((res) => (res.ok ? res.json() : null))
-      .then((data) => {
-        if (active && data?.user) {
-          setIsAuth(true);
-        }
-      })
-      .catch(() => {});
+    fetchClientAuthState().then((auth) => {
+      if (active && auth) {
+        setIsAuth(true);
+      }
+    });
     return () => {
       active = false;
     };
@@ -158,6 +156,34 @@ export function CashbackBanner({
             </Link>
           </div>
         </div>
+        <details className="mt-4 pt-3.5 border-t border-emerald-200/80 text-xs text-emerald-950/90 group">
+          <summary className="cursor-pointer font-bold text-emerald-900 select-none flex items-center justify-between gap-2 list-none [&::-webkit-details-marker]:hidden">
+            <span className="inline-flex items-center gap-1.5">
+              <span aria-hidden="true">🛡️</span> Jak nepřijít o cashback (důležité podmínky)
+            </span>
+            <span aria-hidden="true" className="text-[11px] text-emerald-700 group-open:rotate-180 transition-transform">
+              ▼
+            </span>
+          </summary>
+          <ul className="mt-2.5 grid grid-cols-1 sm:grid-cols-2 gap-2 text-[11px] leading-relaxed text-emerald-900">
+            <li className="flex items-start gap-1.5">
+              <span aria-hidden="true" className="text-emerald-600 font-bold">✓</span>
+              <span>Nakupujte přímo v okně otevřeném z BONUSLY bez přepínání na jiné srovnávače.</span>
+            </li>
+            <li className="flex items-start gap-1.5">
+              <span aria-hidden="true" className="text-emerald-600 font-bold">✓</span>
+              <span>Mějte povolené cookies a vypnutý AdBlock (blokátory ruší měření objednávky).</span>
+            </li>
+            <li className="flex items-start gap-1.5">
+              <span aria-hidden="true" className="text-emerald-600 font-bold">✓</span>
+              <span>Nepoužívejte slevové kódy z cizích webů — mohou přepsat připsání odměny jinam.</span>
+            </li>
+            <li className="flex items-start gap-1.5">
+              <span aria-hidden="true" className="text-emerald-600 font-bold">✓</span>
+              <span>Nákup dokončete v jedné relaci (ideálně do 30 minut od prokliku).</span>
+            </li>
+          </ul>
+        </details>
       </section>
     );
   }
@@ -217,6 +243,35 @@ export function CashbackBanner({
           </Link>
         </div>
       </div>
+
+      <details className="relative mt-4 pt-3.5 border-t border-white/10 text-xs text-slate-300 group">
+        <summary className="cursor-pointer font-semibold text-slate-200 hover:text-white select-none flex items-center justify-between gap-2 list-none [&::-webkit-details-marker]:hidden">
+          <span className="inline-flex items-center gap-1.5">
+            <span aria-hidden="true">🛡️</span> Podmínky pro připsání cashbacku (jak o něj nepřijít)
+          </span>
+          <span aria-hidden="true" className="text-[11px] text-amber-300 group-open:rotate-180 transition-transform">
+            ▼
+          </span>
+        </summary>
+        <ul className="mt-2.5 grid grid-cols-1 sm:grid-cols-2 gap-2 text-[11px] leading-relaxed text-slate-300">
+          <li className="flex items-start gap-1.5">
+            <span aria-hidden="true" className="text-amber-300 font-bold">✓</span>
+            <span>Přihlaste se do BONUSLY před proklikem a dokončete nákup v otevřeném okně.</span>
+          </li>
+          <li className="flex items-start gap-1.5">
+            <span aria-hidden="true" className="text-amber-300 font-bold">✓</span>
+            <span>Povolte cookies a vypněte AdBlock (blokátory mohou zablokovat měření).</span>
+          </li>
+          <li className="flex items-start gap-1.5">
+            <span aria-hidden="true" className="text-amber-300 font-bold">✓</span>
+            <span>Nepoužívejte slevové kódy z jiných webů — mohou přepsat provizi cizímu portálu.</span>
+          </li>
+          <li className="flex items-start gap-1.5">
+            <span aria-hidden="true" className="text-amber-300 font-bold">✓</span>
+            <span>Používejte pouze kódy z BONUSLY a dokončete objednávku v jedné relaci.</span>
+          </li>
+        </ul>
+      </details>
     </section>
   );
 }

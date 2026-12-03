@@ -17,6 +17,7 @@ export interface PromoHubItem {
   badge: string | null;
   code: string | null;
   validUntil: string | null;
+  clicks30d?: number;
   offer: {
     slug: string;
     name: string;
@@ -290,19 +291,33 @@ export function PromosHubClient({ promos }: PromosHubClientProps) {
                         </span>
                       </div>
                     )}
-                    {validity && (
-                      <p className="mt-3 text-xs text-slate-400">
-                        {validity.isLongTerm ? (
-                          <span className="font-medium text-slate-500">{validity.label}</span>
-                        ) : (
-                          <>
-                            Platnost do:{" "}
-                            <time dateTime={validity.iso} className="font-medium text-slate-600">
-                              {validity.label}
-                            </time>
-                          </>
+                    {(validity || (promo.clicks30d && promo.clicks30d >= 3)) && (
+                      <div className="mt-3 flex flex-wrap items-center gap-2 text-xs text-slate-400">
+                        {validity?.urgencyLabel && (
+                          <span className="inline-flex items-center rounded-full bg-rose-100 border border-rose-200 px-2 py-0.5 text-[11px] font-extrabold text-rose-700">
+                            {validity.urgencyLabel}
+                          </span>
                         )}
-                      </p>
+                        {validity && (
+                          <span>
+                            {validity.isLongTerm ? (
+                              <span className="font-medium text-slate-500">{validity.label}</span>
+                            ) : (
+                              <>
+                                Platnost do:{" "}
+                                <time dateTime={validity.iso} className="font-medium text-slate-600">
+                                  {validity.label}
+                                </time>
+                              </>
+                            )}
+                          </span>
+                        )}
+                        {promo.clicks30d !== undefined && promo.clicks30d >= 3 && (
+                          <span className="inline-flex items-center gap-1 rounded-full bg-slate-100 px-2 py-0.5 text-[11px] font-semibold text-slate-600">
+                            👥 {promo.clicks30d.toLocaleString("cs-CZ")}× za 30 dní
+                          </span>
+                        )}
+                      </div>
                     )}
                   </div>
 
@@ -330,7 +345,12 @@ export function PromosHubClient({ promos }: PromosHubClientProps) {
                         className="flex-1"
                         gaOfferSlug={promo.offer.slug}
                         gaCategory={promo.offer.category.slug}
+                        gaHasCashback={promo.offer.cashbackAllowed}
                         gaLocation="promos_hub_code"
+                        cashbackOfferName={promo.offer.name}
+                        cashbackLabel={
+                          promo.offer.cashbackAllowed ? promo.offer.userCashbackLabel : null
+                        }
                       >
                         Přejít a uplatnit kód
                       </CtaButton>
@@ -420,7 +440,12 @@ export function PromosHubClient({ promos }: PromosHubClientProps) {
                   </div>
 
                   <div className="mt-5 pt-4 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3">
-                    <div className="text-xs text-slate-500">
+                    <div className="flex flex-wrap items-center gap-2 text-xs text-slate-500">
+                      {validity?.urgencyLabel && (
+                        <span className="inline-flex items-center rounded-full bg-rose-100 border border-rose-200 px-2 py-0.5 text-[11px] font-extrabold text-rose-700">
+                          {validity.urgencyLabel}
+                        </span>
+                      )}
                       {validity ? (
                         validity.isLongTerm ? (
                           validity.label
@@ -434,6 +459,11 @@ export function PromosHubClient({ promos }: PromosHubClientProps) {
                         )
                       ) : (
                         "Aktuální partnerská nabídka"
+                      )}
+                      {promo.clicks30d !== undefined && promo.clicks30d >= 3 && (
+                        <span className="inline-flex items-center gap-1 rounded-full bg-slate-100 px-2 py-0.5 text-[11px] font-semibold text-slate-600">
+                          👥 {promo.clicks30d.toLocaleString("cs-CZ")}× za 30 dní
+                        </span>
                       )}
                     </div>
                     <div className="flex items-center gap-3">

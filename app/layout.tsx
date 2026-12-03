@@ -8,6 +8,7 @@ import { ChristmasBanner } from "@/components/christmas-banner";
 import { MobileBottomNav } from "@/components/mobile-bottom-nav";
 import { Footer } from "@/components/footer";
 import { GaTracker } from "@/components/ga-tracker";
+import { GuestCashbackInterstitial } from "@/components/guest-cashback-interstitial";
 import { ReferralTracker } from "@/components/referral-tracker";
 import { GA_MEASUREMENT_ID, GTM_CONTAINER_ID } from "@/lib/analytics";
 import { getBaseUrl } from "@/lib/seo";
@@ -90,6 +91,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 })();`}
         </Script>
         <GaTracker />
+        <GuestCashbackInterstitial />
         <ReferralTracker />
         <Navbar />
         <ChristmasBanner />
