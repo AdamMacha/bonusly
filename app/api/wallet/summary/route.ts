@@ -1,0 +1,46 @@
+import { NextResponse } from "next/server";
+import { auth } from "@/auth";
+import { prisma } from "@/lib/db";
+import { TransactionStatus } from "@prisma/client";
+
+export const dynamic = "force-dynamic";
+
+export async function GET() {
+  const session = await auth();
+  const userId = session?.user?.id;
+
+  if (!userId) {
+    return NextResponse.json(
+      { authenticated: false, balance: 0, pending: 0, total: 0 },
+      { headers: { "Cache-Control": "no-store" } }
+    );
+  }
+
+  const [user, pendingAgg] = await Promise.all([
+    prisma.user.findUnique({
+      where: { id: userId },
+      select: { balance: true },
+    }),
+    prisma.transaction.aggregate({
+      where: {
+        userId,
+        status: TransactionStatus.PENDING,
+      },
+      _sum: { amount: true },
+    }),
+  ]);
+
+  const balance = Math.round((user?.balance || 0) * 100) / 100;
+  const pending = Math.round((pendingAgg._sum.amount || 0) * 100) / 100;
+  const total = Math.round((balance + pending) * 100) / 100;
+
+  return NextResponse.json(
+    {
+      authenticated: true,
+      balance,
+      pending,
+      total,
+    },
+    { headers: { "Cache-Control": "no-store" } }
+  );
+}

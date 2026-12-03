@@ -2,25 +2,30 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 
-interface SessionUser {
-  id?: string;
-  email?: string | null;
-  name?: string | null;
-  balance?: number;
+interface WalletSummary {
+  authenticated: boolean;
+  balance: number;
+  pending: number;
+  total: number;
 }
 
 export function UserNav() {
-  const [user, setUser] = useState<SessionUser | null>(null);
+  const pathname = usePathname();
+  const [wallet, setWallet] = useState<WalletSummary | null>(null);
   const [checked, setChecked] = useState(false);
+  const [navigatingTo, setNavigatingTo] = useState<string | null>(null);
+
+  const isNavigating = navigatingTo !== null && pathname !== navigatingTo;
 
   useEffect(() => {
     let active = true;
-    fetch("/api/auth/session", { credentials: "same-origin" })
+    fetch("/api/wallet/summary", { credentials: "same-origin", cache: "no-store" })
       .then((res) => (res.ok ? res.json() : null))
-      .then((data) => {
+      .then((data: WalletSummary | null) => {
         if (!active) return;
-        setUser(data?.user ?? null);
+        setWallet(data?.authenticated ? data : null);
         setChecked(true);
       })
       .catch(() => {
@@ -30,9 +35,9 @@ export function UserNav() {
     return () => {
       active = false;
     };
-  }, []);
+  }, [pathname]);
 
-  if (!checked || !user) {
+  if (!checked || !wallet) {
     return (
       <Link
         href="/prihlaseni"
@@ -57,17 +62,51 @@ export function UserNav() {
     );
   }
 
-  const balance = user.balance || 0;
+  const tooltip =
+    wallet.pending > 0
+      ? `Celkem v peněžence: ${wallet.total.toLocaleString("cs-CZ")} Kč (k výplatě ${wallet.balance.toLocaleString("cs-CZ")} Kč + čekající ${wallet.pending.toLocaleString("cs-CZ")} Kč)`
+      : `K výplatě: ${wallet.balance.toLocaleString("cs-CZ")} Kč · Přejít do peněženky`;
 
   return (
     <div className="flex items-center gap-2">
       <Link
         href="/dashboard"
+        onClick={() => {
+          if (pathname !== "/dashboard") {
+            setNavigatingTo("/dashboard");
+          }
+        }}
         className="inline-flex items-center gap-2 rounded-lg bg-emerald-500/15 border border-emerald-500/30 px-3 py-1.5 text-xs sm:text-sm font-bold text-emerald-300 hover:bg-emerald-500/25 hover:border-emerald-400/50 transition-all shadow-xs"
-        title="Přejít do vaší peněženky"
+        title={tooltip}
+        aria-busy={isNavigating}
       >
-        <span aria-hidden="true">💰</span>
-        <span>{balance.toLocaleString("cs-CZ")} Kč</span>
+        {isNavigating ? (
+          <svg
+            aria-hidden="true"
+            className="h-3.5 w-3.5 animate-spin text-emerald-300 shrink-0"
+            viewBox="0 0 24 24"
+            fill="none"
+          >
+            <circle
+              className="opacity-25"
+              cx="12"
+              cy="12"
+              r="10"
+              stroke="currentColor"
+              strokeWidth="4"
+            />
+            <path
+              className="opacity-90"
+              fill="currentColor"
+              d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z"
+            />
+          </svg>
+        ) : (
+          <span aria-hidden="true">💰</span>
+        )}
+        <span className="whitespace-nowrap">
+          {isNavigating ? "Načítám…" : `${wallet.total.toLocaleString("cs-CZ")} Kč`}
+        </span>
       </Link>
     </div>
   );
