@@ -19,7 +19,7 @@ import {
   SOCIAL_LINKS,
 } from "@/lib/seo";
 import { formatPromoValidUntil } from "@/lib/date";
-import { getSafePromoBadge } from "@/lib/promo-display";
+import { getSafePromoBadge, sanitizeCodeFromCopy } from "@/lib/promo-display";
 
 export const revalidate = 3600;
 
@@ -447,7 +447,7 @@ export default async function Home() {
                         href={`/nabidky/${promo.offer.slug}`}
                         className="hover:text-green-dark transition-colors"
                       >
-                        {promo.title}
+                        {sanitizeCodeFromCopy(promo.title, promo.code)}
                       </Link>
                     </h3>
                     {promo.offer.cashbackAllowed && promo.offer.userCashbackLabel && (

@@ -1,4 +1,5 @@
 import { prisma } from "@/lib/db";
+import { sanitizeCodeFromCopy } from "@/lib/promo-display";
 
 const EHUB_API_BASE = "https://api.ehub.cz/v3";
 const DEFAULT_EHUB_PUBLISHER_ID = "2eb84bd5";
@@ -183,10 +184,13 @@ function buildTitleAndDescription(
   brandName: string,
   code: string | null
 ): { title: string; description: string | null } {
-  const t = cleanText(rawTitle);
-  const d = cleanText(rawDesc);
+  const t = sanitizeCodeFromCopy(cleanText(rawTitle), code);
+  const d = sanitizeCodeFromCopy(cleanText(rawDesc), code);
 
-  let title = t || d || (code ? `Slevový kód ${code} pro ${brandName}` : `Aktuální akce na ${brandName}`);
+  let title =
+    t ||
+    d ||
+    (code ? `Ověřený slevový kód pro ${brandName}` : `Aktuální akce na ${brandName}`);
   let description: string | null = d && d !== title ? d : null;
 
   if (title.length > 135) {

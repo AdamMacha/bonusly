@@ -25,7 +25,7 @@ import {
   getComparisonsForOffer,
 } from "@/lib/seo";
 import { formatCzDate, formatPromoValidUntil } from "@/lib/date";
-import { getSafePromoBadge } from "@/lib/promo-display";
+import { getSafePromoBadge, sanitizeCodeFromCopy } from "@/lib/promo-display";
 
 export const revalidate = 3600;
 
@@ -670,9 +670,13 @@ export default async function OfferPage({ params }: Props) {
                             );
                           })()}
                         </div>
-                        <h3 className="text-base font-bold text-navy">{promo.title}</h3>
+                        <h3 className="text-base font-bold text-navy">
+                          {sanitizeCodeFromCopy(promo.title, promo.code)}
+                        </h3>
                         {promo.description && (
-                          <p className="text-sm text-slate-600">{promo.description}</p>
+                          <p className="text-sm text-slate-600">
+                            {sanitizeCodeFromCopy(promo.description, promo.code)}
+                          </p>
                         )}
                       </div>
 

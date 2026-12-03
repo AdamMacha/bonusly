@@ -10,7 +10,7 @@ import { JsonLd } from "@/components/json-ld";
 import { CopyCodeButton } from "@/components/copy-code-button";
 import { DealRevealButton } from "@/components/deal-reveal-button";
 import { buildCanonical, cleanSeoTitle, getBaseUrl } from "@/lib/seo";
-import { getSafePromoBadge } from "@/lib/promo-display";
+import { getSafePromoBadge, sanitizeCodeFromCopy } from "@/lib/promo-display";
 
 export const revalidate = 3600;
 
@@ -210,7 +210,9 @@ export default async function CategoryPage({ params }: Props) {
                       );
                     })()}
                   </div>
-                  <p className="text-sm font-semibold text-navy line-clamp-1">{p.title}</p>
+                  <p className="text-sm font-semibold text-navy line-clamp-1">
+                    {sanitizeCodeFromCopy(p.title, p.code)}
+                  </p>
                 </div>
                 <div className="flex items-center gap-2 shrink-0">
                   {p.code ? (

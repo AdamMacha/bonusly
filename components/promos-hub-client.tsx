@@ -7,7 +7,7 @@ import { CopyCodeButton } from "./copy-code-button";
 import { DealRevealButton } from "./deal-reveal-button";
 import { matchesSearchQuery } from "@/lib/search";
 import { formatPromoValidUntil } from "@/lib/date";
-import { getSafePromoBadge } from "@/lib/promo-display";
+import { getSafePromoBadge, sanitizeCodeFromCopy } from "@/lib/promo-display";
 
 export interface PromoHubItem {
   id: string;
@@ -279,12 +279,12 @@ export function PromosHubClient({ promos }: PromosHubClientProps) {
                     </div>
                     <h3 className="text-base sm:text-lg font-bold text-navy leading-snug line-clamp-2">
                       <Link href={`/nabidky/${promo.offer.slug}`} className="hover:text-green-dark transition-colors">
-                        {promo.title}
+                        {sanitizeCodeFromCopy(promo.title, promo.code)}
                       </Link>
                     </h3>
                     {promo.description && (
                       <p className="mt-2 text-sm text-slate-600 leading-relaxed line-clamp-3">
-                        {promo.description}
+                        {sanitizeCodeFromCopy(promo.description, promo.code)}
                       </p>
                     )}
                     {promo.offer.cashbackAllowed && promo.offer.userCashbackLabel && (
