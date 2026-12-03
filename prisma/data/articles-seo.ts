@@ -1270,4 +1270,131 @@ Ano, u většiny partnerských e-shopů (včetně inSPORTline.cz, Swix.cz, Meatf
 ### Jak rychle uvidím připsaný cashback ze sportovních nákupů na BONUSLY?
 Po dokončení objednávky se transakce zaznamená ve vašem přehledu obvykle během několika minut až 48 hodin jako čekající na schválení. Jakmile uplyne lhůta pro vrácení zboží a e-shop nákup potvrdí, odměna se uvolní k bezplatné výplatě na váš bankovní účet.`,
   },
+  {
+    slug: "vanocni-darky-pro-domaci-mazlicky-2026-cashback",
+    title:
+      "Vánoční dárky pro domácí mazlíčky 2026: 16 tipů pro psy a kočky s cashbackem až 5 %",
+    excerpt:
+      "Hledáte vánoční dárek pro psa, kočku nebo drobného mazlíčka? Vybrali jsme 16 praktických tipů od ortopedických pelíšků a přírodních pamlsků až po zklidňující péči na Silvestra — s 50/50 cashbackem až 5 % přes BONUSLY.",
+    featuredImage: "/blog/vanocni-darky-pro-domaci-mazlicky-2026-cashback.jpg",
+    categorySlug: "zvirata-a-darky",
+    authorSlug: "adam-macha",
+    offerSlug: "superzoo",
+    publishedAt: "2026-12-03",
+    featured: true,
+    draft: false,
+    keywords: [
+      "vánoční dárky pro domácí mazlíčky 2026",
+      "vánoční dárky pro psy a kočky",
+      "dárky pro mazlíčky s cashbackem",
+      "super zoo krmeni.cz akinu cashback",
+      "vánoční pamlsky a pelíšky pro psy",
+      "chovatelské potřeby slevy prosinec 2026",
+    ],
+    seoTitle: "Dárky pro mazlíčky 2026: 16 tipů + cashback až 5 %",
+    seoDescription:
+      "Vánoční dárky pro psy, kočky i další mazlíčky 2026: pelíšky, pamlsky, hračky i přírodní doplňky na SUPER ZOO, Krmeni.cz či Akinu s cashbackem až 5 %.",
+    content: `
+Pro většinu českých domácností jsou pes, kočka nebo třeba papoušek právoplatnými členy rodiny — a podle toho vypadají i nákupy pod stromeček. Za pelíšky, škrabadla, prémiové pamlsky, zimní oblečky, interaktivní hračky a zásoby kvalitního krmiva nechají chovatelé v prosinci běžně **1 500 až 5 000 Kč**. A protože na konci roku stejně přikupujete i přípravky na silvestrovský stres nebo kloubní výživu na zimu, vyplatí se nákup spojit s chytrou úsporou.
+
+Když se před objednávkou přihlásíte na **BONUSLY.cz** a do e-shopu vstoupíte přes náš odkaz, vrátíme vám formou **50/50 cashbacku** přesně polovinu partnerské provize přímo v korunách (princip popisujeme na stránce [Jak funguje cashback 50/50](/jak-funguje-cashback)). U ověřených chovatelských obchodů tak v prosinci 2026 získáte zpět **1 % až 5 %** z každého nákupu — navíc k běžným vánočním slevám a výhodným balením přímo v e-shopech.
+
+Připravili jsme **16 konkrétních tipů na vánoční dárky pro psy, kočky i další mazlíčky**, rozdělených podle typu dárku i rozpočtu v Kč.
+
+## Rozpočet na vánoční dárky pro mazlíčky v Kč: Kolik vrátí cashback?
+
+Zatímco u jedné malé hračky jde o desetikoruny, při spojení většího pelíšku, zásoby granulí a pamlsků dokáže 50/50 cashback zaplatit několik pytlíků dobrot nebo poštovné navíc. Podívejte se na orientační rozpočet pěti nejoblíbenějších kategorií podle aktuálně ověřených sazeb na BONUSLY k prosinci 2026:
+
+| Kategorie dárku | Pro koho se hodí | Doporučené e-shopy přes BONUSLY | Sazba cashbacku | Příklad košíku & odměna zpět |
+| :--- | :--- | :--- | :--- | :--- |
+| **Pamlsky, sušené maso & adventní boxy** | Psi, kočky, hlodavci | Akinu.cz, Krmeni.cz, SUPER ZOO | **1 – 5 %** | 1 200 Kč → **48–60 Kč zpět** |
+| **Pelíšky, matrace & kočičí škrabadla** | Psi všech velikostí, bytové kočky | Reedog.cz, Springos.cz, SUPER ZOO | **1 – 2,6 %** | 3 000 Kč → **60–78 Kč zpět** |
+| **Přírodní lékárna & klidný Silvestr** | Citliví psi, senioři, kočky | Baron.cz, Pomáhámežítlépe.cz, CBDway.cz | **4 – 5 %** | 1 800 Kč → **72–90 Kč zpět** |
+| **Zásoba prémiových granulí & steliva** | Celoroční chovatelé | SvětChovatelů.cz, Granulebardog.cz, Bezednámiska.cz | **2 – 4 %** | 3 500 Kč → **70–140 Kč zpět** |
+| **Hračky, misky, postroje & drobnosti** | Štěňata, koťata, exotické ptactvo | Dobrá-miska.cz, Rufruf.cz, Lihne.cz | **0,75 – 2 %** | 1 500 Kč → **11–30 Kč zpět** |
+
+> **Chcete vědět přesnou částku?** Zadejte plánovanou prosincovou útratu za mazlíčky i zbytek rodiny do naší [Kalkulačky bonusů a cashbacku](/kalkulacka-bonusu).
+
+## 1. Masové pamlsky, vánoční boxy a zdravé mlsání (Tipy 1–4)
+
+Jedlý dárek má u psů a koček stoprocentní úspěšnost — pod stromečkem vzbudí nadšení okamžitě a nezůstane ležet v koutě. Klíčem je číst složení a vyhnout se levným pamlskům plným obilovin, cukrů a barviv:
+
+- **1. Český vánoční balíček sušeného masa a pamlsků:** Domácí rodinná firma **[Akinu.cz](/nabidky/akinu) (cashback až 5 %)** vyrábí pamlsky a potřeby pro mazlíčky už přes 30 let. Najdete tu čisté masové pochoutky, dentální tyčinky i speciální vánoční dárkové sady pro psy a kočky. Pro nové zákazníky je sazba na BONUSLY nejvyšší v kategorii — až **5 % zpět**.
+- **2. Velký výběr funkčních pamlsků a konzerv pro mlsné jazýčky:** E-shop s tradicí od roku 1992 **[Krmeni.cz](/nabidky/krmeni) (cashback 4 %)** nabízí tisíce položek od mrazem sušeného masa přes masové kapsičky pro kočky až po pamlskové adventní kalendáře. Při nákupu za 1 500 Kč se vám do peněženky vrátí rovných **60 Kč**.
+- **3. Široký sortiment hraček a vánočních limitovaných edic:** Pokud chcete nakoupit vše od pamlsků přes pískací hračky až po krmivo pro křečka nebo rybičky pod jednou střechou, sázkou na jistotu je **[SUPER ZOO](/nabidky/superzoo) (cashback 1 %)**. Nejznámější síť chovatelských potřeb v ČR mívá v prosinci atraktivní vánoční edice hraček i dárkové boxy.
+- **4. Přírodní pamlsky a kvalitní krmivo bez kompromisů:** Chcete-li obdarovat pejskaře, kteří přísně hlídají původ surovin, podívejte se na **[Rufruf.cz](/nabidky/rufruf) (cashback až 0,75 %)**, kde se zaměřují na poctivá psí krmiva a dobroty bez zbytečných náhražek.
+
+## 2. Pelíšky, boudy, škrabadla a chytrá výbava (Tipy 5–8)
+
+Pelíšek nebo kočičí strom se doma opotřebují nejrychleji a Vánoce jsou ideální příležitostí vyměnit starou matraci za pohodlný a snadno pratelný kousek:
+
+- **5. Odolný pelíšek, zateplená bouda nebo výcvikový obojek:** Specialista **[Reedog.cz](/nabidky/reedog) (cashback 2 %)** je dlouhodobě oblíbený díky vlastním kolekcím pelechů s pratelnými potahy, venkovních bud i elektronických výcvikových či protištěkacích obojků. U kvalitního pelíšku nebo boudy za 3 500 Kč získáte **70 Kč** zpět.
+- **6. Prostorné kočičí škrabadlo, pelíšek nebo cestovní taška:** Na oficiálním e-shopu značky **[Springos.cz](/nabidky/springos) (cashback 2,6 %)** vedle domácích potřeb pořídíte i vysoká patrová škrabadla pro kočky, měkké kukaně, cestovní přepravky a ohrádky pro štěňata za velmi příznivé ceny.
+- **7. Ortopedická podložka nebo podpůrný postroj pro psího seniora:** Máte doma staršího psa s citlivými klouby nebo po operaci? Český projekt **[Pomáhámežítlépe.cz](/nabidky/pomahamezitlepe) (cashback až 4 %)** nabízí ortopedické pomůcky, podpůrné postroje i přírodní doplňky pro psy, kočky a koně — dárek, který zvířeti reálně zlepší kvalitu života.
+- **8. Výbava pro papoušky, drůbež a chovatele ptactva či plazů:** Myslíte na vánoční dárek pro vášnivého chovatele exotického ptactva, křepelky nebo teraristu? Specializovaný obchod **[Lihne.cz](/nabidky/lihne) (cashback 1,6 %)** dodává kvalitní líhně značek Brinsea a Rcom i chovatelské příslušenství.
+
+## 3. Přírodní péče, kloubní výživa a klidný Silvestr (Tipy 9–12)
+
+Hned týden po Štědrém dnu přichází pro mnoho psů a koček nejnáročnější noc v roce — Silvestr s petardami. Prosincový dárek zaměřený na zdraví, imunitu a psychickou pohodu proto ocení jak zvíře, tak jeho majitel:
+
+- **9. 100 % přírodní doplňky stravy, oleje a péče o srst:** Přírodní lékárna pro psy a kočky **[Baron.cz](/nabidky/baron) (cashback 5 %)** je pokladnicí pro chovatele, kteří dávají přednost bylinkám, za studena lisovaným olejům, lososovým či lněným doplňkům a šetrné péči o tlapky v zimní soli. S **5 % cashbackem** patří k nejvýhodnějším partnerům v tomto přehledu.
+- **10. Konopné kapky pro zklidnění před silvestrovskými ohňostroji:** Pokud váš pes nebo kočka špatně snáší rány z petard a zimní stres, podívejte se na českou značku **[CBDway.cz](/nabidky/cbdway) (cashback 4 %)**, která kromě lidských produktů vyrábí i varianty určené pro domácí mazlíčky. Objednávku ideálně vyřiďte už v první polovině prosince, aby zbyl čas na postupné dávkování.
+- **11. Zimní ochranné balzámy na tlapky a kloubní výživa:** Na **[Krmeni.cz](/nabidky/krmeni) (cashback 4 %)** i na **[Dobrá-miska.cz](/nabidky/dobra-miska) (cashback 2 %)** snadno přihodíte do košíku vosk na tlapky proti posypové soli, lososový olej pro lesklou srst nebo zimní nepromokavý obleček pro menší a krátkosrstá plemena.
+- **12. Funkční bylinná a minerální výživa pro psy, kočky i koně:** E-shop **[Pomáhámežítlépe.cz](/nabidky/pomahamezitlepe) (cashback až 4 %)** doplní vánoční balíček o přírodní směsi na podporu trávení, imunity a pohybového aparátu bez zbytečné chemie.
+
+## 4. Praktické dárky do zásoby pro chovatele (Tipy 13–16)
+
+Chovatelé si často nejvíc oddychnou ve chvíli, kdy mají doma zásobu kvalitního krmiva nebo steliva na několik týdnů dopředu a nemusí mezi svátky řešit zavřené prodejny:
+
+- **13. Velký pytel certifikovaných granulí pro psy i kočky:** Holandská receptura s certifikáty kvality GMP a IFS na **[Granulebardog.cz](/nabidky/granulebardog) (cashback 3,5 %)** potěší každého majitele aktivního psa nebo kočky. Při koupi dvou velkých pytlů na zimu ušetříte nejen množstevní slevou, ale i slušným cashbackem.
+- **14. Krmiva a chovatelské potřeby od zkušených chovatelů:** Firma s více než 30letou praxí **[SvětChovatelů.cz](/nabidky/svetchovatelu) (cashback 4 %)** nabízí širokou škálu granulí, konzerv, pamlsků i pomůcek pro psy, kočky, hlodavce a ptactvo — se solidní **4 % odměnou** na BONUSLY.
+- **15. Kompletní vánoční nákup do misky s rychlým doručením:** Hledáte kombinaci granulí, hlavolamů pro psy, škrabadel a podestýlek s rychlou expedicí? Porovnejte nabídku e-shopů **[Bezednámiska.cz](/nabidky/bezednamiska) (cashback 2 %)** a **[Dobrá-miska.cz](/nabidky/dobra-miska) (cashback 2 %)**, kde pohodlně vyřešíte celý nákup na jednom místě.
+- **16. Prémiová česká krmiva a steliva v jednom balíku:** Pro majitele více koček nebo větších plemen psů stojí za kontrolu také **[MagnumDogFood.cz](/nabidky/magnumdogfood) (cashback 0,4 %)**, který kombinuje české receptury krmiv pro psy s praktickými baleními steliv.
+
+## Srovnání chovatelských e-shopů na BONUSLY (Prosinec 2026)
+
+Níže najdete přehled ověřených partnerů seřazený podle výše cashbacku, abyste si během pár sekund vybrali nejvýhodnější obchod přesně podle toho, co nakupujete:
+
+| Chovatelský e-shop | Na co je nejlepší | Cashback přes BONUSLY |
+| :--- | :--- | :--- |
+| **Akinu.cz** | Český výrobce pamlsků, vánoční boxy, hračky | **až 5 %** |
+| **Baron.cz** | 100 % přírodní lékárna, oleje, bylinky pro psy a kočky | **5 %** |
+| **Krmeni.cz** | Široký výběr krmiv, konzerv, pamlsků a doplňků od r. 1992 | **4 %** |
+| **SvětChovatelů.cz** | Krmiva a potřeby pro psy, kočky, hlodavce i ptáky | **4 %** |
+| **CBDway.cz** | Přírodní CBD kapky pro mazlíčky na klidný Silvestr | **4 %** |
+| **Pomáhámežítlépe.cz** | Ortopedické pomůcky, postroje a přírodní doplňky | **až 4 %** |
+| **Granulebardog.cz** | Kvalitní holandská krmiva Bardog pro psy a kočky | **3,5 %** |
+| **Springos.cz** | Škrabadla, pelíšky, přepravky a ohrádky | **2,6 %** |
+| **Reedog.cz** | Pelíšky, boudy a elektronické výcvikové obojky | **2 %** |
+| **Bezednámiska.cz** | Kvalitní krmiva a potřeby pro psy i kočky | **2 %** |
+| **Dobrá-miska.cz** | Široký sortiment chovatelských potřeb s rychlým dodáním | **2 %** |
+| **SUPER ZOO** | Největší síť chovatelských potřeb pro všechny druhy zvířat | **1 %** |
+
+## 4 jednoduché kroky, jak z nákupů pro mazlíčky vytěžit maximum
+
+1. **Vždy nakupujte po prokliku z BONUSLY.cz:** Přihlaste se do svého bezplatného účtu, najděte vybraný e-shop a objednávku dokončete ve stejném okně prohlížeče.
+2. **Neotevírejte cizí kupónové weby ani srovnávače:** Pokud před zaplacením vložíte nepartnerský kupón z cizího webu nebo odskočíte na jiný portál, e-shop může provizi připsat jinému zprostředkovateli. Aktuální slevové akce napříč kategoriemi sledujte přímo v sekci [Akce a ověřené slevové kódy](/akce-a-kupony).
+3. **Spojte více drobností do jedné objednávky:** Ušetříte za dopravu (většina e-shopů nabízí poštovné zdarma od 1 000–1 500 Kč) a cashback se vám započítá z celé hodnoty zboží bez DPH a dopravy.
+4. **Propojte úsporu s dalšími vánočními průvodci:** Chystáte ještě dárky pro zbytek rodiny? Podívejte se na náš velký rozcestník [Cashback na vánoční dárky 2026](/blog/cashback-na-vanocni-darky-2026-bonusly), tipy na [Vánoční dárky pro rodiče a prarodiče](/blog/vanocni-darky-pro-rodice-a-prarodice-2026-cashback), [Sportovní a fitness dárky](/blog/sportovni-a-fitness-vanocni-darky-2026-cashback) nebo na plán [Jak si přivydělat na vánoční dárky bez půjčky](/blog/jak-si-privydelat-na-vanocni-darky-diky-bonusly).
+
+## Často kladené otázky
+
+### Který obchod s potřebami pro mazlíčky nabízí na BONUSLY nejvyšší cashback?
+Nejvyšší procentní odměnu aktuálně získáte na **Akinu.cz** (až **5 %** pro nové zákazníky) a v přírodní lékárně pro psy a kočky **Baron.cz** (**5 %**). Velmi vysokou sazbu **4 %** pak drží také **Krmeni.cz**, **SvětChovatelů.cz**, **CBDway.cz** a **Pomáhámežítlépe.cz** (až 4 %).
+
+### Získám cashback na BONUSLY i při osobním vyzvednutí na prodejně SUPER ZOO?
+Cashback se vždy eviduje u **online objednávek vytvořených přes proklik z BONUSLY.cz** a zaplacených v e-shopu (případně dle podmínek konkrétního partnera). U kamenných prodejen bez předchozí online objednávky přes affiliate odkaz není možné nákup technicky spárovat.
+
+### Platí cashback i na zlevněná velká balení granulí a vánoční akce?
+Ano, u naprosté většiny chovatelských e-shopů na BONUSLY se cashback počítá i ze zlevněného zboží a vánočních balíčků. Odměna se vždy vypočítává z výsledné zaplacené ceny zboží po odečtení slev, bez DPH a bez ceny dopravy.
+
+### Do kdy objednat pelíšek, škrabadlo nebo krmivo, aby balík dorazil do Štědrého dne?
+Menší zásilky s pamlsky, hračkami či doplňky stravy doporučujeme objednat nejpozději do **16.–18. prosince 2026**. U těžších pytlů granulí (12–15 kg a více) nebo rozměrných pelíšků, škrabadel a venkovních bud z Reedog.cz či Springos.cz je bezpečnější nakoupit už do **10.–14. prosince 2026**.
+
+### Kdy nejlépe pořídit přírodní přípravky na zklidnění psa před Silvestrem?
+Ideálně v první polovině prosince. Přírodní bylinné směsi a oleje z Baron.cz nebo produkty z CBDway.cz často potřebují několik dní až dva týdny pravidelného podávání před 31. prosincem, aby si organismus zvířete zvykl a efekt byl co nejlepší.
+
+### Jak rychle se mi připsaný cashback objeví na účtu BONUSLY?
+Po odeslání objednávky se transakce v přehledu vašeho účtu zobrazí obvykle během několika minut až **48 hodin** jako čekající na schválení. Po uplynutí zákonné lhůty pro vrácení zboží a potvrzení obchodem se peníze uvolní k bezplatné výplatě na váš bankovní účet.`,
+  },
 ];
