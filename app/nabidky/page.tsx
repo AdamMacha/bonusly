@@ -44,6 +44,7 @@ export default async function NabidkyPage() {
 
   const catalogOffers = offers.map((o) => ({
     slug: o.slug,
+    trackingSlug: o.trackingSlug,
     name: o.name,
     shortDescription: o.shortDescription,
     logo: o.logo,

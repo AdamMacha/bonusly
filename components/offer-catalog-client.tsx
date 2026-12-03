@@ -13,6 +13,7 @@ import {
 
 export interface CatalogOfferItem {
   slug: string;
+  trackingSlug?: string;
   name: string;
   shortDescription: string;
   logo?: string | null;
@@ -337,6 +338,7 @@ export function OfferCatalogClient({ offers, categories = [] }: OfferCatalogClie
               <OfferCard
                 key={offer.slug}
                 slug={offer.slug}
+                trackingSlug={offer.trackingSlug}
                 name={offer.name}
                 shortDescription={offer.shortDescription}
                 logo={offer.logo}
@@ -345,6 +347,7 @@ export function OfferCatalogClient({ offers, categories = [] }: OfferCatalogClie
                 cashbackLabel={offer.cashbackLabel}
                 rating={offer.rating}
                 categoryName={offer.category.name}
+                categorySlug={offer.category.slug}
                 verified={offer.verified}
                 featured={offer.featured}
               />

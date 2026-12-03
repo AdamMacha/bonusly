@@ -264,6 +264,7 @@ export default async function CategoryPage({ params }: Props) {
         <OfferCatalogClient
           offers={category.offers.map((o) => ({
             slug: o.slug,
+            trackingSlug: o.trackingSlug,
             name: o.name,
             shortDescription: o.shortDescription,
             logo: o.logo,

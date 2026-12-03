@@ -2,6 +2,7 @@ import { OfferCard } from "./offer-card";
 
 interface Offer {
   slug: string;
+  trackingSlug?: string;
   name: string;
   shortDescription: string;
   logo?: string | null;
@@ -48,6 +49,7 @@ export function OfferGrid({ offers, title, description }: OfferGridProps) {
           <OfferCard
             key={offer.slug}
             slug={offer.slug}
+            trackingSlug={offer.trackingSlug}
             name={offer.name}
             shortDescription={offer.shortDescription}
             logo={offer.logo}
@@ -56,6 +58,7 @@ export function OfferGrid({ offers, title, description }: OfferGridProps) {
             cashbackLabel={offer.cashbackAllowed ? offer.userCashbackLabel : null}
             rating={offer.rating}
             categoryName={offer.category.name}
+            categorySlug={offer.category.slug}
             verified={offer.verified}
             featured={offer.featured}
           />
