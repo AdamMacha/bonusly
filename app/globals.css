@@ -221,3 +221,14 @@ input[type="range"].bonusly-range:focus-visible {
   outline-offset: 4px;
   border-radius: 6px;
 }
+
+/* Native <dialog> modal scroll containment & backdrop (modern-web-guidance) */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background: rgba(11, 18, 32, 0.65);
+  backdrop-filter: blur(4px);
+}

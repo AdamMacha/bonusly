@@ -460,7 +460,16 @@ export default async function OfferPage({ params }: Props) {
                     <span className="text-[11px] font-semibold uppercase tracking-wider text-slate-500">
                       {isReferralCode ? "Doporučovací kód" : "Ověřený slevový kód"}
                     </span>
-                    <CopyCodeButton code={offer.promoCode} offerSlug={offer.slug} />
+                    <CopyCodeButton
+                      code={offer.promoCode}
+                      offerSlug={offer.slug}
+                      offerName={offer.name}
+                      offerLogo={offer.logo}
+                      promoNote={offer.promoCodeNote}
+                      cashbackLabel={cashbackDisplayLabel}
+                      revealUrl={`/go/${offer.trackingSlug}`}
+                      revealId={`${offer.slug}-hero`}
+                    />
                     {offer.promoCodeNote && (
                       <p className="text-[11px] text-slate-500 sm:text-right max-w-[230px]">
                         {offer.promoCodeNote}
@@ -583,7 +592,18 @@ export default async function OfferPage({ params }: Props) {
 
                       <div className="flex flex-col sm:items-end gap-2 shrink-0">
                         {promo.code && (
-                          <CopyCodeButton code={promo.code} offerSlug={offer.slug} size="sm" />
+                          <CopyCodeButton
+                            code={promo.code}
+                            offerSlug={offer.slug}
+                            offerName={offer.name}
+                            offerLogo={offer.logo}
+                            promoTitle={promo.title}
+                            promoNote={promo.description}
+                            cashbackLabel={cashbackDisplayLabel}
+                            revealUrl={`/go/promo/${promo.trackingSlug}`}
+                            revealId={promo.trackingSlug}
+                            size="sm"
+                          />
                         )}
                         <CtaButton
                           href={`/go/promo/${promo.trackingSlug}`}
@@ -747,7 +767,18 @@ export default async function OfferPage({ params }: Props) {
               >
                 {ctaText}
               </CtaButton>
-              {offer.promoCode && <CopyCodeButton code={offer.promoCode} offerSlug={offer.slug} />}
+              {offer.promoCode && (
+                <CopyCodeButton
+                  code={offer.promoCode}
+                  offerSlug={offer.slug}
+                  offerName={offer.name}
+                  offerLogo={offer.logo}
+                  promoNote={offer.promoCodeNote}
+                  cashbackLabel={cashbackDisplayLabel}
+                  revealUrl={`/go/${offer.trackingSlug}`}
+                  revealId={`${offer.slug}-cta`}
+                />
+              )}
             </div>
           </section>
 
@@ -828,7 +859,13 @@ export default async function OfferPage({ params }: Props) {
                   <CopyCodeButton
                     code={offer.promoCode}
                     offerSlug={offer.slug}
-                    className="w-full justify-between"
+                    offerName={offer.name}
+                    offerLogo={offer.logo}
+                    promoNote={offer.promoCodeNote}
+                    cashbackLabel={cashbackDisplayLabel}
+                    revealUrl={`/go/${offer.trackingSlug}`}
+                    revealId={`${offer.slug}-sidebar`}
+                    className="w-full"
                   />
                 </div>
               )}

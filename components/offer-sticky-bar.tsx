@@ -55,6 +55,10 @@ export function OfferStickyBar({
             <CopyCodeButton
               code={promoCode}
               offerSlug={offerSlug}
+              offerName={name}
+              cashbackLabel={hasCashback ? cashbackLabel : null}
+              revealUrl={href}
+              revealId={`${offerSlug || "offer"}-sticky`}
               size="sm"
               className="hidden sm:inline-flex"
             />

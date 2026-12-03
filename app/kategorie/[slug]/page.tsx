@@ -194,7 +194,17 @@ export default async function CategoryPage({ params }: Props) {
                   <p className="text-sm font-semibold text-navy line-clamp-1">{p.title}</p>
                 </div>
                 <div className="flex items-center gap-2 shrink-0">
-                  {p.code && <CopyCodeButton code={p.code} offerSlug={p.offerSlug} size="sm" />}
+                  {p.code && (
+                    <CopyCodeButton
+                      code={p.code}
+                      offerSlug={p.offerSlug}
+                      offerName={p.offerName}
+                      promoTitle={p.title}
+                      revealUrl={`/go/promo/${p.trackingSlug}`}
+                      revealId={p.trackingSlug}
+                      size="sm"
+                    />
+                  )}
                   <CtaButton
                     href={`/go/promo/${p.trackingSlug}`}
                     size="sm"

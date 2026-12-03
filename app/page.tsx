@@ -342,7 +342,19 @@ export default async function Home() {
 
                   <div className="mt-4 pt-3.5 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2">
                     {promo.code ? (
-                      <CopyCodeButton code={promo.code} offerSlug={promo.offer.slug} size="sm" />
+                      <CopyCodeButton
+                        code={promo.code}
+                        offerSlug={promo.offer.slug}
+                        offerName={promo.offer.name}
+                        offerLogo={promo.offer.logo}
+                        promoTitle={promo.title}
+                        cashbackLabel={
+                          promo.offer.cashbackAllowed ? promo.offer.userCashbackLabel : null
+                        }
+                        revealUrl={`/go/promo/${promo.trackingSlug}`}
+                        revealId={promo.trackingSlug}
+                        size="sm"
+                      />
                     ) : (
                       <Link
                         href={`/nabidky/${promo.offer.slug}`}

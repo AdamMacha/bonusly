@@ -310,7 +310,16 @@ export function PromosHubClient({ promos }: PromosHubClientProps) {
                       <CopyCodeButton
                         code={promo.code}
                         offerSlug={promo.offer.slug}
-                        className="w-full justify-between"
+                        offerName={promo.offer.name}
+                        offerLogo={promo.offer.logo}
+                        promoTitle={promo.title}
+                        promoNote={promo.description}
+                        cashbackLabel={
+                          promo.offer.cashbackAllowed ? promo.offer.userCashbackLabel : null
+                        }
+                        revealUrl={`/go/promo/${promo.trackingSlug}`}
+                        revealId={promo.trackingSlug}
+                        className="w-full"
                       />
                     )}
                     <div className="flex items-center justify-between gap-2">
