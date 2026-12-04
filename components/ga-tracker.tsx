@@ -20,6 +20,9 @@ export function GaTracker() {
 
   useEffect(() => {
     setGaDisabledForPath(pathname);
+    // Lehká 1st-party cookie potvrzující reálný prohlížeč se spuštěným JS (proti HTTP scraperům na /go/*)
+    const secure = window.location.protocol === "https:" ? "; Secure" : "";
+    document.cookie = `bonusly_h=1; Path=/; Max-Age=86400; SameSite=Lax${secure}`;
   }, [pathname]);
 
   useEffect(() => {

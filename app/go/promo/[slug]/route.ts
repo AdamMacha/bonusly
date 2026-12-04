@@ -1,7 +1,12 @@
 import { NextRequest, NextResponse } from "next/server";
 import { prisma } from "@/lib/db";
 import { auth } from "@/auth";
-import { createBotBlockedResponse, isAffiliateRedirectBot } from "@/lib/bot-guard";
+import {
+  createBotBlockedResponse,
+  createJsHumanChallengeResponse,
+  hasHumanVerification,
+  isAffiliateRedirectBot,
+} from "@/lib/bot-guard";
 import {
   isEhubUrl,
   appendEhubTracking,
@@ -45,6 +50,11 @@ export async function GET(
     userId = session?.user?.id || null;
   } catch {
     userId = null;
+  }
+
+  // Ochrana proti maskovaným HTTP scraperům s falešnými User-Agenty (nespouští JS -> nemají bonusly_h=1)
+  if (!hasHumanVerification(request, userId)) {
+    return createJsHumanChallengeResponse();
   }
 
   const url = new URL(request.url);
