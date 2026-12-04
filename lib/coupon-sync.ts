@@ -721,8 +721,19 @@ export async function syncCjCoupons(
       }
     }
 
-    const created = await prisma.offerPromo.create({
-      data: {
+    const created = await prisma.offerPromo.upsert({
+      where: { trackingSlug },
+      update: {
+        offerId: offer.id,
+        title,
+        description,
+        badge,
+        code,
+        validUntil,
+        affiliateUrl: link.clickUrl,
+        active: true,
+      },
+      create: {
         offerId: offer.id,
         title,
         description,
