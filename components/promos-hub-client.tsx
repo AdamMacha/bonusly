@@ -8,6 +8,7 @@ import { DealRevealButton } from "./deal-reveal-button";
 import { matchesSearchQuery } from "@/lib/search";
 import { formatPromoValidUntil } from "@/lib/date";
 import { getSafePromoBadge, sanitizeCodeFromCopy } from "@/lib/promo-display";
+import { isFreeShippingPromo } from "@/lib/offer-seo";
 
 export interface PromoHubItem {
   id: string;
@@ -35,7 +36,7 @@ interface PromosHubClientProps {
   promos: PromoHubItem[];
 }
 
-type PromoTypeFilter = "all" | "codes" | "deals";
+type PromoTypeFilter = "all" | "codes" | "deals" | "free_shipping";
 
 const PROMO_PAGE_SIZE = 18;
 
@@ -96,6 +97,7 @@ export function PromosHubClient({ promos }: PromosHubClientProps) {
       const hasCode = Boolean(p.code && p.code.trim().length > 0);
       if (typeFilter === "codes" && !hasCode) return false;
       if (typeFilter === "deals" && hasCode) return false;
+      if (typeFilter === "free_shipping" && !isFreeShippingPromo(p)) return false;
       if (selectedCategory !== "all" && p.offer.category.slug !== selectedCategory) {
         return false;
       }
@@ -124,6 +126,7 @@ export function PromosHubClient({ promos }: PromosHubClientProps) {
 
   const totalCodes = promos.filter((p) => p.code && p.code.trim().length > 0).length;
   const totalDeals = promos.length - totalCodes;
+  const totalFreeShipping = promos.filter((p) => isFreeShippingPromo(p)).length;
 
   const resetPagination = () => {
     setVisibleCodes(PROMO_PAGE_SIZE);
@@ -157,6 +160,7 @@ export function PromosHubClient({ promos }: PromosHubClientProps) {
               [
                 { id: "all", label: `Vše (${promos.length})` },
                 { id: "codes", label: `🏷️ Slevové kódy (${totalCodes})` },
+                { id: "free_shipping", label: `🚚 Doprava zdarma (${totalFreeShipping})` },
                 { id: "deals", label: `⚡ Přímé akce (${totalDeals})` },
               ] as const
             ).map((tab) => (

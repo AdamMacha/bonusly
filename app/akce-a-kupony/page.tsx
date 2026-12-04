@@ -6,48 +6,52 @@ import { AffiliateDisclosure } from "@/components/affiliate-disclosure";
 import { JsonLd } from "@/components/json-ld";
 import { PromosHubClient } from "@/components/promos-hub-client";
 import { buildCanonical, getBaseUrl } from "@/lib/seo";
+import { getCzechMonthYear } from "@/lib/offer-seo";
 
 export const revalidate = 3600;
 
 const canonical = buildCanonical("/akce-a-kupony");
 
-export const metadata: Metadata = {
-  title: "Aktuální akce a ověřené slevové kódy 2026",
-  description:
-    "Ověřené slevové kódy bez registrace (sleva600, SLEVA400, BF2026) a časově omezené akce ČSOB, Vodafone, Patria Finance, mBank a Raiffeisenbank.",
-  alternates: { canonical },
-  openGraph: {
-    type: "website",
-    url: canonical,
-    title: "Aktuální akce a ověřené slevové kódy 2026 | BONUSLY",
-    description:
-      "Ověřené slevové kupóny a časově omezené akce na iPhony, šperky, pojištění, tarify, spořicí účty a ETF bez poplatků.",
-    images: [{ url: `${canonical}/opengraph-image`, width: 1200, height: 630 }],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Aktuální akce a ověřené slevové kódy 2026 | BONUSLY",
-    description:
-      "Ověřené slevové kódy (sleva600, SLEVA400, BF2026) a časově omezené promo akce bez registrace.",
-    images: [`${canonical}/opengraph-image`],
-  },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const { capitalized: monthYear, lower: monthYearLower } = getCzechMonthYear();
+  const title = `Aktuální slevové kódy, kupóny a doprava zdarma (${monthYear})`;
+  const description = `Denně aktualizované slevové kódy, kupóny a doprava zdarma pro Lidl-shop.cz, eObuv, Čedok a stovky dalších e-shopů (${monthYearLower}) + cashback zpět přes BONUSLY.`;
+
+  return {
+    title,
+    description,
+    alternates: { canonical },
+    openGraph: {
+      type: "website",
+      url: canonical,
+      title: `${title} | BONUSLY`,
+      description,
+      images: [{ url: `${canonical}/opengraph-image`, width: 1200, height: 630 }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${title} | BONUSLY`,
+      description,
+      images: [`${canonical}/opengraph-image`],
+    },
+  };
+}
 
 const hubFaqs = [
   {
     question: "Jsou všechny slevové kódy na této stránce ověřené a funkční?",
     answer:
-      "Ano, uvádíme výhradně oficiální partnerské slevové kódy (např. sleva600 na Jabkolevně.cz, SLEVA400 na iPhoneMarket.cz nebo BF2026 na Brilianty.cz) a aktuální promo akce s jasně uvedeným datem platnosti.",
+      "Ano, uvádíme výhradně oficiální partnerské slevové kódy a promo akce synchronizované přímo z affiliate sítí s jasně uvedeným datem platnosti.",
   },
   {
     question: "Jak správně uplatnit slevový kód, aby sleva fungovala?",
     answer:
-      "Nejprve zkopírujte slevový kód tlačítkem Kopírovat, přejděte na web partnera přes přiložené zelené tlačítko a kód vložte v nákupním košíku před dokončením objednávky.",
+      "Klikněte na tlačítko pro zobrazení a zkopírování kódu, přejděte do e-shopu v otevřeném okně a kód vložte v nákupním košíku před dokončením objednávky.",
   },
   {
-    question: "Musím zadávat kód i u akcí bez uvedeného kupónu?",
+    question: "Mohu kombinovat slevové kódy a dopravu zdarma s cashbackem?",
     answer:
-      "Ne, u promo akcí (např. online sleva 20 % u ČSOB Pojišťovny, Vodafone tarif BezLimitu M nebo Patria ETF bez poplatku) se zvýhodněná nabídka aktivuje automaticky po přechodu přes partnerský odkaz.",
+      "Ano, u většiny e-shopů můžete oficiální kupóny a akce na dopravu zdarma z BONUSLY.cz kombinovat s cashbackem zpět na účet — stačí se před nákupem prokliknout přímo přes BONUSLY.",
   },
 ];
 

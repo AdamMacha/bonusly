@@ -20,10 +20,17 @@ import { OfferStickyBar } from "@/components/offer-sticky-bar";
 import { OfferReviews } from "@/components/offer-reviews";
 import {
   buildCanonical,
-  cleanSeoTitle,
   getBaseUrl,
   getComparisonsForOffer,
 } from "@/lib/seo";
+import {
+  buildIntentFaqs,
+  buildOfferH1,
+  buildOfferSeoMetadata,
+  findFreeShippingPromo,
+  getCzechMonthYear,
+  isEshopCategory,
+} from "@/lib/offer-seo";
 import { formatCzDate, formatPromoValidUntil } from "@/lib/date";
 import { getSafePromoBadge, sanitizeCodeFromCopy } from "@/lib/promo-display";
 
@@ -69,8 +76,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   if (!offer || !offer.active) return {};
 
-  const title = cleanSeoTitle(offer.seoTitle || `${offer.name}: Recenze a bonus 2026`);
-  const description = offer.seoDescription || offer.shortDescription;
+  const { title, description } = buildOfferSeoMetadata(offer, offer.promos);
   const canonical = buildCanonical(`/nabidky/${offer.slug}`);
 
   return {
@@ -257,7 +263,17 @@ export default async function OfferPage({ params }: Props) {
 
   const baseUrl = getBaseUrl();
   const pageUrl = buildCanonical(`/nabidky/${offer.slug}`);
-  const faqItems = offer.faq.map((f) => ({ question: f.question, answer: f.answer }));
+  const eshopIntent = isEshopCategory(offer.category.slug);
+  const freeShippingPromo = findFreeShippingPromo(offer.promos);
+  const { capitalized: monthYear, lower: monthYearLower } = getCzechMonthYear(now);
+  const offerH1 = buildOfferH1(offer, now);
+  const activeCodeCount = offer.promos.filter((p) => Boolean(p.code?.trim())).length;
+  const faqItems = buildIntentFaqs(
+    offer,
+    offer.promos,
+    offer.faq.map((f) => ({ question: f.question, answer: f.answer })),
+    now
+  );
   const comparisons = getComparisonsForOffer(offer.slug);
   const ctaText = offer.ctaLabel || `Získat nabídku u ${offer.name}`;
   const verifiedDateFormatted = offer.lastVerifiedAt
@@ -501,11 +517,41 @@ export default async function OfferPage({ params }: Props) {
                 )}
               </div>
               <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-navy tracking-tight">
-                {offer.name}
+                {offerH1}
               </h1>
               <p className="mt-2 text-base text-slate-600 leading-relaxed">
                 {offer.shortDescription}
               </p>
+              {eshopIntent && (
+                <nav
+                  aria-label="Rychlá navigace sekcemi"
+                  className="mt-3 flex flex-wrap items-center gap-2 text-xs font-semibold"
+                >
+                  <a
+                    href={offer.promos.length > 0 ? "#promos-heading" : "#slevove-kody"}
+                    className="inline-flex items-center gap-1 rounded-full border border-slate-200 bg-white px-2.5 py-1 text-slate-700 hover:border-green/50 hover:text-navy transition-colors"
+                  >
+                    <span aria-hidden="true">🎟️</span>
+                    Slevové kódy{activeCodeCount > 0 ? ` (${activeCodeCount})` : ""}
+                  </a>
+                  <a
+                    href="#doprava-zdarma"
+                    className="inline-flex items-center gap-1 rounded-full border border-slate-200 bg-white px-2.5 py-1 text-slate-700 hover:border-green/50 hover:text-navy transition-colors"
+                  >
+                    <span aria-hidden="true">🚚</span>
+                    Doprava zdarma{freeShippingPromo ? " ✓" : ""}
+                  </a>
+                  {cashbackDisplayLabel && (
+                    <a
+                      href="#cashback-navod"
+                      className="inline-flex items-center gap-1 rounded-full border border-green/30 bg-green/5 px-2.5 py-1 text-green-dark hover:bg-green/10 transition-colors"
+                    >
+                      <span aria-hidden="true">💰</span>
+                      Cashback {cashbackDisplayLabel}
+                    </a>
+                  )}
+                </nav>
+              )}
             </div>
           </header>
 
@@ -881,6 +927,117 @@ export default async function OfferPage({ params }: Props) {
               )}
             </dl>
           </section>
+
+          {/* E-shop 3-Intent SEO Guide: Slevový kód + Doprava zdarma + Cashback */}
+          {eshopIntent && (
+            <section
+              aria-label={`Jak ušetřit na ${offer.name}`}
+              className="mt-10 grid grid-cols-1 md:grid-cols-3 gap-4"
+            >
+              <div
+                id="slevove-kody"
+                className="rounded-xl border border-slate-200 bg-white p-5 flex flex-col justify-between"
+              >
+                <div>
+                  <h2 className="text-base font-bold text-navy flex items-center gap-1.5">
+                    <span aria-hidden="true">🎟️</span>
+                    {offer.name} slevový kód
+                  </h2>
+                  <p className="mt-2 text-xs sm:text-sm text-slate-600 leading-relaxed">
+                    {activeCodeCount > 0 ? (
+                      <>
+                        Pro {offer.name} máme pro {monthYearLower}{" "}
+                        <strong className="text-navy">
+                          {activeCodeCount}{" "}
+                          {activeCodeCount === 1
+                            ? "ověřený slevový kód"
+                            : activeCodeCount < 5
+                              ? "ověřené slevové kódy"
+                              : "ověřených slevových kódů"}
+                        </strong>
+                        . Klikněte na „Zobrazit kód“ výše a vložte jej v košíku před zaplacením.
+                      </>
+                    ) : (
+                      <>
+                        Slevové kupóny pro {offer.name} hlídáme denně ({monthYearLower}). Aktuálně ušetříte přes
+                        probíhající slevy a akce výše{cashbackDisplayLabel ? ` + cashback ${cashbackDisplayLabel}` : ""}.
+                      </>
+                    )}
+                  </p>
+                </div>
+                <Link
+                  href="/akce-a-kupony"
+                  className="mt-3 inline-flex items-center text-xs font-semibold text-green-dark hover:underline"
+                >
+                  Všechny slevové kódy →
+                </Link>
+              </div>
+
+              <div
+                id="doprava-zdarma"
+                className="rounded-xl border border-slate-200 bg-white p-5 flex flex-col justify-between"
+              >
+                <div>
+                  <h2 className="text-base font-bold text-navy flex items-center gap-1.5">
+                    <span aria-hidden="true">🚚</span>
+                    {offer.name} doprava zdarma
+                  </h2>
+                  <p className="mt-2 text-xs sm:text-sm text-slate-600 leading-relaxed">
+                    {freeShippingPromo ? (
+                      <>
+                        Aktuálně aktivní:{" "}
+                        <strong className="text-green-dark">{freeShippingPromo.title}</strong>. Otevřete akci v
+                        přehledu výše a nakupujte bez poštovného.
+                      </>
+                    ) : (
+                      <>
+                        Chcete na {offer.name} ušetřit za poštovné? Sledujeme limity pro dopravu zdarma i časově
+                        omezené akce typu Dny dopravy zdarma.
+                      </>
+                    )}
+                  </p>
+                </div>
+                <Link
+                  href="/doprava-zdarma"
+                  className="mt-3 inline-flex items-center text-xs font-semibold text-green-dark hover:underline"
+                >
+                  E-shopy s dopravou zdarma →
+                </Link>
+              </div>
+
+              <div
+                id="cashback-navod"
+                className="rounded-xl border border-slate-200 bg-white p-5 flex flex-col justify-between"
+              >
+                <div>
+                  <h2 className="text-base font-bold text-navy flex items-center gap-1.5">
+                    <span aria-hidden="true">💰</span>
+                    {offer.name} cashback
+                  </h2>
+                  <p className="mt-2 text-xs sm:text-sm text-slate-600 leading-relaxed">
+                    {cashbackDisplayLabel ? (
+                      <>
+                        Proklikněte se přes BONUSLY na {offer.name} a získejte{" "}
+                        <strong className="text-green-dark">cashback {cashbackDisplayLabel}</strong> zpět z každé
+                        potvrzené objednávky do své peněženky ({monthYear}).
+                      </>
+                    ) : (
+                      <>
+                        Partner {offer.name} aktuálně cashback neumožňuje. Využijte však naplno všechny ověřené
+                        slevové akce, výprodeje a kupóny zdarma.
+                      </>
+                    )}
+                  </p>
+                </div>
+                <Link
+                  href="/jak-funguje-cashback"
+                  className="mt-3 inline-flex items-center text-xs font-semibold text-green-dark hover:underline"
+                >
+                  Jak funguje cashback →
+                </Link>
+              </div>
+            </section>
+          )}
 
           {/* Editorial Description */}
           <section className="mt-10">

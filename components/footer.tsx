@@ -19,6 +19,7 @@ const footerLinks = {
   informace: [
     { href: "/nabidky", label: "Všechny nabídky" },
     { href: "/akce-a-kupony", label: "Akce a slevové kódy" },
+    { href: "/doprava-zdarma", label: "Doprava zdarma v e-shopech" },
     { href: "/nastroje", label: "Finanční nástroje & kalkulačky" },
     { href: "/nastroje/hypotecni-kalkulacka", label: "Hypoteční kalkulačka 2026" },
     { href: "/kalkulacka-bonusu", label: "Kalkulačka bonusů 2026" },
@@ -39,6 +40,7 @@ const footerLinks = {
     { href: "/cookies", label: "Cookies" },
   ],
   oblibene: [
+    { href: "/nabidky/lidl", label: "Lidl-shop.cz" },
     { href: "/nabidky/lounge-by-zalando", label: "Lounge by Zalando" },
     { href: "/nabidky/aliexpress", label: "AliExpress" },
     { href: "/nabidky/raiffeisenbank", label: "Raiffeisenbank" },
