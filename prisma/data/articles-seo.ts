@@ -1397,4 +1397,141 @@ Ideálně v první polovině prosince. Přírodní bylinné směsi a oleje z Bar
 ### Jak rychle se mi připsaný cashback objeví na účtu BONUSLY?
 Po odeslání objednávky se transakce v přehledu vašeho účtu zobrazí obvykle během několika minut až **48 hodin** jako čekající na schválení. Po uplynutí zákonné lhůty pro vrácení zboží a potvrzení obchodem se peníze uvolní k bezplatné výplatě na váš bankovní účet.`,
   },
+  {
+    slug: "vanocni-slevove-kody-prosinec-2026-cashback",
+    title:
+      "Vánoční slevové kódy prosinec 2026: 25+ ověřených kupónů až -42 % + cashback",
+    excerpt:
+      "Hledáte funkční vánoční slevové kódy na prosinec 2026 bez neplatných kupónů z agregátů? Přinášíme přes 25 ověřených kódů se slevou až 42 % na dárky, elektro, módu, šperky i kávu — navíc kombinovatelných s 50/50 cashbackem přes BONUSLY.",
+    featuredImage: "/blog/vanocni-slevove-kody-prosinec-2026-cashback.jpg",
+    categorySlug: "bonusy",
+    authorSlug: "adam-macha",
+    offerSlug: "eppi",
+    publishedAt: "2026-12-04",
+    featured: true,
+    draft: false,
+    keywords: [
+      "vánoční slevové kódy prosinec 2026",
+      "slevové kódy na vánoční dárky 2026",
+      "vánoční kupóny e-shopy cashback",
+      "slevový kód gorenje trenýrkárna eppi",
+      "jak kombinovat slevový kód a cashback",
+      "bonusly akce a kupóny prosinec",
+    ],
+    seoTitle: "Vánoční slevové kódy prosinec 2026: Až -42 %",
+    seoDescription:
+      "Přehled 25+ ověřených vánočních slevových kódů na prosinec 2026 se slevou až 42 % — navíc kombinovatelných s 50/50 cashbackem přes BONUSLY.cz.",
+    content: `
+Každý prosinec se opakuje stejný scénář: naplníte košík vánočními dárky, před zaplacením vyhledáte *„název e-shopu slevový kód“* a během deseti minut vyzkoušíte několik nefunkčních kupónů z anonymních slevových agregátů. Výsledek? Ztracený čas — a návštěva cizího kupónového webu navíc často přepíše měřicí cookie a zruší nárok na vrácení peněz.
+
+Na **BONUSLY.cz** proto držíme pravidlo nulových falešných kódů. Všechny kupóny v sekci [Akce a ověřené slevové kódy](/akce-a-kupony) pocházejí přímo z partnerských programů e-shopů, mají ověřené datum platnosti a u zapojených obchodů se **plně sčítají s naším 50/50 cashbackem** (polovinu provize vracíme v korunách na váš účet — princip popisujeme na stránce [Jak funguje cashback 50/50](/jak-funguje-cashback)).
+
+Dnes je **4. prosince 2026** — před námi je mikulášský víkend a hlavní předvánoční nákupní špička. Přinášíme výběr **nejvýhodnějších platných prosincových slevových kódů** podle expirace i kategorií, včetně modelového rozpočtu úspory v Kč.
+
+## Rychlý rozpočet v Kč: Kolik ušetříte spojením kupónu a cashbacku?
+
+Podívejte se na modelový vánoční košík jedné české rodiny v prosinci 2026. U všech pěti e-shopů níže platí slevový kód v košíku i 50/50 cashback současně:
+
+| Kategorie dárků | Ověřený e-shop | Aktivní prosincový kód | Sleva v košíku | Cashback přes BONUSLY | Celková úspora |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Šperk (6 000 Kč)** | Eppi.cz | \`XMAS15\` (-15 %) | **-900 Kč** | **+255 Kč** (5 % z 5 100 Kč) | **1 155 Kč** |
+| **Malé spotřebiče (5 000 Kč)** | Gorenje.cz | \`MALESPOTREBICE30-AFF\` (-30 %) | **-1 500 Kč** | **+53 Kč** (1,5 % z 3 500 Kč) | **1 553 Kč** |
+| **Prádlo a ponožky (2 500 Kč)** | Trenýrkárna.cz | \`SNEHULAK26\` (-26 %) | **-650 Kč** | **+139 Kč** (až 7,5 % z 1 850 Kč) | **789 Kč** |
+| **Dětská výbava (3 000 Kč)** | Kiddo-World.cz | \`XMAS20\` (-20 % do 15. 12.) | **-600 Kč** | **+180 Kč** (7,5 % z 2 400 Kč) | **780 Kč** |
+| **Fitness balíček (3 000 Kč)** | Myprotein CZ SK | \`MP42EHUB\` (-42 %) | **-1 260 Kč** | **+70 Kč** (4 % z 1 740 Kč) | **1 330 Kč** |
+| **Celkem (19 500 Kč)** | **5 e-shopů** | **5 ověřených kódů** | **-4 910 Kč** | **+697 Kč zpět** | **5 607 Kč ušetřeno** |
+
+Vlastní vánoční seznam si můžete během chvilky spočítat v naší [Kalkulačce bonusů a cashbacku](/kalkulacka-bonusu).
+
+---
+
+## 1. Kódy s nejbližší expirací (6. až 20. 12. 2026)
+
+Několik silných prosincových kódů má krátkou platnost navázanou na Mikuláše nebo adventní týdny:
+
+- **[Cool-coffee.cz](/nabidky/cool-coffee) — kód \`MIKULAS12\` (do 6. 12. 2026):** Tento víkend získáte **12 % slevu na celý sortiment** kávy a čajů, kávu zdarma nad 1 500 Kč a **4 % cashback**.
+- **[KVelektro.cz](/nabidky/kvelektro) — kódy \`AFP10N26\` a \`AFP05N26\` (do 7. 12. 2026):** Osvětlení a nářadí se slevou **5 % nad 1 500 Kč** (\`AFP05N26\`) nebo **10 % nad 3 000 Kč** (\`AFP10N26\`) + **cashback až 5 %**.
+- **Diablo Chairs — kód \`HOHO10\` (do 8. 12. 2026):** Extra **10 % sleva** na vybrané herní a kancelářské židle + **2,25 % cashback**.
+- **[Lékárna.cz](/nabidky/lekarna) — kód \`B13BOX\` (do 9. 12. 2026) a zimní série do 31. 12.:** Do 9. prosince platí **13 % sleva** na lahve a boxy B.BOX i kousátka Jellystone. Do **16. 12. 2026** využijete kódy \`FLECTOR10\` a \`CONDROSULF10\` (-10 % na klouby), do konce roku \`STADA15\` (-15 % na doplňky stravy) a \`DOPRAVA12\` (doprava zdarma nad 500 Kč) + **cashback až 3 %**.
+- **[francobene.cz](/nabidky/francobene) — kód \`DAREK40\` (do 13. 12. 2026):** **40 % sleva na vše** na bytové dekorace a doplňky (poté běží \`SLEVA100\` na 100 Kč nad 500 Kč) + **až 7,5 % cashback**.
+- **[Kiddo-World.cz](/nabidky/kiddo-world) — kód \`XMAS20\` (do 15. 12. 2026):** Vánoční **20 % sleva** na hračky a dětskou výbavu (navazuje kód \`VIP15\` na -15 %) + **7,5 % cashback**.
+- **[Zdravá obuv](/nabidky/zdrava-obuv) — kód \`dárky\` (do 16. 12. 2026):** **6 % sleva na celý sortiment** pohodlné obuvi pro děti i seniory + **až 3 % cashback**.
+- **[Moonchocolate.eu](/nabidky/moonchocolate) — kódy \`Sleva10\` a \`Sleva5\` (do 17. 12. 2026):** Česká čokoláda bez palmového oleje se slevou **5 % nad 500 Kč** nebo **10 % nad 1 000 Kč** + **6 % cashback**.
+- **Tradetex.cz — kód \`150VANOCE\` (do 18. 12. 2026)** a **KlubZdraví.cz — kód \`DYNE20\` (do 20. 12. 2026):** Sleva **150 Kč** na bytový textil nad 1 699 Kč a vánoční balíčky Walmark pro seniory (u obou **3 % cashback**).
+
+---
+
+## 2. Elektronika a spotřebiče (platnost do 31. 12. 2026)
+
+U techniky a domácích spotřebičů jsou košíky nejdražší, takže spojení slevového kódu s cashbackem tady vrací nejvíce korun:
+
+- **[Gorenje.cz](/nabidky/gorenje) — kódy \`MALESPOTREBICE30-AFF\` a další (do 31. 12. 2026):** Oficiální e-shop nabízí kódy kombinovatelné s **1,5 % cashbackem**: **\`MALESPOTREBICE30-AFF\`** (-30 % na malé spotřebiče), **\`TROUBY30-AFF\`** (-30 % na trouby), **\`MIKROVLNY25-AFF\`** (-25 % na mikrovlnky), **\`LEDNICE20-AFF\`** a **\`MYCKY20-AFF\`** (-20 % na velké spotřebiče) a **\`PRACKY15-AFF\`** (-15 % na pračky).
+- **[JBL.cz](/nabidky/jbl) — kód \`if2w4t\` (do 31. 1. 2027):** Sluchátka a Bluetooth reproduktory s **15 % slevou na všechen nezlevněný sortiment** + **2,4 % cashback**.
+- **[iPhoneMarket.cz](/nabidky/iphonemarket) — kód \`SLEVA400\` (do 31. 12. 2026):** Zánovní iPhony se zárukou o **400 Kč levněji** (nad 2 000 Kč) + **2 % cashback**.
+- **[Počítače24.cz](/nabidky/pocitace24) — kódy \`mamslevu200\`, \`mamslevu400\`, \`mamslevu600\` (do 31. 12. 2026):** Repasované notebooky a monitory se slevou **200 Kč** (od 2 000 Kč), **400 Kč** (od 5 000 Kč) nebo **600 Kč** (nad 10 000 Kč) + **2 % cashback**.
+- **uni-max.cz — kódy \`P4T7DX\` a \`T9K3WX\` (do 31. 12. 2026):** Vybavení dílny se slevou **5 %** (\`T9K3WX\`) nebo **125 Kč nad 2 000 Kč** (\`P4T7DX\`) + **4 % cashback**.
+
+Další tipy najdete v článku [Apple a elektronika pod stromeček 2026](/blog/apple-a-elektronika-pod-stromecek-2026-cashback).
+
+---
+
+## 3. Móda, šperky, parfémy a kosmetika (až -35 % + až 7,5 % cashback)
+
+Právě v módě, špercích a kosmetice bývají provize nejvyšší, takže tu kombinace kódu a cashbacku přináší největší procentní úsporu:
+
+- **[Trenýrkárna.cz](/nabidky/trenyrkarna) — kód \`SNEHULAK26\` (do 31. 12. 2026):** Spodní prádlo a ponožky značek Styx, Calvin Klein či Happy Socks se slevou **26 % na VŠE** + **až 7,5 % cashback**.
+- **[Eppi.cz](/nabidky/eppi) — kód \`XMAS15\` (do 31. 12. 2026):** Zlaté i stříbrné šperky s diamanty skladem se slevou **15 % v košíku** + **5 % cashback**.
+- **Nefertitis.cz (\`NCZ20AF\`) a Ocelovesperky1.cz (\`DAREK26\`, oba do 31. 12. 2026):** Minerální šperky o **20 % levněji**, ocelové šperky o **10 % levněji** — u obou navíc **5 % cashback**.
+- **[Vivantis.cz](/nabidky/vivantis) — kódy \`10VIVA\` a \`OUTLET30\` (do 31. 12. 2026 / 31. 1. 2027):** Parfémy, kosmetické kazety, kabelky a hodinky s **extra slevou 10 %** (\`10VIVA\`) i na luxusní kosmetiku + **až 5,5 % cashback**.
+- **FOREO — kód \`BLKDROP35\` (do 31. 12. 2026):** Sonické čisticí přístroje pleti se slevou **35 % navíc** na zlevněné modely + **1,75 % cashback**.
+
+Další inspiraci najdete v přehledech [Vánoční dárky pro ženy 2026](/blog/vanocni-darky-pro-zeny-2026-cashback) a [Vánoční dárky pro muže 2026](/blog/vanocni-darky-pro-muze-2026-cashback).
+
+---
+
+## 4. Sport, gurmánské balíčky a zážitkové vstupenky
+
+- **[Myprotein CZ SK](/nabidky/myprotein-cz-sk) — kód \`MP42EHUB\` (do 31. 1. 2027):** Nejvyšší prosincová sleva **42 % z původních cen** (mimo vyloučené produkty) + **4 % cashback**.
+- **Exalted.com (\`AFFIL20\`) a Skinners.cz (\`cj15\`):** České fitness oblečení se slevou **20 %** (+ až 7,5 % cashback) a ponožkoboty Skinners se slevou **15 % nad 1 000 Kč** (+ 6,5 % cashback).
+- **GourmetKáva.cz (\`KAVAQ4\`) a DramRoom.cz (\`vzorek5\` / \`vzoreknavic\`, do 31. 12. 2026):** Výběrová káva se slevou **7 %** (+ až 3,5 % cashback) a degustační rumy či whisky se slevou **5 %** nebo vzorkem zdarma (+ 2,25 % cashback).
+- **vinisto.cz — kódy \`20-necas\` a \`alkohol\` (do 31. 1. 2027):** Moravská vína Nečas o **20 % levněji** nebo **5 % sleva** na destiláty + **3 % cashback**.
+- **[KvětinyExpres.cz](/nabidky/kvetinyexpres) — kód \`VANOCECJ26\` (do 31. 12. 2026):** Vánoční kytice a dárkové koše se slevou **15 %** + **7,5 % cashback**.
+- **[vstupenky.MuseumofBricks.cz](/nabidky/vstupenky-museumofbricks) — kód \`PARTNER30\` (do 31. 1. 2027):** Vstupenky do muzea LEGO se slevou **30 %** + **12 % cashback**.
+- **Audioteka.cz — kód \`AFFSLEVA5\` (do 31. 12. 2026):** **5 % sleva** na nezlevněné audioknihy + **až 5 % cashback**.
+
+Pro posílení rozpočtu bez půjček mrkněte na návod [Jak si přivydělat na vánoční dárky díky BONUSLY](/blog/jak-si-privydelat-na-vanocni-darky-diky-bonusly) a přehled [Cashback na vánoční dárky 2026](/blog/cashback-na-vanocni-darky-2026-bonusly).
+
+---
+
+## 4 pravidla, aby slevový kód nikdy nezrušil váš cashback
+
+Abyste v prosinci skutečně získali **obě výhody najednou** (okamžitou slevu v košíku i 50/50 cashback v peněžence), dodržte před placením tento krátký postup:
+
+1. **Vždy začínejte na BONUSLY.cz:** Přihlaste se ke svému účtu a do e-shopu přejděte kliknutím z nabídky nebo ze sekce **Akce a slevové kódy**.
+2. **Vypněte AdBlock a povolte cookies:** Blokátory reklam dokážou zablokovat sledovací cookie mezi BONUSLY a e-shopem. Po přesměrování na obchod cookies potvrďte a objednávku dokončete ve stejném okně.
+3. **Neotevírejte cizí kupónové portály:** Pokud těsně před zaplacením odskočíte na cizí slevový agregát nebo vložíte nepartnerský kód z náhodného webu, e-shop přiřadí provizi jinému zprostředkovateli a váš cashback zamítne.
+4. **Hlídejte si datum platnosti a minimální útratu:** Například \`AFP10N26\` vyžaduje nákup nad 3 000 Kč a \`Sleva10\` na Moonchocolate.eu nad 1 000 Kč — pokud jste těsně pod limitem, vyplatí se přihodit drobný dárek navíc.
+
+---
+
+## Často kladené otázky
+
+### Mohu všechny uvedené prosincové slevové kódy spojit s 50/50 cashbackem na BONUSLY?
+Ano. Všechny kupóny uvedené v tomto přehledu pocházejí přímo z oficiálních partnerských programů daných e-shopů, takže jsou s naším 50/50 cashbackem plně kompatibilní. Stačí se nejprve přihlásit na BONUSLY.cz, prokliknout se do obchodu a kód vložit v košíku.
+
+### Z jaké částky se cashback vypočítá, když v košíku uplatním slevový kód?
+Cashback se vždy počítá z **výsledné částky, kterou reálně zaplatíte po odečtení slevy z kupónu**, bez DPH a bez ceny dopravy. Například u šperku na Eppi.cz za 6 000 Kč po 15% slevě zaplatíte 5 100 Kč a 5 % cashback se spočítá právě z těchto 5 100 Kč (bez DPH).
+
+### Proč se mi někdy po použití slevového kódu cashback nepřipíše?
+Nejčastější příčinou bývá použití **nepartnerského kódu** z cizího kupónového webu, individuálního jednorázového poukazu z e-mailového newsletteru nebo proklik na cenový srovnávač těsně před placením. Proto vždy kopírujte kódy přímo z BONUSLY.cz a po prokliku už neotevírejte jiné slevové portály.
+
+### Které prosincové kódy končí nejdříve a neměl bych je odkládat?
+Nejkratší platnost mají mikulášský kód \`MIKULAS12\` na Cool-coffee.cz (končí **6. 12. 2026**), elektro kódy \`AFP10N26\` a \`AFP05N26\` na KVelektro.cz (**7. 12. 2026**), \`HOHO10\` na Diablo Chairs (**8. 12. 2026**) a \`B13BOX\` na Lékárna.cz (**9. 12. 2026**). Výrazný kód \`DAREK40\` (-40 %) na francobene.cz pak končí **13. 12. 2026** a \`XMAS20\` na Kiddo-World.cz **15. 12. 2026**.
+
+### Fungují prosincové slevové kódy i na již zlevněné vánoční zboží?
+Záleží na konkrétním e-shopu a podmínkách kupónu. Například \`SNEHULAK26\` na Trenýrkárna.cz nebo \`NCZ20AF\` na Nefertitis.cz platí na celý sortiment, zatímco \`if2w4t\` na JBL.cz nebo \`AFFSLEVA5\` na Audioteka.cz platí pouze na nezlevněné položky. Přesné podmínky vždy vidíte v detailu dané akce na BONUSLY.cz.
+
+### Jak dlouho trvá schválení a výplata cashbacku z prosincových nákupů?
+Po odeslání objednávky se transakce ve vaší BONUSLY peněžence zobrazí zpravidla během **30 minut až 48 hodin** jako čekající na schválení. Jakmile uplyne zákonná 14denní (případně prodloužená vánoční) lhůta pro vrácení zboží a e-shop nákup potvrdí, peníze se uvolní k bezplatné výplatě na váš bankovní účet.`,
+  },
 ];
