@@ -2,10 +2,12 @@ import Link from "next/link";
 import { prisma } from "@/lib/db";
 import { CashoutActions } from "./vybery/cashout-actions";
 import { SyncCouponsButton } from "./sync-coupons-button";
+import { ClicksOverview, type AdminClickRow } from "./clicks-overview";
 import { CashoutStatus } from "@prisma/client";
 
 export default async function AdminDashboard() {
   const now = new Date();
+  const thirtyDaysAgo = new Date(now.getTime() - 30 * 24 * 60 * 60 * 1000);
   const couponSyncEnabled = Boolean(
     process.env.EHUB_API_KEY?.trim() || process.env.CJ_PERSONAL_ACCESS_TOKEN?.trim()
   );
@@ -20,7 +22,7 @@ export default async function AdminDashboard() {
     userCount,
     pendingCashouts,
     totalBalanceAgg,
-    recentClicks,
+    recentClicks30d,
   ] = await Promise.all([
     prisma.offer.count({ where: { active: true } }),
     prisma.offerPromo.count({
@@ -44,11 +46,32 @@ export default async function AdminDashboard() {
     }),
     prisma.user.aggregate({ _sum: { balance: true } }),
     prisma.click.findMany({
-      include: { offer: { select: { name: true } } },
+      where: { createdAt: { gte: thirtyDaysAgo } },
+      select: {
+        id: true,
+        createdAt: true,
+        referrer: true,
+        utmCampaign: true,
+        userAgent: true,
+        offer: { select: { name: true, slug: true, partnerNetwork: true } },
+        user: { select: { email: true } },
+      },
       orderBy: { createdAt: "desc" },
-      take: 8,
+      take: 2500,
     }),
   ]);
+
+  const serializedClicks: AdminClickRow[] = recentClicks30d.map((c) => ({
+    id: c.id,
+    createdAt: c.createdAt.toISOString(),
+    referrer: c.referrer,
+    utmCampaign: c.utmCampaign,
+    userAgent: c.userAgent,
+    userEmail: c.user?.email ?? null,
+    offerName: c.offer.name,
+    offerSlug: c.offer.slug,
+    partnerNetwork: c.offer.partnerNetwork,
+  }));
 
   const totalBalance = totalBalanceAgg._sum.balance || 0;
 
@@ -95,61 +118,39 @@ export default async function AdminDashboard() {
         ))}
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-        {/* Čekající žádosti o výběr */}
-        <div className="rounded-2xl border border-slate-200 bg-white shadow-sm overflow-hidden">
-          <div className="px-5 py-4 border-b border-slate-100 flex items-center justify-between">
-            <h3 className="font-semibold text-navy flex items-center gap-2">
-              <span>⏳</span> Čekající žádosti o výběr
-            </h3>
-            <Link href="/admin/vybery" className="text-xs text-green-dark hover:text-green font-semibold">
-              Zobrazit všechny →
-            </Link>
-          </div>
+      {/* Interaktivní přehled prokliků podle data a času */}
+      <ClicksOverview clicks={serializedClicks} totalAllTime={clickCount} nowIso={now.toISOString()} />
 
-          {pendingCashouts.length === 0 ? (
-            <div className="px-5 py-8 text-center text-xs text-slate-400">
-              Žádné čekající žádosti o výběr. Všechny jsou vyřízené.
-            </div>
-          ) : (
-            <div className="divide-y divide-slate-100">
-              {pendingCashouts.map((req) => (
-                <div key={req.id} className="p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                  <div>
-                    <div className="font-semibold text-navy text-xs sm:text-sm">{req.user.email}</div>
-                    <div className="text-xs text-slate-500 font-mono">
-                      Účet: {req.bankAccount} • {req.amount.toLocaleString("cs-CZ")} Kč
-                    </div>
-                  </div>
-                  <CashoutActions cashoutId={req.id} amount={req.amount} />
-                </div>
-              ))}
-            </div>
-          )}
+      {/* Čekající žádosti o výběr */}
+      <div className="rounded-2xl border border-slate-200 bg-white shadow-sm overflow-hidden">
+        <div className="px-5 py-4 border-b border-slate-100 flex items-center justify-between">
+          <h3 className="font-semibold text-navy flex items-center gap-2">
+            <span>⏳</span> Čekající žádosti o výběr
+          </h3>
+          <Link href="/admin/vybery" className="text-xs text-green-dark hover:text-green font-semibold">
+            Zobrazit všechny →
+          </Link>
         </div>
 
-        {/* Poslední kliknutí */}
-        <div className="rounded-2xl border border-slate-200 bg-white shadow-sm overflow-hidden">
-          <div className="px-5 py-4 border-b border-slate-100">
-            <h3 className="font-semibold text-navy flex items-center gap-2">
-              <span>🖱️</span> Poslední kliknutí na nabídky
-            </h3>
+        {pendingCashouts.length === 0 ? (
+          <div className="px-5 py-8 text-center text-xs text-slate-400">
+            Žádné čekající žádosti o výběr. Všechny jsou vyřízené.
           </div>
+        ) : (
           <div className="divide-y divide-slate-100">
-            {recentClicks.length === 0 ? (
-              <div className="px-5 py-8 text-center text-xs text-slate-400">Zatím žádná kliknutí.</div>
-            ) : (
-              recentClicks.map((click) => (
-                <div key={click.id} className="px-5 py-3 flex items-center justify-between text-xs">
-                  <span className="font-medium text-navy">{click.offer.name}</span>
-                  <span className="text-slate-400">
-                    {new Date(click.createdAt).toLocaleString("cs-CZ")}
-                  </span>
+            {pendingCashouts.map((req) => (
+              <div key={req.id} className="p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div>
+                  <div className="font-semibold text-navy text-xs sm:text-sm">{req.user.email}</div>
+                  <div className="text-xs text-slate-500 font-mono">
+                    Účet: {req.bankAccount} • {req.amount.toLocaleString("cs-CZ")} Kč
+                  </div>
                 </div>
-              ))
-            )}
+                <CashoutActions cashoutId={req.id} amount={req.amount} />
+              </div>
+            ))}
           </div>
-        </div>
+        )}
       </div>
     </div>
   );
