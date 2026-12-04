@@ -19,6 +19,11 @@ export default function robots(): MetadataRoute.Robots {
           "/prihlaseni/overeni",
         ],
       },
+      {
+        userAgent: ["meta-externalagent", "facebookexternalhit", "GPTBot", "ClaudeBot", "Bytespider"],
+        allow: "/",
+        disallow: ["/go", "/admin", "/api", "/dashboard"],
+      },
     ],
     sitemap: `${baseUrl}/sitemap_index.xml`,
   };

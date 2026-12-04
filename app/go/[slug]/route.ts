@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { prisma } from "@/lib/db";
 import { auth } from "@/auth";
+import { createBotBlockedResponse, isAffiliateRedirectBot } from "@/lib/bot-guard";
 import {
   isEhubUrl,
   appendEhubTracking,
@@ -14,6 +15,10 @@ export async function GET(
   request: NextRequest,
   { params }: { params: Promise<{ slug: string }> }
 ) {
+  if (isAffiliateRedirectBot(request).blocked) {
+    return createBotBlockedResponse();
+  }
+
   const { slug } = await params;
 
   const offer = await prisma.offer.findUnique({
@@ -88,5 +93,8 @@ export async function GET(
     });
   }
 
-  return NextResponse.redirect(targetUrl);
+  const response = NextResponse.redirect(targetUrl);
+  response.headers.set("X-Robots-Tag", "noindex, nofollow");
+  response.headers.set("Cache-Control", "no-store, no-cache, must-revalidate");
+  return response;
 }
