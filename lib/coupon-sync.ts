@@ -578,20 +578,30 @@ export async function syncCjCoupons(
           "records-per-page": "100",
           "page-number": String(page),
         });
-        const res = await fetch(
-          `https://link-search.api.cj.com/v2/link-search?${params.toString()}`,
-          {
-            headers: {
-              Authorization: `Bearer ${token}`,
-              Accept: "application/xml",
-            },
-            cache: "no-store",
+        let res: Response | null = null;
+        for (let attempt = 1; attempt <= 2; attempt++) {
+          res = await fetch(
+            `https://link-search.api.cj.com/v2/link-search?${params.toString()}`,
+            {
+              headers: {
+                Authorization: `Bearer ${token}`,
+                Accept: "application/xml",
+              },
+              cache: "no-store",
+            }
+          );
+          if (res.ok) break;
+          if (attempt < 2 && (res.status === 401 || res.status === 429 || res.status >= 500)) {
+            await new Promise((resolve) => setTimeout(resolve, 1500));
+            continue;
           }
-        );
+          break;
+        }
 
-        if (!res.ok) {
-          const body = await res.text().catch(() => "");
-          throw new Error(`CJ Link Search API HTTP ${res.status}: ${body.slice(0, 140)}`);
+        if (!res || !res.ok) {
+          const status = res?.status ?? 0;
+          const body = res ? await res.text().catch(() => "") : "";
+          throw new Error(`CJ Link Search API HTTP ${status}: ${body.slice(0, 140)}`);
         }
 
         const xml = await res.text();
@@ -603,6 +613,7 @@ export async function syncCjCoupons(
         }
 
         if (links.length < 100) break;
+        await new Promise((resolve) => setTimeout(resolve, 250));
       }
     }
   } catch (err) {

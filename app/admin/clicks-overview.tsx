@@ -86,6 +86,15 @@ function formatReferrerPath(referrer: string | null): string {
   }
 }
 
+function formatNetworkLabel(network: string | null): string {
+  const key = (network || "").trim().toLowerCase();
+  if (key === "ehub") return "eHUB";
+  if (key === "cj" || key === "cj.com") return "CJ.com";
+  if (key === "espoluprace") return "eSpolupráce";
+  if (key === "direct") return "Přímá";
+  return network?.trim() || "Ostatní";
+}
+
 function buildLastNDaysKeys(days: number, nowMs: number): string[] {
   const keys: string[] = [];
   for (let i = days - 1; i >= 0; i--) {
@@ -116,7 +125,7 @@ export function ClicksOverview({ clicks, totalAllTime, nowIso }: ClicksOverviewP
         ...c,
         dayKey: getPragueDateKey(c.createdAt),
         hour: getPragueHour(c.createdAt),
-        network: c.partnerNetwork || "Ostatní",
+        network: formatNetworkLabel(c.partnerNetwork),
       })),
     [clicks]
   );

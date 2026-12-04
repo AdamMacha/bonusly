@@ -45,6 +45,12 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.bonusly.cz" }],
+        destination: "https://bonusly.cz/:path*",
+        permanent: true,
+      },
+      {
         source: "/kategorie/karty",
         destination: "/kategorie/banky",
         permanent: true,

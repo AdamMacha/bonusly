@@ -167,14 +167,14 @@ export default async function AdminProvizePage() {
             <thead className="bg-slate-50 text-slate-500 uppercase tracking-wider border-b border-slate-100">
               <tr>
                 <th className="px-4 py-3 font-semibold">Partner</th>
-                <th className="px-4 py-3 font-semibold">eHUB ID</th>
-                <th className="px-4 py-3 font-semibold">Naše provize</th>
-                <th className="px-4 py-3 font-semibold text-center">Cashback</th>
-                <th className="px-4 py-3 font-semibold">Podíl / Štítek pro uživatele</th>
-                <th className="px-4 py-3 font-semibold text-right">Kliky</th>
-                <th className="px-4 py-3 font-semibold text-right">Hrubá provize</th>
-                <th className="px-4 py-3 font-semibold text-right">Zisk BONUSLY</th>
-                <th className="px-4 py-3 font-semibold text-right">Akce</th>
+                <th className="px-3 py-2.5 font-semibold">eHUB ID</th>
+                <th className="px-3 py-2.5 font-semibold">Provize</th>
+                <th className="px-3 py-2.5 font-semibold text-center">Cashback</th>
+                <th className="px-3 py-2.5 font-semibold">Štítek uživatele</th>
+                <th className="px-3 py-2.5 font-semibold text-right">Kliky</th>
+                <th className="px-3 py-2.5 font-semibold text-right whitespace-nowrap">Hrubá prov.</th>
+                <th className="px-3 py-2.5 font-semibold text-right whitespace-nowrap">Zisk</th>
+                <th className="px-3 py-2.5 font-semibold text-right">Akce</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-slate-100">
@@ -183,17 +183,17 @@ export default async function AdminProvizePage() {
                 const effShare = offer.cashbackSharePct ?? defaultSharePct;
                 return (
                   <tr key={offer.id} className="hover:bg-slate-50/60">
-                    <td className="px-4 py-3">
+                    <td className="px-3 py-2.5">
                       <div className="font-semibold text-navy">{offer.name}</div>
                       <div className="text-[11px] text-slate-400">{offer.category.name}</div>
                     </td>
-                    <td className="px-4 py-3 font-mono text-slate-500">
+                    <td className="px-3 py-2.5 font-mono text-slate-500">
                       {offer.ehubCampaignId || "—"}
                     </td>
-                    <td className="px-4 py-3 text-slate-700 font-medium">
+                    <td className="px-3 py-2.5 text-slate-700 font-medium whitespace-nowrap">
                       {offer.partnerCommissionRate || "—"}
                     </td>
-                    <td className="px-4 py-3 text-center">
+                    <td className="px-3 py-2.5 text-center">
                       {offer.cashbackAllowed ? (
                         <span className="inline-flex rounded-full bg-emerald-50 border border-emerald-200 px-2 py-0.5 text-[11px] font-bold text-emerald-700">
                           Povolen
@@ -204,13 +204,13 @@ export default async function AdminProvizePage() {
                         </span>
                       )}
                     </td>
-                    <td className="px-4 py-3">
+                    <td className="px-3 py-2.5">
                       {offer.cashbackAllowed ? (
                         <div>
                           <span className="font-semibold text-emerald-700">
                             {offer.userCashbackLabel || `${effShare} % z provize`}
                           </span>
-                          <span className="ml-1.5 text-[11px] text-slate-400">
+                          <span className="ml-1 text-[11px] text-slate-400">
                             ({effShare} %)
                           </span>
                         </div>
@@ -218,16 +218,16 @@ export default async function AdminProvizePage() {
                         <span className="text-slate-400">—</span>
                       )}
                     </td>
-                    <td className="px-4 py-3 text-right text-slate-600">
+                    <td className="px-3 py-2.5 text-right text-slate-600 whitespace-nowrap">
                       {offer._count.clicks}
                     </td>
-                    <td className="px-4 py-3 text-right font-semibold text-navy">
+                    <td className="px-3 py-2.5 text-right font-semibold text-navy whitespace-nowrap">
                       {agg ? `${agg.gross.toLocaleString("cs-CZ")} Kč` : "0 Kč"}
                     </td>
-                    <td className="px-4 py-3 text-right font-semibold text-emerald-700">
+                    <td className="px-3 py-2.5 text-right font-semibold text-emerald-700 whitespace-nowrap">
                       {agg ? `${agg.profit.toLocaleString("cs-CZ")} Kč` : "0 Kč"}
                     </td>
-                    <td className="px-4 py-3 text-right">
+                    <td className="px-3 py-2.5 text-right whitespace-nowrap">
                       <Link
                         href={`/admin/nabidky/${offer.id}`}
                         className="font-semibold text-navy hover:text-green-dark"
