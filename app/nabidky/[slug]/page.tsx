@@ -326,19 +326,23 @@ export default async function OfferPage({ params }: Props) {
     ...(schemaType === "Product"
       ? { brand: { "@type": "Brand", name: offer.name } }
       : { provider: { "@type": "Organization", name: offer.name } }),
-    ...(offer.bonus && {
-      offers: {
-        "@type": "Offer",
-        name: offer.bonus,
-        description: offer.bonusDescription || offer.bonus,
-        url: pageUrl,
-        availability: "https://schema.org/InStock",
-        ...(isFreeAccountCategory && { price: "0", priceCurrency: "CZK" }),
-        ...(latestPromoValidUntil && {
-          validThrough: latestPromoValidUntil.toISOString().split("T")[0],
-        }),
-      },
-    }),
+    // Google Merchant Listings vyžaduje u Product -> offers povinnou cenu (price).
+    // U e-shopů neprodáváme konkrétní produkt, proto `offers` emitujeme jen pro bezplatné finanční/účtové kategorie (price: "0").
+    ...(offer.bonus &&
+      isFreeAccountCategory && {
+        offers: {
+          "@type": "Offer",
+          name: offer.bonus,
+          description: offer.bonusDescription || offer.bonus,
+          url: pageUrl,
+          availability: "https://schema.org/InStock",
+          price: "0",
+          priceCurrency: "CZK",
+          ...(latestPromoValidUntil && {
+            validThrough: latestPromoValidUntil.toISOString().split("T")[0],
+          }),
+        },
+      }),
     ...(userReviewCount > 0 &&
       userRatingAvg !== null && {
         aggregateRating: {
