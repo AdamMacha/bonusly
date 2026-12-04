@@ -90,6 +90,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   else document.head.appendChild(s);
 })();`}
         </Script>
+        <Script
+          id="trustpilot-widget-script"
+          src="https://widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js"
+          strategy="afterInteractive"
+        />
         <GaTracker />
         <GuestCashbackInterstitial />
         <ReferralTracker />

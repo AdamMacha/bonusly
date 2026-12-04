@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { SocialLinks } from "./social-links";
+import { TrustpilotWidget } from "./trustpilot-widget";
 
 const footerLinks = {
   kategorie: [
@@ -145,6 +146,21 @@ export function Footer() {
                 {link.label}
               </Link>
             ))}
+          </div>
+        </div>
+
+        {/* Trustpilot Review Collector */}
+        <div className="mt-8 pt-6 border-t border-white/5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <p className="text-xs font-semibold uppercase tracking-wider text-slate-300">
+              Ohodnoťte BONUSLY.cz na Trustpilotu
+            </p>
+            <p className="text-xs text-slate-400 mt-0.5">
+              Ušetřili jste s námi? Vaše recenze pomůže dalším uživatelům.
+            </p>
+          </div>
+          <div className="rounded-xl bg-white px-4 py-2 w-full sm:w-auto sm:min-w-[260px]">
+            <TrustpilotWidget />
           </div>
         </div>
 
