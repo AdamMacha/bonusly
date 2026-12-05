@@ -1534,4 +1534,147 @@ Záleží na konkrétním e-shopu a podmínkách kupónu. Například \`SNEHULAK
 ### Jak dlouho trvá schválení a výplata cashbacku z prosincových nákupů?
 Po odeslání objednávky se transakce ve vaší BONUSLY peněžence zobrazí zpravidla během **30 minut až 48 hodin** jako čekající na schválení. Jakmile uplyne zákonná 14denní (případně prodloužená vánoční) lhůta pro vrácení zboží a e-shop nákup potvrdí, peníze se uvolní k bezplatné výplatě na váš bankovní účet.`,
   },
+  {
+    slug: "jak-usetrit-na-vanocni-dovolene-a-horach-2026-cashback",
+    title:
+      "Jak ušetřit na vánoční dovolené a horách 2026: Cashback až 20 % na zájezdy, vlaky i výbavu",
+    excerpt:
+      "Chystáte se na vánoční lyžování, Silvestr na horách nebo zimní únik za sluncem? Ukážeme vám, jak v prosinci 2026 ušetřit několik tisíc korun na zájezdech, jízdenkách Leo Express, cestovním pojištění, zimní výbavě i platbách v eurech přes BONUSLY.",
+    featuredImage: "/blog/jak-usetrit-na-vanocni-dovolene-a-horach-2026-cashback.jpg",
+    categorySlug: "nakupy-a-volny-cas",
+    authorSlug: "adam-macha",
+    offerSlug: "cedok",
+    publishedAt: "2026-12-05",
+    featured: true,
+    draft: false,
+    keywords: [
+      "vánoční dovolená na horách 2026",
+      "jak ušetřit na zimní dovolené",
+      "lyžování alpy cashback slevy",
+      "cestovní pojištění na hory sleva 2026",
+      "leo express slevový kód prosinec 2026",
+      "revolut platby v eurech hory",
+    ],
+    seoTitle: "Vánoční dovolená a hory 2026: Cashback až 20 %",
+    seoDescription:
+      "Plánujete Vánoce na horách, Silvestr nebo zimní únik za teplem? Zjistěte, jak přes BONUSLY ušetřit tisíce na zájezdech, vlacích, pojištění i ski výbavě.",
+    content: `
+Vánoční svátky na zasněžených horách, silvestrovský wellness pobyt nebo lednový únik za sluncem znějí skvěle až do chvíle, kdy začnete sčítat všechny položky: ubytování nebo zájezd, cestu autem či vlakem, skipasy, zimní bundy pro děti, pojištění léčebných výloh na sjezdovku a nakonec i nevýhodné směny korun na eura. U čtyřčlenné rodiny se zimní dovolená v prosinci 2026 snadno vyšplhá na **35 000 až 70 000 Kč** — a i víkend v Krkonoších či Tatrách ve dvou dnes stojí přes patnáct tisíc.
+
+Dobrá zpráva je, že právě u dražších cestovních výdajů vrací **BONUSLY.cz** nejvyšší částky v korunách. Díky našemu férovému modelu **50/50 cashback** (přesně polovinu partnerské provize vracíme do vaší peněženky — podrobnosti najdete na stránce [Jak funguje cashback 50/50](/jak-funguje-cashback)) a ověřeným prosincovým kupónům ze sekce [Akce a slevové kódy](/akce-a-kupony) dokážete z rozpočtu zimní cesty dostat zpět **2 000 až 6 000 Kč**, aniž byste slevili z komfortu.
+
+Připravili jsme kompletní praktický plán rozdělený podle jednotlivých kroků zimní cesty — od výběru pobytu přes dopravu, pojištění a lyžařské oblečení až po placení v zahraničí.
+
+## Kolik reálně ušetříte na vánoční dovolené? (Rozpočet v Kč)
+
+Podívejte se na modelový rozpočet zimní dovolené (například týden na horách v Alpách nebo v českých či slovenských horách, případně zimní letecký zájezd) při objednání všech částí přes BONUSLY v prosinci 2026:
+
+| Položka zimní dovolené | Orientační útrata | Ověřený partner přes BONUSLY | Aktuální výhoda / kód | Odhadovaná úspora & cashback |
+| :--- | :--- | :--- | :--- | :--- |
+| **Zájezd / pobyt na horách** | 32 000 Kč | Čedok.cz, Atis.cz, TUI.cz | Cashback **1,9 – 2,4 %** z ceny | **608–768 Kč zpět** |
+| **Vlak na hory pro 2–4 osoby** | 3 200 Kč | Leo Express | Kód \`10LEOVLAK\` (**-10 %**) + **2,5 %** | **320 Kč sleva + 72 Kč zpět** |
+| **Cestovní pojištění (sjezdovky)** | 1 800 Kč | ČSOB Pojišťovna, ePojištění.cz | **20 %** online sleva / až **7,5 %** CB | **360 Kč sleva + až 135 Kč zpět** |
+| **Lyžařské bundy, hole & merino** | 10 000 Kč | Kilpi.cz, Swix.cz, Nejoutdoor.cz | Kód \`VA10\` (-10 %) + **2,4 – 5,5 %** | **až 1 000 Kč sleva + 240–550 Kč** |
+| **Zimní pneu / servis před cestou** | 8 000 Kč | Bestdrive.cz, Originálnípneu.cz | Klub **-10 %** + **1,1 – 2,5 %** CB | **až 200 Kč zpět** (+ servisní sleva) |
+| **Platby v EUR + hotelová Wi-Fi** | 15 000 Kč + VPN | Revolut, NordVPN | **500 Kč odměna** + **20 %** cashback | **500 Kč + 350–600 Kč na kurzech** |
+| **Celkový efekt na jednu cestu** | **~70 000 Kč** | **Kompletní cestovní balíček** | **Slevy + 50/50 cashback** | **přes 3 500 Kč ušetřeno** |
+
+> **Spočítejte si vlastní scénář:** Zadejte své plánované předvánoční nákupy a bonusy do interaktivní [Kalkulačky bonusů a cashbacku](/kalkulacka-bonusu) a během půl minuty zjistíte, kolik korun dostanete zpět.
+
+---
+
+## 1. Zájezdy na hory, wellness v ČR i zimní únik za teplem (Cashback 1,9–2,4 %)
+
+Právě u dovolených a pobytů bývají ceny v řádu desítek tisíc korun, takže každé procento vrácené zpět představuje stovky až tisíce korun v kapse. V prosinci 2026 máte na BONUSLY tři silné cestovní partnery s aktivním 50/50 cashbackem:
+
+- **[Atis.cz](/nabidky/atis) (cashback 2,4 %):** Koncesovaná česká cestovní kancelář s více než 34letou tradicí, která je dlouhodobě specialistou na **pobyty v českých a slovenských horách, lázně, wellness hotely, rodinné pobyty i lyžování v Alpách**. U vánočního nebo silvestrovského pobytu pro rodinu za 25 000 Kč vám 2,4 % cashback vrátí rovných **600 Kč zpět**.
+- **[Čedok.cz](/nabidky/cedok) (cashback 1,9 %):** Nejtradičnější česká cestovka nabízí v zimní sezóně jak **lyžařské zájezdy do Itálie, Rakouska a Francie**, tak přímé lety do tepla (Kanárské ostrovy, Egypt, Omán nebo exotika). Při ceně rodinné dovolené 50 000 Kč získáte zpět **950 Kč** čistého cashbacku.
+- **[TUI.cz](/nabidky/tui) (cashback 2 %):** Pokud míříte mezi svátky nebo v lednu do prověřených hotelových resortů u moře či na alpskou lyžovačku s německo-rakouským standardem služeb, TUI vrací **2 % z ceny leteckého či hotelového zájezdu**.
+
+**Tip redakce:** U pobytů na přelomu roku bývá poptávka vysoká už v první polovině prosince. Pokud vyrážíte do hor vlastním autem nebo vlakem, vyplatí se rezervaci přes Atis.cz nebo Čedok.cz vyřídit co nejdříve, než zmizí nejlepší pokoje s polopenzí u sjezdovky.
+
+---
+
+## 2. Cesta na hory levněji: Vlak se slevou 10 % i připravené auto
+
+### Pohodlně vlakem do Tater nebo Beskyd s kódem \`10LEOVLAK\`
+Pokud míříte na Slovensko (Poprad-Tatry, Žilina, Košice), do Beskyd nebo směrem na Ostravu a Polsko, zkontrolujte spoje u **[Leo Express](/nabidky/leo-express) (cashback 2,5 % + kód \`10LEOVLAK\`)**. Až do **31. prosince 2026** odečte oficiální kupón **\`10LEOVLAK\`** rovných **10 % z ceny vlakových jízdenek** v tarifu Dospělý ve třídě Economy (platí na komerční spoje) — a přes proklik z BONUSLY přibude **2,5 % cashback**.
+
+### Zimní pneumatiky a servis před odjezdem
+V alpských zemích hrozí bez zimních pneu se vzorkem alespoň 4 mm vysoké pokuty i krácení pojistky:
+
+- **[Bestdrive.cz](/nabidky/bestdrive) (cashback až 2,5 % + klubové slevy):** Zimní pneu, alu kola i servisní balíčky (výměna oleje od 2 472 Kč do 31. 12. 2026). Po bezplatné registraci do BestDrive klubu získáte slevu až 10 % na servis.
+- **[Originálnípneu.cz](/nabidky/originalnipneu) (cashback 1,1 %):** Zimní pneumatiky předních značek s uvedením roku výroby (DOT) a rychlou expedicí ještě před svátky.
+
+---
+
+## 3. Cestovní a autopojištění na hory: Proč nepodcenit sjezdovku (-20 %)
+
+Zásah horské služby a vrtulník v Rakousku či Itálii vyjde na **150 000 až 400 000 Kč** a evropský průkaz EHIC ho nepokrývá. Přes BONUSLY sjednáte pojistku online za pár minut:
+
+- **[ČSOB Pojišťovna](/nabidky/csob-pojistovna) (online sleva 20 % + cashback až 32 %):** Do **31. prosince 2026** platí **20 % online sleva na cestovní pojištění** i **autopojištění** a **10 % sleva na pojištění odpovědnosti** (vhodné pro srážku na svahu).
+- **[ePojištění.cz](/nabidky/epojisteni) (cashback až 325 Kč nebo 7,5 % z cestovního):** Srovnání více pojišťoven včetně připojištění zimních sportů a storna zájezdu se **7,5 % cashbackem** z cestovní pojistky.
+
+---
+
+## 4. Lyžařské oblečení, běžky a merino s prosincovými slevami
+
+Spojte předvánoční nákup zimní výbavy s aktivními akcemi (další tipy najdete v přehledu [Sportovní a fitness vánoční dárky 2026](/blog/sportovni-a-fitness-vanocni-darky-2026-cashback)):
+
+- **[Nejoutdoor.cz](/nabidky/nejoutdoor) (cashback 2,4 % + kód \`VA10\` do 13. 12. 2026):** Funkční oblečení a výbava se slevovým kódem **\`VA10\`** na **10 % slevu na vše** + **2,4 % cashback**.
+- **[Swix.cz](/nabidky/swix) (cashback 2,5 % + výprodej až -60 %):** Běžkařské hole, rukavice, termoledvinky i vosky v zimním výprodeji do **31. 12. 2026**.
+- **[Kilpi.cz](/nabidky/kilpi) (cashback 4 %) & [Meatfly.cz](/nabidky/meatfly) (cashback 4 %):** Membránové lyžařské bundy, skialpové kalhoty, snowboardové bundy a batohy.
+- **[HS-sport.cz](/nabidky/hs-sport) (cashback 5,5 %) & [Merinoshop.cz](/nabidky/merinoshop) (cashback 2 %):** Zimní obuv, nesmeky, čelovky a termoprádlo ze 100 % merino vlny pro celodenní tepelný komfort.
+
+---
+
+## 5. Jak v zahraničí neprodělat na kurzech a hotelové Wi-Fi
+
+1. **Plaťte v eurech kartou [Revolut](/nabidky/revolut) (BONUSLY odměna 500 Kč):** Běžné banky mají u eura kurzovou přirážku 2,5–3,5 % (při útratě 20 000 Kč tedy **500 až 700 Kč** navíc). S Revolutem směňujete ve všední dny za mezibankovní kurz — více v [Revolut recenzi 2026](/blog/revolut-recenze-a-zkusenosti).
+2. **Na terminálu odmítněte DCC:** Vždy zvolte **platbu v místní měně (EUR)** místo nevýhodného přepočtu do CZK.
+3. **Chraňte si bankovnictví s [NordVPN](/nabidky/nordvpn) (cashback 20 %):** Zabezpečení na hotelových a horských Wi-Fi sítích pro celou rodinu.
+4. **Rodinný výlet v Krkonoších — [vstupenky.MuseumofBricks.cz](/nabidky/vstupenky-museumofbricks) (cashback 12 % + kód \`PARTNER30\`):** Pobočka přímo ve **Špindlerově Mlýně** (i v Praze či Poděbradech) nabízí do **31. 1. 2027** kód **\`PARTNER30\`** (-30 % na vstupenky) + **12 % cashback**.
+
+---
+
+## Přehled aktivních prosincových kódů a cashbacků pro zimní cestování (2026)
+
+| Partner | Zaměření | Slevový kód / prosincová akce | Cashback přes BONUSLY |
+| :--- | :--- | :--- | :--- |
+| **Leo Express** | Vlaky po ČR, SR a Evropě | Kód \`10LEOVLAK\` (**-10 %** do 31. 12. 2026) | **+ 2,5 %** |
+| **Nejoutdoor.cz** | Zimní a outdoor oblečení | Kód \`VA10\` (**-10 % na vše** do 13. 12. 2026) | **+ 2,4 %** |
+| **ČSOB Pojišťovna** | Cestovní i autopojištění | Online sleva **20 %** (do 31. 12. 2026) | **+ až 32 %** |
+| **Swix.cz** | Běžky, hole, rukavice, vosky | Zimní výprodej **až -60 %** (do 31. 12. 2026) | **+ 2,5 %** |
+| **vstupenky.MuseumofBricks.cz** | Výlet Špindlerův Mlýn i Praha | Kód \`PARTNER30\` (**-30 %** do 31. 1. 2027) | **+ 12 %** |
+| **Atis.cz** | Hory ČR/SR, lázně a Alpy | Zimní a vánoční pobyty | **+ 2,4 %** |
+| **Čedok.cz** | Lyžování i dovolená u moře | Zimní zájezdy 2026/2027 | **+ 1,9 %** |
+| **NordVPN** | Zabezpečení na hotelové Wi-Fi | Ochrana až 10 zařízení | **+ 20 %** |
+
+## 4 pravidla, aby se cashback z dovolené připsal na 100 %
+
+1. **Vždy se nejprve přihlaste na BONUSLY.cz:** Klikněte na vybraného partnera z přihlášeného profilu a objednávku dokončete ve stejném okně prohlížeče.
+2. **Vypněte AdBlock a potvrďte cookies:** Blokátory reklam mohou zablokovat sledovací cookie mezi BONUSLY a cestovkou či e-shopem.
+3. **Nepoužívejte cizí kupónové weby:** Odskok na nepartnerský slevový portál před platbou přepíše měření. Platné kódy najdete přímo na BONUSLY.cz.
+4. **Propojte úsporu s dalšími návody:** Mrkněte i na plán [Jak si přivydělat na vánoční dárky](/blog/jak-si-privydelat-na-vanocni-darky-diky-bonusly), strategii [Jak si přivydělat na dovolenou v teple](/blog/jak-si-privydelat-na-dovolenou-v-teple-diky-bonusly) a [Vánoční slevové kódy prosinec 2026](/blog/vanocni-slevove-kody-prosinec-2026-cashback).
+
+## Často kladené otázky
+
+### Kdy se připíše cashback ze zájezdu přes Čedok.cz, Atis.cz nebo TUI.cz?
+Rezervace se v peněžence zobrazí obvykle do **48 hodin** jako čekající. Cestovní kanceláře však provizi schvalují až **po návratu z dovolené**, kdy odpadne riziko storna. Poté si odměnu vyplatíte na účet.
+
+### Platí cashback u Čedok.cz a Atis.cz z celé ceny zájezdu?
+Cashback se standardně počítá ze základní ceny zájezdu bez letištních a pobytových tax, pojištění a doplňkových poplatků podle podmínek partnera. U pobytu za 30 000–50 000 Kč jde přesto o **500 až 1 000 Kč zpět**.
+
+### Mohu slevový kód 10LEOVLAK na Leo Express zkombinovat s 2,5 % cashbackem?
+Ano. Kód \`10LEOVLAK\` pochází z oficiálního partnerského programu Leo Express a s 2,5 % cashbackem se normálně sčítá. Platí do **31. prosince 2026** na komerční vlakové spoje v tarifu Dospělý (Economy).
+
+### Stačí mi na lyžování v Alpách evropský průkaz pojištěnce (EHIC)?
+Nestačí. Průkaz EHIC **nehradí zásah horské služby na sjezdovce, vrtulník, spoluúčast v soukromých klinikách ani převoz do ČR**. Před cestou vždy sjednejte cestovní pojištění včetně zimních sportů.
+
+### Jak na horách v zahraničí neplatit zbytečné kurzové přirážky kartou?
+Používejte kartu s mezibankovním kurzem (např. Revolut), směňte si eura v aplikaci ve všední den před víkendem a na terminálech vždy zvolte platbu **v místní měně (EUR)** bez konverze do CZK (DCC).
+
+### Co dělat, když mi lyžařské oblečení objednané online nesedne velikostí?
+Při online nákupu máte ze zákona **14 dnů na vrácení nebo výměnu** nenošeného zboží. Při výměně velikosti v rámci téže objednávky většina partnerů cashback ponechá; při vrácení peněz se odměna za vrácenou položku stornuje.`,
+  },
 ];
