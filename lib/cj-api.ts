@@ -6,7 +6,8 @@ import { evaluateUserBonusUnlocks, getMinCashoutAmount } from "@/lib/rewards";
 import { TransactionStatus } from "@prisma/client";
 
 const CJ_GRAPHQL_ENDPOINT = "https://commissions.api.cj.com/query";
-const DEFAULT_CJ_COMPANY_ID = "7833660";
+const CJ_ACCOUNTS_GRAPHQL_ENDPOINT = "https://accounts.api.cj.com/graphql";
+const DEFAULT_CJ_COMPANY_ID = "8138753";
 const DEFAULT_CJ_WEBSITE_ID = "101942549";
 
 export interface CjSyncResult {
@@ -165,28 +166,65 @@ async function runCjCommissionsQuery(
   return { records: json.data?.publisherCommissions?.records ?? [] };
 }
 
+async function resolveCjCompanyIdFromWebsite(
+  token: string,
+  websiteId: string
+): Promise<string | null> {
+  const safeWebsiteId = websiteId.replace(/[^0-9]/g, "");
+  if (!safeWebsiteId) return null;
+
+  try {
+    const res = await fetch(CJ_ACCOUNTS_GRAPHQL_ENDPOINT, {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${token}`,
+        "Content-Type": "application/json",
+        Accept: "application/json",
+      },
+      body: JSON.stringify({
+        query: `{ promotionalProperty(id: "${safeWebsiteId}") { id publisherId } }`,
+      }),
+      cache: "no-store",
+    });
+
+    if (!res.ok) return null;
+
+    const json = (await res.json()) as {
+      data?: { promotionalProperty?: { publisherId?: string | null } | null };
+    };
+    const cid = json.data?.promotionalProperty?.publisherId?.trim();
+    return cid && /^[0-9]+$/.test(cid) ? cid : null;
+  } catch {
+    return null;
+  }
+}
+
 async function fetchCjWindow(
   token: string,
   companyId: string,
   sinceIso: string,
   beforeIso: string
-): Promise<CjCommissionRecord[]> {
+): Promise<{ records: CjCommissionRecord[]; resolvedCompanyId: string }> {
   const primary = await runCjCommissionsQuery(token, companyId, sinceIso, beforeIso);
   if (!primary.errors) {
-    return primary.records;
+    return { records: primary.records, resolvedCompanyId: companyId };
   }
 
   const primaryErr = primary.errors.join("; ");
-  const fallbackPid = process.env.CJ_WEBSITE_ID?.trim() || DEFAULT_CJ_WEBSITE_ID;
 
-  if (
-    /No authorized publisher ids/i.test(primaryErr) &&
-    fallbackPid &&
-    fallbackPid !== companyId
-  ) {
-    const retry = await runCjCommissionsQuery(token, fallbackPid, sinceIso, beforeIso);
-    if (!retry.errors) {
-      return retry.records;
+  if (/No authorized publisher ids/i.test(primaryErr)) {
+    const websiteId = process.env.CJ_WEBSITE_ID?.trim() || DEFAULT_CJ_WEBSITE_ID;
+    const discoveredCid = await resolveCjCompanyIdFromWebsite(token, websiteId);
+
+    const candidates = Array.from(
+      new Set([discoveredCid, DEFAULT_CJ_COMPANY_ID, websiteId].filter((id): id is string => Boolean(id)))
+    ).filter((id) => id !== companyId);
+
+    for (const candidateId of candidates) {
+      const retry = await runCjCommissionsQuery(token, candidateId, sinceIso, beforeIso);
+      if (!retry.errors) {
+        return { records: retry.records, resolvedCompanyId: candidateId };
+      }
     }
   }
 
@@ -224,6 +262,7 @@ export async function syncCjTransactions(options?: {
   const allRecords: CjCommissionRecord[] = [];
   const now = new Date();
   const chunkDays = 30;
+  let activeCompanyId = companyId;
 
   try {
     let cursorEnd = new Date(now);
@@ -232,12 +271,13 @@ export async function syncCjTransactions(options?: {
     while (remaining > 0) {
       const span = Math.min(chunkDays, remaining);
       const cursorStart = new Date(cursorEnd.getTime() - span * 86_400_000);
-      const records = await fetchCjWindow(
+      const { records, resolvedCompanyId } = await fetchCjWindow(
         token,
-        companyId,
+        activeCompanyId,
         cursorStart.toISOString(),
         cursorEnd.toISOString()
       );
+      activeCompanyId = resolvedCompanyId;
       allRecords.push(...records);
       cursorEnd = cursorStart;
       remaining -= span;
