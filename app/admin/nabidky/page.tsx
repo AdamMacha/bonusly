@@ -9,14 +9,25 @@ export default async function AdminNabidkyPage() {
 
   return (
     <div>
-      <div className="flex items-center justify-between mb-6">
-        <h2 className="text-xl font-bold text-navy">Nabídky</h2>
-        <Link
-          href="/admin/nabidky/nova"
-          className="rounded-lg bg-green px-4 py-2 text-sm font-medium text-navy hover:bg-green-light transition-colors"
-        >
-          + Nová nabídka
-        </Link>
+      <div className="flex flex-wrap items-center justify-between gap-3 mb-6">
+        <h2 className="text-xl font-bold text-navy">
+          Nabídky <span className="text-sm font-normal text-slate-400">({offers.length})</span>
+        </h2>
+        <div className="flex items-center gap-2">
+          <a
+            href="/admin/nabidky/export"
+            download
+            className="rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-medium text-navy hover:bg-slate-50 transition-colors"
+          >
+            Export do Excelu (CSV)
+          </a>
+          <Link
+            href="/admin/nabidky/nova"
+            className="rounded-lg bg-green px-4 py-2 text-sm font-medium text-navy hover:bg-green-light transition-colors"
+          >
+            + Nová nabídka
+          </Link>
+        </div>
       </div>
 
       <div className="rounded-xl border border-slate-200 bg-white overflow-hidden">
