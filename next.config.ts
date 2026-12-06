@@ -92,6 +92,31 @@ const nextConfig: NextConfig = {
         destination: "/akce-a-kupony",
         permanent: true,
       },
+      {
+        source: "/blog/jak-si-vydelat-na-gta-6-diky-bonusly",
+        destination: "/blog/jak-si-vydelat-na-gta-6-diky-ziskly",
+        permanent: true,
+      },
+      {
+        source: "/blog/jak-si-privydelat-na-dovolenou-v-teple-diky-bonusly",
+        destination: "/blog/jak-si-privydelat-na-dovolenou-v-teple-diky-ziskly",
+        permanent: true,
+      },
+      {
+        source: "/blog/jak-si-privydelat-na-vanocni-darky-diky-bonusly",
+        destination: "/blog/jak-si-privydelat-na-vanocni-darky-diky-ziskly",
+        permanent: true,
+      },
+      {
+        source: "/blog/cashback-na-vanocni-darky-2026-bonusly",
+        destination: "/blog/cashback-na-vanocni-darky-2026-ziskly",
+        permanent: true,
+      },
+      {
+        source: "/blog/srovnani-cashback-portalu-2026-tipli-plna-penezenka-bonusly",
+        destination: "/blog/srovnani-cashback-portalu-2026-tipli-plna-penezenka-ziskly",
+        permanent: true,
+      },
     ];
   },
 };

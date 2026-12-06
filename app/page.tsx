@@ -34,6 +34,8 @@ export const metadata: Metadata = {
   alternates: { canonical },
   openGraph: {
     type: "website",
+    locale: "cs_CZ",
+    siteName: "ZISKLY",
     url: canonical,
     title: "ZISKLY — Ověřené bonusy, slevové kódy a cashback 2026",
     description:
