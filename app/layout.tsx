@@ -33,8 +33,8 @@ export const viewport: Viewport = {
 // aby je nedědily podstránky (/podminky, /hledani, 404 aj.). Každá stránka si je nastavuje sama.
 export const metadata: Metadata = {
   title: {
-    default: "BONUSLY — Ověřené bonusy, slevové kódy a investice",
-    template: "%s | BONUSLY",
+    default: "ZISKLY — Ověřené bonusy, slevové kódy a investice",
+    template: "%s | ZISKLY",
   },
   description:
     "Porovnáváme nejvýhodnější bankovní bonusy, investiční platformy, pojištění, energie, ověřené slevové kódy a možnosti extra příjmu v ČR.",
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "cs_CZ",
-    siteName: "BONUSLY",
+    siteName: "ZISKLY",
   },
   twitter: {
     card: "summary_large_image",

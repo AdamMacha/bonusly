@@ -12,19 +12,19 @@ export const EHUB_BATCH3_OFFERS: OfferSeed[] = [
       "**Pomelobox.cz** je oblíbená česká krabičková dieta na míru, která nabízí chutná a nutričně vyvážená jídla na celý den s pohodlným rozvozem. Vyberete si program přesně podle svého cíle – hubnutí, nabírání svalů, vegetariánská strava nebo zdravé stravování bez starostí s vařením.",
       "",
       "### Jak získat slevu 20 % a cashback 6 % na Pomelobox.cz",
-      "1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).",
+      "1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).",
       "2. Klikněte na tlačítko **Využít kód VITEJ** a objednejte si vybraný stravovací program na Pomelobox.cz.",
-      "3. V košíku zadejte ověřený kód **VITEJ** pro **20 % slevu pro nové zákazníky** a navíc po dokončení objednávky získáte **6 % cashback** zpět do své BONUSLY peněženky.",
+      "3. V košíku zadejte ověřený kód **VITEJ** pro **20 % slevu pro nové zákazníky** a navíc po dokončení objednávky získáte **6 % cashback** zpět do své ZISKLY peněženky.",
     ].join("\n"),
     logo: "/logos/pomelobox.png",
     bonus: "Cashback 6 % + kód VITEJ (-20 %)",
     bonusDescription:
-      "Získejte 20 % slevu pro nové zákazníky s kódem VITEJ a k tomu 6 % cashback zpět z každé objednávky přes BONUSLY.",
+      "Získejte 20 % slevu pro nové zákazníky s kódem VITEJ a k tomu 6 % cashback zpět z každé objednávky přes ZISKLY.",
     promoCode: "VITEJ",
     promoCodeNote: "Sleva 20 % pro nové zákazníky na první objednávku",
     ctaLabel: "Využít kód VITEJ",
     requirements: [
-      "Prokliknout se na Pomelobox.cz přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na Pomelobox.cz přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Kód VITEJ platí pro nové zákazníky při první objednávce krabičkové diety.",
       "Povolit cookies v prohlížeči a dokončit objednávku bez přerušení.",
     ],
@@ -48,12 +48,12 @@ export const EHUB_BATCH3_OFFERS: OfferSeed[] = [
     verified: true,
     seoTitle: "Pomelobox.cz – kód VITEJ (-20 %) a cashback 6 %",
     seoDescription:
-      "Krabičková dieta Pomelobox se slevovým kódem VITEJ (-20 % pro nové zákazníky) a 6 % cashbackem zpět přes BONUSLY.cz.",
+      "Krabičková dieta Pomelobox se slevovým kódem VITEJ (-20 % pro nové zákazníky) a 6 % cashbackem zpět přes ZISKLY.cz.",
     faq: [
       {
         question: "Jak uplatním kód VITEJ na Pomelobox.cz?",
         answer:
-          "Zkopírujte kód VITEJ, přejděte na Pomelobox.cz přes tlačítko na BONUSLY.cz, vyberte si program krabičkové diety a zadejte kód v košíku pro okamžitou 20 % slevu.",
+          "Zkopírujte kód VITEJ, přejděte na Pomelobox.cz přes tlačítko na ZISKLY.cz, vyberte si program krabičkové diety a zadejte kód v košíku pro okamžitou 20 % slevu.",
       },
       {
         question: "Dostanu k slevovému kódu i cashback?",
@@ -90,7 +90,7 @@ export const EHUB_BATCH3_OFFERS: OfferSeed[] = [
       "**TENTino.cz** vyrábí a dodává profesionální nůžkové párty stany, prodejní stánky, skládací stoly, židle a ubrusy v široké nabídce rozměrů a barev skladem. Ideální pro zahradní oslavy, svatby, firemní akce i stánkový prodej.",
       "",
       "### Jak získat cashback až 3,2 % na TENTino.cz",
-      "1. Přihlaste se na **BONUSLY.cz** a klikněte na tlačítko **Přejít na TENTino.cz**.",
+      "1. Přihlaste se na **ZISKLY.cz** a klikněte na tlačítko **Přejít na TENTino.cz**.",
       "2. Dokončete objednávku v otevřeném okně prohlížeče.",
       "3. Po potvrzení nákupu vám připíšeme **až 3,2 % cashback** (2 % u velkých párty stanů a hal).",
     ].join("\n"),
@@ -102,7 +102,7 @@ export const EHUB_BATCH3_OFFERS: OfferSeed[] = [
     promoCodeNote: null,
     ctaLabel: "Přejít na TENTino.cz",
     requirements: [
-      "Prokliknout se přes BONUSLY.cz v přihlášeném prohlížeči s povolenými cookies.",
+      "Prokliknout se přes ZISKLY.cz v přihlášeném prohlížeči s povolenými cookies.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena (cookies 30 dní).",
     ],
     pros: [
@@ -125,7 +125,7 @@ export const EHUB_BATCH3_OFFERS: OfferSeed[] = [
     verified: true,
     seoTitle: "TENTino.cz – cashback až 3,2 % na párty stany",
     seoDescription:
-      "Nakupujte profi nůžkové párty stany, skládací stoly a židle na TENTino.cz s cashbackem až 3,2 % přes BONUSLY.cz.",
+      "Nakupujte profi nůžkové párty stany, skládací stoly a židle na TENTino.cz s cashbackem až 3,2 % přes ZISKLY.cz.",
     faq: [
       {
         question: "Kolik cashbacku získám na TENTino.cz?",
@@ -148,9 +148,9 @@ export const EHUB_BATCH3_OFFERS: OfferSeed[] = [
       "**Vše-pro-střechu.cz** (JOKL) nabízí kompletní sortiment střešních materiálů, betonových krytin, střešních fólií, pochůzných systémů a ochranných prvků skladem na jednom místě.",
       "",
       "### Jak ušetřit a získat cashback 3 % na Vše-pro-střechu.cz",
-      "1. Přihlaste se na **BONUSLY.cz** a vyberte si některý z aktivních slevových kódů (5–11 % sleva) nebo klikněte na **Přejít na Vše-pro-střechu.cz**.",
+      "1. Přihlaste se na **ZISKLY.cz** a vyberte si některý z aktivních slevových kódů (5–11 % sleva) nebo klikněte na **Přejít na Vše-pro-střechu.cz**.",
       "2. Dokončete objednávku v otevřeném okně.",
-      "3. Po schválení objednávky vám připíšeme **3 % cashback** přímo do vaší BONUSLY peněženky.",
+      "3. Po schválení objednávky vám připíšeme **3 % cashback** přímo do vaší ZISKLY peněženky.",
     ].join("\n"),
     logo: "/logos/vse-pro-strechu.png",
     bonus: "Cashback 3 % + kódy až -11 %",
@@ -160,7 +160,7 @@ export const EHUB_BATCH3_OFFERS: OfferSeed[] = [
     promoCodeNote: "Sleva 11 % na protisněhové háky",
     ctaLabel: "Využít kód JOKLBONUS SNIH",
     requirements: [
-      "Prokliknout se přes BONUSLY.cz s povolenými cookies (platnost cookies 30 dní).",
+      "Prokliknout se přes ZISKLY.cz s povolenými cookies (platnost cookies 30 dní).",
       "Vybrané kódy JOKLBONUS platí na příslušné kategorie střešního materiálu.",
     ],
     pros: [
@@ -183,7 +183,7 @@ export const EHUB_BATCH3_OFFERS: OfferSeed[] = [
     verified: true,
     seoTitle: "Vše-pro-střechu.cz – cashback 3 % a kódy až -11 %",
     seoDescription:
-      "Střešní krytiny, fólie a příslušenství na Vše-pro-střechu.cz s cashbackem 3 % a ověřenými kódy JOKLBONUS na BONUSLY.cz.",
+      "Střešní krytiny, fólie a příslušenství na Vše-pro-střechu.cz s cashbackem 3 % a ověřenými kódy JOKLBONUS na ZISKLY.cz.",
     faq: [
       {
         question: "Jaké slevové kódy fungují na Vše-pro-střechu.cz?",
@@ -192,7 +192,7 @@ export const EHUB_BATCH3_OFFERS: OfferSeed[] = [
       },
       {
         question: "Kolik cashbacku získám z nákupu?",
-        answer: "Z každé schválené objednávky získáte zpět 3 % cashback na svůj BONUSLY účet.",
+        answer: "Z každé schválené objednávky získáte zpět 3 % cashback na svůj ZISKLY účet.",
       },
     ],
     promos: [
@@ -267,9 +267,9 @@ export const EHUB_BATCH3_OFFERS: OfferSeed[] = [
       "**ArmyFantasy.cz** nabízí nejširší výběr sběratelských replik, mečů, katan, cosplay doplňků a dárků ze známých videoher, filmů, seriálů i anime (Zaklínač, Pán prstenů, Demon Slayer, One Piece a další).",
       "",
       "### Jak získat cashback 3,5 % na ArmyFantasy.cz",
-      "1. Přihlaste se na **BONUSLY.cz** a klikněte na tlačítko **Přejít na ArmyFantasy.cz**.",
+      "1. Přihlaste se na **ZISKLY.cz** a klikněte na tlačítko **Přejít na ArmyFantasy.cz**.",
       "2. Dokončete objednávku v otevřeném okně prohlížeče.",
-      "3. Po schválení nákupu (do 30 dnů) vám připíšeme **3,5 % cashback** zpět na váš BONUSLY účet.",
+      "3. Po schválení nákupu (do 30 dnů) vám připíšeme **3,5 % cashback** zpět na váš ZISKLY účet.",
     ].join("\n"),
     logo: "/logos/armyfantasy.png",
     bonus: "Cashback 3,5 %",
@@ -279,7 +279,7 @@ export const EHUB_BATCH3_OFFERS: OfferSeed[] = [
     promoCodeNote: null,
     ctaLabel: "Přejít na ArmyFantasy.cz",
     requirements: [
-      "Prokliknout se přes BONUSLY.cz (nadstandardní délka cookies 50 dní).",
+      "Prokliknout se přes ZISKLY.cz (nadstandardní délka cookies 50 dní).",
       "Objednávka musí být uhrazena a nesmí být vrácena.",
     ],
     pros: [
@@ -301,11 +301,11 @@ export const EHUB_BATCH3_OFFERS: OfferSeed[] = [
     verified: true,
     seoTitle: "ArmyFantasy.cz – cashback 3,5 % na repliky a cosplay",
     seoDescription:
-      "Sběratelské repliky z her, filmů a anime na ArmyFantasy.cz s cashbackem 3,5 % a 50denními cookies přes BONUSLY.cz.",
+      "Sběratelské repliky z her, filmů a anime na ArmyFantasy.cz s cashbackem 3,5 % a 50denními cookies přes ZISKLY.cz.",
     faq: [
       {
         question: "Kolik cashbacku získám na ArmyFantasy.cz?",
-        answer: "Z každé schválené objednávky získáte 3,5 % zpět do své BONUSLY peněženky.",
+        answer: "Z každé schválené objednávky získáte 3,5 % zpět do své ZISKLY peněženky.",
       },
       {
         question: "Jak rychle se schvaluje odměna?",
@@ -323,7 +323,7 @@ export const EHUB_BATCH3_OFFERS: OfferSeed[] = [
       "**ČernýRytíř.cz** je legendární specializovaný obchod se sběratelskými karetními hrami **Magic: The Gathering**, **Pokémon**, **Yu-Gi-Oh!**, deskovými hrami a herními doplňky s kamennou hernou v Praze 8.",
       "",
       "### Výhodné nákupy a akce na ČernýRytíř.cz",
-      "Proklikněte se přes BONUSLY.cz na aktuální akční nabídku a výprodeje karet, boosterů i herního příslušenství. *(Poznámka: podmínky programu ČernýRytíř.cz neumožňují poskytovat z nákupů finanční slevu zpět.)*",
+      "Proklikněte se přes ZISKLY.cz na aktuální akční nabídku a výprodeje karet, boosterů i herního příslušenství. *(Poznámka: podmínky programu ČernýRytíř.cz neumožňují poskytovat z nákupů finanční slevu zpět.)*",
     ].join("\n"),
     logo: "/logos/cernyrytir.png",
     bonus: "Black Friday slevy až 92 %",
@@ -389,9 +389,9 @@ export const EHUB_BATCH3_OFFERS: OfferSeed[] = [
       "**rucedozadu.cz** se specializuje na kvalitní pracovní oděvy, certifikovanou bezpečnostní obuv, pracovní rukavice a ochranné pomůcky pro řemeslníky, kutily i firemní zákazníky.",
       "",
       "### Jak získat cashback 4 % na rucedozadu.cz",
-      "1. Přihlaste se na **BONUSLY.cz** a klikněte na tlačítko **Přejít na rucedozadu.cz**.",
+      "1. Přihlaste se na **ZISKLY.cz** a klikněte na tlačítko **Přejít na rucedozadu.cz**.",
       "2. Dokončete objednávku v otevřeném okně.",
-      "3. Po potvrzení nákupu vám připíšeme **4 % cashback** přímo do vaší BONUSLY peněženky.",
+      "3. Po potvrzení nákupu vám připíšeme **4 % cashback** přímo do vaší ZISKLY peněženky.",
     ].join("\n"),
     logo: "/logos/rucedozadu.png",
     bonus: "Cashback 4 %",
@@ -401,7 +401,7 @@ export const EHUB_BATCH3_OFFERS: OfferSeed[] = [
     promoCodeNote: null,
     ctaLabel: "Přejít na rucedozadu.cz",
     requirements: [
-      "Prokliknout se přes BONUSLY.cz v přihlášeném prohlížeči (cookies 30 dní).",
+      "Prokliknout se přes ZISKLY.cz v přihlášeném prohlížeči (cookies 30 dní).",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena.",
     ],
     pros: [
@@ -422,12 +422,12 @@ export const EHUB_BATCH3_OFFERS: OfferSeed[] = [
     verified: true,
     seoTitle: "rucedozadu.cz – cashback 4 % na pracovní oděvy a obuv",
     seoDescription:
-      "Pracovní obuv, oděvy, rukavice a OOPP na rucedozadu.cz se 4 % cashbackem zpět z každého nákupu přes BONUSLY.cz.",
+      "Pracovní obuv, oděvy, rukavice a OOPP na rucedozadu.cz se 4 % cashbackem zpět z každého nákupu přes ZISKLY.cz.",
     faq: [
       {
         question: "Jak získám 4 % cashback na rucedozadu.cz?",
         answer:
-          "Přihlaste se na BONUSLY.cz, klikněte na tlačítko Přejít na rucedozadu.cz a dokončete nákup. Odměnu 4 % vám připíšeme po schválení objednávky.",
+          "Přihlaste se na ZISKLY.cz, klikněte na tlačítko Přejít na rucedozadu.cz a dokončete nákup. Odměnu 4 % vám připíšeme po schválení objednávky.",
       },
     ],
   },
@@ -441,9 +441,9 @@ export const EHUB_BATCH3_OFFERS: OfferSeed[] = [
       "**Svetfyzioterapie.cz** propojuje odborné vzdělávání s e-shopem ověřených pomůcek pro fyzioterapii, rehabilitaci, kineziotejping a zdravý pohyb bez bolesti.",
       "",
       "### Jak získat cashback 4 % na Svetfyzioterapie.cz",
-      "1. Přihlaste se na **BONUSLY.cz** a klikněte na **Přejít na Svetfyzioterapie.cz**.",
+      "1. Přihlaste se na **ZISKLY.cz** a klikněte na **Přejít na Svetfyzioterapie.cz**.",
       "2. Dokončete objednávku pomůcek nebo kurzu v otevřeném okně.",
-      "3. Po schválení transakce získáte **4 % cashback** zpět na svůj BONUSLY účet.",
+      "3. Po schválení transakce získáte **4 % cashback** zpět na svůj ZISKLY účet.",
     ].join("\n"),
     logo: "/logos/svetfyzioterapie.png",
     bonus: "Cashback 4 %",
@@ -453,7 +453,7 @@ export const EHUB_BATCH3_OFFERS: OfferSeed[] = [
     promoCodeNote: null,
     ctaLabel: "Přejít na Svetfyzioterapie.cz",
     requirements: [
-      "Prokliknout se přes BONUSLY.cz v přihlášeném prohlížeči (cookies 30 dní).",
+      "Prokliknout se přes ZISKLY.cz v přihlášeném prohlížeči (cookies 30 dní).",
       "Objednávka musí být řádně zaplacena.",
     ],
     pros: [
@@ -474,11 +474,11 @@ export const EHUB_BATCH3_OFFERS: OfferSeed[] = [
     verified: true,
     seoTitle: "Svetfyzioterapie.cz – cashback 4 % na pomůcky a kurzy",
     seoDescription:
-      "Fyzioterapeutické pomůcky, tejpy a odborné kurzy na Svetfyzioterapie.cz se 4 % cashbackem zpět přes BONUSLY.cz.",
+      "Fyzioterapeutické pomůcky, tejpy a odborné kurzy na Svetfyzioterapie.cz se 4 % cashbackem zpět přes ZISKLY.cz.",
     faq: [
       {
         question: "Kolik cashbacku získám na Svetfyzioterapie.cz?",
-        answer: "Z každé schválené objednávky získáte 4 % zpět na svůj BONUSLY účet (50 % naší provize).",
+        answer: "Z každé schválené objednávky získáte 4 % zpět na svůj ZISKLY účet (50 % naší provize).",
       },
     ],
   },
@@ -492,19 +492,19 @@ export const EHUB_BATCH3_OFFERS: OfferSeed[] = [
       "**Trikon.cz** nabízí kvalitní oblečení a profesionální potisk textilu se sytými, odolnými barvami na bavlnu, polyester, softshell, elastan i froté pro jednotlivce, týmy i firmy.",
       "",
       "### Jak získat cashback 4 % na Trikon.cz",
-      "1. Přihlaste se na **BONUSLY.cz** a klikněte na tlačítko **Přejít na Trikon.cz**.",
+      "1. Přihlaste se na **ZISKLY.cz** a klikněte na tlačítko **Přejít na Trikon.cz**.",
       "2. Dokončete objednávku v otevřeném okně prohlížeče.",
-      "3. Po potvrzení nákupu vám připíšeme **4 % cashback** zpět do vaší BONUSLY peněženky.",
+      "3. Po potvrzení nákupu vám připíšeme **4 % cashback** zpět do vaší ZISKLY peněženky.",
     ].join("\n"),
     logo: "/logos/trikon.png",
     bonus: "Cashback 4 %",
     bonusDescription:
-      "Získejte zpět 4 % z každé objednávky textilu a potisku na Trikon.cz přes BONUSLY.",
+      "Získejte zpět 4 % z každé objednávky textilu a potisku na Trikon.cz přes ZISKLY.",
     promoCode: null,
     promoCodeNote: null,
     ctaLabel: "Přejít na Trikon.cz",
     requirements: [
-      "Prokliknout se přes BONUSLY.cz v přihlášeném prohlížeči (cookies 30 dní).",
+      "Prokliknout se přes ZISKLY.cz v přihlášeném prohlížeči (cookies 30 dní).",
       "Objednávka musí být uhrazena a nesmí být vrácena.",
     ],
     pros: [
@@ -525,11 +525,11 @@ export const EHUB_BATCH3_OFFERS: OfferSeed[] = [
     verified: true,
     seoTitle: "Trikon.cz – cashback 4 % na textil a potisk oblečení",
     seoDescription:
-      "Objednejte si kvalitní textil a odolný potisk na Trikon.cz se 4 % cashbackem zpět přes BONUSLY.cz.",
+      "Objednejte si kvalitní textil a odolný potisk na Trikon.cz se 4 % cashbackem zpět přes ZISKLY.cz.",
     faq: [
       {
         question: "Kolik cashbacku získám na Trikon.cz?",
-        answer: "Z každé schválené objednávky získáte 4 % zpět do své BONUSLY peněženky.",
+        answer: "Z každé schválené objednávky získáte 4 % zpět do své ZISKLY peněženky.",
       },
     ],
   },

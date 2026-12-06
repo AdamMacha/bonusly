@@ -86,15 +86,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     openGraph: {
       type: "website",
       url: canonical,
-      title: `${title} | BONUSLY`,
+      title: `${title} | ZISKLY`,
       description,
       locale: "cs_CZ",
-      siteName: "BONUSLY",
+      siteName: "ZISKLY",
       images: [{ url: `${canonical}/opengraph-image`, width: 1200, height: 630, alt: offer.name }],
     },
     twitter: {
       card: "summary_large_image",
-      title: `${title} | BONUSLY`,
+      title: `${title} | ZISKLY`,
       description,
       images: [`${canonical}/opengraph-image`],
     },
@@ -359,12 +359,12 @@ export default async function OfferPage({ params }: Props) {
         author: {
           "@type": "Person",
           name: "Adam Mácha",
-          jobTitle: "Finanční analytik a zakladatel BONUSLY",
+          jobTitle: "Finanční analytik a zakladatel ZISKLY",
           url: `${baseUrl}/o-nas`,
         },
         publisher: {
           "@type": "Organization",
-          name: "BONUSLY",
+          name: "ZISKLY",
           url: `${baseUrl}/`,
         },
         datePublished: (offer.lastVerifiedAt || offer.updatedAt).toISOString().split("T")[0],
@@ -439,7 +439,7 @@ export default async function OfferPage({ params }: Props) {
           "@context": "https://schema.org",
           "@type": "BreadcrumbList",
           itemListElement: [
-            { "@type": "ListItem", position: 1, name: "BONUSLY", item: `${baseUrl}/` },
+            { "@type": "ListItem", position: 1, name: "ZISKLY", item: `${baseUrl}/` },
             { "@type": "ListItem", position: 2, name: "Nabídky", item: `${baseUrl}/nabidky` },
             {
               "@type": "ListItem",
@@ -506,7 +506,7 @@ export default async function OfferPage({ params }: Props) {
                 )}
                 {cashbackDisplayLabel && (
                   <a
-                    href="#bonusly-cashback"
+                    href="#ziskly-cashback"
                     className="inline-flex items-center gap-1.5 rounded-full bg-navy px-3 py-0.5 text-xs font-bold text-amber-300 hover:bg-navy-light transition-colors shadow-xs"
                   >
                     <span aria-hidden="true">💰</span>
@@ -624,7 +624,7 @@ export default async function OfferPage({ params }: Props) {
               </div>
               {!offer.cashbackAllowed && (!offer.rewardAmount || offer.rewardAmount <= 0) && (
                 <p className="mt-3 text-xs text-slate-500">
-                  Výhodu získáte přímo u partnera — registrace ani přihlášení do BONUSLY peněženky není potřeba.
+                  Výhodu získáte přímo u partnera — registrace ani přihlášení do ZISKLY peněženky není potřeba.
                 </p>
               )}
             </section>
@@ -1021,7 +1021,7 @@ export default async function OfferPage({ params }: Props) {
                   <p className="mt-2 text-xs sm:text-sm text-slate-600 leading-relaxed">
                     {cashbackDisplayLabel ? (
                       <>
-                        Proklikněte se přes BONUSLY na {offer.name} a získejte{" "}
+                        Proklikněte se přes ZISKLY na {offer.name} a získejte{" "}
                         <strong className="text-green-dark">cashback {cashbackDisplayLabel}</strong> zpět z každé
                         potvrzené objednávky do své peněženky ({monthYear}).
                       </>
@@ -1240,7 +1240,7 @@ export default async function OfferPage({ params }: Props) {
                     </Link>
                   </div>
                   <p className="mt-0.5 text-[11px] text-slate-300">
-                    Navíc do BONUSLY peněženky po přihlášení zdarma
+                    Navíc do ZISKLY peněženky po přihlášení zdarma
                   </p>
                 </div>
               )}

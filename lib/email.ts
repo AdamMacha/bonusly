@@ -19,7 +19,7 @@ export async function sendWelcomeActionPlanEmail({
     return false;
   }
 
-  const from = process.env.EMAIL_FROM || "BONUSLY <onboarding@resend.dev>";
+  const from = process.env.EMAIL_FROM || "ZISKLY <onboarding@resend.dev>";
   const baseUrl = getBaseUrl();
   const greetingName = name?.trim() ? ` ${name.trim()}` : "";
 
@@ -28,7 +28,7 @@ export async function sendWelcomeActionPlanEmail({
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vítejte na BONUSLY – Akční plán na prvních 4 000+ Kč</title>
+  <title>Vítejte na ZISKLY – Akční plán na prvních 4 000+ Kč</title>
 </head>
 <body style="margin:0;padding:0;background-color:#f8fafc;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#0f172a;">
   <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background-color:#f8fafc;padding:24px 12px;">
@@ -39,7 +39,7 @@ export async function sendWelcomeActionPlanEmail({
           <tr>
             <td style="background-color:#0b1220;padding:28px 32px;text-align:left;">
               <div style="font-size:20px;font-weight:800;letter-spacing:0.5px;color:#ffffff;">
-                BONUSLY<span style="color:#22c55e;">.cz</span>
+                ZISKLY<span style="color:#22c55e;">.cz</span>
               </div>
               <h1 style="margin:14px 0 6px 0;font-size:24px;line-height:1.25;font-weight:800;color:#ffffff;">
                 Vítejte${greetingName}! Váš akční plán na prvních 4 000+ Kč
@@ -54,7 +54,7 @@ export async function sendWelcomeActionPlanEmail({
           <tr>
             <td style="padding:28px 32px 12px 32px;">
               <p style="margin:0;font-size:15px;line-height:1.6;color:#334155;">
-                Vybrali jsme <strong>4 nejrychlejší a nejvýdělečnější kroky</strong>, díky kterým na BONUSLY získáte první tisíce korun ještě tento týden:
+                Vybrali jsme <strong>4 nejrychlejší a nejvýdělečnější kroky</strong>, díky kterým na ZISKLY získáte první tisíce korun ještě tento týden:
               </p>
             </td>
           </tr>
@@ -90,7 +90,7 @@ export async function sendWelcomeActionPlanEmail({
                 <tr>
                   <td style="padding:18px 20px;">
                     <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.6px;color:#15803d;">
-                      Krok 2 · Rychlá odměna od BONUSLY
+                      Krok 2 · Rychlá odměna od ZISKLY
                     </div>
                     <div style="margin-top:4px;font-size:17px;font-weight:800;color:#0b1220;">
                       Revolut — 500 Kč odměna po 3 platbách
@@ -120,7 +120,7 @@ export async function sendWelcomeActionPlanEmail({
                       AliExpress (až 3,5 %), BAMBULE (5 %) &amp; Vivantis (až 5,5 %)
                     </div>
                     <p style="margin:6px 0 14px 0;font-size:13px;line-height:1.5;color:#475569;">
-                      Proklikněte se přes BONUSLY před každým nákupem — z prvních 50 Kč cashbacku se vám navíc rovnou odemkne vstupní bonus +50 Kč.
+                      Proklikněte se přes ZISKLY před každým nákupem — z prvních 50 Kč cashbacku se vám navíc rovnou odemkne vstupní bonus +50 Kč.
                     </p>
                     <a href="${baseUrl}/nabidky/aliexpress" style="display:inline-block;background-color:#0b1220;color:#fbbf24;text-decoration:none;font-size:13px;font-weight:700;padding:9px 14px;border-radius:8px;margin-right:8px;margin-bottom:6px;">
                       AliExpress až 3,5 % →
@@ -165,7 +165,7 @@ export async function sendWelcomeActionPlanEmail({
                 Tip: Ve svém účtu najdete i svůj unikátní doporučovací odkaz — za každého pozvaného kamaráda můžete získat <strong>+100 Kč navíc</strong>. Výplata na účet už od <strong>250 Kč</strong>.
               </p>
               <a href="${baseUrl}/dashboard" style="display:inline-block;background-color:#22c55e;color:#0b1220;text-decoration:none;font-size:15px;font-weight:800;padding:13px 26px;border-radius:10px;">
-                Otevřít moji BONUSLY peněženku →
+                Otevřít moji ZISKLY peněženku →
               </a>
             </td>
           </tr>
@@ -173,8 +173,8 @@ export async function sendWelcomeActionPlanEmail({
           <!-- Footer -->
           <tr>
             <td style="background-color:#f1f5f9;padding:18px 32px;text-align:center;font-size:12px;color:#64748b;line-height:1.5;">
-              Tento e-mail byl odeslán po registraci na <a href="${baseUrl}" style="color:#0b1220;font-weight:600;text-decoration:none;">BONUSLY.cz</a>.<br />
-              Máte dotaz? Napište nám na <a href="mailto:info@bonusly.cz" style="color:#0b1220;text-decoration:none;">info@bonusly.cz</a>.
+              Tento e-mail byl odeslán po registraci na <a href="${baseUrl}" style="color:#0b1220;font-weight:600;text-decoration:none;">ZISKLY.cz</a>.<br />
+              Máte dotaz? Napište nám na <a href="mailto:info@ziskly.cz" style="color:#0b1220;text-decoration:none;">info@ziskly.cz</a>.
             </td>
           </tr>
         </table>
@@ -185,7 +185,7 @@ export async function sendWelcomeActionPlanEmail({
 </html>`;
 
   const text = [
-    `Vítejte${greetingName} na BONUSLY.cz!`,
+    `Vítejte${greetingName} na ZISKLY.cz!`,
     "",
     "Váš účet je aktivní a v peněžence už na vás čeká vstupní bonus +50 Kč (odemkne se po získání prvních 50 Kč z cashbacku).",
     "",
@@ -195,7 +195,7 @@ export async function sendWelcomeActionPlanEmail({
     `3) Vánoční nákupy s cashbackem – AliExpress až 3,5 % (${baseUrl}/nabidky/aliexpress), BAMBULE 5 % (${baseUrl}/nabidky/bambule), Vivantis až 5,5 % (${baseUrl}/nabidky/vivantis)`,
     `4) ePojištění.cz (cashback až 325 Kč): ${baseUrl}/nabidky/epojisteni`,
     "",
-    `Moje BONUSLY peněženka: ${baseUrl}/dashboard`,
+    `Moje ZISKLY peněženka: ${baseUrl}/dashboard`,
   ].join("\n");
 
   try {
@@ -208,7 +208,7 @@ export async function sendWelcomeActionPlanEmail({
       body: JSON.stringify({
         from,
         to: [email],
-        subject: "🎁 Vítejte na BONUSLY: Akční plán na prvních 4 000+ Kč (+50 Kč bonus)",
+        subject: "🎁 Vítejte na ZISKLY: Akční plán na prvních 4 000+ Kč (+50 Kč bonus)",
         html,
         text,
       }),
@@ -248,14 +248,14 @@ export async function sendPendingCashbackEmail({
     return false;
   }
 
-  const from = process.env.EMAIL_FROM || "BONUSLY <onboarding@resend.dev>";
+  const from = process.env.EMAIL_FROM || "ZISKLY <onboarding@resend.dev>";
   const baseUrl = getBaseUrl();
   const hasAmount = amount > 0;
   const formattedAmount = amount.toLocaleString("cs-CZ");
 
   const subject = hasAmount
-    ? `⏳ Zaznamenali jsme vaši odměnu ${formattedAmount} Kč (${offerName}) | BONUSLY`
-    : `⏳ Zaznamenali jsme váš proklik u ${offerName} | BONUSLY`;
+    ? `⏳ Zaznamenali jsme vaši odměnu ${formattedAmount} Kč (${offerName}) | ZISKLY`
+    : `⏳ Zaznamenali jsme váš proklik u ${offerName} | ZISKLY`;
 
   const headerSubtext = hasAmount
     ? `Očekávaná odměna <strong style="color:#fbbf24;">+${formattedAmount} Kč</strong> je evidována ve vaší peněžence a čeká na schválení inzerentem.`
@@ -280,7 +280,7 @@ export async function sendPendingCashbackEmail({
           <tr>
             <td style="background-color:#0b1220;padding:26px 32px;text-align:left;">
               <div style="font-size:20px;font-weight:800;letter-spacing:0.5px;color:#ffffff;">
-                BONUSLY<span style="color:#22c55e;">.cz</span>
+                ZISKLY<span style="color:#22c55e;">.cz</span>
               </div>
               <h1 style="margin:14px 0 6px 0;font-size:22px;line-height:1.3;font-weight:800;color:#ffffff;">
                 Zaznamenali jsme váš proklik u ${offerName} ⏳
@@ -314,12 +314,12 @@ export async function sendPendingCashbackEmail({
               </table>
 
               <a href="${baseUrl}/dashboard" style="display:inline-block;background-color:#22c55e;color:#0b1220;text-decoration:none;font-size:14px;font-weight:700;padding:12px 22px;border-radius:10px;">
-                Zobrazit v BONUSLY peněžence →
+                Zobrazit v ZISKLY peněžence →
               </a>
 
               <hr style="border:none;border-top:1px solid #e2e8f0;margin:26px 0 16px 0;" />
               <p style="margin:0;color:#94a3b8;font-size:12px;line-height:1.5;">
-                Tým BONUSLY.cz · Pokud máte jakýkoli dotaz, napište nám na info@bonusly.cz.
+                Tým ZISKLY.cz · Pokud máte jakýkoli dotaz, napište nám na info@ziskly.cz.
               </p>
             </td>
           </tr>
@@ -342,7 +342,7 @@ export async function sendPendingCashbackEmail({
     "",
     "Momentálně čekáme na schválení ze strany inzerenta (obvykle 14–60 dní). Jakmile partner transakci potvrdí, pošleme vám další e-mail a připíšeme odměnu k výplatě.",
     "",
-    `Moje BONUSLY peněženka: ${baseUrl}/dashboard`,
+    `Moje ZISKLY peněženka: ${baseUrl}/dashboard`,
   ].join("\n");
 
   try {

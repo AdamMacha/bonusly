@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: canonical,
-    title: "Kalkulačka složeného úročení & DIP 2026 | BONUSLY",
+    title: "Kalkulačka složeného úročení & DIP 2026 | ZISKLY",
     description:
       "Zjistěte, kolik vám vydělá složené úročení v ETF a kolik ušetříte na daních díky DIP.",
     images: [{ url: `${getBaseUrl()}/opengraph-image`, width: 1200, height: 630, alt: "Kalkulačka složeného úročení" }],
@@ -67,7 +67,7 @@ export default function KalkulackaSlozenehoUroceniPage() {
           "@context": "https://schema.org",
           "@type": "BreadcrumbList",
           itemListElement: [
-            { "@type": "ListItem", position: 1, name: "BONUSLY", item: `${baseUrl}/` },
+            { "@type": "ListItem", position: 1, name: "ZISKLY", item: `${baseUrl}/` },
             { "@type": "ListItem", position: 2, name: "Nástroje", item: `${baseUrl}/nastroje` },
             { "@type": "ListItem", position: 3, name: "Kalkulačka složeného úročení", item: canonical },
           ],
@@ -110,7 +110,7 @@ export default function KalkulackaSlozenehoUroceniPage() {
       <ToolPartnerCards
         slugs={["portu", "patria-finance", "investown"]}
         title="Kde začít investovat do ETF, DIP a nemovitostí"
-        subtitle="Ověřené investiční platformy dostupné v ČR s registračním bonusem nebo cashbackem od BONUSLY."
+        subtitle="Ověřené investiční platformy dostupné v ČR s registračním bonusem nebo cashbackem od ZISKLY."
         gaLocation="tool_compound_partners"
       />
 

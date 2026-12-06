@@ -15,7 +15,7 @@ const canonical = buildCanonical("/akce-a-kupony");
 export async function generateMetadata(): Promise<Metadata> {
   const { capitalized: monthYear, lower: monthYearLower } = getCzechMonthYear();
   const title = `Aktuální slevové kódy, kupóny a doprava zdarma (${monthYear})`;
-  const description = `Denně aktualizované slevové kódy, kupóny a doprava zdarma pro Lidl-shop.cz, eObuv, Čedok a stovky dalších e-shopů (${monthYearLower}) + cashback zpět přes BONUSLY.`;
+  const description = `Denně aktualizované slevové kódy, kupóny a doprava zdarma pro Lidl-shop.cz, eObuv, Čedok a stovky dalších e-shopů (${monthYearLower}) + cashback zpět přes ZISKLY.`;
 
   return {
     title,
@@ -24,13 +24,13 @@ export async function generateMetadata(): Promise<Metadata> {
     openGraph: {
       type: "website",
       url: canonical,
-      title: `${title} | BONUSLY`,
+      title: `${title} | ZISKLY`,
       description,
       images: [{ url: `${canonical}/opengraph-image`, width: 1200, height: 630 }],
     },
     twitter: {
       card: "summary_large_image",
-      title: `${title} | BONUSLY`,
+      title: `${title} | ZISKLY`,
       description,
       images: [`${canonical}/opengraph-image`],
     },
@@ -51,7 +51,7 @@ const hubFaqs = [
   {
     question: "Mohu kombinovat slevové kódy a dopravu zdarma s cashbackem?",
     answer:
-      "Ano, u většiny e-shopů můžete oficiální kupóny a akce na dopravu zdarma z BONUSLY.cz kombinovat s cashbackem zpět na účet — stačí se před nákupem prokliknout přímo přes BONUSLY.",
+      "Ano, u většiny e-shopů můžete oficiální kupóny a akce na dopravu zdarma z ZISKLY.cz kombinovat s cashbackem zpět na účet — stačí se před nákupem prokliknout přímo přes ZISKLY.",
   },
 ];
 
@@ -118,7 +118,7 @@ export default async function AkceAKuponyPage() {
           "@type": "CollectionPage",
           name: "Aktuální akce, promo nabídky a ověřené slevové kódy",
           description:
-            "Kompletní seznam ověřených slevových kódů a časově omezených akcí na BONUSLY.",
+            "Kompletní seznam ověřených slevových kódů a časově omezených akcí na ZISKLY.",
           url: canonical,
           mainEntity: {
             "@type": "ItemList",
@@ -137,7 +137,7 @@ export default async function AkceAKuponyPage() {
           "@context": "https://schema.org",
           "@type": "BreadcrumbList",
           itemListElement: [
-            { "@type": "ListItem", position: 1, name: "BONUSLY", item: baseUrl },
+            { "@type": "ListItem", position: 1, name: "ZISKLY", item: baseUrl },
             { "@type": "ListItem", position: 2, name: "Akce a kupóny", item: canonical },
           ],
         }}

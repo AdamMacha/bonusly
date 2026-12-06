@@ -52,10 +52,10 @@ export function Search() {
     const handleOpenSearch = () => setIsOpen(true);
 
     document.addEventListener("keydown", handleGlobalKeyDown);
-    window.addEventListener("bonusly:open-search", handleOpenSearch);
+    window.addEventListener("ziskly:open-search", handleOpenSearch);
     return () => {
       document.removeEventListener("keydown", handleGlobalKeyDown);
-      window.removeEventListener("bonusly:open-search", handleOpenSearch);
+      window.removeEventListener("ziskly:open-search", handleOpenSearch);
     };
   }, [isOpen]);
 

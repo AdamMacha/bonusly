@@ -1,28 +1,28 @@
 import type { OfferSeed } from "./types";
 
-// Automaticky vygenerovaný katalog schválených partnerů ze sítě CJ.com (BONUSLY PID 101942549)
+// Automaticky vygenerovaný katalog schválených partnerů ze sítě CJ.com (ZISKLY PID 101942549)
 export const CJ_OFFERS: OfferSeed[] = [
   {
     "slug": "4kids",
     "name": "4kids.cz",
     "categorySlug": "nakupy-a-volny-cas",
     "shortDescription": "Oblíbený český e-shop s hračkami, stavebnicemi, hrami a potřebami pro děti všech věkových kategorií.",
-    "description": "**4kids.cz** – Oblíbený český e-shop s hračkami, stavebnicemi, hrami a potřebami pro děti všech věkových kategorií.\n\n### Jak získat Cashback až 1,75 % na 4kids.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na 4kids.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback až 1,75 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**4kids.cz** – Oblíbený český e-shop s hračkami, stavebnicemi, hrami a potřebami pro děti všech věkových kategorií.\n\n### Jak získat Cashback až 1,75 % na 4kids.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na 4kids.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback až 1,75 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/4kids.png",
     "bonus": "Cashback až 1,75 %",
-    "bonusDescription": "Získejte zpět až 1,75 % z každého nákupu přes BONUSLY podle kategorie zboží (50 % naší provize).",
+    "bonusDescription": "Získejte zpět až 1,75 % z každého nákupu přes ZISKLY podle kategorie zboží (50 % naší provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na 4kids.cz",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback až 1,75 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -38,11 +38,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "4kids.cz – Cashback až 1,75 % a slevy 2026",
-    "seoDescription": "Oblíbený český e-shop s hračkami, stavebnicemi, hrami a potřebami pro děti všech věkových kategorií. Nakupujte přes BONUSLY a získejte cashback až 1,75 %.",
+    "seoDescription": "Oblíbený český e-shop s hračkami, stavebnicemi, hrami a potřebami pro děti všech věkových kategorií. Nakupujte přes ZISKLY a získejte cashback až 1,75 %.",
     "faq": [
       {
         "question": "Jak získám cashback na 4kids.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na 4kids.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback až 1,75 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na 4kids.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback až 1,75 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na 4kids.cz?",
@@ -59,22 +59,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "Activa.cz",
     "categorySlug": "nakupy-a-volny-cas",
     "shortDescription": "Školní batohy, aktovky, papírnictví a kancelářské potřeby od předního českého dodavatele Activa.",
-    "description": "**Activa.cz** – Školní batohy, aktovky, papírnictví a kancelářské potřeby od předního českého dodavatele Activa.\n\n### Jak získat Cashback až 5 % na Activa.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Activa.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback až 5 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**Activa.cz** – Školní batohy, aktovky, papírnictví a kancelářské potřeby od předního českého dodavatele Activa.\n\n### Jak získat Cashback až 5 % na Activa.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Activa.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback až 5 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/activa.png",
     "bonus": "Cashback až 5 %",
-    "bonusDescription": "Získejte zpět až 5 % z každého nákupu přes BONUSLY podle kategorie zboží (50 % naší provize).",
+    "bonusDescription": "Získejte zpět až 5 % z každého nákupu přes ZISKLY podle kategorie zboží (50 % naší provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na Activa.cz",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback až 5 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -90,11 +90,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "Activa.cz – Cashback až 5 % a slevy 2026",
-    "seoDescription": "Školní batohy, aktovky, papírnictví a kancelářské potřeby od předního českého dodavatele Activa. Nakupujte přes BONUSLY a získejte cashback až 5 %.",
+    "seoDescription": "Školní batohy, aktovky, papírnictví a kancelářské potřeby od předního českého dodavatele Activa. Nakupujte přes ZISKLY a získejte cashback až 5 %.",
     "faq": [
       {
         "question": "Jak získám cashback na Activa.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na Activa.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback až 5 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na Activa.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback až 5 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na Activa.cz?",
@@ -111,22 +111,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "Amix-store.cz",
     "categorySlug": "krasa-a-zdravi",
     "shortDescription": "Oficiální e-shop se sportovní výživou Amix – proteiny, kreatin, vitamíny a doplňky pro sportovce.",
-    "description": "**Amix-store.cz** – Oficiální e-shop se sportovní výživou Amix – proteiny, kreatin, vitamíny a doplňky pro sportovce.\n\n### Jak získat Cashback 3,5 % na Amix-store.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Amix-store.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 3,5 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**Amix-store.cz** – Oficiální e-shop se sportovní výživou Amix – proteiny, kreatin, vitamíny a doplňky pro sportovce.\n\n### Jak získat Cashback 3,5 % na Amix-store.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Amix-store.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 3,5 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/amix-store.png",
     "bonus": "Cashback 3,5 %",
-    "bonusDescription": "Získejte zpět 3,5 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 3,5 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na Amix-store.cz",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 3,5 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -142,11 +142,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "Amix-store.cz – Cashback 3,5 % a slevy 2026",
-    "seoDescription": "Oficiální e-shop se sportovní výživou Amix – proteiny, kreatin, vitamíny a doplňky pro sportovce. Nakupujte přes BONUSLY a získejte cashback 3,5 %.",
+    "seoDescription": "Oficiální e-shop se sportovní výživou Amix – proteiny, kreatin, vitamíny a doplňky pro sportovce. Nakupujte přes ZISKLY a získejte cashback 3,5 %.",
     "faq": [
       {
         "question": "Jak získám cashback na Amix-store.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na Amix-store.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 3,5 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na Amix-store.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 3,5 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na Amix-store.cz?",
@@ -163,22 +163,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "BAMBULE.cz",
     "categorySlug": "nakupy-a-volny-cas",
     "shortDescription": "Největší česká síť hračkářství – LEGO, deskové hry, plyšáci, panenky i kreativní sady skladem.",
-    "description": "**BAMBULE.cz** – Největší česká síť hračkářství – LEGO, deskové hry, plyšáci, panenky i kreativní sady skladem.\n\n### Jak získat Cashback 5 % na BAMBULE.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na BAMBULE.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 5 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**BAMBULE.cz** – Největší česká síť hračkářství – LEGO, deskové hry, plyšáci, panenky i kreativní sady skladem.\n\n### Jak získat Cashback 5 % na BAMBULE.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na BAMBULE.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 5 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/bambule.png",
     "bonus": "Cashback 5 %",
-    "bonusDescription": "Získejte zpět 5 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 5 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na BAMBULE.cz",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 5 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -194,11 +194,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "BAMBULE.cz – Cashback 5 % a slevy 2026",
-    "seoDescription": "Největší česká síť hračkářství – LEGO, deskové hry, plyšáci, panenky i kreativní sady skladem. Nakupujte přes BONUSLY a získejte cashback 5 %.",
+    "seoDescription": "Největší česká síť hračkářství – LEGO, deskové hry, plyšáci, panenky i kreativní sady skladem. Nakupujte přes ZISKLY a získejte cashback 5 %.",
     "faq": [
       {
         "question": "Jak získám cashback na BAMBULE.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na BAMBULE.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 5 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na BAMBULE.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 5 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na BAMBULE.cz?",
@@ -215,22 +215,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "BAMchocolate",
     "categorySlug": "krasa-a-zdravi",
     "shortDescription": "Prémiová belgická čokoláda na pečení, ořechové krémy, polevy a cukrářské suroviny špičkové kvality.",
-    "description": "**BAMchocolate** – Prémiová belgická čokoláda na pečení, ořechové krémy, polevy a cukrářské suroviny špičkové kvality.\n\n### Jak získat Cashback až 10 % na BAMchocolate\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na BAMchocolate** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback až 10 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**BAMchocolate** – Prémiová belgická čokoláda na pečení, ořechové krémy, polevy a cukrářské suroviny špičkové kvality.\n\n### Jak získat Cashback až 10 % na BAMchocolate\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na BAMchocolate** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback až 10 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/bamchocolate.png",
     "bonus": "Cashback až 10 %",
-    "bonusDescription": "Získejte zpět až 10 % z každého nákupu přes BONUSLY podle kategorie zboží (50 % naší provize).",
+    "bonusDescription": "Získejte zpět až 10 % z každého nákupu přes ZISKLY podle kategorie zboží (50 % naší provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na BAMchocolate",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback až 10 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -246,11 +246,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "BAMchocolate – Cashback až 10 % a slevy 2026",
-    "seoDescription": "Prémiová belgická čokoláda na pečení, ořechové krémy, polevy a cukrářské suroviny špičkové kvality. Nakupujte přes BONUSLY a získejte cashback až 10 %.",
+    "seoDescription": "Prémiová belgická čokoláda na pečení, ořechové krémy, polevy a cukrářské suroviny špičkové kvality. Nakupujte přes ZISKLY a získejte cashback až 10 %.",
     "faq": [
       {
         "question": "Jak získám cashback na BAMchocolate?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na BAMchocolate a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback až 10 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na BAMchocolate a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback až 10 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na BAMchocolate?",
@@ -267,22 +267,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "Brasty.cz",
     "categorySlug": "krasa-a-zdravi",
     "shortDescription": "Český e-shop se značkovými parfémy, vlasovou a pleťovou kosmetikou, hodinkami a kabelkami.",
-    "description": "**Brasty.cz** – Český e-shop se značkovými parfémy, vlasovou a pleťovou kosmetikou, hodinkami a kabelkami.\n\n### Jak získat Cashback 0,5 % na Brasty.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Brasty.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 0,5 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**Brasty.cz** – Český e-shop se značkovými parfémy, vlasovou a pleťovou kosmetikou, hodinkami a kabelkami.\n\n### Jak získat Cashback 0,5 % na Brasty.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Brasty.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 0,5 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/brasty.png",
     "bonus": "Cashback 0,5 %",
-    "bonusDescription": "Získejte zpět 0,5 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 0,5 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na Brasty.cz",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 0,5 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -298,11 +298,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "Brasty.cz – Cashback 0,5 % a slevy 2026",
-    "seoDescription": "Český e-shop se značkovými parfémy, vlasovou a pleťovou kosmetikou, hodinkami a kabelkami. Nakupujte přes BONUSLY a získejte cashback 0,5 %.",
+    "seoDescription": "Český e-shop se značkovými parfémy, vlasovou a pleťovou kosmetikou, hodinkami a kabelkami. Nakupujte přes ZISKLY a získejte cashback 0,5 %.",
     "faq": [
       {
         "question": "Jak získám cashback na Brasty.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na Brasty.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 0,5 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na Brasty.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 0,5 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na Brasty.cz?",
@@ -319,22 +319,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "Bushman.cz",
     "categorySlug": "moda-a-doplnky",
     "shortDescription": "Česká outdoorová a expediční móda z přírodních materiálů – bundy, kalhoty, košile i obuv do přírody.",
-    "description": "**Bushman.cz** – Česká outdoorová a expediční móda z přírodních materiálů – bundy, kalhoty, košile i obuv do přírody.\n\n### Jak získat Cashback až 10 % na Bushman.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Bushman.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback až 10 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**Bushman.cz** – Česká outdoorová a expediční móda z přírodních materiálů – bundy, kalhoty, košile i obuv do přírody.\n\n### Jak získat Cashback až 10 % na Bushman.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Bushman.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback až 10 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/bushman.png",
     "bonus": "Cashback až 10 %",
-    "bonusDescription": "Získejte zpět až 10 % z každého nákupu přes BONUSLY podle kategorie zboží (50 % naší provize).",
+    "bonusDescription": "Získejte zpět až 10 % z každého nákupu přes ZISKLY podle kategorie zboží (50 % naší provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na Bushman.cz",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback až 10 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -350,11 +350,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "Bushman.cz – Cashback až 10 % a slevy 2026",
-    "seoDescription": "Česká outdoorová a expediční móda z přírodních materiálů – bundy, kalhoty, košile i obuv do přírody. Nakupujte přes BONUSLY a získejte cashback až 10 %.",
+    "seoDescription": "Česká outdoorová a expediční móda z přírodních materiálů – bundy, kalhoty, košile i obuv do přírody. Nakupujte přes ZISKLY a získejte cashback až 10 %.",
     "faq": [
       {
         "question": "Jak získám cashback na Bushman.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na Bushman.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback až 10 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na Bushman.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback až 10 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na Bushman.cz?",
@@ -371,22 +371,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "CANAL+ CZ",
     "categorySlug": "pojisteni-a-sluzby",
     "shortDescription": "Streamovací služba a online televize CANAL+ s Premier League, filmy, seriály a Apple TV+ v ceně.",
-    "description": "**CANAL+ CZ** – Streamovací služba a online televize CANAL+ s Premier League, filmy, seriály a Apple TV+ v ceně.\n\n### Jak získat Cashback 150 Kč na CANAL+ CZ\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na CANAL+ CZ** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 150 Kč)** přímo do vaší BONUSLY peněženky.",
+    "description": "**CANAL+ CZ** – Streamovací služba a online televize CANAL+ s Premier League, filmy, seriály a Apple TV+ v ceně.\n\n### Jak získat Cashback 150 Kč na CANAL+ CZ\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na CANAL+ CZ** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 150 Kč)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/canalplus.png",
     "bonus": "Cashback 150 Kč",
-    "bonusDescription": "Získejte odměnu 150 Kč zpět za dokončenou objednávku přes BONUSLY (50 % naší provize).",
+    "bonusDescription": "Získejte odměnu 150 Kč zpět za dokončenou objednávku přes ZISKLY (50 % naší provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na CANAL+ CZ",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 150 Kč zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -402,11 +402,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "CANAL+ CZ – Cashback 150 Kč a slevy 2026",
-    "seoDescription": "Streamovací služba a online televize CANAL+ s Premier League, filmy, seriály a Apple TV+ v ceně. Nakupujte přes BONUSLY a získejte cashback 150 kč.",
+    "seoDescription": "Streamovací služba a online televize CANAL+ s Premier League, filmy, seriály a Apple TV+ v ceně. Nakupujte přes ZISKLY a získejte cashback 150 kč.",
     "faq": [
       {
         "question": "Jak získám cashback na CANAL+ CZ?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na CANAL+ CZ a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 150 kč (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na CANAL+ CZ a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 150 kč (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na CANAL+ CZ?",
@@ -423,22 +423,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "Decoronline.cz",
     "categorySlug": "dum-a-zahrada",
     "shortDescription": "Stylové bytové dekorace, osvětlení, nábytek a doplňky pro moderní i venkovský interiér.",
-    "description": "**Decoronline.cz** – Stylové bytové dekorace, osvětlení, nábytek a doplňky pro moderní i venkovský interiér.\n\n### Jak získat Cashback 2 % na Decoronline.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Decoronline.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 2 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**Decoronline.cz** – Stylové bytové dekorace, osvětlení, nábytek a doplňky pro moderní i venkovský interiér.\n\n### Jak získat Cashback 2 % na Decoronline.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Decoronline.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 2 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/decoronline.png",
     "bonus": "Cashback 2 %",
-    "bonusDescription": "Získejte zpět 2 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 2 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na Decoronline.cz",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 2 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -454,11 +454,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "Decoronline.cz – Cashback 2 % a slevy 2026",
-    "seoDescription": "Stylové bytové dekorace, osvětlení, nábytek a doplňky pro moderní i venkovský interiér. Nakupujte přes BONUSLY a získejte cashback 2 %.",
+    "seoDescription": "Stylové bytové dekorace, osvětlení, nábytek a doplňky pro moderní i venkovský interiér. Nakupujte přes ZISKLY a získejte cashback 2 %.",
     "faq": [
       {
         "question": "Jak získám cashback na Decoronline.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na Decoronline.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 2 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na Decoronline.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 2 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na Decoronline.cz?",
@@ -475,22 +475,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "Demix.cz",
     "categorySlug": "moda-a-doplnky",
     "shortDescription": "Kožené kabelky, batohy, peněženky a módní doplňky od ověřených evropských značek.",
-    "description": "**Demix.cz** – Kožené kabelky, batohy, peněženky a módní doplňky od ověřených evropských značek.\n\n### Jak získat Cashback 5 % na Demix.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Demix.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 5 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**Demix.cz** – Kožené kabelky, batohy, peněženky a módní doplňky od ověřených evropských značek.\n\n### Jak získat Cashback 5 % na Demix.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Demix.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 5 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/demix.png",
     "bonus": "Cashback 5 %",
-    "bonusDescription": "Získejte zpět 5 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 5 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na Demix.cz",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 5 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -506,11 +506,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "Demix.cz – Cashback 5 % a slevy 2026",
-    "seoDescription": "Kožené kabelky, batohy, peněženky a módní doplňky od ověřených evropských značek. Nakupujte přes BONUSLY a získejte cashback 5 %.",
+    "seoDescription": "Kožené kabelky, batohy, peněženky a módní doplňky od ověřených evropských značek. Nakupujte přes ZISKLY a získejte cashback 5 %.",
     "faq": [
       {
         "question": "Jak získám cashback na Demix.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na Demix.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 5 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na Demix.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 5 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na Demix.cz?",
@@ -527,22 +527,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "DVD-premiery.cz",
     "categorySlug": "zvirata-a-darky",
     "shortDescription": "Český e-shop s filmy na DVD a Blu-ray, hudebními CD, vinylovými deskami a filmovými dárky.",
-    "description": "**DVD-premiery.cz** – Český e-shop s filmy na DVD a Blu-ray, hudebními CD, vinylovými deskami a filmovými dárky.\n\n### Jak získat Cashback 2,5 % na DVD-premiery.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na DVD-premiery.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 2,5 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**DVD-premiery.cz** – Český e-shop s filmy na DVD a Blu-ray, hudebními CD, vinylovými deskami a filmovými dárky.\n\n### Jak získat Cashback 2,5 % na DVD-premiery.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na DVD-premiery.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 2,5 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/dvd-premiery.png",
     "bonus": "Cashback 2,5 %",
-    "bonusDescription": "Získejte zpět 2,5 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 2,5 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na DVD-premiery.cz",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 2,5 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -558,11 +558,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "DVD-premiery.cz – Cashback 2,5 % a slevy 2026",
-    "seoDescription": "Český e-shop s filmy na DVD a Blu-ray, hudebními CD, vinylovými deskami a filmovými dárky. Nakupujte přes BONUSLY a získejte cashback 2,5 %.",
+    "seoDescription": "Český e-shop s filmy na DVD a Blu-ray, hudebními CD, vinylovými deskami a filmovými dárky. Nakupujte přes ZISKLY a získejte cashback 2,5 %.",
     "faq": [
       {
         "question": "Jak získám cashback na DVD-premiery.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na DVD-premiery.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 2,5 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na DVD-premiery.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 2,5 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na DVD-premiery.cz?",
@@ -579,22 +579,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "Dveře-Erkado.cz",
     "categorySlug": "dum-a-zahrada",
     "shortDescription": "Interiérové a vchodové dveře, zárubně a kování značky Erkado s dopravou po celé ČR.",
-    "description": "**Dveře-Erkado.cz** – Interiérové a vchodové dveře, zárubně a kování značky Erkado s dopravou po celé ČR.\n\n### Jak získat Cashback 1,5 % na Dveře-Erkado.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Dveře-Erkado.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 1,5 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**Dveře-Erkado.cz** – Interiérové a vchodové dveře, zárubně a kování značky Erkado s dopravou po celé ČR.\n\n### Jak získat Cashback 1,5 % na Dveře-Erkado.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Dveře-Erkado.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 1,5 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/dvere-erkado.png",
     "bonus": "Cashback 1,5 %",
-    "bonusDescription": "Získejte zpět 1,5 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 1,5 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na Dveře-Erkado.cz",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 1,5 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -610,11 +610,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "Dveře-Erkado.cz – Cashback 1,5 % a slevy 2026",
-    "seoDescription": "Interiérové a vchodové dveře, zárubně a kování značky Erkado s dopravou po celé ČR. Nakupujte přes BONUSLY a získejte cashback 1,5 %.",
+    "seoDescription": "Interiérové a vchodové dveře, zárubně a kování značky Erkado s dopravou po celé ČR. Nakupujte přes ZISKLY a získejte cashback 1,5 %.",
     "faq": [
       {
         "question": "Jak získám cashback na Dveře-Erkado.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na Dveře-Erkado.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 1,5 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na Dveře-Erkado.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 1,5 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na Dveře-Erkado.cz?",
@@ -631,22 +631,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "DXRacer.cz",
     "categorySlug": "dum-a-zahrada",
     "shortDescription": "Ergonomické herní a kancelářské židle DXRacer a Kancelářské židle s vysokou nosností a zárukou.",
-    "description": "**DXRacer.cz** – Ergonomické herní a kancelářské židle DXRacer a Kancelářské židle s vysokou nosností a zárukou.\n\n### Jak získat Cashback až 4 % na DXRacer.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na DXRacer.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback až 4 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**DXRacer.cz** – Ergonomické herní a kancelářské židle DXRacer a Kancelářské židle s vysokou nosností a zárukou.\n\n### Jak získat Cashback až 4 % na DXRacer.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na DXRacer.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback až 4 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/dxracer.png",
     "bonus": "Cashback až 4 %",
-    "bonusDescription": "Získejte zpět až 4 % z každého nákupu přes BONUSLY podle kategorie zboží (50 % naší provize).",
+    "bonusDescription": "Získejte zpět až 4 % z každého nákupu přes ZISKLY podle kategorie zboží (50 % naší provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na DXRacer.cz",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback až 4 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -662,11 +662,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "DXRacer.cz – Cashback až 4 % a slevy 2026",
-    "seoDescription": "Ergonomické herní a kancelářské židle DXRacer a Kancelářské židle s vysokou nosností a zárukou. Nakupujte přes BONUSLY a získejte cashback až 4 %.",
+    "seoDescription": "Ergonomické herní a kancelářské židle DXRacer a Kancelářské židle s vysokou nosností a zárukou. Nakupujte přes ZISKLY a získejte cashback až 4 %.",
     "faq": [
       {
         "question": "Jak získám cashback na DXRacer.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na DXRacer.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback až 4 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na DXRacer.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback až 4 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na DXRacer.cz?",
@@ -683,22 +683,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "EcoFlow EU",
     "categorySlug": "elektro",
     "shortDescription": "Přenosné bateriové stanice, solární panely a záložní zdroje energie EcoFlow pro dům i karavan.",
-    "description": "**EcoFlow EU** – Přenosné bateriové stanice, solární panely a záložní zdroje energie EcoFlow pro dům i karavan.\n\n### Jak získat Cashback 2,5 % na EcoFlow EU\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na EcoFlow EU** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 2,5 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**EcoFlow EU** – Přenosné bateriové stanice, solární panely a záložní zdroje energie EcoFlow pro dům i karavan.\n\n### Jak získat Cashback 2,5 % na EcoFlow EU\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na EcoFlow EU** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 2,5 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/ecoflow.png",
     "bonus": "Cashback 2,5 %",
-    "bonusDescription": "Získejte zpět 2,5 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 2,5 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na EcoFlow EU",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 2,5 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -714,11 +714,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "EcoFlow EU – Cashback 2,5 % a slevy 2026",
-    "seoDescription": "Přenosné bateriové stanice, solární panely a záložní zdroje energie EcoFlow pro dům i karavan. Nakupujte přes BONUSLY a získejte cashback 2,5 %.",
+    "seoDescription": "Přenosné bateriové stanice, solární panely a záložní zdroje energie EcoFlow pro dům i karavan. Nakupujte přes ZISKLY a získejte cashback 2,5 %.",
     "faq": [
       {
         "question": "Jak získám cashback na EcoFlow EU?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na EcoFlow EU a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 2,5 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na EcoFlow EU a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 2,5 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na EcoFlow EU?",
@@ -735,22 +735,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "Ledvance.cz",
     "categorySlug": "elektro",
     "shortDescription": "Oficiální e-shop s LED osvětlením, chytrými žárovkami SMART+ a svítidly značky LEDVANCE (Osram).",
-    "description": "**Ledvance.cz** – Oficiální e-shop s LED osvětlením, chytrými žárovkami SMART+ a svítidly značky LEDVANCE (Osram).\n\n### Jak získat Cashback 5 % na Ledvance.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Ledvance.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 5 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**Ledvance.cz** – Oficiální e-shop s LED osvětlením, chytrými žárovkami SMART+ a svítidly značky LEDVANCE (Osram).\n\n### Jak získat Cashback 5 % na Ledvance.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Ledvance.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 5 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/ledvance.png",
     "bonus": "Cashback 5 %",
-    "bonusDescription": "Získejte zpět 5 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 5 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na Ledvance.cz",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 5 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -766,11 +766,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "Ledvance.cz – Cashback 5 % a slevy 2026",
-    "seoDescription": "Oficiální e-shop s LED osvětlením, chytrými žárovkami SMART+ a svítidly značky LEDVANCE (Osram). Nakupujte přes BONUSLY a získejte cashback 5 %.",
+    "seoDescription": "Oficiální e-shop s LED osvětlením, chytrými žárovkami SMART+ a svítidly značky LEDVANCE (Osram). Nakupujte přes ZISKLY a získejte cashback 5 %.",
     "faq": [
       {
         "question": "Jak získám cashback na Ledvance.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na Ledvance.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 5 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na Ledvance.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 5 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na Ledvance.cz?",
@@ -787,22 +787,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "EZshop.cz",
     "categorySlug": "dum-a-zahrada",
     "shortDescription": "Chytré vychytávky do domácnosti, kuchyně, na zahradu i pro volný čas za dostupné ceny.",
-    "description": "**EZshop.cz** – Chytré vychytávky do domácnosti, kuchyně, na zahradu i pro volný čas za dostupné ceny.\n\n### Jak získat Cashback 2,5 % na EZshop.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na EZshop.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 2,5 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**EZshop.cz** – Chytré vychytávky do domácnosti, kuchyně, na zahradu i pro volný čas za dostupné ceny.\n\n### Jak získat Cashback 2,5 % na EZshop.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na EZshop.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 2,5 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/ezshop.png",
     "bonus": "Cashback 2,5 %",
-    "bonusDescription": "Získejte zpět 2,5 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 2,5 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na EZshop.cz",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 2,5 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -818,11 +818,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "EZshop.cz – Cashback 2,5 % a slevy 2026",
-    "seoDescription": "Chytré vychytávky do domácnosti, kuchyně, na zahradu i pro volný čas za dostupné ceny. Nakupujte přes BONUSLY a získejte cashback 2,5 %.",
+    "seoDescription": "Chytré vychytávky do domácnosti, kuchyně, na zahradu i pro volný čas za dostupné ceny. Nakupujte přes ZISKLY a získejte cashback 2,5 %.",
     "faq": [
       {
         "question": "Jak získám cashback na EZshop.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na EZshop.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 2,5 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na EZshop.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 2,5 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na EZshop.cz?",
@@ -839,22 +839,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "Feedo.cz",
     "categorySlug": "nakupy-a-volny-cas",
     "shortDescription": "Jeden z největších českých e-shopů pro maminky a miminka – pleny, výživa, kočárky a autosedačky.",
-    "description": "**Feedo.cz** – Jeden z největších českých e-shopů pro maminky a miminka – pleny, výživa, kočárky a autosedačky.\n\n### Jak získat Cashback až 2,5 % na Feedo.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Feedo.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback až 2,5 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**Feedo.cz** – Jeden z největších českých e-shopů pro maminky a miminka – pleny, výživa, kočárky a autosedačky.\n\n### Jak získat Cashback až 2,5 % na Feedo.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Feedo.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback až 2,5 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/feedo.png",
     "bonus": "Cashback až 2,5 %",
-    "bonusDescription": "Získejte zpět až 2,5 % z každého nákupu přes BONUSLY podle kategorie zboží (50 % naší provize).",
+    "bonusDescription": "Získejte zpět až 2,5 % z každého nákupu přes ZISKLY podle kategorie zboží (50 % naší provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na Feedo.cz",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback až 2,5 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -870,11 +870,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "Feedo.cz – Cashback až 2,5 % a slevy 2026",
-    "seoDescription": "Jeden z největších českých e-shopů pro maminky a miminka – pleny, výživa, kočárky a autosedačky. Nakupujte přes BONUSLY a získejte cashback až 2,5 %.",
+    "seoDescription": "Jeden z největších českých e-shopů pro maminky a miminka – pleny, výživa, kočárky a autosedačky. Nakupujte přes ZISKLY a získejte cashback až 2,5 %.",
     "faq": [
       {
         "question": "Jak získám cashback na Feedo.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na Feedo.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback až 2,5 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na Feedo.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback až 2,5 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na Feedo.cz?",
@@ -891,22 +891,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "FOREO",
     "categorySlug": "krasa-a-zdravi",
     "shortDescription": "Švédská prémiová beauty-tech značka – sonické čisticí kartáčky LUNA, masky UFO a péče o pleť.",
-    "description": "**FOREO** – Švédská prémiová beauty-tech značka – sonické čisticí kartáčky LUNA, masky UFO a péče o pleť.\n\n### Jak získat Cashback 1,75 % na FOREO\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na FOREO** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 1,75 %)** přímo do vaší BONUSLY peněženky.\n\n### Aktivní slevový kód\nPři nákupu můžete využít ověřený kupón **BLKDROP35** (FOREO – 35% off on top of all products discounted).",
+    "description": "**FOREO** – Švédská prémiová beauty-tech značka – sonické čisticí kartáčky LUNA, masky UFO a péče o pleť.\n\n### Jak získat Cashback 1,75 % na FOREO\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na FOREO** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 1,75 %)** přímo do vaší ZISKLY peněženky.\n\n### Aktivní slevový kód\nPři nákupu můžete využít ověřený kupón **BLKDROP35** (FOREO – 35% off on top of all products discounted).",
     "logo": "/logos/foreo.png",
     "bonus": "Cashback 1,75 % + kód BLKDROP35",
-    "bonusDescription": "Získejte zpět 1,75 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 1,75 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": "BLKDROP35",
     "promoCodeNote": "Sleva 35 % navíc na zlevněné produkty FOREO",
     "ctaLabel": "Využít kód BLKDROP35",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 1,75 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený aktivní slevový kód BLKDROP35 přímo od partnera.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -922,11 +922,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "FOREO – Cashback 1,75 % a slevy 2026",
-    "seoDescription": "Švédská prémiová beauty-tech značka – sonické čisticí kartáčky LUNA, masky UFO a péče o pleť. Nakupujte přes BONUSLY a získejte cashback 1,75 % + kód BLKDR",
+    "seoDescription": "Švédská prémiová beauty-tech značka – sonické čisticí kartáčky LUNA, masky UFO a péče o pleť. Nakupujte přes ZISKLY a získejte cashback 1,75 % + kód BLKDR",
     "faq": [
       {
         "question": "Jak získám cashback na FOREO?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na FOREO a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 1,75 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na FOREO a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 1,75 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na FOREO?",
@@ -934,7 +934,7 @@ export const CJ_OFFERS: OfferSeed[] = [
       },
       {
         "question": "Jak použít slevový kód BLKDROP35 na FOREO?",
-        "answer": "Zkopírujte kód BLKDROP35, přejděte na FOREO přes tlačítko na BONUSLY a vložte kód v košíku před dokončením objednávky."
+        "answer": "Zkopírujte kód BLKDROP35, přejděte na FOREO přes tlačítko na ZISKLY a vložte kód v košíku před dokončením objednávky."
       }
     ],
     "promos": [
@@ -955,22 +955,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "Gorenje.cz",
     "categorySlug": "elektro",
     "shortDescription": "Oficiální e-shop značky Gorenje s velkými i malými domácími spotřebiči – lednice, myčky, sporáky a pračky.",
-    "description": "**Gorenje.cz** – Oficiální e-shop značky Gorenje s velkými i malými domácími spotřebiči – lednice, myčky, sporáky a pračky.\n\n### Jak získat Cashback 1,5 % na Gorenje.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Gorenje.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 1,5 %)** přímo do vaší BONUSLY peněženky.\n\n### Aktivní slevový kód\nPři nákupu můžete využít ověřený kupón **LEDNICE20-AFF** (20% sleva na lednice).",
+    "description": "**Gorenje.cz** – Oficiální e-shop značky Gorenje s velkými i malými domácími spotřebiči – lednice, myčky, sporáky a pračky.\n\n### Jak získat Cashback 1,5 % na Gorenje.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Gorenje.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 1,5 %)** přímo do vaší ZISKLY peněženky.\n\n### Aktivní slevový kód\nPři nákupu můžete využít ověřený kupón **LEDNICE20-AFF** (20% sleva na lednice).",
     "logo": "/logos/gorenje.png",
     "bonus": "Cashback 1,5 % + kód LEDNICE20-AFF",
-    "bonusDescription": "Získejte zpět 1,5 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 1,5 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": "LEDNICE20-AFF",
     "promoCodeNote": "20% sleva na lednice",
     "ctaLabel": "Využít kód LEDNICE20-AFF",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 1,5 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený aktivní slevový kód LEDNICE20-AFF přímo od partnera.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -986,11 +986,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "Gorenje.cz – Cashback 1,5 % a slevy 2026",
-    "seoDescription": "Oficiální e-shop značky Gorenje s velkými i malými domácími spotřebiči – lednice, myčky, sporáky a pračky. Nakupujte přes BONUSLY a získejte cashback 1,5 %",
+    "seoDescription": "Oficiální e-shop značky Gorenje s velkými i malými domácími spotřebiči – lednice, myčky, sporáky a pračky. Nakupujte přes ZISKLY a získejte cashback 1,5 %",
     "faq": [
       {
         "question": "Jak získám cashback na Gorenje.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na Gorenje.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 1,5 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na Gorenje.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 1,5 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na Gorenje.cz?",
@@ -998,7 +998,7 @@ export const CJ_OFFERS: OfferSeed[] = [
       },
       {
         "question": "Jak použít slevový kód LEDNICE20-AFF na Gorenje.cz?",
-        "answer": "Zkopírujte kód LEDNICE20-AFF, přejděte na Gorenje.cz přes tlačítko na BONUSLY a vložte kód v košíku před dokončením objednávky."
+        "answer": "Zkopírujte kód LEDNICE20-AFF, přejděte na Gorenje.cz přes tlačítko na ZISKLY a vložte kód v košíku před dokončením objednávky."
       }
     ],
     "promos": [
@@ -1089,22 +1089,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "Guns & Tuxedos",
     "categorySlug": "moda-a-doplnky",
     "shortDescription": "Stylové pánské doplňky, šle, motýlky, manžetové knoflíčky a dárky pro moderní gentlemany.",
-    "description": "**Guns & Tuxedos** – Stylové pánské doplňky, šle, motýlky, manžetové knoflíčky a dárky pro moderní gentlemany.\n\n### Jak získat Cashback 5 % na Guns & Tuxedos\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Guns & Tuxedos** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 5 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**Guns & Tuxedos** – Stylové pánské doplňky, šle, motýlky, manžetové knoflíčky a dárky pro moderní gentlemany.\n\n### Jak získat Cashback 5 % na Guns & Tuxedos\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Guns & Tuxedos** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 5 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/gunsandtuxedos.png",
     "bonus": "Cashback 5 %",
-    "bonusDescription": "Získejte zpět 5 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 5 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na Guns & Tuxedos",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 5 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -1120,11 +1120,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "Guns & Tuxedos – Cashback 5 % a slevy 2026",
-    "seoDescription": "Stylové pánské doplňky, šle, motýlky, manžetové knoflíčky a dárky pro moderní gentlemany. Nakupujte přes BONUSLY a získejte cashback 5 %.",
+    "seoDescription": "Stylové pánské doplňky, šle, motýlky, manžetové knoflíčky a dárky pro moderní gentlemany. Nakupujte přes ZISKLY a získejte cashback 5 %.",
     "faq": [
       {
         "question": "Jak získám cashback na Guns & Tuxedos?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na Guns & Tuxedos a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 5 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na Guns & Tuxedos a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 5 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na Guns & Tuxedos?",
@@ -1141,22 +1141,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "HS-sport.cz",
     "categorySlug": "nakupy-a-volny-cas",
     "shortDescription": "E-shop se sportovním a outdoorovým vybavením, oblečením a obuví pro celou rodinu.",
-    "description": "**HS-sport.cz** – E-shop se sportovním a outdoorovým vybavením, oblečením a obuví pro celou rodinu.\n\n### Jak získat Cashback 5,5 % na HS-sport.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na HS-sport.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 5,5 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**HS-sport.cz** – E-shop se sportovním a outdoorovým vybavením, oblečením a obuví pro celou rodinu.\n\n### Jak získat Cashback 5,5 % na HS-sport.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na HS-sport.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 5,5 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/hs-sport.png",
     "bonus": "Cashback 5,5 %",
-    "bonusDescription": "Získejte zpět 5,5 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 5,5 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na HS-sport.cz",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 5,5 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -1172,11 +1172,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "HS-sport.cz – Cashback 5,5 % a slevy 2026",
-    "seoDescription": "E-shop se sportovním a outdoorovým vybavením, oblečením a obuví pro celou rodinu. Nakupujte přes BONUSLY a získejte cashback 5,5 %.",
+    "seoDescription": "E-shop se sportovním a outdoorovým vybavením, oblečením a obuví pro celou rodinu. Nakupujte přes ZISKLY a získejte cashback 5,5 %.",
     "faq": [
       {
         "question": "Jak získám cashback na HS-sport.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na HS-sport.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 5,5 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na HS-sport.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 5,5 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na HS-sport.cz?",
@@ -1193,22 +1193,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "Hubatá černoška",
     "categorySlug": "zvirata-a-darky",
     "shortDescription": "Originální a vtipné dárky pro muže, ženy, kolegy i na oslavy s rychlým doručením po ČR.",
-    "description": "**Hubatá černoška** – Originální a vtipné dárky pro muže, ženy, kolegy i na oslavy s rychlým doručením po ČR.\n\n### Jak získat Cashback 5 % na Hubatá černoška\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Hubatá černoška** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 5 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**Hubatá černoška** – Originální a vtipné dárky pro muže, ženy, kolegy i na oslavy s rychlým doručením po ČR.\n\n### Jak získat Cashback 5 % na Hubatá černoška\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Hubatá černoška** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 5 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/hubatacernoska.png",
     "bonus": "Cashback 5 %",
-    "bonusDescription": "Získejte zpět 5 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 5 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na Hubatá černoška",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 5 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -1224,11 +1224,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "Hubatá černoška – Cashback 5 % a slevy 2026",
-    "seoDescription": "Originální a vtipné dárky pro muže, ženy, kolegy i na oslavy s rychlým doručením po ČR. Nakupujte přes BONUSLY a získejte cashback 5 %.",
+    "seoDescription": "Originální a vtipné dárky pro muže, ženy, kolegy i na oslavy s rychlým doručením po ČR. Nakupujte přes ZISKLY a získejte cashback 5 %.",
     "faq": [
       {
         "question": "Jak získám cashback na Hubatá černoška?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na Hubatá černoška a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 5 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na Hubatá černoška a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 5 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na Hubatá černoška?",
@@ -1245,22 +1245,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "inSPORTline.cz",
     "categorySlug": "nakupy-a-volny-cas",
     "shortDescription": "Největší český specialista na fitness stroje, rotopedy, činky, elektrokola, koloběžky a sportovní vybavení.",
-    "description": "**inSPORTline.cz** – Největší český specialista na fitness stroje, rotopedy, činky, elektrokola, koloběžky a sportovní vybavení.\n\n### Jak získat Cashback 2,25 % na inSPORTline.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na inSPORTline.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 2,25 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**inSPORTline.cz** – Největší český specialista na fitness stroje, rotopedy, činky, elektrokola, koloběžky a sportovní vybavení.\n\n### Jak získat Cashback 2,25 % na inSPORTline.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na inSPORTline.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 2,25 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/insportline.png",
     "bonus": "Cashback 2,25 %",
-    "bonusDescription": "Získejte zpět 2,25 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 2,25 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na inSPORTline.cz",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 2,25 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -1276,11 +1276,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "inSPORTline.cz – Cashback 2,25 % a slevy 2026",
-    "seoDescription": "Největší český specialista na fitness stroje, rotopedy, činky, elektrokola, koloběžky a sportovní vybavení. Nakupujte přes BONUSLY a získejte cashback 2,25",
+    "seoDescription": "Největší český specialista na fitness stroje, rotopedy, činky, elektrokola, koloběžky a sportovní vybavení. Nakupujte přes ZISKLY a získejte cashback 2,25",
     "faq": [
       {
         "question": "Jak získám cashback na inSPORTline.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na inSPORTline.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 2,25 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na inSPORTline.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 2,25 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na inSPORTline.cz?",
@@ -1297,22 +1297,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "Kabea.cz",
     "categorySlug": "moda-a-doplnky",
     "shortDescription": "Dámské kabelky, batohy, tašky přes rameno a peněženky s velkým výběrem skladem.",
-    "description": "**Kabea.cz** – Dámské kabelky, batohy, tašky přes rameno a peněženky s velkým výběrem skladem.\n\n### Jak získat Cashback 5 % na Kabea.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Kabea.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 5 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**Kabea.cz** – Dámské kabelky, batohy, tašky přes rameno a peněženky s velkým výběrem skladem.\n\n### Jak získat Cashback 5 % na Kabea.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Kabea.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 5 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/kabea.png",
     "bonus": "Cashback 5 %",
-    "bonusDescription": "Získejte zpět 5 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 5 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na Kabea.cz",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 5 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -1328,11 +1328,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "Kabea.cz – Cashback 5 % a slevy 2026",
-    "seoDescription": "Dámské kabelky, batohy, tašky přes rameno a peněženky s velkým výběrem skladem. Nakupujte přes BONUSLY a získejte cashback 5 %.",
+    "seoDescription": "Dámské kabelky, batohy, tašky přes rameno a peněženky s velkým výběrem skladem. Nakupujte přes ZISKLY a získejte cashback 5 %.",
     "faq": [
       {
         "question": "Jak získám cashback na Kabea.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na Kabea.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 5 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na Kabea.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 5 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na Kabea.cz?",
@@ -1349,22 +1349,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "Kalkulátor.cz",
     "categorySlug": "pojisteni-a-sluzby",
     "shortDescription": "Nezávislé online srovnání povinného ručení, havarijního pojištění, elektřiny, plynu i internetu.",
-    "description": "**Kalkulátor.cz** – Nezávislé online srovnání povinného ručení, havarijního pojištění, elektřiny, plynu i internetu.\n\n### Jak získat Cashback až 67 Kč na Kalkulátor.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Kalkulátor.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback až 67 Kč)** přímo do vaší BONUSLY peněženky.",
+    "description": "**Kalkulátor.cz** – Nezávislé online srovnání povinného ručení, havarijního pojištění, elektřiny, plynu i internetu.\n\n### Jak získat Cashback až 67 Kč na Kalkulátor.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Kalkulátor.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback až 67 Kč)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/kalkulator.png",
     "bonus": "Cashback až 67 Kč",
-    "bonusDescription": "Získejte až 67 Kč zpět po dokončení poptávky či smlouvy přes BONUSLY.",
+    "bonusDescription": "Získejte až 67 Kč zpět po dokončení poptávky či smlouvy přes ZISKLY.",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na Kalkulátor.cz",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback až 67 Kč zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -1380,11 +1380,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "Kalkulátor.cz – Cashback až 67 Kč a slevy 2026",
-    "seoDescription": "Nezávislé online srovnání povinného ručení, havarijního pojištění, elektřiny, plynu i internetu. Nakupujte přes BONUSLY a získejte cashback až 67 kč.",
+    "seoDescription": "Nezávislé online srovnání povinného ručení, havarijního pojištění, elektřiny, plynu i internetu. Nakupujte přes ZISKLY a získejte cashback až 67 kč.",
     "faq": [
       {
         "question": "Jak získám cashback na Kalkulátor.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na Kalkulátor.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback až 67 kč (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na Kalkulátor.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback až 67 kč (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na Kalkulátor.cz?",
@@ -1401,22 +1401,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "Kancelářské stoličky",
     "categorySlug": "dum-a-zahrada",
     "shortDescription": "Specialista na ergonomické kancelářské židle, křesla, herní židle a sedací nábytek do pracovny.",
-    "description": "**Kancelářské stoličky** – Specialista na ergonomické kancelářské židle, křesla, herní židle a sedací nábytek do pracovny.\n\n### Jak získat Cashback až 4 % na Kancelářské stoličky\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Kancelářské stoličky** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback až 4 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**Kancelářské stoličky** – Specialista na ergonomické kancelářské židle, křesla, herní židle a sedací nábytek do pracovny.\n\n### Jak získat Cashback až 4 % na Kancelářské stoličky\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Kancelářské stoličky** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback až 4 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/kancelarskestolicky.png",
     "bonus": "Cashback až 4 %",
-    "bonusDescription": "Získejte zpět až 4 % z každého nákupu přes BONUSLY podle kategorie zboží (50 % naší provize).",
+    "bonusDescription": "Získejte zpět až 4 % z každého nákupu přes ZISKLY podle kategorie zboží (50 % naší provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na Kancelářské stoličky",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback až 4 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -1432,11 +1432,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "Kancelářské stoličky – Cashback až 4 % a slevy 2026",
-    "seoDescription": "Specialista na ergonomické kancelářské židle, křesla, herní židle a sedací nábytek do pracovny. Nakupujte přes BONUSLY a získejte cashback až 4 %.",
+    "seoDescription": "Specialista na ergonomické kancelářské židle, křesla, herní židle a sedací nábytek do pracovny. Nakupujte přes ZISKLY a získejte cashback až 4 %.",
     "faq": [
       {
         "question": "Jak získám cashback na Kancelářské stoličky?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na Kancelářské stoličky a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback až 4 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na Kancelářské stoličky a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback až 4 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na Kancelářské stoličky?",
@@ -1453,22 +1453,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "Klik.cz",
     "categorySlug": "pojisteni-a-sluzby",
     "shortDescription": "Rychlé online srovnání a sjednání povinného ručení, havarijního, cestovního a majetkového pojištění.",
-    "description": "**Klik.cz** – Rychlé online srovnání a sjednání povinného ručení, havarijního, cestovního a majetkového pojištění.\n\n### Jak získat Cashback 50 % z provize na Klik.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Klik.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 50 % z provize)** přímo do vaší BONUSLY peněženky.",
+    "description": "**Klik.cz** – Rychlé online srovnání a sjednání povinného ručení, havarijního, cestovního a majetkového pojištění.\n\n### Jak získat Cashback 50 % z provize na Klik.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Klik.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 50 % z provize)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/klik.png",
     "bonus": "Online srovnání + cashback",
-    "bonusDescription": "Srovnejte nabídky zdarma online a získejte 50 % z naší provize zpět na svůj BONUSLY účet.",
+    "bonusDescription": "Srovnejte nabídky zdarma online a získejte 50 % z naší provize zpět na svůj ZISKLY účet.",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na Klik.cz",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 50 % z provize zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -1484,11 +1484,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "Klik.cz – Cashback 50 % z provize a slevy 2026",
-    "seoDescription": "Rychlé online srovnání a sjednání povinného ručení, havarijního, cestovního a majetkového pojištění. Nakupujte přes BONUSLY a získejte cashback 50 % z prov",
+    "seoDescription": "Rychlé online srovnání a sjednání povinného ručení, havarijního, cestovního a majetkového pojištění. Nakupujte přes ZISKLY a získejte cashback 50 % z prov",
     "faq": [
       {
         "question": "Jak získám cashback na Klik.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na Klik.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 50 % z provize (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na Klik.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 50 % z provize (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na Klik.cz?",
@@ -1505,22 +1505,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "KlubZdraví.cz",
     "categorySlug": "krasa-a-zdravi",
     "shortDescription": "Oficiální e-shop Walmark – vitamíny, minerály, kloubní výživa, probiotika a doplňky pro celou rodinu.",
-    "description": "**KlubZdraví.cz** – Oficiální e-shop Walmark – vitamíny, minerály, kloubní výživa, probiotika a doplňky pro celou rodinu.\n\n### Jak získat Cashback 3 % na KlubZdraví.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na KlubZdraví.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 3 %)** přímo do vaší BONUSLY peněženky.\n\n### Aktivní slevový kód\nPři nákupu můžete využít ověřený kupón **DYNE20** (Limitované vánoční edice).",
+    "description": "**KlubZdraví.cz** – Oficiální e-shop Walmark – vitamíny, minerály, kloubní výživa, probiotika a doplňky pro celou rodinu.\n\n### Jak získat Cashback 3 % na KlubZdraví.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na KlubZdraví.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 3 %)** přímo do vaší ZISKLY peněženky.\n\n### Aktivní slevový kód\nPři nákupu můžete využít ověřený kupón **DYNE20** (Limitované vánoční edice).",
     "logo": "/logos/klubzdravi.png",
     "bonus": "Cashback 3 % + kód DYNE20",
-    "bonusDescription": "Získejte zpět 3 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 3 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": "DYNE20",
     "promoCodeNote": "Limitované vánoční edice",
     "ctaLabel": "Využít kód DYNE20",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 3 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený aktivní slevový kód DYNE20 přímo od partnera.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -1536,11 +1536,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "KlubZdraví.cz – Cashback 3 % a slevy 2026",
-    "seoDescription": "Oficiální e-shop Walmark – vitamíny, minerály, kloubní výživa, probiotika a doplňky pro celou rodinu. Nakupujte přes BONUSLY a získejte cashback 3 % + kód ",
+    "seoDescription": "Oficiální e-shop Walmark – vitamíny, minerály, kloubní výživa, probiotika a doplňky pro celou rodinu. Nakupujte přes ZISKLY a získejte cashback 3 % + kód ",
     "faq": [
       {
         "question": "Jak získám cashback na KlubZdraví.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na KlubZdraví.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 3 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na KlubZdraví.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 3 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na KlubZdraví.cz?",
@@ -1548,7 +1548,7 @@ export const CJ_OFFERS: OfferSeed[] = [
       },
       {
         "question": "Jak použít slevový kód DYNE20 na KlubZdraví.cz?",
-        "answer": "Zkopírujte kód DYNE20, přejděte na KlubZdraví.cz přes tlačítko na BONUSLY a vložte kód v košíku před dokončením objednávky."
+        "answer": "Zkopírujte kód DYNE20, přejděte na KlubZdraví.cz přes tlačítko na ZISKLY a vložte kód v košíku před dokončením objednávky."
       }
     ],
     "promos": [
@@ -1568,22 +1568,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "KVelektro.cz",
     "categorySlug": "elektro",
     "shortDescription": "Přední český e-shop s elektroinstalačním materiálem, kabely, jističi, svítidly a nářadím.",
-    "description": "**KVelektro.cz** – Přední český e-shop s elektroinstalačním materiálem, kabely, jističi, svítidly a nářadím.\n\n### Jak získat Cashback až 5 % na KVelektro.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na KVelektro.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback až 5 %)** přímo do vaší BONUSLY peněženky.\n\n### Aktivní slevový kód\nPři nákupu můžete využít ověřený kupón **AFP05N26** (Sleva 5% na celý nákup při nákupu nad 1500 Kč).",
+    "description": "**KVelektro.cz** – Přední český e-shop s elektroinstalačním materiálem, kabely, jističi, svítidly a nářadím.\n\n### Jak získat Cashback až 5 % na KVelektro.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na KVelektro.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback až 5 %)** přímo do vaší ZISKLY peněženky.\n\n### Aktivní slevový kód\nPři nákupu můžete využít ověřený kupón **AFP05N26** (Sleva 5% na celý nákup při nákupu nad 1500 Kč).",
     "logo": "/logos/kvelektro.png",
     "bonus": "Cashback až 5 % + kód AFP05N26",
-    "bonusDescription": "Získejte zpět až 5 % z každého nákupu přes BONUSLY podle kategorie zboží (50 % naší provize).",
+    "bonusDescription": "Získejte zpět až 5 % z každého nákupu přes ZISKLY podle kategorie zboží (50 % naší provize).",
     "promoCode": "AFP05N26",
     "promoCodeNote": "Sleva 5% na celý nákup při nákupu nad 1500 Kč",
     "ctaLabel": "Využít kód AFP05N26",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback až 5 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený aktivní slevový kód AFP05N26 přímo od partnera.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -1599,11 +1599,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "KVelektro.cz – Cashback až 5 % a slevy 2026",
-    "seoDescription": "Přední český e-shop s elektroinstalačním materiálem, kabely, jističi, svítidly a nářadím. Nakupujte přes BONUSLY a získejte cashback až 5 % + kód AFP05N26.",
+    "seoDescription": "Přední český e-shop s elektroinstalačním materiálem, kabely, jističi, svítidly a nářadím. Nakupujte přes ZISKLY a získejte cashback až 5 % + kód AFP05N26.",
     "faq": [
       {
         "question": "Jak získám cashback na KVelektro.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na KVelektro.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback až 5 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na KVelektro.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback až 5 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na KVelektro.cz?",
@@ -1611,7 +1611,7 @@ export const CJ_OFFERS: OfferSeed[] = [
       },
       {
         "question": "Jak použít slevový kód AFP05N26 na KVelektro.cz?",
-        "answer": "Zkopírujte kód AFP05N26, přejděte na KVelektro.cz přes tlačítko na BONUSLY a vložte kód v košíku před dokončením objednávky."
+        "answer": "Zkopírujte kód AFP05N26, přejděte na KVelektro.cz přes tlačítko na ZISKLY a vložte kód v košíku před dokončením objednávky."
       }
     ],
     "promos": [
@@ -1640,22 +1640,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "KvětinyExpres.cz",
     "categorySlug": "zvirata-a-darky",
     "shortDescription": "Online květinářství s expresním rozvozem čerstvých kytic, růží a dárkových košů po celé ČR.",
-    "description": "**KvětinyExpres.cz** – Online květinářství s expresním rozvozem čerstvých kytic, růží a dárkových košů po celé ČR.\n\n### Jak získat Cashback 7,5 % na KvětinyExpres.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na KvětinyExpres.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 7,5 %)** přímo do vaší BONUSLY peněženky.\n\n### Aktivní slevový kód\nPři nákupu můžete využít ověřený kupón **RUZE26** (KvětinyExpres.cz – KÓD: RUZE26).",
+    "description": "**KvětinyExpres.cz** – Online květinářství s expresním rozvozem čerstvých kytic, růží a dárkových košů po celé ČR.\n\n### Jak získat Cashback 7,5 % na KvětinyExpres.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na KvětinyExpres.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 7,5 %)** přímo do vaší ZISKLY peněženky.\n\n### Aktivní slevový kód\nPři nákupu můžete využít ověřený kupón **RUZE26** (KvětinyExpres.cz – KÓD: RUZE26).",
     "logo": "/logos/kvetinyexpres.png",
     "bonus": "Cashback 7,5 % + kód RUZE26",
-    "bonusDescription": "Získejte zpět 7,5 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 7,5 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": "RUZE26",
     "promoCodeNote": "Květiny s kódem RUZE26",
     "ctaLabel": "Využít kód RUZE26",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 7,5 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený aktivní slevový kód RUZE26 přímo od partnera.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -1671,11 +1671,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "KvětinyExpres.cz – Cashback 7,5 % a slevy 2026",
-    "seoDescription": "Online květinářství s expresním rozvozem čerstvých kytic, růží a dárkových košů po celé ČR. Nakupujte přes BONUSLY a získejte cashback 7,5 % + kód RUZE26.",
+    "seoDescription": "Online květinářství s expresním rozvozem čerstvých kytic, růží a dárkových košů po celé ČR. Nakupujte přes ZISKLY a získejte cashback 7,5 % + kód RUZE26.",
     "faq": [
       {
         "question": "Jak získám cashback na KvětinyExpres.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na KvětinyExpres.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 7,5 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na KvětinyExpres.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 7,5 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na KvětinyExpres.cz?",
@@ -1683,7 +1683,7 @@ export const CJ_OFFERS: OfferSeed[] = [
       },
       {
         "question": "Jak použít slevový kód RUZE26 na KvětinyExpres.cz?",
-        "answer": "Zkopírujte kód RUZE26, přejděte na KvětinyExpres.cz přes tlačítko na BONUSLY a vložte kód v košíku před dokončením objednávky."
+        "answer": "Zkopírujte kód RUZE26, přejděte na KvětinyExpres.cz přes tlačítko na ZISKLY a vložte kód v košíku před dokončením objednávky."
       }
     ],
     "promos": [
@@ -1744,22 +1744,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "KÄRCHER.cz",
     "categorySlug": "elektro",
     "shortDescription": "Oficiální český e-shop KÄRCHER – vysokotlaké čističe (wapky), vysavače, parní čističe a tepovače.",
-    "description": "**KÄRCHER.cz** – Oficiální český e-shop KÄRCHER – vysokotlaké čističe (wapky), vysavače, parní čističe a tepovače.\n\n### Jak získat Cashback 2,5 % na KÄRCHER.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na KÄRCHER.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 2,5 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**KÄRCHER.cz** – Oficiální český e-shop KÄRCHER – vysokotlaké čističe (wapky), vysavače, parní čističe a tepovače.\n\n### Jak získat Cashback 2,5 % na KÄRCHER.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na KÄRCHER.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 2,5 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/karcher.png",
     "bonus": "Cashback 2,5 %",
-    "bonusDescription": "Získejte zpět 2,5 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 2,5 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na KÄRCHER.cz",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 2,5 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -1775,11 +1775,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "KÄRCHER.cz – Cashback 2,5 % a slevy 2026",
-    "seoDescription": "Oficiální český e-shop KÄRCHER – vysokotlaké čističe (wapky), vysavače, parní čističe a tepovače. Nakupujte přes BONUSLY a získejte cashback 2,5 %.",
+    "seoDescription": "Oficiální český e-shop KÄRCHER – vysokotlaké čističe (wapky), vysavače, parní čističe a tepovače. Nakupujte přes ZISKLY a získejte cashback 2,5 %.",
     "faq": [
       {
         "question": "Jak získám cashback na KÄRCHER.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na KÄRCHER.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 2,5 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na KÄRCHER.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 2,5 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na KÄRCHER.cz?",
@@ -1796,22 +1796,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "Lékárna.cz",
     "categorySlug": "krasa-a-zdravi",
     "shortDescription": "Největší česká online lékárna s léky, dermokosmetikou, vitamíny, zdravou výživou a rychlým doručením.",
-    "description": "**Lékárna.cz** – Největší česká online lékárna s léky, dermokosmetikou, vitamíny, zdravou výživou a rychlým doručením.\n\n### Jak získat Cashback až 3 % na Lékárna.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Lékárna.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback až 3 %)** přímo do vaší BONUSLY peněženky.\n\n### Aktivní slevový kód\nPři nákupu můžete využít ověřený kupón **DOPRAVA12** (Nákup nad 500 s doprava ZDARMA).",
+    "description": "**Lékárna.cz** – Největší česká online lékárna s léky, dermokosmetikou, vitamíny, zdravou výživou a rychlým doručením.\n\n### Jak získat Cashback až 3 % na Lékárna.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Lékárna.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback až 3 %)** přímo do vaší ZISKLY peněženky.\n\n### Aktivní slevový kód\nPři nákupu můžete využít ověřený kupón **DOPRAVA12** (Nákup nad 500 s doprava ZDARMA).",
     "logo": "/logos/lekarna.png",
     "bonus": "Cashback až 3 % + kód DOPRAVA12",
-    "bonusDescription": "Získejte zpět až 3 % z každého nákupu přes BONUSLY podle kategorie zboží (50 % naší provize).",
+    "bonusDescription": "Získejte zpět až 3 % z každého nákupu přes ZISKLY podle kategorie zboží (50 % naší provize).",
     "promoCode": "DOPRAVA12",
     "promoCodeNote": "Doprava zdarma při nákupu nad 500 Kč",
     "ctaLabel": "Využít kód DOPRAVA12",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback až 3 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený aktivní slevový kód DOPRAVA12 přímo od partnera.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -1827,11 +1827,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "Lékárna.cz – Cashback až 3 % a slevy 2026",
-    "seoDescription": "Největší česká online lékárna s léky, dermokosmetikou, vitamíny, zdravou výživou a rychlým doručením. Nakupujte přes BONUSLY a získejte cashback až 3 % + k",
+    "seoDescription": "Největší česká online lékárna s léky, dermokosmetikou, vitamíny, zdravou výživou a rychlým doručením. Nakupujte přes ZISKLY a získejte cashback až 3 % + k",
     "faq": [
       {
         "question": "Jak získám cashback na Lékárna.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na Lékárna.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback až 3 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na Lékárna.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback až 3 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na Lékárna.cz?",
@@ -1839,7 +1839,7 @@ export const CJ_OFFERS: OfferSeed[] = [
       },
       {
         "question": "Jak použít slevový kód DOPRAVA12 na Lékárna.cz?",
-        "answer": "Zkopírujte kód DOPRAVA12, přejděte na Lékárna.cz přes tlačítko na BONUSLY a vložte kód v košíku před dokončením objednávky."
+        "answer": "Zkopírujte kód DOPRAVA12, přejděte na Lékárna.cz přes tlačítko na ZISKLY a vložte kód v košíku před dokončením objednávky."
       }
     ],
     "promos": [
@@ -1930,22 +1930,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "Lékárna Lemon",
     "categorySlug": "krasa-a-zdravi",
     "shortDescription": "Online lékárna Lemon s výhodnými cenami volně prodejných léků, doplňků stravy a kosmetiky.",
-    "description": "**Lékárna Lemon** – Online lékárna Lemon s výhodnými cenami volně prodejných léků, doplňků stravy a kosmetiky.\n\n### Jak získat Cashback 2 % na Lékárna Lemon\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Lékárna Lemon** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 2 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**Lékárna Lemon** – Online lékárna Lemon s výhodnými cenami volně prodejných léků, doplňků stravy a kosmetiky.\n\n### Jak získat Cashback 2 % na Lékárna Lemon\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Lékárna Lemon** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 2 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/lekarnalemon.png",
     "bonus": "Cashback 2 %",
-    "bonusDescription": "Získejte zpět 2 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 2 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na Lékárna Lemon",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 2 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -1961,11 +1961,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "Lékárna Lemon – Cashback 2 % a slevy 2026",
-    "seoDescription": "Online lékárna Lemon s výhodnými cenami volně prodejných léků, doplňků stravy a kosmetiky. Nakupujte přes BONUSLY a získejte cashback 2 %.",
+    "seoDescription": "Online lékárna Lemon s výhodnými cenami volně prodejných léků, doplňků stravy a kosmetiky. Nakupujte přes ZISKLY a získejte cashback 2 %.",
     "faq": [
       {
         "question": "Jak získám cashback na Lékárna Lemon?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na Lékárna Lemon a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 2 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na Lékárna Lemon a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 2 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na Lékárna Lemon?",
@@ -1982,22 +1982,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "Leo Express",
     "categorySlug": "zvirata-a-darky",
     "shortDescription": "Pohodlné vlakové a autobusové jízdenky Leo Express po Česku, Slovensku, Polsku a Evropě.",
-    "description": "**Leo Express** – Pohodlné vlakové a autobusové jízdenky Leo Express po Česku, Slovensku, Polsku a Evropě.\n\n### Jak získat Cashback 2,5 % na Leo Express\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Leo Express** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 2,5 %)** přímo do vaší BONUSLY peněženky.\n\n### Aktivní slevový kód\nPři nákupu můžete využít ověřený kupón **10LEOVLAK** (Slevový kupon CZ 10%).",
+    "description": "**Leo Express** – Pohodlné vlakové a autobusové jízdenky Leo Express po Česku, Slovensku, Polsku a Evropě.\n\n### Jak získat Cashback 2,5 % na Leo Express\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Leo Express** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 2,5 %)** přímo do vaší ZISKLY peněženky.\n\n### Aktivní slevový kód\nPři nákupu můžete využít ověřený kupón **10LEOVLAK** (Slevový kupon CZ 10%).",
     "logo": "/logos/leo-express.png",
     "bonus": "Cashback 2,5 % + kód 10LEOVLAK",
-    "bonusDescription": "Získejte zpět 2,5 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 2,5 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": "10LEOVLAK",
     "promoCodeNote": "Slevový kupón 10 % na vlakové jízdenky",
     "ctaLabel": "Využít kód 10LEOVLAK",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 2,5 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený aktivní slevový kód 10LEOVLAK přímo od partnera.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -2013,11 +2013,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "Leo Express – Cashback 2,5 % a slevy 2026",
-    "seoDescription": "Pohodlné vlakové a autobusové jízdenky Leo Express po Česku, Slovensku, Polsku a Evropě. Nakupujte přes BONUSLY a získejte cashback 2,5 % + kód 10LEOVLAK.",
+    "seoDescription": "Pohodlné vlakové a autobusové jízdenky Leo Express po Česku, Slovensku, Polsku a Evropě. Nakupujte přes ZISKLY a získejte cashback 2,5 % + kód 10LEOVLAK.",
     "faq": [
       {
         "question": "Jak získám cashback na Leo Express?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na Leo Express a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 2,5 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na Leo Express a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 2,5 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na Leo Express?",
@@ -2025,7 +2025,7 @@ export const CJ_OFFERS: OfferSeed[] = [
       },
       {
         "question": "Jak použít slevový kód 10LEOVLAK na Leo Express?",
-        "answer": "Zkopírujte kód 10LEOVLAK, přejděte na Leo Express přes tlačítko na BONUSLY a vložte kód v košíku před dokončením objednávky."
+        "answer": "Zkopírujte kód 10LEOVLAK, přejděte na Leo Express přes tlačítko na ZISKLY a vložte kód v košíku před dokončením objednávky."
       }
     ],
     "promos": [
@@ -2046,22 +2046,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "Martinus.cz",
     "categorySlug": "zvirata-a-darky",
     "shortDescription": "Oblíbené online knihkupectví s desetitisíci knižních novinek, bestsellerů, e-knih a deskových her.",
-    "description": "**Martinus.cz** – Oblíbené online knihkupectví s desetitisíci knižních novinek, bestsellerů, e-knih a deskových her.\n\n### Jak získat Cashback 3,5 % na Martinus.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Martinus.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 3,5 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**Martinus.cz** – Oblíbené online knihkupectví s desetitisíci knižních novinek, bestsellerů, e-knih a deskových her.\n\n### Jak získat Cashback 3,5 % na Martinus.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Martinus.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 3,5 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/martinus.png",
     "bonus": "Cashback 3,5 %",
-    "bonusDescription": "Získejte zpět 3,5 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 3,5 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na Martinus.cz",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 3,5 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -2077,11 +2077,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "Martinus.cz – Cashback 3,5 % a slevy 2026",
-    "seoDescription": "Oblíbené online knihkupectví s desetitisíci knižních novinek, bestsellerů, e-knih a deskových her. Nakupujte přes BONUSLY a získejte cashback 3,5 %.",
+    "seoDescription": "Oblíbené online knihkupectví s desetitisíci knižních novinek, bestsellerů, e-knih a deskových her. Nakupujte přes ZISKLY a získejte cashback 3,5 %.",
     "faq": [
       {
         "question": "Jak získám cashback na Martinus.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na Martinus.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 3,5 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na Martinus.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 3,5 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na Martinus.cz?",
@@ -2098,22 +2098,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "Meatfly.cz",
     "categorySlug": "nakupy-a-volny-cas",
     "shortDescription": "Česká streetwear a snowboardová značka – batohy, zimní bundy, mikiny, trička a doplňky.",
-    "description": "**Meatfly.cz** – Česká streetwear a snowboardová značka – batohy, zimní bundy, mikiny, trička a doplňky.\n\n### Jak získat Cashback 4 % na Meatfly.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Meatfly.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 4 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**Meatfly.cz** – Česká streetwear a snowboardová značka – batohy, zimní bundy, mikiny, trička a doplňky.\n\n### Jak získat Cashback 4 % na Meatfly.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Meatfly.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 4 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/meatfly.png",
     "bonus": "Cashback 4 %",
-    "bonusDescription": "Získejte zpět 4 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 4 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na Meatfly.cz",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 4 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -2129,11 +2129,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "Meatfly.cz – Cashback 4 % a slevy 2026",
-    "seoDescription": "Česká streetwear a snowboardová značka – batohy, zimní bundy, mikiny, trička a doplňky. Nakupujte přes BONUSLY a získejte cashback 4 %.",
+    "seoDescription": "Česká streetwear a snowboardová značka – batohy, zimní bundy, mikiny, trička a doplňky. Nakupujte přes ZISKLY a získejte cashback 4 %.",
     "faq": [
       {
         "question": "Jak získám cashback na Meatfly.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na Meatfly.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 4 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na Meatfly.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 4 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na Meatfly.cz?",
@@ -2150,22 +2150,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "MentisLab.cz",
     "categorySlug": "krasa-a-zdravi",
     "shortDescription": "Česká značka nootropik a prémiových doplňků stravy pro soustředění, energii, spánek a výkon.",
-    "description": "**MentisLab.cz** – Česká značka nootropik a prémiových doplňků stravy pro soustředění, energii, spánek a výkon.\n\n### Jak získat Cashback až 10 % na MentisLab.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na MentisLab.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback až 10 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**MentisLab.cz** – Česká značka nootropik a prémiových doplňků stravy pro soustředění, energii, spánek a výkon.\n\n### Jak získat Cashback až 10 % na MentisLab.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na MentisLab.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback až 10 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/mentislab.png",
     "bonus": "Cashback až 10 %",
-    "bonusDescription": "Získejte zpět až 10 % z každého nákupu přes BONUSLY podle kategorie zboží (50 % naší provize).",
+    "bonusDescription": "Získejte zpět až 10 % z každého nákupu přes ZISKLY podle kategorie zboží (50 % naší provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na MentisLab.cz",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback až 10 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -2181,11 +2181,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "MentisLab.cz – Cashback až 10 % a slevy 2026",
-    "seoDescription": "Česká značka nootropik a prémiových doplňků stravy pro soustředění, energii, spánek a výkon. Nakupujte přes BONUSLY a získejte cashback až 10 %.",
+    "seoDescription": "Česká značka nootropik a prémiových doplňků stravy pro soustředění, energii, spánek a výkon. Nakupujte přes ZISKLY a získejte cashback až 10 %.",
     "faq": [
       {
         "question": "Jak získám cashback na MentisLab.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na MentisLab.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback až 10 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na MentisLab.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback až 10 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na MentisLab.cz?",
@@ -2202,22 +2202,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "Nábytek Paul",
     "categorySlug": "dum-a-zahrada",
     "shortDescription": "Český e-shop s nábytkem do obýváku, ložnice, kuchyně i dětského pokoje za příznivé ceny.",
-    "description": "**Nábytek Paul** – Český e-shop s nábytkem do obýváku, ložnice, kuchyně i dětského pokoje za příznivé ceny.\n\n### Jak získat Cashback 2,5 % na Nábytek Paul\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Nábytek Paul** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 2,5 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**Nábytek Paul** – Český e-shop s nábytkem do obýváku, ložnice, kuchyně i dětského pokoje za příznivé ceny.\n\n### Jak získat Cashback 2,5 % na Nábytek Paul\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Nábytek Paul** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 2,5 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/nabytekpaul.png",
     "bonus": "Cashback 2,5 %",
-    "bonusDescription": "Získejte zpět 2,5 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 2,5 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na Nábytek Paul",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 2,5 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -2233,11 +2233,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "Nábytek Paul – Cashback 2,5 % a slevy 2026",
-    "seoDescription": "Český e-shop s nábytkem do obýváku, ložnice, kuchyně i dětského pokoje za příznivé ceny. Nakupujte přes BONUSLY a získejte cashback 2,5 %.",
+    "seoDescription": "Český e-shop s nábytkem do obýváku, ložnice, kuchyně i dětského pokoje za příznivé ceny. Nakupujte přes ZISKLY a získejte cashback 2,5 %.",
     "faq": [
       {
         "question": "Jak získám cashback na Nábytek Paul?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na Nábytek Paul a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 2,5 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na Nábytek Paul a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 2,5 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na Nábytek Paul?",
@@ -2254,22 +2254,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "Nazuby.cz",
     "categorySlug": "krasa-a-zdravi",
     "shortDescription": "Největší český specialista na dentální hygienu – sonické kartáčky, ústní sprchy, pasty a bělení zubů.",
-    "description": "**Nazuby.cz** – Největší český specialista na dentální hygienu – sonické kartáčky, ústní sprchy, pasty a bělení zubů.\n\n### Jak získat Cashback až 2,5 % na Nazuby.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Nazuby.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback až 2,5 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**Nazuby.cz** – Největší český specialista na dentální hygienu – sonické kartáčky, ústní sprchy, pasty a bělení zubů.\n\n### Jak získat Cashback až 2,5 % na Nazuby.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Nazuby.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback až 2,5 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/nazuby.png",
     "bonus": "Cashback až 2,5 %",
-    "bonusDescription": "Získejte zpět až 2,5 % z každého nákupu přes BONUSLY podle kategorie zboží (50 % naší provize).",
+    "bonusDescription": "Získejte zpět až 2,5 % z každého nákupu přes ZISKLY podle kategorie zboží (50 % naší provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na Nazuby.cz",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback až 2,5 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -2285,11 +2285,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "Nazuby.cz – Cashback až 2,5 % a slevy 2026",
-    "seoDescription": "Největší český specialista na dentální hygienu – sonické kartáčky, ústní sprchy, pasty a bělení zubů. Nakupujte přes BONUSLY a získejte cashback až 2,5 %.",
+    "seoDescription": "Největší český specialista na dentální hygienu – sonické kartáčky, ústní sprchy, pasty a bělení zubů. Nakupujte přes ZISKLY a získejte cashback až 2,5 %.",
     "faq": [
       {
         "question": "Jak získám cashback na Nazuby.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na Nazuby.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback až 2,5 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na Nazuby.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback až 2,5 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na Nazuby.cz?",
@@ -2306,22 +2306,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "Nefertitis.cz",
     "categorySlug": "zvirata-a-darky",
     "shortDescription": "E-shop s přírodními minerály, šperky z drahých kamenů, vonnými tyčinkami a aromaterapií.",
-    "description": "**Nefertitis.cz** – E-shop s přírodními minerály, šperky z drahých kamenů, vonnými tyčinkami a aromaterapií.\n\n### Jak získat Cashback 5 % na Nefertitis.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Nefertitis.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 5 %)** přímo do vaší BONUSLY peněženky.\n\n### Aktivní slevový kód\nPři nákupu můžete využít ověřený kupón **NCZ20AF** (20% sleva na vše).",
+    "description": "**Nefertitis.cz** – E-shop s přírodními minerály, šperky z drahých kamenů, vonnými tyčinkami a aromaterapií.\n\n### Jak získat Cashback 5 % na Nefertitis.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Nefertitis.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 5 %)** přímo do vaší ZISKLY peněženky.\n\n### Aktivní slevový kód\nPři nákupu můžete využít ověřený kupón **NCZ20AF** (20% sleva na vše).",
     "logo": "/logos/nefertitis.png",
     "bonus": "Cashback 5 % + kód NCZ20AF",
-    "bonusDescription": "Získejte zpět 5 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 5 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": "NCZ20AF",
     "promoCodeNote": "20% sleva na vše",
     "ctaLabel": "Využít kód NCZ20AF",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 5 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený aktivní slevový kód NCZ20AF přímo od partnera.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -2337,11 +2337,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "Nefertitis.cz – Cashback 5 % a slevy 2026",
-    "seoDescription": "E-shop s přírodními minerály, šperky z drahých kamenů, vonnými tyčinkami a aromaterapií. Nakupujte přes BONUSLY a získejte cashback 5 % + kód NCZ20AF.",
+    "seoDescription": "E-shop s přírodními minerály, šperky z drahých kamenů, vonnými tyčinkami a aromaterapií. Nakupujte přes ZISKLY a získejte cashback 5 % + kód NCZ20AF.",
     "faq": [
       {
         "question": "Jak získám cashback na Nefertitis.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na Nefertitis.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 5 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na Nefertitis.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 5 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na Nefertitis.cz?",
@@ -2349,7 +2349,7 @@ export const CJ_OFFERS: OfferSeed[] = [
       },
       {
         "question": "Jak použít slevový kód NCZ20AF na Nefertitis.cz?",
-        "answer": "Zkopírujte kód NCZ20AF, přejděte na Nefertitis.cz přes tlačítko na BONUSLY a vložte kód v košíku před dokončením objednávky."
+        "answer": "Zkopírujte kód NCZ20AF, přejděte na Nefertitis.cz přes tlačítko na ZISKLY a vložte kód v košíku před dokončením objednávky."
       }
     ],
     "promos": [
@@ -2370,22 +2370,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "NordPass",
     "categorySlug": "elektro",
     "shortDescription": "Bezpečný správce hesel nové generace od tvůrců NordVPN se šifrováním XChaCha20 pro všechna zařízení.",
-    "description": "**NordPass** – Bezpečný správce hesel nové generace od tvůrců NordVPN se šifrováním XChaCha20 pro všechna zařízení.\n\n### Jak získat Cashback 15 % na NordPass\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na NordPass** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 15 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**NordPass** – Bezpečný správce hesel nové generace od tvůrců NordVPN se šifrováním XChaCha20 pro všechna zařízení.\n\n### Jak získat Cashback 15 % na NordPass\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na NordPass** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 15 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/nordpass.png",
     "bonus": "Cashback 15 %",
-    "bonusDescription": "Získejte zpět 15 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 15 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na NordPass",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 15 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -2401,11 +2401,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "NordPass – Cashback 15 % a slevy 2026",
-    "seoDescription": "Bezpečný správce hesel nové generace od tvůrců NordVPN se šifrováním XChaCha20 pro všechna zařízení. Nakupujte přes BONUSLY a získejte cashback 15 %.",
+    "seoDescription": "Bezpečný správce hesel nové generace od tvůrců NordVPN se šifrováním XChaCha20 pro všechna zařízení. Nakupujte přes ZISKLY a získejte cashback 15 %.",
     "faq": [
       {
         "question": "Jak získám cashback na NordPass?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na NordPass a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 15 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na NordPass a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 15 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na NordPass?",
@@ -2422,22 +2422,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "NordVPN",
     "categorySlug": "elektro",
     "shortDescription": "Světová jednička mezi VPN službami – maximální soukromí, rychlé servery a ochrana proti hrozbám.",
-    "description": "**NordVPN** – Světová jednička mezi VPN službami – maximální soukromí, rychlé servery a ochrana proti hrozbám.\n\n### Jak získat Cashback 20 % na NordVPN\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na NordVPN** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 20 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**NordVPN** – Světová jednička mezi VPN službami – maximální soukromí, rychlé servery a ochrana proti hrozbám.\n\n### Jak získat Cashback 20 % na NordVPN\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na NordVPN** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 20 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/nordvpn.png",
     "bonus": "Cashback 20 %",
-    "bonusDescription": "Získejte zpět 20 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 20 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na NordVPN",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 20 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -2453,11 +2453,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "NordVPN – Cashback 20 % a slevy 2026",
-    "seoDescription": "Světová jednička mezi VPN službami – maximální soukromí, rychlé servery a ochrana proti hrozbám. Nakupujte přes BONUSLY a získejte cashback 20 %.",
+    "seoDescription": "Světová jednička mezi VPN službami – maximální soukromí, rychlé servery a ochrana proti hrozbám. Nakupujte přes ZISKLY a získejte cashback 20 %.",
     "faq": [
       {
         "question": "Jak získám cashback na NordVPN?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na NordVPN a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 20 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na NordVPN a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 20 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na NordVPN?",
@@ -2474,22 +2474,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "Reedog.cz",
     "categorySlug": "zvirata-a-darky",
     "shortDescription": "Specialista na chovatelské potřeby, elektronické obojky, pelechy, boudy a krmiva pro psy i kočky.",
-    "description": "**Reedog.cz** – Specialista na chovatelské potřeby, elektronické obojky, pelechy, boudy a krmiva pro psy i kočky.\n\n### Jak získat Cashback 2 % na Reedog.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Reedog.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 2 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**Reedog.cz** – Specialista na chovatelské potřeby, elektronické obojky, pelechy, boudy a krmiva pro psy i kočky.\n\n### Jak získat Cashback 2 % na Reedog.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Reedog.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 2 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/reedog.png",
     "bonus": "Cashback 2 %",
-    "bonusDescription": "Získejte zpět 2 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 2 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na Reedog.cz",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 2 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -2505,11 +2505,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "Reedog.cz – Cashback 2 % a slevy 2026",
-    "seoDescription": "Specialista na chovatelské potřeby, elektronické obojky, pelechy, boudy a krmiva pro psy i kočky. Nakupujte přes BONUSLY a získejte cashback 2 %.",
+    "seoDescription": "Specialista na chovatelské potřeby, elektronické obojky, pelechy, boudy a krmiva pro psy i kočky. Nakupujte přes ZISKLY a získejte cashback 2 %.",
     "faq": [
       {
         "question": "Jak získám cashback na Reedog.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na Reedog.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 2 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na Reedog.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 2 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na Reedog.cz?",
@@ -2526,22 +2526,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "Rejnokobuv.cz",
     "categorySlug": "moda-a-doplnky",
     "shortDescription": "Český e-shop s kvalitní dámskou, pánskou i dětskou obuví předních značek a rychlou výměnou.",
-    "description": "**Rejnokobuv.cz** – Český e-shop s kvalitní dámskou, pánskou i dětskou obuví předních značek a rychlou výměnou.\n\n### Jak získat Cashback 5 % na Rejnokobuv.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Rejnokobuv.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 5 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**Rejnokobuv.cz** – Český e-shop s kvalitní dámskou, pánskou i dětskou obuví předních značek a rychlou výměnou.\n\n### Jak získat Cashback 5 % na Rejnokobuv.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Rejnokobuv.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 5 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/rejnokobuv.png",
     "bonus": "Cashback 5 %",
-    "bonusDescription": "Získejte zpět 5 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 5 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na Rejnokobuv.cz",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 5 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -2557,11 +2557,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "Rejnokobuv.cz – Cashback 5 % a slevy 2026",
-    "seoDescription": "Český e-shop s kvalitní dámskou, pánskou i dětskou obuví předních značek a rychlou výměnou. Nakupujte přes BONUSLY a získejte cashback 5 %.",
+    "seoDescription": "Český e-shop s kvalitní dámskou, pánskou i dětskou obuví předních značek a rychlou výměnou. Nakupujte přes ZISKLY a získejte cashback 5 %.",
     "faq": [
       {
         "question": "Jak získám cashback na Rejnokobuv.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na Rejnokobuv.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 5 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na Rejnokobuv.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 5 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na Rejnokobuv.cz?",
@@ -2578,22 +2578,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "Elenys / RoyalFashion",
     "categorySlug": "moda-a-doplnky",
     "shortDescription": "Elegantní dámské šperky, náramky, náhrdelníky a módní doplňky v dárkovém balení.",
-    "description": "**Elenys / RoyalFashion** – Elegantní dámské šperky, náramky, náhrdelníky a módní doplňky v dárkovém balení.\n\n### Jak získat Cashback 7,5 % na Elenys / RoyalFashion\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Elenys / RoyalFashion** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 7,5 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**Elenys / RoyalFashion** – Elegantní dámské šperky, náramky, náhrdelníky a módní doplňky v dárkovém balení.\n\n### Jak získat Cashback 7,5 % na Elenys / RoyalFashion\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Elenys / RoyalFashion** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 7,5 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/royalfashion.png",
     "bonus": "Cashback 7,5 %",
-    "bonusDescription": "Získejte zpět 7,5 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 7,5 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na Elenys / RoyalFashion",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 7,5 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -2609,11 +2609,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "Elenys / RoyalFashion – Cashback 7,5 % a slevy 2026",
-    "seoDescription": "Elegantní dámské šperky, náramky, náhrdelníky a módní doplňky v dárkovém balení. Nakupujte přes BONUSLY a získejte cashback 7,5 %.",
+    "seoDescription": "Elegantní dámské šperky, náramky, náhrdelníky a módní doplňky v dárkovém balení. Nakupujte přes ZISKLY a získejte cashback 7,5 %.",
     "faq": [
       {
         "question": "Jak získám cashback na Elenys / RoyalFashion?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na Elenys / RoyalFashion a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 7,5 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na Elenys / RoyalFashion a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 7,5 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na Elenys / RoyalFashion?",
@@ -2630,22 +2630,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "SUPER ZOO",
     "categorySlug": "zvirata-a-darky",
     "shortDescription": "Nejznámější síť chovatelských potřeb v ČR – krmiva, pamlsky, hračky a vybavení pro psy, kočky i hlodavce.",
-    "description": "**SUPER ZOO** – Nejznámější síť chovatelských potřeb v ČR – krmiva, pamlsky, hračky a vybavení pro psy, kočky i hlodavce.\n\n### Jak získat Cashback 1 % na SUPER ZOO\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na SUPER ZOO** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 1 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**SUPER ZOO** – Nejznámější síť chovatelských potřeb v ČR – krmiva, pamlsky, hračky a vybavení pro psy, kočky i hlodavce.\n\n### Jak získat Cashback 1 % na SUPER ZOO\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na SUPER ZOO** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 1 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/superzoo.png",
     "bonus": "Cashback 1 %",
-    "bonusDescription": "Získejte zpět 1 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 1 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na SUPER ZOO",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 1 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -2661,11 +2661,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "SUPER ZOO – Cashback 1 % a slevy 2026",
-    "seoDescription": "Nejznámější síť chovatelských potřeb v ČR – krmiva, pamlsky, hračky a vybavení pro psy, kočky i hlodavce. Nakupujte přes BONUSLY a získejte cashback 1 %.",
+    "seoDescription": "Nejznámější síť chovatelských potřeb v ČR – krmiva, pamlsky, hračky a vybavení pro psy, kočky i hlodavce. Nakupujte přes ZISKLY a získejte cashback 1 %.",
     "faq": [
       {
         "question": "Jak získám cashback na SUPER ZOO?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na SUPER ZOO a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 1 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na SUPER ZOO a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 1 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na SUPER ZOO?",
@@ -2682,22 +2682,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "Supraphonline.cz",
     "categorySlug": "zvirata-a-darky",
     "shortDescription": "Největší český digitální obchod s hudbou a audioknihami ve formátech MP3, FLAC i Hi-Res.",
-    "description": "**Supraphonline.cz** – Největší český digitální obchod s hudbou a audioknihami ve formátech MP3, FLAC i Hi-Res.\n\n### Jak získat Cashback až 6 % na Supraphonline.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Supraphonline.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback až 6 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**Supraphonline.cz** – Největší český digitální obchod s hudbou a audioknihami ve formátech MP3, FLAC i Hi-Res.\n\n### Jak získat Cashback až 6 % na Supraphonline.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Supraphonline.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback až 6 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/supraphonline.png",
     "bonus": "Cashback až 6 %",
-    "bonusDescription": "Získejte zpět až 6 % z každého nákupu přes BONUSLY podle kategorie zboží (50 % naší provize).",
+    "bonusDescription": "Získejte zpět až 6 % z každého nákupu přes ZISKLY podle kategorie zboží (50 % naší provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na Supraphonline.cz",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback až 6 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -2713,11 +2713,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "Supraphonline.cz – Cashback až 6 % a slevy 2026",
-    "seoDescription": "Největší český digitální obchod s hudbou a audioknihami ve formátech MP3, FLAC i Hi-Res. Nakupujte přes BONUSLY a získejte cashback až 6 %.",
+    "seoDescription": "Největší český digitální obchod s hudbou a audioknihami ve formátech MP3, FLAC i Hi-Res. Nakupujte přes ZISKLY a získejte cashback až 6 %.",
     "faq": [
       {
         "question": "Jak získám cashback na Supraphonline.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na Supraphonline.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback až 6 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na Supraphonline.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback až 6 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na Supraphonline.cz?",
@@ -2734,22 +2734,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "T-shock.eu",
     "categorySlug": "moda-a-doplnky",
     "shortDescription": "Trička, mikiny, hrnky a dárky s vlastním potiskem i tisíci originálních motivů na výběr.",
-    "description": "**T-shock.eu** – Trička, mikiny, hrnky a dárky s vlastním potiskem i tisíci originálních motivů na výběr.\n\n### Jak získat Cashback 5 % na T-shock.eu\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na T-shock.eu** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 5 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**T-shock.eu** – Trička, mikiny, hrnky a dárky s vlastním potiskem i tisíci originálních motivů na výběr.\n\n### Jak získat Cashback 5 % na T-shock.eu\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na T-shock.eu** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 5 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/t-shock.png",
     "bonus": "Cashback 5 %",
-    "bonusDescription": "Získejte zpět 5 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 5 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na T-shock.eu",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 5 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -2765,11 +2765,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "T-shock.eu – Cashback 5 % a slevy 2026",
-    "seoDescription": "Trička, mikiny, hrnky a dárky s vlastním potiskem i tisíci originálních motivů na výběr. Nakupujte přes BONUSLY a získejte cashback 5 %.",
+    "seoDescription": "Trička, mikiny, hrnky a dárky s vlastním potiskem i tisíci originálních motivů na výběr. Nakupujte přes ZISKLY a získejte cashback 5 %.",
     "faq": [
       {
         "question": "Jak získám cashback na T-shock.eu?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na T-shock.eu a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 5 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na T-shock.eu a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 5 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na T-shock.eu?",
@@ -2786,22 +2786,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "TIPA.eu",
     "categorySlug": "elektro",
     "shortDescription": "Tradiční český e-shop s elektronikou, součástkami, domácími spotřebiči, LED osvětlením a nářadím.",
-    "description": "**TIPA.eu** – Tradiční český e-shop s elektronikou, součástkami, domácími spotřebiči, LED osvětlením a nářadím.\n\n### Jak získat Cashback až 5 % na TIPA.eu\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na TIPA.eu** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback až 5 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**TIPA.eu** – Tradiční český e-shop s elektronikou, součástkami, domácími spotřebiči, LED osvětlením a nářadím.\n\n### Jak získat Cashback až 5 % na TIPA.eu\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na TIPA.eu** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback až 5 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/tipa.png",
     "bonus": "Cashback až 5 %",
-    "bonusDescription": "Získejte zpět až 5 % z každého nákupu přes BONUSLY podle kategorie zboží (50 % naší provize).",
+    "bonusDescription": "Získejte zpět až 5 % z každého nákupu přes ZISKLY podle kategorie zboží (50 % naší provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na TIPA.eu",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback až 5 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -2817,11 +2817,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "TIPA.eu – Cashback až 5 % a slevy 2026",
-    "seoDescription": "Tradiční český e-shop s elektronikou, součástkami, domácími spotřebiči, LED osvětlením a nářadím. Nakupujte přes BONUSLY a získejte cashback až 5 %.",
+    "seoDescription": "Tradiční český e-shop s elektronikou, součástkami, domácími spotřebiči, LED osvětlením a nářadím. Nakupujte přes ZISKLY a získejte cashback až 5 %.",
     "faq": [
       {
         "question": "Jak získám cashback na TIPA.eu?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na TIPA.eu a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback až 5 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na TIPA.eu a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback až 5 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na TIPA.eu?",
@@ -2838,22 +2838,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "Trenýrkárna.cz",
     "categorySlug": "moda-a-doplnky",
     "shortDescription": "Největší český specialista na pánské i dámské spodní prádlo, ponožky a pyžama značek Styx, Calvin Klein aj.",
-    "description": "**Trenýrkárna.cz** – Největší český specialista na pánské i dámské spodní prádlo, ponožky a pyžama značek Styx, Calvin Klein aj.\n\n### Jak získat Cashback až 7,5 % na Trenýrkárna.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Trenýrkárna.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback až 7,5 %)** přímo do vaší BONUSLY peněženky.\n\n### Aktivní slevový kód\nPři nákupu můžete využít ověřený kupón **SNEHULAK26** (Sleva 26% na VŠE).",
+    "description": "**Trenýrkárna.cz** – Největší český specialista na pánské i dámské spodní prádlo, ponožky a pyžama značek Styx, Calvin Klein aj.\n\n### Jak získat Cashback až 7,5 % na Trenýrkárna.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Trenýrkárna.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback až 7,5 %)** přímo do vaší ZISKLY peněženky.\n\n### Aktivní slevový kód\nPři nákupu můžete využít ověřený kupón **SNEHULAK26** (Sleva 26% na VŠE).",
     "logo": "/logos/trenyrkarna.png",
     "bonus": "Cashback až 7,5 % + kód SNEHULAK26",
-    "bonusDescription": "Získejte zpět až 7,5 % z každého nákupu přes BONUSLY podle kategorie zboží (50 % naší provize).",
+    "bonusDescription": "Získejte zpět až 7,5 % z každého nákupu přes ZISKLY podle kategorie zboží (50 % naší provize).",
     "promoCode": "SNEHULAK26",
     "promoCodeNote": "Sleva 26% na VŠE",
     "ctaLabel": "Využít kód SNEHULAK26",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback až 7,5 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený aktivní slevový kód SNEHULAK26 přímo od partnera.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -2869,11 +2869,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "Trenýrkárna.cz – Cashback až 7,5 % a slevy 2026",
-    "seoDescription": "Největší český specialista na pánské i dámské spodní prádlo, ponožky a pyžama značek Styx, Calvin Klein aj. Nakupujte přes BONUSLY a získejte cashback až 7",
+    "seoDescription": "Největší český specialista na pánské i dámské spodní prádlo, ponožky a pyžama značek Styx, Calvin Klein aj. Nakupujte přes ZISKLY a získejte cashback až 7",
     "faq": [
       {
         "question": "Jak získám cashback na Trenýrkárna.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na Trenýrkárna.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback až 7,5 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na Trenýrkárna.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback až 7,5 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na Trenýrkárna.cz?",
@@ -2881,7 +2881,7 @@ export const CJ_OFFERS: OfferSeed[] = [
       },
       {
         "question": "Jak použít slevový kód SNEHULAK26 na Trenýrkárna.cz?",
-        "answer": "Zkopírujte kód SNEHULAK26, přejděte na Trenýrkárna.cz přes tlačítko na BONUSLY a vložte kód v košíku před dokončením objednávky."
+        "answer": "Zkopírujte kód SNEHULAK26, přejděte na Trenýrkárna.cz přes tlačítko na ZISKLY a vložte kód v košíku před dokončením objednávky."
       }
     ],
     "promos": [
@@ -2901,22 +2901,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "TvrzenáSkla.eu",
     "categorySlug": "elektro",
     "shortDescription": "Ochranná tvrzená skla, kryty a příslušenství pro iPhone, Samsung a další smartphony skladem.",
-    "description": "**TvrzenáSkla.eu** – Ochranná tvrzená skla, kryty a příslušenství pro iPhone, Samsung a další smartphony skladem.\n\n### Jak získat Cashback 3 % na TvrzenáSkla.eu\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na TvrzenáSkla.eu** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 3 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**TvrzenáSkla.eu** – Ochranná tvrzená skla, kryty a příslušenství pro iPhone, Samsung a další smartphony skladem.\n\n### Jak získat Cashback 3 % na TvrzenáSkla.eu\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na TvrzenáSkla.eu** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 3 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/tvrzenaskla.png",
     "bonus": "Cashback 3 %",
-    "bonusDescription": "Získejte zpět 3 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 3 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na TvrzenáSkla.eu",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 3 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -2932,11 +2932,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "TvrzenáSkla.eu – Cashback 3 % a slevy 2026",
-    "seoDescription": "Ochranná tvrzená skla, kryty a příslušenství pro iPhone, Samsung a další smartphony skladem. Nakupujte přes BONUSLY a získejte cashback 3 %.",
+    "seoDescription": "Ochranná tvrzená skla, kryty a příslušenství pro iPhone, Samsung a další smartphony skladem. Nakupujte přes ZISKLY a získejte cashback 3 %.",
     "faq": [
       {
         "question": "Jak získám cashback na TvrzenáSkla.eu?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na TvrzenáSkla.eu a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 3 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na TvrzenáSkla.eu a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 3 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na TvrzenáSkla.eu?",
@@ -2953,22 +2953,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "Unizdrav.cz",
     "categorySlug": "krasa-a-zdravi",
     "shortDescription": "Zdravotnické potřeby, rehabilitační pomůcky, tlakoměry, inhalátory a pomůcky pro seniory.",
-    "description": "**Unizdrav.cz** – Zdravotnické potřeby, rehabilitační pomůcky, tlakoměry, inhalátory a pomůcky pro seniory.\n\n### Jak získat Cashback 2,5 % na Unizdrav.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Unizdrav.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 2,5 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**Unizdrav.cz** – Zdravotnické potřeby, rehabilitační pomůcky, tlakoměry, inhalátory a pomůcky pro seniory.\n\n### Jak získat Cashback 2,5 % na Unizdrav.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Unizdrav.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 2,5 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/unizdrav.png",
     "bonus": "Cashback 2,5 %",
-    "bonusDescription": "Získejte zpět 2,5 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 2,5 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na Unizdrav.cz",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 2,5 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -2984,11 +2984,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "Unizdrav.cz – Cashback 2,5 % a slevy 2026",
-    "seoDescription": "Zdravotnické potřeby, rehabilitační pomůcky, tlakoměry, inhalátory a pomůcky pro seniory. Nakupujte přes BONUSLY a získejte cashback 2,5 %.",
+    "seoDescription": "Zdravotnické potřeby, rehabilitační pomůcky, tlakoměry, inhalátory a pomůcky pro seniory. Nakupujte přes ZISKLY a získejte cashback 2,5 %.",
     "faq": [
       {
         "question": "Jak získám cashback na Unizdrav.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na Unizdrav.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 2,5 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na Unizdrav.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 2,5 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na Unizdrav.cz?",
@@ -3005,22 +3005,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "Urbane.cz",
     "categorySlug": "nakupy-a-volny-cas",
     "shortDescription": "Outdoorové a městské oblečení, batohy a vybavení pro aktivní životní styl.",
-    "description": "**Urbane.cz** – Outdoorové a městské oblečení, batohy a vybavení pro aktivní životní styl.\n\n### Jak získat Cashback 5 % na Urbane.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Urbane.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 5 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**Urbane.cz** – Outdoorové a městské oblečení, batohy a vybavení pro aktivní životní styl.\n\n### Jak získat Cashback 5 % na Urbane.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Urbane.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 5 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/urbane.png",
     "bonus": "Cashback 5 %",
-    "bonusDescription": "Získejte zpět 5 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 5 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na Urbane.cz",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 5 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -3036,11 +3036,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "Urbane.cz – Cashback 5 % a slevy 2026",
-    "seoDescription": "Outdoorové a městské oblečení, batohy a vybavení pro aktivní životní styl. Nakupujte přes BONUSLY a získejte cashback 5 %.",
+    "seoDescription": "Outdoorové a městské oblečení, batohy a vybavení pro aktivní životní styl. Nakupujte přes ZISKLY a získejte cashback 5 %.",
     "faq": [
       {
         "question": "Jak získám cashback na Urbane.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na Urbane.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 5 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na Urbane.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 5 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na Urbane.cz?",
@@ -3057,22 +3057,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "VIP-prádlo.cz",
     "categorySlug": "moda-a-doplnky",
     "shortDescription": "Značkové dámské a pánské spodní prádlo, plavky, noční prádlo a funkční oblečení skladem.",
-    "description": "**VIP-prádlo.cz** – Značkové dámské a pánské spodní prádlo, plavky, noční prádlo a funkční oblečení skladem.\n\n### Jak získat Cashback 5 % na VIP-prádlo.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na VIP-prádlo.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 5 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**VIP-prádlo.cz** – Značkové dámské a pánské spodní prádlo, plavky, noční prádlo a funkční oblečení skladem.\n\n### Jak získat Cashback 5 % na VIP-prádlo.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na VIP-prádlo.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 5 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/vip-pradlo.png",
     "bonus": "Cashback 5 %",
-    "bonusDescription": "Získejte zpět 5 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 5 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na VIP-prádlo.cz",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 5 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -3088,11 +3088,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "VIP-prádlo.cz – Cashback 5 % a slevy 2026",
-    "seoDescription": "Značkové dámské a pánské spodní prádlo, plavky, noční prádlo a funkční oblečení skladem. Nakupujte přes BONUSLY a získejte cashback 5 %.",
+    "seoDescription": "Značkové dámské a pánské spodní prádlo, plavky, noční prádlo a funkční oblečení skladem. Nakupujte přes ZISKLY a získejte cashback 5 %.",
     "faq": [
       {
         "question": "Jak získám cashback na VIP-prádlo.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na VIP-prádlo.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 5 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na VIP-prádlo.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 5 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na VIP-prádlo.cz?",
@@ -3109,22 +3109,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "Vitapur.cz",
     "categorySlug": "dum-a-zahrada",
     "shortDescription": "Prémiové matrace, polštáře, přikrývky, povlečení a kuchyňské nádobí Rosmarino pro zdravý domov.",
-    "description": "**Vitapur.cz** – Prémiové matrace, polštáře, přikrývky, povlečení a kuchyňské nádobí Rosmarino pro zdravý domov.\n\n### Jak získat Cashback 3 % na Vitapur.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Vitapur.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 3 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**Vitapur.cz** – Prémiové matrace, polštáře, přikrývky, povlečení a kuchyňské nádobí Rosmarino pro zdravý domov.\n\n### Jak získat Cashback 3 % na Vitapur.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Vitapur.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 3 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/vitapur.png",
     "bonus": "Cashback 3 %",
-    "bonusDescription": "Získejte zpět 3 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 3 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na Vitapur.cz",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 3 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -3140,11 +3140,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "Vitapur.cz – Cashback 3 % a slevy 2026",
-    "seoDescription": "Prémiové matrace, polštáře, přikrývky, povlečení a kuchyňské nádobí Rosmarino pro zdravý domov. Nakupujte přes BONUSLY a získejte cashback 3 %.",
+    "seoDescription": "Prémiové matrace, polštáře, přikrývky, povlečení a kuchyňské nádobí Rosmarino pro zdravý domov. Nakupujte přes ZISKLY a získejte cashback 3 %.",
     "faq": [
       {
         "question": "Jak získám cashback na Vitapur.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na Vitapur.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 3 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na Vitapur.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 3 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na Vitapur.cz?",
@@ -3161,22 +3161,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "Vivantis.cz",
     "categorySlug": "moda-a-doplnky",
     "shortDescription": "Jeden z největších českých módních a beauty e-shopů – parfémy, kosmetika, hodinky, šperky i kabelky.",
-    "description": "**Vivantis.cz** – Jeden z největších českých módních a beauty e-shopů – parfémy, kosmetika, hodinky, šperky i kabelky.\n\n### Jak získat Cashback až 5,5 % na Vivantis.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Vivantis.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback až 5,5 %)** přímo do vaší BONUSLY peněženky.\n\n### Aktivní slevový kód\nPři nákupu můžete využít ověřený kupón **OUTLET30** (Outlet parfému a kosmetiky).",
+    "description": "**Vivantis.cz** – Jeden z největších českých módních a beauty e-shopů – parfémy, kosmetika, hodinky, šperky i kabelky.\n\n### Jak získat Cashback až 5,5 % na Vivantis.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Vivantis.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback až 5,5 %)** přímo do vaší ZISKLY peněženky.\n\n### Aktivní slevový kód\nPři nákupu můžete využít ověřený kupón **OUTLET30** (Outlet parfému a kosmetiky).",
     "logo": "/logos/vivantis.png",
     "bonus": "Cashback až 5,5 % + kód OUTLET30",
-    "bonusDescription": "Získejte zpět až 5,5 % z každého nákupu přes BONUSLY podle kategorie zboží (50 % naší provize).",
+    "bonusDescription": "Získejte zpět až 5,5 % z každého nákupu přes ZISKLY podle kategorie zboží (50 % naší provize).",
     "promoCode": "OUTLET30",
     "promoCodeNote": "Outlet parfému a kosmetiky",
     "ctaLabel": "Využít kód OUTLET30",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback až 5,5 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený aktivní slevový kód OUTLET30 přímo od partnera.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -3192,11 +3192,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "Vivantis.cz – Cashback až 5,5 % a slevy 2026",
-    "seoDescription": "Jeden z největších českých módních a beauty e-shopů – parfémy, kosmetika, hodinky, šperky i kabelky. Nakupujte přes BONUSLY a získejte cashback až 5,5 % + ",
+    "seoDescription": "Jeden z největších českých módních a beauty e-shopů – parfémy, kosmetika, hodinky, šperky i kabelky. Nakupujte přes ZISKLY a získejte cashback až 5,5 % + ",
     "faq": [
       {
         "question": "Jak získám cashback na Vivantis.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na Vivantis.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback až 5,5 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na Vivantis.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback až 5,5 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na Vivantis.cz?",
@@ -3204,7 +3204,7 @@ export const CJ_OFFERS: OfferSeed[] = [
       },
       {
         "question": "Jak použít slevový kód OUTLET30 na Vivantis.cz?",
-        "answer": "Zkopírujte kód OUTLET30, přejděte na Vivantis.cz přes tlačítko na BONUSLY a vložte kód v košíku před dokončením objednávky."
+        "answer": "Zkopírujte kód OUTLET30, přejděte na Vivantis.cz přes tlačítko na ZISKLY a vložte kód v košíku před dokončením objednávky."
       }
     ],
     "promos": [
@@ -3294,22 +3294,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "Vladeko.cz",
     "categorySlug": "dum-a-zahrada",
     "shortDescription": "Zahradní domky, pergoly, dřevěný zahradní nábytek, dětská hřiště a grily Weber od českého specialisty.",
-    "description": "**Vladeko.cz** – Zahradní domky, pergoly, dřevěný zahradní nábytek, dětská hřiště a grily Weber od českého specialisty.\n\n### Jak získat Cashback 5 % na Vladeko.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Vladeko.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 5 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**Vladeko.cz** – Zahradní domky, pergoly, dřevěný zahradní nábytek, dětská hřiště a grily Weber od českého specialisty.\n\n### Jak získat Cashback 5 % na Vladeko.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Vladeko.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 5 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/vladeko.png",
     "bonus": "Cashback 5 %",
-    "bonusDescription": "Získejte zpět 5 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 5 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na Vladeko.cz",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 5 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -3325,11 +3325,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "Vladeko.cz – Cashback 5 % a slevy 2026",
-    "seoDescription": "Zahradní domky, pergoly, dřevěný zahradní nábytek, dětská hřiště a grily Weber od českého specialisty. Nakupujte přes BONUSLY a získejte cashback 5 %.",
+    "seoDescription": "Zahradní domky, pergoly, dřevěný zahradní nábytek, dětská hřiště a grily Weber od českého specialisty. Nakupujte přes ZISKLY a získejte cashback 5 %.",
     "faq": [
       {
         "question": "Jak získám cashback na Vladeko.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na Vladeko.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 5 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na Vladeko.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 5 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na Vladeko.cz?",
@@ -3346,22 +3346,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "Yves Rocher",
     "categorySlug": "krasa-a-zdravi",
     "shortDescription": "Oblíbená francouzská rostlinná kosmetika – péče o pleť, vlasy, tělo i přírodní parfémy.",
-    "description": "**Yves Rocher** – Oblíbená francouzská rostlinná kosmetika – péče o pleť, vlasy, tělo i přírodní parfémy.\n\n### Jak získat Cashback 2 % na Yves Rocher\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Yves Rocher** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 2 %)** přímo do vaší BONUSLY peněženky.\n\n### Aktivní slevový kód\nPři nákupu můžete využít ověřený kupón **BF26** (Black Friday – Sleva 50 % při nákupu 2 a více produktů other).",
+    "description": "**Yves Rocher** – Oblíbená francouzská rostlinná kosmetika – péče o pleť, vlasy, tělo i přírodní parfémy.\n\n### Jak získat Cashback 2 % na Yves Rocher\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Yves Rocher** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 2 %)** přímo do vaší ZISKLY peněženky.\n\n### Aktivní slevový kód\nPři nákupu můžete využít ověřený kupón **BF26** (Black Friday – Sleva 50 % při nákupu 2 a více produktů other).",
     "logo": "/logos/yves-rocher.png",
     "bonus": "Cashback 2 % + kód BF26",
-    "bonusDescription": "Získejte zpět 2 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 2 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": "BF26",
     "promoCodeNote": "Black Friday – Sleva 50 % při nákupu 2 a více produktů",
     "ctaLabel": "Využít kód BF26",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 2 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený aktivní slevový kód BF26 přímo od partnera.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -3377,11 +3377,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "Yves Rocher – Cashback 2 % a slevy 2026",
-    "seoDescription": "Oblíbená francouzská rostlinná kosmetika – péče o pleť, vlasy, tělo i přírodní parfémy. Nakupujte přes BONUSLY a získejte cashback 2 % + kód BF26.",
+    "seoDescription": "Oblíbená francouzská rostlinná kosmetika – péče o pleť, vlasy, tělo i přírodní parfémy. Nakupujte přes ZISKLY a získejte cashback 2 % + kód BF26.",
     "faq": [
       {
         "question": "Jak získám cashback na Yves Rocher?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na Yves Rocher a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 2 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na Yves Rocher a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 2 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na Yves Rocher?",
@@ -3389,7 +3389,7 @@ export const CJ_OFFERS: OfferSeed[] = [
       },
       {
         "question": "Jak použít slevový kód BF26 na Yves Rocher?",
-        "answer": "Zkopírujte kód BF26, přejděte na Yves Rocher přes tlačítko na BONUSLY a vložte kód v košíku před dokončením objednávky."
+        "answer": "Zkopírujte kód BF26, přejděte na Yves Rocher přes tlačítko na ZISKLY a vložte kód v košíku před dokončením objednávky."
       }
     ],
     "promos": [
@@ -3410,22 +3410,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "Zdravá obuv",
     "categorySlug": "moda-a-doplnky",
     "shortDescription": "Zdravotní, ortopedická a pohodlná obuv pro děti i dospělé včetně certifikovaných značek.",
-    "description": "**Zdravá obuv** – Zdravotní, ortopedická a pohodlná obuv pro děti i dospělé včetně certifikovaných značek.\n\n### Jak získat Cashback až 3 % na Zdravá obuv\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Zdravá obuv** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback až 3 %)** přímo do vaší BONUSLY peněženky.\n\n### Aktivní slevový kód\nPři nákupu můžete využít ověřený kupón **black** (Black Friday – Sleva 6 % na vše).",
+    "description": "**Zdravá obuv** – Zdravotní, ortopedická a pohodlná obuv pro děti i dospělé včetně certifikovaných značek.\n\n### Jak získat Cashback až 3 % na Zdravá obuv\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Zdravá obuv** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback až 3 %)** přímo do vaší ZISKLY peněženky.\n\n### Aktivní slevový kód\nPři nákupu můžete využít ověřený kupón **black** (Black Friday – Sleva 6 % na vše).",
     "logo": "/logos/zdrava-obuv.png",
     "bonus": "Cashback až 3 % + kód black",
-    "bonusDescription": "Získejte zpět až 3 % z každého nákupu přes BONUSLY podle kategorie zboží (50 % naší provize).",
+    "bonusDescription": "Získejte zpět až 3 % z každého nákupu přes ZISKLY podle kategorie zboží (50 % naší provize).",
     "promoCode": "black",
     "promoCodeNote": "Black Friday – Sleva 6 % na vše",
     "ctaLabel": "Využít kód black",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback až 3 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený aktivní slevový kód black přímo od partnera.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -3441,11 +3441,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "Zdravá obuv – Cashback až 3 % a slevy 2026",
-    "seoDescription": "Zdravotní, ortopedická a pohodlná obuv pro děti i dospělé včetně certifikovaných značek. Nakupujte přes BONUSLY a získejte cashback až 3 % + kód black.",
+    "seoDescription": "Zdravotní, ortopedická a pohodlná obuv pro děti i dospělé včetně certifikovaných značek. Nakupujte přes ZISKLY a získejte cashback až 3 % + kód black.",
     "faq": [
       {
         "question": "Jak získám cashback na Zdravá obuv?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na Zdravá obuv a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback až 3 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na Zdravá obuv a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback až 3 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na Zdravá obuv?",
@@ -3453,7 +3453,7 @@ export const CJ_OFFERS: OfferSeed[] = [
       },
       {
         "question": "Jak použít slevový kód black na Zdravá obuv?",
-        "answer": "Zkopírujte kód black, přejděte na Zdravá obuv přes tlačítko na BONUSLY a vložte kód v košíku před dokončením objednávky."
+        "answer": "Zkopírujte kód black, přejděte na Zdravá obuv přes tlačítko na ZISKLY a vložte kód v košíku před dokončením objednávky."
       }
     ],
     "promos": [
@@ -3491,22 +3491,22 @@ export const CJ_OFFERS: OfferSeed[] = [
     "name": "Zepter.cz",
     "categorySlug": "dum-a-zahrada",
     "shortDescription": "Prémiové nádobí Masterpiece, čističky vzduchu Therapy Air, filtry vody a bioptronové lampy Zepter.",
-    "description": "**Zepter.cz** – Prémiové nádobí Masterpiece, čističky vzduchu Therapy Air, filtry vody a bioptronové lampy Zepter.\n\n### Jak získat Cashback 2,5 % na Zepter.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Zepter.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 2,5 %)** přímo do vaší BONUSLY peněženky.",
+    "description": "**Zepter.cz** – Prémiové nádobí Masterpiece, čističky vzduchu Therapy Air, filtry vody a bioptronové lampy Zepter.\n\n### Jak získat Cashback 2,5 % na Zepter.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma).\n2. Klikněte na tlačítko **Přejít na Zepter.cz** na této stránce a dokončete nákup v otevřeném okně.\n3. Po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize (Cashback 2,5 %)** přímo do vaší ZISKLY peněženky.",
     "logo": "/logos/zepter.png",
     "bonus": "Cashback 2,5 %",
-    "bonusDescription": "Získejte zpět 2,5 % z každého dokončeného nákupu přes BONUSLY (50 % naší partnerské provize).",
+    "bonusDescription": "Získejte zpět 2,5 % z každého dokončeného nákupu přes ZISKLY (50 % naší partnerské provize).",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na Zepter.cz",
     "requirements": [
-      "Prokliknout se na e-shop přes tlačítko na BONUSLY.cz (pro cashback být přihlášený).",
+      "Prokliknout se na e-shop přes tlačítko na ZISKLY.cz (pro cashback být přihlášený).",
       "Povolit soubory cookies v prohlížeči a dokončit objednávku bez přerušení.",
       "Objednávka musí být řádně zaplacena a nesmí být vrácena ani stornována."
     ],
     "pros": [
       "Cashback 2,5 % zpět z každé dokončené objednávky (férové dělení 50/50).",
       "Ověřený partner v mezinárodní síti CJ Affiliate.",
-      "Transparentní sledování prokliků i odměn přímo v klientské sekci BONUSLY."
+      "Transparentní sledování prokliků i odměn přímo v klientské sekci ZISKLY."
     ],
     "cons": [
       "Schválení cashbacku trvá zpravidla 30–60 dní po doručení objednávky (ochranná lhůta pro vrácení zboží).",
@@ -3522,11 +3522,11 @@ export const CJ_OFFERS: OfferSeed[] = [
     "active": true,
     "verified": true,
     "seoTitle": "Zepter.cz – Cashback 2,5 % a slevy 2026",
-    "seoDescription": "Prémiové nádobí Masterpiece, čističky vzduchu Therapy Air, filtry vody a bioptronové lampy Zepter. Nakupujte přes BONUSLY a získejte cashback 2,5 %.",
+    "seoDescription": "Prémiové nádobí Masterpiece, čističky vzduchu Therapy Air, filtry vody a bioptronové lampy Zepter. Nakupujte přes ZISKLY a získejte cashback 2,5 %.",
     "faq": [
       {
         "question": "Jak získám cashback na Zepter.cz?",
-        "answer": "Stačí se přihlásit na BONUSLY.cz, kliknout na tlačítko Přejít na Zepter.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 2,5 % (50 % naší partnerské provize)."
+        "answer": "Stačí se přihlásit na ZISKLY.cz, kliknout na tlačítko Přejít na Zepter.cz a dokončit nákup. Po potvrzení objednávky vám připíšeme cashback 2,5 % (50 % naší partnerské provize)."
       },
       {
         "question": "Kdy se mi připíše odměna z nákupu na Zepter.cz?",

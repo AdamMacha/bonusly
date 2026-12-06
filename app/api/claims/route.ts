@@ -101,11 +101,11 @@ export async function POST(request: NextRequest) {
 
     // Notifikace administrátorovi přes Resend (neblokující)
     const resend = getResendClient();
-    const adminNotifyEmail = process.env.ADMIN_NOTIFY_EMAIL || "info@bonusly.cz";
+    const adminNotifyEmail = process.env.ADMIN_NOTIFY_EMAIL || "info@ziskly.cz";
     if (resend) {
       try {
         await resend.emails.send({
-          from: process.env.EMAIL_FROM || "BONUSLY <onboarding@resend.dev>",
+          from: process.env.EMAIL_FROM || "ZISKLY <onboarding@resend.dev>",
           to: adminNotifyEmail,
           subject: `Nová reklamace cashbacku: ${offer.name} (#${orderNumber})`,
           html: `
@@ -117,7 +117,7 @@ export async function POST(request: NextRequest) {
               <p><strong>Datum objednávky:</strong> ${orderDate.toLocaleDateString("cs-CZ")}</p>
               <p><strong>Částka:</strong> ${orderAmount.toLocaleString("cs-CZ")} Kč</p>
               ${note ? `<p><strong>Poznámka:</strong> ${note}</p>` : ""}
-              <p><a href="${process.env.NEXT_PUBLIC_BASE_URL || "https://bonusly.cz"}/admin/reklamace">Otevřít v administraci →</a></p>
+              <p><a href="${process.env.NEXT_PUBLIC_BASE_URL || "https://ziskly.cz"}/admin/reklamace">Otevřít v administraci →</a></p>
             </div>
           `,
         });

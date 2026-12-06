@@ -16,7 +16,7 @@ import {
 export const metadata: Metadata = {
   title: "Přihlášení a registrace (+50 Kč vstupní bonus)",
   description:
-    "Přihlaste se do BONUSLY, získejte vstupní bonus +50 Kč do peněženky a 50 % z naší provize zpět u více než 330 českých e-shopů.",
+    "Přihlaste se do ZISKLY, získejte vstupní bonus +50 Kč do peněženky a 50 % z naší provize zpět u více než 330 českých e-shopů.",
   robots: { index: false, follow: false },
 };
 
@@ -69,9 +69,9 @@ export default async function PrihlaseniPage({ searchParams }: Props) {
           <div className="inline-flex items-center gap-1.5 rounded-full bg-navy px-3.5 py-1 text-xs font-extrabold text-amber-300 shadow-sm mb-4">
             <span aria-hidden="true">🎁</span> +{WELCOME_BONUS_AMOUNT} Kč VSTUPNÍ BONUS K NOVÉMU ÚČTU
           </div>
-          <h1 className="text-3xl font-extrabold text-navy tracking-tight">Vítej v BONUSLY</h1>
+          <h1 className="text-3xl font-extrabold text-navy tracking-tight">Vítej v ZISKLY</h1>
           <p className="mt-2 text-sm text-slate-600 leading-relaxed">
-            Založ si zdarma BONUSLY peněženku během 20 sekund, získej{" "}
+            Založ si zdarma ZISKLY peněženku během 20 sekund, získej{" "}
             <strong className="text-navy">+{WELCOME_BONUS_AMOUNT} Kč vstupní bonus</strong> a vracej si
             50 % provize z nákupů u více než 330 e-shopů.
           </p>
@@ -180,12 +180,12 @@ export default async function PrihlaseniPage({ searchParams }: Props) {
 
               <form action={handleQuickLogin}>
                 <input type="hidden" name="callbackUrl" value={callbackUrl} />
-                <input type="hidden" name="email" value="uzivatel@bonusly.cz" />
+                <input type="hidden" name="email" value="uzivatel@ziskly.cz" />
                 <button
                   type="submit"
                   className="w-full inline-flex items-center justify-center gap-2 rounded-xl border border-slate-200 bg-slate-50 px-4 py-2.5 text-xs font-semibold text-slate-700 hover:bg-slate-100 hover:text-navy transition-colors cursor-pointer"
                 >
-                  <span>⚡ Vyzkoušet demo účet (uzivatel@bonusly.cz)</span>
+                  <span>⚡ Vyzkoušet demo účet (uzivatel@ziskly.cz)</span>
                 </button>
               </form>
             </>

@@ -24,7 +24,7 @@ function parseMobileReward(
 ): ParsedReward {
   const cb = cashbackLabel?.trim();
   if (cb) {
-    // Např. "Cashback až 3,5 %", "Cashback 5 %", "Cashback až 1 000 Kč", "BONUSLY odměna 500 Kč"
+    // Např. "Cashback až 3,5 %", "Cashback 5 %", "Cashback až 1 000 Kč", "ZISKLY odměna 500 Kč"
     const pctMatch = cb.match(/(až\s+)?(\d+(?:[.,]\d+)?\s*%)/i);
     if (pctMatch) {
       return {
@@ -40,7 +40,7 @@ function parseMobileReward(
       return {
         prefix: czkMatch[1] ? "až" : "",
         highlight: czkMatch[2].replace(/\s+/g, " ").trim(),
-        suffix: isReward ? "odměna BONUSLY" : "cashback zpět",
+        suffix: isReward ? "odměna ZISKLY" : "cashback zpět",
         isCashback: true,
       };
     }

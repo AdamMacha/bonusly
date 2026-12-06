@@ -46,7 +46,7 @@ export function TrustpilotWidget({ className = "" }: TrustpilotWidgetProps) {
         data-style-width="100%"
       >
         <a
-          href="https://www.trustpilot.com/review/bonusly.cz"
+          href="https://www.trustpilot.com/review/ziskly.cz"
           target="_blank"
           rel="noopener"
         >

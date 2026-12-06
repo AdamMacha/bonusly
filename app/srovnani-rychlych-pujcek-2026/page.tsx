@@ -21,9 +21,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: canonical,
-    title: "Srovnání rychlých půjček 2026 | BONUSLY",
+    title: "Srovnání rychlých půjček 2026 | ZISKLY",
     description:
-      "Porovnejte licencované bankovní i rychlé online půjčky v ČR: rozsah částek, rychlost vyřízení, výhody a férový BONUSLY cashback až 950 Kč.",
+      "Porovnejte licencované bankovní i rychlé online půjčky v ČR: rozsah částek, rychlost vyřízení, výhody a férový ZISKLY cashback až 950 Kč.",
     images: [{ url: `${getBaseUrl()}/opengraph-image`, width: 1200, height: 630 }],
   },
 };
@@ -99,9 +99,9 @@ const loanFaqs = [
       "Bankovní půjčky (např. Zonky nebo Raiffeisenbank) mají zpravidla výrazně nižší úrok a RPSN, ale přísnější posuzování bonity a registrů. Rychlé nebankovní půjčky (Flexifin, Provident, Razdvapujcka) bývají schválené během několika minut s jednodušším procesem, ale je nutné pečlivě hlídat celkové RPSN a půjčovat si jen nezbytnou částku.",
   },
   {
-    question: "Jak funguje BONUSLY cashback u vybraných půjček?",
+    question: "Jak funguje ZISKLY cashback u vybraných půjček?",
     answer:
-      "U partnerů s povoleným cashbackem (Zonky až 1,25 %, Home Credit 950 Kč, Flexifin 870 Kč, Provident až 700 Kč, Razdvapujcka 2,1 %) se stačí před proklikem přihlásit do svého účtu BONUSLY.cz. Po schválení a reálném načerpání půjčky vám připíšeme férovou polovinu provize přímo do peněženky (výplata na bankovní účet od 250 Kč).",
+      "U partnerů s povoleným cashbackem (Zonky až 1,25 %, Home Credit 950 Kč, Flexifin 870 Kč, Provident až 700 Kč, Razdvapujcka 2,1 %) se stačí před proklikem přihlásit do svého účtu ZISKLY.cz. Po schválení a reálném načerpání půjčky vám připíšeme férovou polovinu provize přímo do peněženky (výplata na bankovní účet od 250 Kč).",
   },
   {
     question: "Co musím před sjednáním půjčky vždy zkontrolovat?",
@@ -114,9 +114,9 @@ const loanFaqs = [
       "Využijte naši bezplatnou Kalkulačku půjčky a refinancování v sekci Nástroje (/nastroje/kalkulacka-pujcky), která vám okamžitě ukáže měsíční splátku, celkové přeplacení i úsporu při konsolidaci.",
   },
   {
-    question: "Je možné přes BONUSLY sloučit (konsolidovat) stávající půjčky?",
+    question: "Je možné přes ZISKLY sloučit (konsolidovat) stávající půjčky?",
     answer:
-      "Ano! Home Credit nabízí samostatnou akci na konsolidaci stávajících půjček, kreditních karet a kontokorentů do jedné splátky — a rovněž se na ni vztahuje BONUSLY cashback 950 Kč.",
+      "Ano! Home Credit nabízí samostatnou akci na konsolidaci stávajících půjček, kreditních karet a kontokorentů do jedné splátky — a rovněž se na ni vztahuje ZISKLY cashback 950 Kč.",
   },
 ];
 
@@ -161,7 +161,7 @@ export default async function SrovnaniRychlychPujcekPage() {
           "@context": "https://schema.org",
           "@type": "BreadcrumbList",
           itemListElement: [
-            { "@type": "ListItem", position: 1, name: "BONUSLY", item: `${baseUrl}/` },
+            { "@type": "ListItem", position: 1, name: "ZISKLY", item: `${baseUrl}/` },
             {
               "@type": "ListItem",
               position: 2,
@@ -206,7 +206,7 @@ export default async function SrovnaniRychlychPujcekPage() {
         </h1>
         <p className="mt-3 text-base sm:text-lg text-slate-600 leading-relaxed">
           Porovnali jsme ověřené bankovní i rychlé online půjčky v ČR. Podívejte se na rozsah částek, rychlost vyřízení a využijte u vybraných partnerů férový{" "}
-          <strong className="text-navy">BONUSLY cashback až 950 Kč (nebo až 2,1 %)</strong>.
+          <strong className="text-navy">ZISKLY cashback až 950 Kč (nebo až 2,1 %)</strong>.
         </p>
       </header>
 
@@ -448,7 +448,7 @@ export default async function SrovnaniRychlychPujcekPage() {
           ⚠️ Půjčujte si zodpovědně
         </h2>
         <p className="text-xs sm:text-sm text-amber-900/85 leading-relaxed">
-          Půjčku sjednávejte pouze tehdy, pokud máte jistotu, že ji zvládnete bez potíží splácet. Vždy porovnávejte především <strong>RPSN</strong> (roční procentní sazbu nákladů) a celkovou částku k zaplacení. BONUSLY.cz je nezávislý srovnávač, nikoli poskytovatel ani zprostředkovatel spotřebitelských úvěrů.
+          Půjčku sjednávejte pouze tehdy, pokud máte jistotu, že ji zvládnete bez potíží splácet. Vždy porovnávejte především <strong>RPSN</strong> (roční procentní sazbu nákladů) a celkovou částku k zaplacení. ZISKLY.cz je nezávislý srovnávač, nikoli poskytovatel ani zprostředkovatel spotřebitelských úvěrů.
         </p>
       </section>
 

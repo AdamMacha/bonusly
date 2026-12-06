@@ -4,7 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
-const DISMISS_KEY = "bonusly_xmas_banner_2026_closed";
+const DISMISS_KEY = "ziskly_xmas_banner_2026_closed";
 
 export function ChristmasBanner() {
   const pathname = usePathname();

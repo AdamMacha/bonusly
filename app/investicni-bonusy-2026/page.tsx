@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: canonical,
-    title: "Nejlepší investiční platformy a bonusy 2026 | BONUSLY",
+    title: "Nejlepší investiční platformy a bonusy 2026 | ZISKLY",
     description:
       "Kde nejvýhodněji investovat do ETF, nemovitostních úvěrů a DIP v roce 2026? Srovnání poplatků, výnosů, regulace ČNB a uvítacích bonusů.",
     images: [{ url: `${getBaseUrl()}/opengraph-image`, width: 1200, height: 630 }],
@@ -79,7 +79,7 @@ export default async function InvesticniBonusyPage() {
           "@context": "https://schema.org",
           "@type": "BreadcrumbList",
           itemListElement: [
-            { "@type": "ListItem", position: 1, name: "BONUSLY", item: `${baseUrl}/` },
+            { "@type": "ListItem", position: 1, name: "ZISKLY", item: `${baseUrl}/` },
             { "@type": "ListItem", position: 2, name: "Investice & Finance", item: `${baseUrl}/kategorie/finance` },
             { "@type": "ListItem", position: 3, name: "Investiční bonusy 2026", item: canonical },
           ],

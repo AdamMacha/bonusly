@@ -4,7 +4,7 @@ import { isAdminAuthenticated } from "@/lib/auth";
 import { logoutAdmin } from "@/lib/actions/auth";
 
 export const metadata: Metadata = {
-  title: { default: "Admin", template: "%s | BONUSLY Admin" },
+  title: { default: "Admin", template: "%s | ZISKLY Admin" },
   robots: { index: false, follow: false },
 };
 
@@ -33,7 +33,7 @@ export default async function AdminLayout({ children }: { children: React.ReactN
         <div className="flex items-center justify-between mb-6">
           <div className="flex items-center gap-3">
             <h1 className="text-lg font-bold text-navy">
-              BONUSLY<span className="text-green">.</span> Admin
+              ZISKLY<span className="text-green">.</span> Admin
             </h1>
             <span className="inline-flex items-center rounded-md bg-emerald-50 border border-emerald-200/60 px-2 py-0.5 text-xs font-medium text-emerald-700">
               Přihlášen

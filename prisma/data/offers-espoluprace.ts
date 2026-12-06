@@ -7,20 +7,20 @@ export const ESPOLUPRACE_OFFERS = [
     categoryId: "cmwvbgjpz00038zpegunft8r5",
     categorySlug: "finance",
     shortDescription:
-      "Oblíbená online půjčka od Air Bank s nízkým úrokem, sjednáním kompletně na dálku a férovým cashbackem až 1,25 % přes BONUSLY.",
+      "Oblíbená online půjčka od Air Bank s nízkým úrokem, sjednáním kompletně na dálku a férovým cashbackem až 1,25 % přes ZISKLY.",
     description:
-      "**Zonky půjčka** patří k nejoblíbenějším spotřebitelským úvěrům v Česku. Půjčit si můžete od 5 000 Kč až do 1 500 000 Kč s pevnou úrokovou sazbou, rychlým online vyřízením a bez skrytých poplatků za předčasné splacení.\n\n### Jak získat Cashback až 1,25 % na Zonky půjčku\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na Zonky přes zelené tlačítko na této stránce a vyplňte online žádost v jednom okně.\n3. Po schválení a načerpání půjčky vám připíšeme **Cashback 1 % z výše půjčky** (nebo **1,25 %** u půjčky s pojištěním schopnosti splácet) do BONUSLY peněženky (výplata na účet už od 250 Kč).",
+      "**Zonky půjčka** patří k nejoblíbenějším spotřebitelským úvěrům v Česku. Půjčit si můžete od 5 000 Kč až do 1 500 000 Kč s pevnou úrokovou sazbou, rychlým online vyřízením a bez skrytých poplatků za předčasné splacení.\n\n### Jak získat Cashback až 1,25 % na Zonky půjčku\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na Zonky přes zelené tlačítko na této stránce a vyplňte online žádost v jednom okně.\n3. Po schválení a načerpání půjčky vám připíšeme **Cashback 1 % z výše půjčky** (nebo **1,25 %** u půjčky s pojištěním schopnosti splácet) do ZISKLY peněženky (výplata na účet už od 250 Kč).",
     logo: "/logos/zonky-pujcka.png",
     bonus: "Cashback až 1,25 % z výše půjčky",
     bonusDescription:
-      "Sjednejte si Zonky půjčku přes BONUSLY a získejte cashback 1 % (až 1,25 % s pojištěním) z načerpané částky zpět do své peněženky.",
+      "Sjednejte si Zonky půjčku přes ZISKLY a získejte cashback 1 % (až 1,25 % s pojištěním) z načerpané částky zpět do své peněženky.",
     promoCode: null,
     promoCodeNote: null,
     ctaLabel: "Přejít na Zonky",
     requirements: [
-      "Přihlásit se do BONUSLY před proklikem na Zonky pro připsání cashbacku.",
+      "Přihlásit se do ZISKLY před proklikem na Zonky pro připsání cashbacku.",
       "Povolit cookies v prohlížeči (délka měření 45 dní) a vypnout AdBlock.",
-      "Dokončit a načerpat schválenou půjčku online přes proklik z BONUSLY.cz.",
+      "Dokončit a načerpat schválenou půjčku online přes proklik z ZISKLY.cz.",
     ],
     pros: [
       "Cashback 1 % až 1,25 % z výše načerpané půjčky (férový podíl 50/50 z provize).",
@@ -46,9 +46,9 @@ export const ESPOLUPRACE_OFFERS = [
     active: true,
     verified: true,
     lastVerifiedAt: "2026-12-01T10:15:00.000Z",
-    seoTitle: "Zonky půjčka – Cashback až 1,25 % přes BONUSLY.cz",
+    seoTitle: "Zonky půjčka – Cashback až 1,25 % přes ZISKLY.cz",
     seoDescription:
-      "Sjednejte si Zonky půjčku online přes BONUSLY.cz a získejte férový cashback až 1,25 % z výše načerpané půjčky do své peněženky.",
+      "Sjednejte si Zonky půjčku online přes ZISKLY.cz a získejte férový cashback až 1,25 % z výše načerpané půjčky do své peněženky.",
     faq: [
       {
         question: "Kolik činí cashback za Zonky půjčku?",
@@ -58,7 +58,7 @@ export const ESPOLUPRACE_OFFERS = [
       {
         question: "Jak dlouho platí měřicí cookie u Zonky?",
         answer:
-          "Měřicí cookie okno u Zonky přes eSpolupráci má délku 45 dní od prokliku z BONUSLY.cz.",
+          "Měřicí cookie okno u Zonky přes eSpolupráci má délku 45 dní od prokliku z ZISKLY.cz.",
       },
     ],
     promos: [],
@@ -71,7 +71,7 @@ export const ESPOLUPRACE_OFFERS = [
     shortDescription:
       "Největší český online srovnávač povinného ručení, havarijního, cestovního i majetkového pojištění s cashbackem až 325 Kč.",
     description:
-      "**ePojištění.cz** je přední český srovnávač pojištění od většiny velkých pojišťoven na trhu. Během několika minut si porovnáte a sjednáte povinné ručení, havarijní pojištění, pojištění majetku nebo cestovní pojištění kompletně online.\n\n### Jak získat Cashback až 325 Kč na ePojištění.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na ePojištění.cz přes zelené tlačítko na této stránce a vyplňte online kalkulaci.\n3. Po schválení poptávky či smlouvy vám připíšeme **50 Kč** za poptávku povinného ručení či pojištění majetku, **325 Kč** za havarijní pojištění nebo **7,5 %** z cestovního pojištění.",
+      "**ePojištění.cz** je přední český srovnávač pojištění od většiny velkých pojišťoven na trhu. Během několika minut si porovnáte a sjednáte povinné ručení, havarijní pojištění, pojištění majetku nebo cestovní pojištění kompletně online.\n\n### Jak získat Cashback až 325 Kč na ePojištění.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na ePojištění.cz přes zelené tlačítko na této stránce a vyplňte online kalkulaci.\n3. Po schválení poptávky či smlouvy vám připíšeme **50 Kč** za poptávku povinného ručení či pojištění majetku, **325 Kč** za havarijní pojištění nebo **7,5 %** z cestovního pojištění.",
     logo: "/logos/epojisteni.png",
     bonus: "Cashback až 325 Kč nebo 7,5 % z cestovního",
     bonusDescription:
@@ -80,9 +80,9 @@ export const ESPOLUPRACE_OFFERS = [
     promoCodeNote: null,
     ctaLabel: "Srovnat na ePojištění.cz",
     requirements: [
-      "Přihlásit se do BONUSLY před proklikem na ePojištění.cz pro připsání cashbacku.",
+      "Přihlásit se do ZISKLY před proklikem na ePojištění.cz pro připsání cashbacku.",
       "Povolit cookies v prohlížeči a vypnout AdBlock.",
-      "Vyplnit platnou online poptávku nebo sjednat pojištění přes proklik z BONUSLY.cz.",
+      "Vyplnit platnou online poptávku nebo sjednat pojištění přes proklik z ZISKLY.cz.",
     ],
     pros: [
       "Cashback 325 Kč za havarijní pojištění, 50 Kč za povinné ručení / majetek a 7,5 % za cestovní pojištění.",
@@ -111,7 +111,7 @@ export const ESPOLUPRACE_OFFERS = [
     lastVerifiedAt: "2026-12-01T10:15:00.000Z",
     seoTitle: "ePojištění.cz – Cashback až 325 Kč na pojištění",
     seoDescription:
-      "Srovnejte si povinné ručení, havarijní, cestovní i majetkové pojištění na ePojištění.cz přes BONUSLY a získejte cashback až 325 Kč.",
+      "Srovnejte si povinné ručení, havarijní, cestovní i majetkové pojištění na ePojištění.cz přes ZISKLY a získejte cashback až 325 Kč.",
     faq: [
       {
         question: "Za jaká pojištění na ePojištění.cz dostanu cashback?",
@@ -121,7 +121,7 @@ export const ESPOLUPRACE_OFFERS = [
       {
         question: "Kdy se mi cashback připíše na účet?",
         answer:
-          "Po prokliku a dokončení poptávky či smlouvy se transakce nejprve zobrazí jako čekající a po potvrzení partnerem se připíše do vaší BONUSLY peněženky (výplata od 250 Kč).",
+          "Po prokliku a dokončení poptávky či smlouvy se transakce nejprve zobrazí jako čekající a po potvrzení partnerem se připíše do vaší ZISKLY peněženky (výplata od 250 Kč).",
       },
     ],
     promos: [],
@@ -134,16 +134,16 @@ export const ESPOLUPRACE_OFFERS = [
     shortDescription:
       "Online srovnávač mobilních tarifů, elektřiny a plynu, který vám pomůže ušetřit tisíce korun ročně a přidá cashback až 100 Kč.",
     description:
-      "**Srovnejto.cz** umožňuje rychlé a nezávazné porovnání cen mobilních tarifů, elektřiny i plynu od prověřených českých dodavatelů. Kromě nižších měsíčních účtů získáte přes BONUSLY i přímý cashback.\n\n### Jak získat Cashback až 100 Kč na Srovnejto.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na Srovnejto.cz přes zelené tlačítko na této stránce a vyplňte kalkulačku tarifu nebo energií.\n3. Po schválení poptávky partnerem vám připíšeme **50 Kč** (mobilní tarif), **70 Kč** (elektřina) nebo **100 Kč** (plyn) do BONUSLY peněženky.",
+      "**Srovnejto.cz** umožňuje rychlé a nezávazné porovnání cen mobilních tarifů, elektřiny i plynu od prověřených českých dodavatelů. Kromě nižších měsíčních účtů získáte přes ZISKLY i přímý cashback.\n\n### Jak získat Cashback až 100 Kč na Srovnejto.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na Srovnejto.cz přes zelené tlačítko na této stránce a vyplňte kalkulačku tarifu nebo energií.\n3. Po schválení poptávky partnerem vám připíšeme **50 Kč** (mobilní tarif), **70 Kč** (elektřina) nebo **100 Kč** (plyn) do ZISKLY peněženky.",
     logo: "/logos/srovnejto.png",
     bonus: "Cashback až 100 Kč za tarif či energie",
     bonusDescription:
-      "Porovnejte si mobilní tarif, elektřinu nebo plyn na Srovnejto.cz přes BONUSLY a získejte cashback 50 Kč až 100 Kč.",
+      "Porovnejte si mobilní tarif, elektřinu nebo plyn na Srovnejto.cz přes ZISKLY a získejte cashback 50 Kč až 100 Kč.",
     promoCode: null,
     promoCodeNote: null,
     ctaLabel: "Srovnat na Srovnejto.cz",
     requirements: [
-      "Přihlásit se do BONUSLY před proklikem na Srovnejto.cz pro připsání cashbacku.",
+      "Přihlásit se do ZISKLY před proklikem na Srovnejto.cz pro připsání cashbacku.",
       "Povolit cookies v prohlížeči a vypnout AdBlock.",
       "Odeslat platnou kalkulaci mobilního tarifu, elektřiny nebo plynu online.",
     ],
@@ -172,12 +172,12 @@ export const ESPOLUPRACE_OFFERS = [
     lastVerifiedAt: "2026-12-01T10:15:00.000Z",
     seoTitle: "Srovnejto.cz – Cashback až 100 Kč za tarify a energie",
     seoDescription:
-      "Porovnejte si mobilní tarify, elektřinu a plyn na Srovnejto.cz přes BONUSLY a získejte cashback 50 Kč až 100 Kč do peněženky.",
+      "Porovnejte si mobilní tarify, elektřinu a plyn na Srovnejto.cz přes ZISKLY a získejte cashback 50 Kč až 100 Kč do peněženky.",
     faq: [
       {
         question: "Kolik dostanu zpět u Srovnejto.cz?",
         answer:
-          "Za schválenou poptávku mobilního tarifu získáte 50 Kč, za elektřinu 70 Kč a za plyn 100 Kč cashbacku do vaší BONUSLY peněženky.",
+          "Za schválenou poptávku mobilního tarifu získáte 50 Kč, za elektřinu 70 Kč a za plyn 100 Kč cashbacku do vaší ZISKLY peněženky.",
       },
       {
         question: "Je srovnání na Srovnejto.cz zdarma?",
@@ -193,18 +193,18 @@ export const ESPOLUPRACE_OFFERS = [
     categoryId: "cmwvbgjpz00038zpegunft8r5",
     categorySlug: "finance",
     shortDescription:
-      "Flexibilní půjčka i konsolidace úvěrů od zavedené finanční skupiny Home Credit s vysokým cashbackem 950 Kč přes BONUSLY.",
+      "Flexibilní půjčka i konsolidace úvěrů od zavedené finanční skupiny Home Credit s vysokým cashbackem 950 Kč přes ZISKLY.",
     description:
-      "**Home Credit** patří mezi nejznámější poskytovatele spotřebitelských úvěrů a konsolidací půjček v České republice. Nabízí flexibilní splácení s možností měnit výši měsíční splátky, sjednání kompletně online i sloučení stávajících závazků do jedné přehledné splátky.\n\n### Jak získat Cashback 950 Kč u Home Credit\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na Home Credit přes zelené tlačítko na této stránce a podejte online žádost o půjčku (nebo využijte odkaz na konsolidaci níže).\n3. Po schválení a vyčerpání půjčky vám připíšeme **Cashback 950 Kč** přímo do BONUSLY peněženky (výplata na bankovní účet od 250 Kč).",
+      "**Home Credit** patří mezi nejznámější poskytovatele spotřebitelských úvěrů a konsolidací půjček v České republice. Nabízí flexibilní splácení s možností měnit výši měsíční splátky, sjednání kompletně online i sloučení stávajících závazků do jedné přehledné splátky.\n\n### Jak získat Cashback 950 Kč u Home Credit\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na Home Credit přes zelené tlačítko na této stránce a podejte online žádost o půjčku (nebo využijte odkaz na konsolidaci níže).\n3. Po schválení a vyčerpání půjčky vám připíšeme **Cashback 950 Kč** přímo do ZISKLY peněženky (výplata na bankovní účet od 250 Kč).",
     logo: "/logos/home-credit.png",
     bonus: "Cashback 950 Kč za sjednání půjčky",
     bonusDescription:
-      "Sjednejte si půjčku nebo konsolidaci Home Credit přes BONUSLY a získejte férový cashback 950 Kč do peněženky.",
+      "Sjednejte si půjčku nebo konsolidaci Home Credit přes ZISKLY a získejte férový cashback 950 Kč do peněženky.",
     promoCode: null,
     promoCodeNote: null,
     ctaLabel: "Přejít na Home Credit",
     requirements: [
-      "Přihlásit se do BONUSLY před proklikem na Home Credit pro připsání cashbacku.",
+      "Přihlásit se do ZISKLY před proklikem na Home Credit pro připsání cashbacku.",
       "Povolit cookies v prohlížeči a vypnout AdBlock.",
       "Podat online žádost a načerpat schválenou půjčku či konsolidaci.",
     ],
@@ -234,7 +234,7 @@ export const ESPOLUPRACE_OFFERS = [
     lastVerifiedAt: "2026-12-01T10:15:00.000Z",
     seoTitle: "Home Credit půjčka a konsolidace – Cashback 950 Kč",
     seoDescription:
-      "Sjednejte si půjčku nebo konsolidaci u Home Credit přes BONUSLY.cz a získejte cashback 950 Kč přímo do své peněženky.",
+      "Sjednejte si půjčku nebo konsolidaci u Home Credit přes ZISKLY.cz a získejte cashback 950 Kč přímo do své peněženky.",
     faq: [
       {
         question: "Platí cashback 950 Kč i pro konsolidaci Home Credit?",
@@ -244,7 +244,7 @@ export const ESPOLUPRACE_OFFERS = [
       {
         question: "Jak si nechám cashback 950 Kč vyplatit?",
         answer:
-          "Jakmile Home Credit potvrdí načerpání smlouvy, připíše se 950 Kč do vaší BONUSLY peněženky a můžete si celou částku ihned vyplatit na bankovní účet (limit výplaty je 250 Kč).",
+          "Jakmile Home Credit potvrdí načerpání smlouvy, připíše se 950 Kč do vaší ZISKLY peněženky a můžete si celou částku ihned vyplatit na bankovní účet (limit výplaty je 250 Kč).",
       },
     ],
     promos: [
@@ -268,16 +268,16 @@ export const ESPOLUPRACE_OFFERS = [
     shortDescription:
       "Rychlá online nebankovní půjčka od Flexifin.cz s vyřízením během pár minut a cashbackem 870 Kč pro nové klienty.",
     description:
-      "**Flexifin.cz** poskytuje moderní online půjčku s plně digitálním schvalováním a rychlým převodem peněz na účet. Vše vyřídíte z mobilu nebo počítače bez nutnosti chodit na pobočku.\n\n### Jak získat Cashback 870 Kč na Flexifin.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na Flexifin.cz přes zelené tlačítko na této stránce a dokončete žádost v jednom okně.\n3. Po schválení a načerpání vaší první půjčky vám připíšeme **Cashback 870 Kč** do BONUSLY peněženky.",
+      "**Flexifin.cz** poskytuje moderní online půjčku s plně digitálním schvalováním a rychlým převodem peněz na účet. Vše vyřídíte z mobilu nebo počítače bez nutnosti chodit na pobočku.\n\n### Jak získat Cashback 870 Kč na Flexifin.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na Flexifin.cz přes zelené tlačítko na této stránce a dokončete žádost v jednom okně.\n3. Po schválení a načerpání vaší první půjčky vám připíšeme **Cashback 870 Kč** do ZISKLY peněženky.",
     logo: "/logos/flexifin.png",
     bonus: "Cashback 870 Kč za první půjčku",
     bonusDescription:
-      "Sjednejte si první půjčku u Flexifin.cz přes BONUSLY a získejte cashback 870 Kč do své peněženky.",
+      "Sjednejte si první půjčku u Flexifin.cz přes ZISKLY a získejte cashback 870 Kč do své peněženky.",
     promoCode: null,
     promoCodeNote: null,
     ctaLabel: "Přejít na Flexifin.cz",
     requirements: [
-      "Přihlásit se do BONUSLY před proklikem na Flexifin.cz pro připsání cashbacku.",
+      "Přihlásit se do ZISKLY před proklikem na Flexifin.cz pro připsání cashbacku.",
       "Povolit cookies v prohlížeči a vypnout AdBlock.",
       "Být novým klientem a načerpat schválenou první půjčku u Flexifin.cz.",
     ],
@@ -306,17 +306,17 @@ export const ESPOLUPRACE_OFFERS = [
     lastVerifiedAt: "2026-12-01T10:15:00.000Z",
     seoTitle: "Flexifin.cz – Cashback 870 Kč za první půjčku",
     seoDescription:
-      "Sjednejte si rychlou online půjčku u Flexifin.cz přes BONUSLY.cz a získejte cashback 870 Kč zpět do své peněženky.",
+      "Sjednejte si rychlou online půjčku u Flexifin.cz přes ZISKLY.cz a získejte cashback 870 Kč zpět do své peněženky.",
     faq: [
       {
         question: "Kdo má nárok na cashback 870 Kč u Flexifin.cz?",
         answer:
-          "Cashback 870 Kč získá každý přihlášený uživatel BONUSLY.cz, který se proklikne na Flexifin.cz a jako nový klient načerpá první schválenou půjčku.",
+          "Cashback 870 Kč získá každý přihlášený uživatel ZISKLY.cz, který se proklikne na Flexifin.cz a jako nový klient načerpá první schválenou půjčku.",
       },
       {
         question: "Kdy si mohu cashback vyplatit na bankovní účet?",
         answer:
-          "Ihned po potvrzení načerpání půjčky partnerem se částka 870 Kč uvolní ve vaší BONUSLY peněžence k výplatě na bankovní účet.",
+          "Ihned po potvrzení načerpání půjčky partnerem se částka 870 Kč uvolní ve vaší ZISKLY peněžence k výplatě na bankovní účet.",
       },
     ],
     promos: [],
@@ -329,16 +329,16 @@ export const ESPOLUPRACE_OFFERS = [
     shortDescription:
       "Tradiční český poskytovatel půjček s jasnými podmínkami, možností převodu na účet i v hotovosti a cashbackem až 700 Kč.",
     description:
-      "**Provident CZ** působí na českém trhu již více než 25 let a nabízí transparentní půjčky s pevnou splátkou bez skrytých sankčních poplatků. Peníze si můžete nechat poslat na bankovní účet nebo doručit v hotovosti.\n\n### Jak získat Cashback až 700 Kč u Provident CZ\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na Provident CZ přes zelené tlačítko na této stránce a vyplňte online žádost.\n3. Po schválení a podepsání smlouvy vám připíšeme **Cashback 700 Kč** za novou smlouvu (nebo **200 Kč** za opakovanou půjčku) do BONUSLY peněženky.",
+      "**Provident CZ** působí na českém trhu již více než 25 let a nabízí transparentní půjčky s pevnou splátkou bez skrytých sankčních poplatků. Peníze si můžete nechat poslat na bankovní účet nebo doručit v hotovosti.\n\n### Jak získat Cashback až 700 Kč u Provident CZ\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na Provident CZ přes zelené tlačítko na této stránce a vyplňte online žádost.\n3. Po schválení a podepsání smlouvy vám připíšeme **Cashback 700 Kč** za novou smlouvu (nebo **200 Kč** za opakovanou půjčku) do ZISKLY peněženky.",
     logo: "/logos/provident.png",
     bonus: "Cashback až 700 Kč za sjednanou půjčku",
     bonusDescription:
-      "Sjednejte si půjčku Provident CZ přes BONUSLY a získejte cashback 700 Kč (nová smlouva) nebo 200 Kč (opakovaná půjčka).",
+      "Sjednejte si půjčku Provident CZ přes ZISKLY a získejte cashback 700 Kč (nová smlouva) nebo 200 Kč (opakovaná půjčka).",
     promoCode: null,
     promoCodeNote: null,
     ctaLabel: "Přejít na Provident CZ",
     requirements: [
-      "Přihlásit se do BONUSLY před proklikem na Provident CZ pro připsání cashbacku.",
+      "Přihlásit se do ZISKLY před proklikem na Provident CZ pro připsání cashbacku.",
       "Povolit cookies v prohlížeči a vypnout AdBlock.",
       "Dokončit žádost a uzavřít platnou úvěrovou smlouvu s Provident CZ.",
     ],
@@ -367,17 +367,17 @@ export const ESPOLUPRACE_OFFERS = [
     lastVerifiedAt: "2026-12-01T10:15:00.000Z",
     seoTitle: "Provident CZ půjčka – Cashback až 700 Kč",
     seoDescription:
-      "Sjednejte si půjčku u Provident CZ přes BONUSLY.cz a získejte cashback 700 Kč za novou smlouvu nebo 200 Kč za opakovanou půjčku.",
+      "Sjednejte si půjčku u Provident CZ přes ZISKLY.cz a získejte cashback 700 Kč za novou smlouvu nebo 200 Kč za opakovanou půjčku.",
     faq: [
       {
         question: "Dostanu cashback u Providentu i jako stávající klient?",
         answer:
-          "Ano! Za novou smlouvu získáte 700 Kč cashbacku a za opakovanou půjčku 200 Kč cashbacku do vaší BONUSLY peněženky.",
+          "Ano! Za novou smlouvu získáte 700 Kč cashbacku a za opakovanou půjčku 200 Kč cashbacku do vaší ZISKLY peněženky.",
       },
       {
         question: "Jak funguje vyplacení cashbacku?",
         answer:
-          "Po schválení smlouvy Providentem se částka připíše na váš účet v BONUSLY.cz a můžete si ji vyplatit na bankovní účet od 250 Kč.",
+          "Po schválení smlouvy Providentem se částka připíše na váš účet v ZISKLY.cz a můžete si ji vyplatit na bankovní účet od 250 Kč.",
       },
     ],
     promos: [],
@@ -390,16 +390,16 @@ export const ESPOLUPRACE_OFFERS = [
     shortDescription:
       "Online půjčka od 10 000 Kč do 250 000 Kč s jednoduchým vyřízením bez zbytečné administrativy a cashbackem 2,1 % z výše půjčky.",
     description:
-      "**Razdvapujcka.cz** nabízí střednědobé online půjčky od 10 000 Kč až do 250 000 Kč se splatností na několik měsíců až let. Celý proces od žádosti po podpis probíhá pohodlně přes internet.\n\n### Jak získat Cashback 2,1 % na Razdvapujcka.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na Razdvapujcka.cz přes zelené tlačítko na této stránce a podejte online žádost.\n3. Po schválení a vyplacení půjčky vám připíšeme **Cashback 2,1 % z výše načerpané půjčky** do BONUSLY peněženky.",
+      "**Razdvapujcka.cz** nabízí střednědobé online půjčky od 10 000 Kč až do 250 000 Kč se splatností na několik měsíců až let. Celý proces od žádosti po podpis probíhá pohodlně přes internet.\n\n### Jak získat Cashback 2,1 % na Razdvapujcka.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na Razdvapujcka.cz přes zelené tlačítko na této stránce a podejte online žádost.\n3. Po schválení a vyplacení půjčky vám připíšeme **Cashback 2,1 % z výše načerpané půjčky** do ZISKLY peněženky.",
     logo: "/logos/razdvapujcka.png",
     bonus: "Cashback 2,1 % z výše půjčky",
     bonusDescription:
-      "Sjednejte si půjčku na Razdvapujcka.cz přes BONUSLY a získejte cashback 2,1 % z načerpané částky (např. 2 100 Kč u půjčky 100 000 Kč).",
+      "Sjednejte si půjčku na Razdvapujcka.cz přes ZISKLY a získejte cashback 2,1 % z načerpané částky (např. 2 100 Kč u půjčky 100 000 Kč).",
     promoCode: null,
     promoCodeNote: null,
     ctaLabel: "Přejít na Razdvapujcka.cz",
     requirements: [
-      "Přihlásit se do BONUSLY před proklikem na Razdvapujcka.cz pro připsání cashbacku.",
+      "Přihlásit se do ZISKLY před proklikem na Razdvapujcka.cz pro připsání cashbacku.",
       "Povolit cookies v prohlížeči a vypnout AdBlock.",
       "Dokončit a načerpat schválenou půjčku online (jedna žádost z jedné IP adresy).",
     ],
@@ -428,12 +428,12 @@ export const ESPOLUPRACE_OFFERS = [
     lastVerifiedAt: "2026-12-01T10:15:00.000Z",
     seoTitle: "Razdvapujcka.cz – Cashback 2,1 % z výše půjčky",
     seoDescription:
-      "Sjednejte si online půjčku na Razdvapujcka.cz přes BONUSLY.cz a získejte cashback 2,1 % z výše načerpané půjčky do své peněženky.",
+      "Sjednejte si online půjčku na Razdvapujcka.cz přes ZISKLY.cz a získejte cashback 2,1 % z výše načerpané půjčky do své peněženky.",
     faq: [
       {
         question: "Kolik je cashback 2,1 % v praxi?",
         answer:
-          "Například při schválené a načerpané půjčce 50 000 Kč získáte cashback 1 050 Kč, u půjčky 100 000 Kč pak rovných 2 100 Kč do vaší BONUSLY peněženky.",
+          "Například při schválené a načerpané půjčce 50 000 Kč získáte cashback 1 050 Kč, u půjčky 100 000 Kč pak rovných 2 100 Kč do vaší ZISKLY peněženky.",
       },
       {
         question: "Kdy dojde ke schválení cashbacku?",
@@ -471,7 +471,7 @@ export const ESPOLUPRACE_OFFERS = [
       "Silné zázemí Komerční pojišťovny.",
     ],
     cons: [
-      "Program nepodporuje dodatečný BONUSLY cashback – odměnu až 30 % vyplácí přímo Mutumutu.",
+      "Program nepodporuje dodatečný ZISKLY cashback – odměnu až 30 % vyplácí přímo Mutumutu.",
     ],
     referralUrl: "https://espolupracecz.go2cloud.org/aff_c?offer_id=1283&aff_id=24854",
     affiliateUrl: "https://espolupracecz.go2cloud.org/aff_c?offer_id=1283&aff_id=24854",
@@ -531,7 +531,7 @@ export const ESPOLUPRACE_OFFERS = [
       "Aplikace pro chytré TV (Samsung, LG, Android TV, Apple TV), mobil i web.",
     ],
     cons: [
-      "Podmínky programu neumožňují připsání dodatečného BONUSLY cashbacku.",
+      "Podmínky programu neumožňují připsání dodatečného ZISKLY cashbacku.",
     ],
     referralUrl: "https://espolupracecz.go2cloud.org/aff_c?offer_id=1281&aff_id=24854",
     affiliateUrl: "https://espolupracecz.go2cloud.org/aff_c?offer_id=1281&aff_id=24854",
@@ -591,7 +591,7 @@ export const ESPOLUPRACE_OFFERS = [
       "Snadné porovnání cen i termínů realizace.",
     ],
     cons: [
-      "Podmínky programu neumožňují připsání dodatečného BONUSLY cashbacku.",
+      "Podmínky programu neumožňují připsání dodatečného ZISKLY cashbacku.",
     ],
     referralUrl: "https://espolupracecz.go2cloud.org/aff_c?offer_id=756&aff_id=24854",
     affiliateUrl: "https://espolupracecz.go2cloud.org/aff_c?offer_id=756&aff_id=24854",
@@ -652,7 +652,7 @@ export const ESPOLUPRACE_OFFERS = [
     ],
     cons: [
       "Vyžaduje zajištění nemovitostí.",
-      "Podmínky programu neumožňují připsání dodatečného BONUSLY cashbacku.",
+      "Podmínky programu neumožňují připsání dodatečného ZISKLY cashbacku.",
     ],
     referralUrl: "https://espolupracecz.go2cloud.org/aff_c?offer_id=776&aff_id=24854",
     affiliateUrl: "https://espolupracecz.go2cloud.org/aff_c?offer_id=776&aff_id=24854",

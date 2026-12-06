@@ -22,7 +22,7 @@ export function GaTracker() {
     setGaDisabledForPath(pathname);
     // Lehká 1st-party cookie potvrzující reálný prohlížeč se spuštěným JS (proti HTTP scraperům na /go/*)
     const secure = window.location.protocol === "https:" ? "; Secure" : "";
-    document.cookie = `bonusly_h=1; Path=/; Max-Age=86400; SameSite=Lax${secure}`;
+    document.cookie = `ziskly_h=1; Path=/; Max-Age=86400; SameSite=Lax${secure}`;
   }, [pathname]);
 
   useEffect(() => {
@@ -84,7 +84,7 @@ export function TrackSignUp({
     if (Number.isNaN(createdAtMs) || Date.now() - createdAtMs > 24 * 60 * 60 * 1000) {
       return;
     }
-    const storageKey = `bonusly_ga_signup_${userId}`;
+    const storageKey = `ziskly_ga_signup_${userId}`;
     try {
       if (window.localStorage.getItem(storageKey)) return;
       window.localStorage.setItem(storageKey, "1");

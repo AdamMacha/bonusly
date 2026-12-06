@@ -91,14 +91,14 @@ export async function requestCashout(formData: FormData) {
     if (resendClient && user.email) {
       try {
         await resendClient.emails.send({
-          from: process.env.EMAIL_FROM || "BONUSLY <onboarding@resend.dev>",
+          from: process.env.EMAIL_FROM || "ZISKLY <onboarding@resend.dev>",
           to: user.email,
-          subject: "Potvrzení žádosti o výplatu odměn | BONUSLY",
+          subject: "Potvrzení žádosti o výplatu odměn | ZISKLY",
           html: `
             <div style="font-family: sans-serif; max-width: 600px; margin: 0 auto; color: #0B1220;">
               <h2 style="color: #10B981;">Žádost o výplatu byla přijata 👋</h2>
               <p>Dobrý den,</p>
-              <p>přijali jsme vaši žádost o výplatu odměn z peněženky BONUSLY:</p>
+              <p>přijali jsme vaši žádost o výplatu odměn z peněženky ZISKLY:</p>
               <table style="width: 100%; border-collapse: collapse; margin: 20px 0;">
                 <tr>
                   <td style="padding: 8px 0; color: #64748B;">Částka k výplatě:</td>
@@ -115,7 +115,7 @@ export async function requestCashout(formData: FormData) {
               </table>
               <p>Peníze odesíláme na bankovní účet obvykle do 3 pracovních dnů od schválení.</p>
               <hr style="border: none; border-top: 1px solid #E2E8F0; margin: 24px 0;" />
-              <p style="color: #94A3B8; font-size: 12px;">Tým BONUSLY.cz</p>
+              <p style="color: #94A3B8; font-size: 12px;">Tým ZISKLY.cz</p>
             </div>
           `,
         });

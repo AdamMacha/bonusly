@@ -14,7 +14,7 @@ function parseAmount(raw: unknown): number {
  * S2S Postback webhook endpoint (GET i POST) pro eSpolupráce.cz (HasOffers / TUNE).
  *
  * Doporučená Postback URL pro nastavení v eSpolupráce.cz (Your Pixels/Postbacks -> Postback URL):
- * https://bonusly.cz/api/webhooks/espoluprace?secret=VAS_TAJNY_KLIC&transaction_id={transaction_id}&offer_id={offer_id}&offer_name={offer_name}&payout={payout}&sale_amount={sale_amount}&aff_sub={aff_sub}&aff_click_id={aff_click_id}&status=pending
+ * https://ziskly.cz/api/webhooks/espoluprace?secret=VAS_TAJNY_KLIC&transaction_id={transaction_id}&offer_id={offer_id}&offer_name={offer_name}&payout={payout}&sale_amount={sale_amount}&aff_sub={aff_sub}&aff_click_id={aff_click_id}&status=pending
  *
  * Poznámka: HasOffers posílá postback bez parametru status — výchozí stav je "pending"
  * (případně lze přes status=approved zapsat rovnou jako schválené, nebo změny stavů

@@ -60,7 +60,7 @@ function stripGateQueryParams() {
  *   2) V popředí se otevře nová karta s varováním "Pozor! Můžete přijít o X % zpět (+50 Kč)".
  *   3) "Chci získat odměnu" -> 1-klik registrace s callbackUrl zpět na /go/... už se SubID uživatele.
  *   4) "Přejít bez odměny" -> zavře popup a uživatel rovnou nakoupí v otevřené kartě e-shopu
- *      (BONUSLY zachytí 100 % affiliate provize bez výplaty cashbacku).
+ *      (ZISKLY zachytí 100 % affiliate provize bez výplaty cashbacku).
  */
 export function GuestCashbackInterstitial() {
   const search = useSyncExternalStore(
@@ -268,7 +268,7 @@ export function GuestCashbackInterstitial() {
           <p className="mt-2.5 text-sm text-slate-600 leading-relaxed">
             {activePayload.fromDualTab
               ? `Obchod ${activePayload.offerName} jsme pro vás právě otevřeli v předchozí záložce. Bez přihlášení ale nevíme, komu odměnu připsat.`
-              : `Nejste přihlášeni do BONUSLY peněženky — bez přihlášení vám nemůžeme připsat cashback z tohoto nákupu.`}
+              : `Nejste přihlášeni do ZISKLY peněženky — bez přihlášení vám nemůžeme připsat cashback z tohoto nákupu.`}
           </p>
         </div>
 

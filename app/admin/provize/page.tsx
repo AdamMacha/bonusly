@@ -85,7 +85,7 @@ export default async function AdminProvizePage() {
         <div>
           <h2 className="text-xl font-bold text-navy">Provize partnerů &amp; Cashback marže</h2>
           <p className="text-sm text-slate-500 mt-0.5">
-            Evidence provizí ze všech sítí (eHUB, CJ.com, eSpolupráce.cz), automatického rozdělení ({defaultSharePct} % uživatel / {100 - defaultSharePct} % BONUSLY) a SubID trackingu (<code className="font-mono text-xs bg-slate-100 px-1 py-0.5 rounded">data1/data2</code>, <code className="font-mono text-xs bg-slate-100 px-1 py-0.5 rounded">sid</code>, <code className="font-mono text-xs bg-slate-100 px-1 py-0.5 rounded">aff_sub/aff_click_id</code>).
+            Evidence provizí ze všech sítí (eHUB, CJ.com, eSpolupráce.cz), automatického rozdělení ({defaultSharePct} % uživatel / {100 - defaultSharePct} % ZISKLY) a SubID trackingu (<code className="font-mono text-xs bg-slate-100 px-1 py-0.5 rounded">data1/data2</code>, <code className="font-mono text-xs bg-slate-100 px-1 py-0.5 rounded">sid</code>, <code className="font-mono text-xs bg-slate-100 px-1 py-0.5 rounded">aff_sub/aff_click_id</code>).
           </p>
         </div>
         <SyncEhubButton
@@ -123,7 +123,7 @@ export default async function AdminProvizePage() {
 
         <div className="rounded-xl border border-emerald-200 bg-emerald-50/50 p-5">
           <p className="text-xs font-semibold uppercase tracking-wider text-emerald-700">
-            Čistý zisk BONUSLY
+            Čistý zisk ZISKLY
           </p>
           <p className="mt-2 text-2xl font-black text-navy">
             {profitApproved.toLocaleString("cs-CZ")} Kč
@@ -264,7 +264,7 @@ export default async function AdminProvizePage() {
                   <th className="px-4 py-3 font-semibold text-right">Objednávka</th>
                   <th className="px-4 py-3 font-semibold text-right">Naše provize</th>
                   <th className="px-4 py-3 font-semibold text-right">Uživatel</th>
-                  <th className="px-4 py-3 font-semibold text-right">Zisk BONUSLY</th>
+                  <th className="px-4 py-3 font-semibold text-right">Zisk ZISKLY</th>
                   <th className="px-4 py-3 font-semibold text-center">Stav</th>
                 </tr>
               </thead>

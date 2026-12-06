@@ -20,7 +20,7 @@ const canonical = buildCanonical("/doprava-zdarma");
 export async function generateMetadata(): Promise<Metadata> {
   const { capitalized: monthYear, lower: monthYearLower } = getCzechMonthYear();
   const title = `Doprava zdarma v českých e-shopech (${monthYear}) | Akce & slevové kódy`;
-  const description = `Aktuální přehled e-shopů s dopravou zdarma (${monthYearLower}) včetně Lidl-shop.cz a dalších partnerů. Ušetřete na poštovném a získejte cashback zpět přes BONUSLY.`;
+  const description = `Aktuální přehled e-shopů s dopravou zdarma (${monthYearLower}) včetně Lidl-shop.cz a dalších partnerů. Ušetřete na poštovném a získejte cashback zpět přes ZISKLY.`;
 
   return {
     title,
@@ -29,14 +29,14 @@ export async function generateMetadata(): Promise<Metadata> {
     openGraph: {
       type: "website",
       url: canonical,
-      title: `${title} | BONUSLY`,
+      title: `${title} | ZISKLY`,
       description,
       locale: "cs_CZ",
-      siteName: "BONUSLY",
+      siteName: "ZISKLY",
     },
     twitter: {
       card: "summary_large_image",
-      title: `${title} | BONUSLY`,
+      title: `${title} | ZISKLY`,
       description,
     },
   };
@@ -78,9 +78,9 @@ export default async function DopravaZdarmaPage() {
         "Nejčastěji stačí splnit minimální hodnotu objednávky (např. nad 1 300 Kč na Lidl-shop.cz) nebo využít speciální slevový kód na dopravu zdarma. Všechny aktuální akce pravidelně aktualizujeme přímo v tomto přehledu.",
     },
     {
-      question: "Mohu kombinovat dopravu zdarma s cashbackem na BONUSLY?",
+      question: "Mohu kombinovat dopravu zdarma s cashbackem na ZISKLY?",
       answer:
-        "Ano! Pokud se do e-shopu prokliknete přes BONUSLY.cz a uplatníte standardní dopravu zdarma nad určitou částku nebo oficiální kupón z tohoto přehledu, získáte u zapojených partnerů zároveň i cashback zpět do své peněženky.",
+        "Ano! Pokud se do e-shopu prokliknete přes ZISKLY.cz a uplatníte standardní dopravu zdarma nad určitou částku nebo oficiální kupón z tohoto přehledu, získáte u zapojených partnerů zároveň i cashback zpět do své peněženky.",
     },
     {
       question: "Kdy bývají Dny dopravy zdarma v ČR?",
@@ -96,7 +96,7 @@ export default async function DopravaZdarmaPage() {
           "@context": "https://schema.org",
           "@type": "BreadcrumbList",
           itemListElement: [
-            { "@type": "ListItem", position: 1, name: "BONUSLY", item: `${baseUrl}/` },
+            { "@type": "ListItem", position: 1, name: "ZISKLY", item: `${baseUrl}/` },
             { "@type": "ListItem", position: 2, name: "Akce a slevové kódy", item: `${baseUrl}/akce-a-kupony` },
             { "@type": "ListItem", position: 3, name: "Doprava zdarma", item: canonical },
           ],

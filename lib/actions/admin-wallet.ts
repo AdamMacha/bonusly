@@ -186,9 +186,9 @@ export async function approveCashout(cashoutId: string) {
     if (resendClient && cashout.user.email) {
       try {
         await resendClient.emails.send({
-          from: process.env.EMAIL_FROM || "BONUSLY <onboarding@resend.dev>",
+          from: process.env.EMAIL_FROM || "ZISKLY <onboarding@resend.dev>",
           to: cashout.user.email,
-          subject: "Odměna byla odeslána na váš účet! 💸 | BONUSLY",
+          subject: "Odměna byla odeslána na váš účet! 💸 | ZISKLY",
           html: `
             <div style="font-family: sans-serif; max-width: 600px; margin: 0 auto; color: #0B1220;">
               <h2 style="color: #10B981;">Peníze jsou na cestě! 💸</h2>
@@ -196,7 +196,7 @@ export async function approveCashout(cashoutId: string) {
               <p>vaše žádost o výplatu byla schválena a částka <strong>${cashout.amount.toLocaleString("cs-CZ")} Kč</strong> byla odeslána na bankovní účet <strong>${cashout.bankAccount}</strong>.</p>
               <p>Peníze dorazí na váš účet v závislosti na mezibankovních převodech obvykle následující pracovní den.</p>
               <hr style="border: none; border-top: 1px solid #E2E8F0; margin: 24px 0;" />
-              <p style="color: #94A3B8; font-size: 12px;">Tým BONUSLY.cz</p>
+              <p style="color: #94A3B8; font-size: 12px;">Tým ZISKLY.cz</p>
             </div>
           `,
         });
@@ -257,9 +257,9 @@ export async function rejectCashout(cashoutId: string, note?: string) {
     if (resendClient && cashout.user.email) {
       try {
         await resendClient.emails.send({
-          from: process.env.EMAIL_FROM || "BONUSLY <onboarding@resend.dev>",
+          from: process.env.EMAIL_FROM || "ZISKLY <onboarding@resend.dev>",
           to: cashout.user.email,
-          subject: "Informace k vaší žádosti o výplatu | BONUSLY",
+          subject: "Informace k vaší žádosti o výplatu | ZISKLY",
           html: `
             <div style="font-family: sans-serif; max-width: 600px; margin: 0 auto; color: #0B1220;">
               <h2 style="color: #EF4444;">Žádost o výplatu nebyla schválena</h2>
@@ -269,7 +269,7 @@ export async function rejectCashout(cashoutId: string, note?: string) {
               <p>Částka ${cashout.amount.toLocaleString("cs-CZ")} Kč vám byla vrácena zpět na váš disponibilní zůstatek v peněžence.</p>
               <p>Zkontrolujte prosím správnost zadaného čísla účtu v dashboardu a zkuste žádost podat znovu.</p>
               <hr style="border: none; border-top: 1px solid #E2E8F0; margin: 24px 0;" />
-              <p style="color: #94A3B8; font-size: 12px;">Tým BONUSLY.cz</p>
+              <p style="color: #94A3B8; font-size: 12px;">Tým ZISKLY.cz</p>
             </div>
           `,
         });
@@ -292,7 +292,7 @@ export async function rejectCashout(cashoutId: string, note?: string) {
  * Záložní hromadný import transakcí z CSV exportu eHUBu (`/transaction` -> Export).
  * Podporuje přesné české hlavičky eHUBu (`Klik data 1`, `Klik data 2`, `Provize`,
  * `Hodnota objednávky`, `ID objednávky`, `Program`, `Stav`) a automaticky
- * aplikuje rozdělení provize (výchozí 50 % uživateli / 50 % BONUSLY).
+ * aplikuje rozdělení provize (výchozí 50 % uživateli / 50 % ZISKLY).
  */
 export async function importTransactionsCsv(formData: FormData) {
   await requireAdminAuth();

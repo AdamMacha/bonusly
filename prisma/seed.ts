@@ -6,20 +6,20 @@ import { ARTICLES_PART_2 } from "./data/articles-part2";
 const prisma = new PrismaClient();
 
 async function main() {
-  console.log("🌱 Začíná kompletní seedování databáze BONUSLY...");
+  console.log("🌱 Začíná kompletní seedování databáze ZISKLY...");
 
   // 1. Vytvoření/aktualizace podepsaného autora (E-E-A-T Person)
   const author = await prisma.author.upsert({
     where: { slug: "adam-macha" },
     update: {
       name: "Adam Mácha",
-      bio: "Zakladatel a hlavní analytik portálu BONUSLY.cz. Dlouhodobě testuje české bankovní účty, investiční platformy, slevové akce a možnosti flexibilního přivýdělku v ČR.",
+      bio: "Zakladatel a hlavní analytik portálu ZISKLY.cz. Dlouhodobě testuje české bankovní účty, investiční platformy, slevové akce a možnosti flexibilního přivýdělku v ČR.",
       avatar: null,
     },
     create: {
       name: "Adam Mácha",
       slug: "adam-macha",
-      bio: "Zakladatel a hlavní analytik portálu BONUSLY.cz. Dlouhodobě testuje české bankovní účty, investiční platformy, slevové akce a možnosti flexibilního přivýdělku v ČR.",
+      bio: "Zakladatel a hlavní analytik portálu ZISKLY.cz. Dlouhodobě testuje české bankovní účty, investiční platformy, slevové akce a možnosti flexibilního přivýdělku v ČR.",
       avatar: null,
     },
   });
@@ -76,7 +76,7 @@ async function main() {
   }
 
   console.log(`✅ Synchronizováno hloubkových SEO článků: ${allArticles.length}`);
-  console.log("✅ Kompletní seedování databáze BONUSLY dokončeno!");
+  console.log("✅ Kompletní seedování databáze ZISKLY dokončeno!");
 }
 
 main()

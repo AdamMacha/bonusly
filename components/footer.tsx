@@ -34,7 +34,7 @@ const footerLinks = {
   ],
   pravni: [
     { href: "/jak-hodnotime", label: "Jak hodnotíme nabídky" },
-    { href: "/o-nas", label: "O BONUSLY & provozovatel" },
+    { href: "/o-nas", label: "O ZISKLY & provozovatel" },
     { href: "/kontakt", label: "Kontakt" },
     { href: "/podminky", label: "Podmínky použití" },
     { href: "/ochrana-soukromi", label: "Ochrana soukromí (GDPR)" },
@@ -70,7 +70,7 @@ export function Footer() {
             >
               <Image
                 src="/logo-white.png"
-                alt="BONUSLY"
+                alt="ZISKLY"
                 width={150}
                 height={42}
                 loading="lazy"
@@ -153,7 +153,7 @@ export function Footer() {
         <div className="mt-8 pt-6 border-t border-white/5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div>
             <p className="text-xs font-semibold uppercase tracking-wider text-slate-300">
-              Ohodnoťte BONUSLY.cz na Trustpilotu
+              Ohodnoťte ZISKLY.cz na Trustpilotu
             </p>
             <p className="text-xs text-slate-400 mt-0.5">
               Ušetřili jste s námi? Vaše recenze pomůže dalším uživatelům.
@@ -167,14 +167,14 @@ export function Footer() {
         {/* Affiliate disclosure */}
         <div className="mt-8 pt-6 border-t border-white/5">
           <p className="text-xs text-slate-500 leading-relaxed max-w-3xl">
-            BONUSLY může získat provizi, pokud nabídku využijete prostřednictvím některých našich partnerských odkazů. Pro uživatele se cena nabídky tímto nemění. Všechny informace na webu jsou pouze informativní a nepředstavují finanční ani investiční poradenství.
+            ZISKLY může získat provizi, pokud nabídku využijete prostřednictvím některých našich partnerských odkazů. Pro uživatele se cena nabídky tímto nemění. Všechny informace na webu jsou pouze informativní a nepředstavují finanční ani investiční poradenství.
           </p>
         </div>
 
         {/* Copyright */}
         <div className="mt-6 flex flex-col sm:flex-row justify-between items-center gap-3">
           <p className="text-xs text-slate-500">
-            © {new Date().getFullYear()} BONUSLY. Všechna práva vyhrazena.
+            © {new Date().getFullYear()} ZISKLY. Všechna práva vyhrazena.
           </p>
           <p className="text-xs text-slate-500">
             Vývoj a tvorba webu:{" "}

@@ -36,7 +36,7 @@ export function Navbar() {
             >
               <Image
                 src="/logo-white.png"
-                alt="BONUSLY — domovská stránka"
+                alt="ZISKLY — domovská stránka"
                 width={140}
                 height={39}
                 className="h-7 w-auto object-contain"

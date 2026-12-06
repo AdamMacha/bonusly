@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { AdminLoginForm } from "@/components/admin-login-form";
 
 export const metadata: Metadata = {
-  title: "Přihlášení do administrace | BONUSLY",
+  title: "Přihlášení do administrace | ZISKLY",
   robots: { index: false, follow: false },
 };
 

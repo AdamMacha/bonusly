@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: canonical,
-    title: "Srovnání bank, investic, energií a e-shopů 2026 | BONUSLY",
+    title: "Srovnání bank, investic, energií a e-shopů 2026 | ZISKLY",
     description:
       "Porovnání bonusů, poplatků, podmínek a výhod: Raiffeisenbank vs. mBank, Portu vs. Patria, Investown vs. Roier, Jabkolevně vs. iPhoneMarket.",
     images: [{ url: `${getBaseUrl()}/opengraph-image`, width: 1200, height: 630 }],
@@ -32,7 +32,7 @@ export default function PorovnaniIndexPage() {
         data={{
           "@context": "https://schema.org",
           "@type": "CollectionPage",
-          name: "Srovnání nabídek a služeb na BONUSLY",
+          name: "Srovnání nabídek a služeb na ZISKLY",
           url: canonical,
           mainEntity: {
             "@type": "ItemList",
@@ -51,7 +51,7 @@ export default function PorovnaniIndexPage() {
           "@context": "https://schema.org",
           "@type": "BreadcrumbList",
           itemListElement: [
-            { "@type": "ListItem", position: 1, name: "BONUSLY", item: baseUrl },
+            { "@type": "ListItem", position: 1, name: "ZISKLY", item: baseUrl },
             { "@type": "ListItem", position: 2, name: "Srovnání", item: canonical },
           ],
         }}

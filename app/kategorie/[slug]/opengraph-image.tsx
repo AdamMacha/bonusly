@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 import { prisma } from "@/lib/db";
 
-export const alt = "Kategorie nabídek na BONUSLY";
+export const alt = "Kategorie nabídek na ZISKLY";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -20,7 +20,7 @@ export default async function CategoryOpenGraphImage({
   });
 
   const name = category?.name || "Kategorie nabídek";
-  const desc = category?.description || "Přehled ověřených nabídek, bonusů a slev na BONUSLY.";
+  const desc = category?.description || "Přehled ověřených nabídek, bonusů a slev na ZISKLY.";
   const count = category?._count.offers ?? 0;
 
   return new ImageResponse(
@@ -40,7 +40,7 @@ export default async function CategoryOpenGraphImage({
       >
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
           <div style={{ fontSize: 36, fontWeight: 900, letterSpacing: "-0.03em", display: "flex" }}>
-            <span>BONUSLY</span>
+            <span>ZISKLY</span>
             <span style={{ color: "#22C55E" }}>.</span>
           </div>
           <div
@@ -69,7 +69,7 @@ export default async function CategoryOpenGraphImage({
         </div>
 
         <div style={{ fontSize: 22, color: "#4ADE80", fontWeight: 700, display: "flex" }}>
-          Srovnání, recenze, podmínky a aktuální promo akce → bonusly.cz
+          Srovnání, recenze, podmínky a aktuální promo akce → ziskly.cz
         </div>
       </div>
     ),

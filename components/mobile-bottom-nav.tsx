@@ -115,7 +115,7 @@ export function MobileBottomNav() {
       {/* Dedicated floating Search button (otevře živý vyhledávací modal okamžitě) */}
       <button
         type="button"
-        onClick={() => window.dispatchEvent(new CustomEvent("bonusly:open-search"))}
+        onClick={() => window.dispatchEvent(new CustomEvent("ziskly:open-search"))}
         aria-label="Otevřít vyhledávání"
         className={`pointer-events-auto flex min-h-[54px] min-w-[66px] flex-col items-center justify-center gap-0.5 rounded-full border border-slate-200/90 px-3 py-1.5 text-[11px] shadow-[0_8px_28px_rgba(11,18,32,0.14)] backdrop-blur-xl transition-colors cursor-pointer ${
           isSearch

@@ -41,7 +41,7 @@ export function ReferralCard({
             <span aria-hidden="true">🤝</span> Pozvi kamaráda · +{REFERRAL_BONUS_AMOUNT} Kč pro oba
           </span>
           <h2 id="referral-heading" className="text-xl sm:text-2xl font-extrabold tracking-tight text-white">
-            Doporuč BONUSLY a získej{" "}
+            Doporuč ZISKLY a získej{" "}
             <span className="text-amber-300">+{REFERRAL_BONUS_AMOUNT} Kč</span> za každého kamaráda
           </h2>
           <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">

@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: canonical,
-    title: "Kategorie nabídek, bonusů a slev 2026 | BONUSLY",
+    title: "Kategorie nabídek, bonusů a slev 2026 | ZISKLY",
     description:
       "Vyberte oblast, ve které chcete ušetřit nebo získat bonus — všech 8 ověřených kategorií na jednom místě.",
     images: [{ url: `${getBaseUrl()}/opengraph-image`, width: 1200, height: 630 }],
@@ -38,7 +38,7 @@ export default async function KategoriePage() {
         data={{
           "@context": "https://schema.org",
           "@type": "CollectionPage",
-          name: "Kategorie nabídek na BONUSLY",
+          name: "Kategorie nabídek na ZISKLY",
           url: canonical,
           mainEntity: {
             "@type": "ItemList",
@@ -57,7 +57,7 @@ export default async function KategoriePage() {
           "@context": "https://schema.org",
           "@type": "BreadcrumbList",
           itemListElement: [
-            { "@type": "ListItem", position: 1, name: "BONUSLY", item: baseUrl },
+            { "@type": "ListItem", position: 1, name: "ZISKLY", item: baseUrl },
             { "@type": "ListItem", position: 2, name: "Kategorie", item: canonical },
           ],
         }}

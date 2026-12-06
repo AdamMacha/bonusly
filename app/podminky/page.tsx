@@ -8,16 +8,16 @@ export const revalidate = 86400;
 const canonical = buildCanonical("/podminky");
 
 export const metadata: Metadata = {
-  title: "Podmínky použití portálu BONUSLY",
+  title: "Podmínky použití portálu ZISKLY",
   description:
-    "Obchodní a uživatelské podmínky portálu BONUSLY.cz: pravidla užívání webu, transparentní fungování affiliate odkazů, odpovědnost za obsah a autorská práva.",
+    "Obchodní a uživatelské podmínky portálu ZISKLY.cz: pravidla užívání webu, transparentní fungování affiliate odkazů, odpovědnost za obsah a autorská práva.",
   alternates: { canonical },
   openGraph: {
     type: "website",
     url: canonical,
-    title: "Podmínky použití | BONUSLY",
+    title: "Podmínky použití | ZISKLY",
     description:
-      "Pravidla používání portálu BONUSLY.cz, informace o provozovateli, affiliate odkazech a odpovědnosti za obsah.",
+      "Pravidla používání portálu ZISKLY.cz, informace o provozovateli, affiliate odkazech a odpovědnosti za obsah.",
     images: [{ url: `${getBaseUrl()}/opengraph-image`, width: 1200, height: 630 }],
   },
 };
@@ -31,22 +31,22 @@ export default function PodminkyPage() {
       </h1>
       <div className="prose">
         <p>
-          <strong>Poslední aktualizace:</strong> 25. listopadu 2026 · <strong>Provozovatel:</strong> Adam Mácha — BONUSLY.cz, IČO: 19421915, sídlo: U smaltovny 1375/25, 170 00 Praha 7 – Holešovice (<a href="mailto:info@bonusly.cz">info@bonusly.cz</a>)
+          <strong>Poslední aktualizace:</strong> 25. listopadu 2026 · <strong>Provozovatel:</strong> Adam Mácha — ZISKLY.cz, IČO: 19421915, sídlo: U smaltovny 1375/25, 170 00 Praha 7 – Holešovice (<a href="mailto:info@ziskly.cz">info@ziskly.cz</a>)
         </p>
 
         <h2>1. Úvodní ustanovení</h2>
         <p>
-          Tyto podmínky upravují práva a povinnosti při používání webového portálu <strong>BONUSLY.cz</strong>. Používáním stránek potvrzujete, že jste se s těmito podmínkami seznámili a souhlasíte s nimi.
+          Tyto podmínky upravují práva a povinnosti při používání webového portálu <strong>ZISKLY.cz</strong>. Používáním stránek potvrzujete, že jste se s těmito podmínkami seznámili a souhlasíte s nimi.
         </p>
 
         <h2>2. Charakter informací a vyloučení finančního poradenství</h2>
         <p>
-          Veškeré srovnání, články, recenze a kalkulace publikované na portálu BONUSLY.cz mají výhradně informativní charakter a nepředstavují individuální finanční, daňové, právní ani investiční poradenství. Ačkoliv podmínky bonusů a slevových kódů pravidelně ověřujeme, závazné jsou vždy aktuální podmínky uvedené přímo na stránkách příslušného poskytovatele.
+          Veškeré srovnání, články, recenze a kalkulace publikované na portálu ZISKLY.cz mají výhradně informativní charakter a nepředstavují individuální finanční, daňové, právní ani investiční poradenství. Ačkoliv podmínky bonusů a slevových kódů pravidelně ověřujeme, závazné jsou vždy aktuální podmínky uvedené přímo na stránkách příslušného poskytovatele.
         </p>
 
         <h2>3. Partnerské (affiliate) odkazy a slevové kódy</h2>
         <p>
-          Web BONUSLY.cz obsahuje partnerské (affiliate) odkazy a doporučovací kódy. Pokud prostřednictvím těchto odkazů využijete službu nebo nakoupíte u partnera, může provozovatel obdržet zprostředkovatelskou provizi. Tato provize nijak nezvyšuje výslednou cenu pro uživatele. Podrobnosti o našem hodnocení najdete na stránce <Link href="/jak-hodnotime">Jak hodnotíme nabídky</Link>.
+          Web ZISKLY.cz obsahuje partnerské (affiliate) odkazy a doporučovací kódy. Pokud prostřednictvím těchto odkazů využijete službu nebo nakoupíte u partnera, může provozovatel obdržet zprostředkovatelskou provizi. Tato provize nijak nezvyšuje výslednou cenu pro uživatele. Podrobnosti o našem hodnocení najdete na stránce <Link href="/jak-hodnotime">Jak hodnotíme nabídky</Link>.
         </p>
 
         <h2>4. Uživatelský účet, peněženka a recenze</h2>
@@ -56,7 +56,7 @@ export default function PodminkyPage() {
 
         <h2>5. Autorská práva</h2>
         <p>
-          Texty, srovnávací tabulky, zdrojový kód a grafické prvky portálu BONUSLY.cz jsou chráněny autorským právem. Jakékoliv hromadné kopírování či komerční přebírání obsahu bez předchozího písemného souhlasu provozovatele je zakázáno.
+          Texty, srovnávací tabulky, zdrojový kód a grafické prvky portálu ZISKLY.cz jsou chráněny autorským právem. Jakékoliv hromadné kopírování či komerční přebírání obsahu bez předchozího písemného souhlasu provozovatele je zakázáno.
         </p>
       </div>
     </div>

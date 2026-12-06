@@ -58,7 +58,7 @@ export function isAffiliateRedirectBot(request: NextRequest): BotCheckResult {
   return { blocked: false };
 }
 
-export const HUMAN_COOKIE_NAME = "bonusly_h";
+export const HUMAN_COOKIE_NAME = "ziskly_h";
 export const HUMAN_QUERY_PARAM = "_bh";
 
 export function hasHumanVerification(
@@ -72,7 +72,7 @@ export function hasHumanVerification(
 }
 
 /**
- * Lehká ~50ms JS přechodová stránka pro přímé přístupy bez cookie `bonusly_h=1`:
+ * Lehká ~50ms JS přechodová stránka pro přímé přístupy bez cookie `ziskly_h=1`:
  * - Reálný prohlížeč (např. klik z e-mailu nebo záložky) spustí JS, nastaví cookie a ihned pokračuje do obchodu.
  * - Maskovaný HTTP scraper s falešným User-Agentem JS nespustí -> nezapíše se do Click ani do eHUB/CJ!
  */
@@ -83,7 +83,7 @@ export function createJsHumanChallengeResponse(): NextResponse {
   <meta charset="utf-8" />
   <meta name="robots" content="noindex, nofollow" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Přesměrovávám do obchodu… | BONUSLY</title>
+  <title>Přesměrovávám do obchodu… | ZISKLY</title>
   <style>
     body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0b1220;color:#fff;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
     .box{text-align:center;padding:24px}
@@ -97,7 +97,7 @@ export function createJsHumanChallengeResponse(): NextResponse {
   <div class="box">
     <div class="spin" aria-hidden="true"></div>
     <p>Přesměrovávám do obchodu…</p>
-    <noscript><p style="margin-top:12px">Pro přechod do obchodu povolte JavaScript nebo se vraťte na <a href="/nabidky">BONUSLY.cz</a>.</p></noscript>
+    <noscript><p style="margin-top:12px">Pro přechod do obchodu povolte JavaScript nebo se vraťte na <a href="/nabidky">ZISKLY.cz</a>.</p></noscript>
   </div>
   <script>
     (function(){

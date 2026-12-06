@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 import { prisma } from "@/lib/db";
 
-export const alt = "Srovnání nabídek na BONUSLY";
+export const alt = "Srovnání nabídek na ZISKLY";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -48,7 +48,7 @@ export default async function ComparisonOpenGraphImage({
       >
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
           <div style={{ fontSize: 34, fontWeight: 900, letterSpacing: "-0.03em", display: "flex" }}>
-            <span>BONUSLY</span>
+            <span>ZISKLY</span>
             <span style={{ color: "#22C55E" }}>.</span>
           </div>
           <div
@@ -127,7 +127,7 @@ export default async function ComparisonOpenGraphImage({
         </div>
 
         <div style={{ fontSize: 22, color: "#94A3B8", display: "flex" }}>
-          Objektivní porovnání bonusů, poplatků, výhod a podmínek na bonusly.cz
+          Objektivní porovnání bonusů, poplatků, výhod a podmínek na ziskly.cz
         </div>
       </div>
     ),

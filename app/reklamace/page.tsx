@@ -12,7 +12,7 @@ const canonical = buildCanonical("/reklamace");
 export const metadata: Metadata = {
   title: "Reklamace chybějícího cashbacku",
   description:
-    "Nepřipsala se vám odměna z nákupu do 24 hodin? Nahlaste chybějící objednávku přes formulář reklamace cashbacku na BONUSLY a my ji prověříme u partnerské sítě.",
+    "Nepřipsala se vám odměna z nákupu do 24 hodin? Nahlaste chybějící objednávku přes formulář reklamace cashbacku na ZISKLY a my ji prověříme u partnerské sítě.",
   alternates: { canonical },
 };
 
@@ -30,7 +30,7 @@ const claimFaqs = [
   {
     question: "Co nejčastěji způsobí, že se cashback nepřipíše automaticky?",
     answer:
-      "Nejčastěji jde o zapnutý AdBlock / blokátor sledování, odmítnuté marketingové cookies na webu e-shopu, dokončení nákupu v mobilní aplikaci obchodu nebo použití cizího slevového kódu mimo BONUSLY.",
+      "Nejčastěji jde o zapnutý AdBlock / blokátor sledování, odmítnuté marketingové cookies na webu e-shopu, dokončení nákupu v mobilní aplikaci obchodu nebo použití cizího slevového kódu mimo ZISKLY.",
   },
 ];
 
@@ -83,7 +83,7 @@ export default async function ReklamacePage() {
           Reklamace chybějícího cashbacku
         </h1>
         <p className="mt-2.5 text-base text-slate-600 leading-relaxed">
-          Nakoupili jste přihlášeni přes BONUSLY a odměna se ani po 24 hodinách neobjevila mezi
+          Nakoupili jste přihlášeni přes ZISKLY a odměna se ani po 24 hodinách neobjevila mezi
           čekajícími transakcemi? Napište nám údaje o objednávce a prověříme ji přímo s partnerem.
         </p>
       </header>
@@ -95,7 +95,7 @@ export default async function ReklamacePage() {
             Pro podání reklamace se prosím přihlaste
           </h2>
           <p className="text-sm text-slate-600 max-w-md mx-auto">
-            Reklamaci musíme spárovat s vaší BONUSLY peněženkou, abychom vám dohledanou odměnu mohli
+            Reklamaci musíme spárovat s vaší ZISKLY peněženkou, abychom vám dohledanou odměnu mohli
             připsat na správný účet.
           </p>
           <div className="pt-2">

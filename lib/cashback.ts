@@ -1,6 +1,6 @@
 /**
- * Centrální logika pro výpočet uživatelského cashbacku a marže BONUSLY.
- * Výchozí rozdělení: 50 % z reálně připsané provize uživateli / 50 % BONUSLY.
+ * Centrální logika pro výpočet uživatelského cashbacku a marže ZISKLY.
+ * Výchozí rozdělení: 50 % z reálně připsané provize uživateli / 50 % ZISKLY.
  */
 
 export const DEFAULT_CASHBACK_SHARE_PCT = 50;
@@ -23,9 +23,9 @@ export interface CashbackSplit {
 }
 
 /**
- * Rozpočítá hrubou provizi z partnerské sítě mezi uživatele a BONUSLY.
+ * Rozpočítá hrubou provizi z partnerské sítě mezi uživatele a ZISKLY.
  * U částek >= 2 Kč zaokrouhluje uživatelský podíl dolů na celé Kč,
- * aby marže BONUSLY byla vždy garantována a zůstatek zůstal čistý.
+ * aby marže ZISKLY byla vždy garantována a zůstatek zůstal čistý.
  */
 export function calculateCashbackSplit(
   grossCommission: number,

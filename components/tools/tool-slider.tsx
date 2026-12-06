@@ -75,7 +75,7 @@ export function ToolSlider({
         aria-valuetext={formattedValue}
         style={sliderStyle}
         onChange={(e) => onChange(Number(e.target.value))}
-        className="bonusly-range"
+        className="ziskly-range"
       />
 
       <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-400">

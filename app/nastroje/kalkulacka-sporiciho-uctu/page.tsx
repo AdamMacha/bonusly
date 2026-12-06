@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: canonical,
-    title: "Kalkulačka spořicího účtu 2026 (po 15% dani) | BONUSLY",
+    title: "Kalkulačka spořicího účtu 2026 (po 15% dani) | ZISKLY",
     description:
       "Kolik vám skutečně připíše spořicí účet v čistém po odečtení 15% srážkové daně v ČR?",
     images: [{ url: `${getBaseUrl()}/opengraph-image`, width: 1200, height: 630, alt: "Kalkulačka spořicího účtu 2026" }],
@@ -67,7 +67,7 @@ export default function KalkulackaSporicihoUctuPage() {
           "@context": "https://schema.org",
           "@type": "BreadcrumbList",
           itemListElement: [
-            { "@type": "ListItem", position: 1, name: "BONUSLY", item: `${baseUrl}/` },
+            { "@type": "ListItem", position: 1, name: "ZISKLY", item: `${baseUrl}/` },
             { "@type": "ListItem", position: 2, name: "Nástroje", item: `${baseUrl}/nastroje` },
             { "@type": "ListItem", position: 3, name: "Kalkulačka spořicího účtu", item: canonical },
           ],

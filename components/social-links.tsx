@@ -50,22 +50,22 @@ function TikTokIcon({ className = "w-5 h-5" }: { className?: string }) {
 export const socialLinks: SocialLinkItem[] = [
   {
     name: "Instagram",
-    href: "https://www.instagram.com/bonusly.cz/",
-    ariaLabel: "Sledujte BONUSLY na Instagramu",
+    href: "https://www.instagram.com/ziskly.cz/",
+    ariaLabel: "Sledujte ZISKLY na Instagramu",
     icon: InstagramIcon,
     hoverClasses: "hover:text-pink-400 hover:border-pink-500/30 hover:bg-pink-500/10",
   },
   {
     name: "TikTok",
-    href: "https://www.tiktok.com/@bonusly.cz",
-    ariaLabel: "Sledujte BONUSLY na TikToku",
+    href: "https://www.tiktok.com/@ziskly.cz",
+    ariaLabel: "Sledujte ZISKLY na TikToku",
     icon: TikTokIcon,
     hoverClasses: "hover:text-cyan-300 hover:border-cyan-400/30 hover:bg-cyan-400/10",
   },
   {
     name: "Facebook",
-    href: "https://www.facebook.com/people/Bonuslycz/61594429642518/",
-    ariaLabel: "Sledujte BONUSLY na Facebooku",
+    href: "https://www.facebook.com/people/Zisklycz/61594429642518/",
+    ariaLabel: "Sledujte ZISKLY na Facebooku",
     icon: FacebookIcon,
     hoverClasses: "hover:text-blue-400 hover:border-blue-500/30 hover:bg-blue-500/10",
   },

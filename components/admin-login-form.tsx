@@ -33,7 +33,7 @@ export function AdminLoginForm({ from = "/admin" }: AdminLoginFormProps) {
             </svg>
           </div>
           <h1 className="text-2xl font-bold tracking-tight text-navy">
-            BONUSLY<span className="text-green">.</span> Admin
+            ZISKLY<span className="text-green">.</span> Admin
           </h1>
           <p className="text-sm text-slate-500 mt-1.5">
             Zadejte administrátorské heslo pro přístup do správy webu.

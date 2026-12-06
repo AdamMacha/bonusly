@@ -185,15 +185,15 @@ export async function upsertEspolupraceConversion(input: EspolupraceConversionIn
       const minCashout = getMinCashoutAmount();
       try {
         await resendClient.emails.send({
-          from: process.env.EMAIL_FROM || "BONUSLY <onboarding@resend.dev>",
+          from: process.env.EMAIL_FROM || "ZISKLY <onboarding@resend.dev>",
           to: user.email,
-          subject: `Cashback +${txResult.transaction.amount} Kč byl připsán | BONUSLY`,
+          subject: `Cashback +${txResult.transaction.amount} Kč byl připsán | ZISKLY`,
           html: `
             <div style="font-family: sans-serif; max-width: 600px; margin: 0 auto; color: #0B1220;">
               <h2 style="color: #16A34A;">Cashback +${txResult.transaction.amount.toLocaleString("cs-CZ")} Kč schválen!</h2>
               <p>Dobrý den,</p>
-              <p>vaše odměna za <strong>${offer?.name || input.offerName || "partnerskou nabídku"}</strong> byla schválena a připsána do vaší BONUSLY peněženky.</p>
-              <p>Výplatu na bankovní účet si můžete vyžádat v <a href="https://bonusly.cz/dashboard">peněžence BONUSLY</a> už od ${minCashout} Kč.</p>
+              <p>vaše odměna za <strong>${offer?.name || input.offerName || "partnerskou nabídku"}</strong> byla schválena a připsána do vaší ZISKLY peněženky.</p>
+              <p>Výplatu na bankovní účet si můžete vyžádat v <a href="https://ziskly.cz/dashboard">peněžence ZISKLY</a> už od ${minCashout} Kč.</p>
             </div>
           `,
         });

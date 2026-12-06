@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 
-const REFERRAL_COOKIE = "bonusly_ref";
+const REFERRAL_COOKIE = "ziskly_ref";
 const MAX_AGE_SECONDS = 60 * 60 * 24 * 30; // 30 dní
 
 export function ReferralTracker() {

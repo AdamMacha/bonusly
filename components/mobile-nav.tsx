@@ -5,7 +5,7 @@ import { createPortal } from "react-dom";
 import Link from "next/link";
 import { SocialLinks } from "./social-links";
 import { NAV_CATEGORIES } from "./navbar-categories-menu";
-import { BONUSLY_TOOLS } from "@/lib/tools-data";
+import { ZISKLY_TOOLS } from "@/lib/tools-data";
 
 interface MobileNavProps {
   links: { href: string; label: string }[];
@@ -140,7 +140,7 @@ export function MobileNav({ links }: MobileNavProps) {
                   aria-controls="mobile-nav-tools"
                   className="flex w-full items-center justify-between px-4 py-2.5 text-sm font-medium text-slate-300 hover:text-white hover:bg-white/5 rounded-lg transition-colors cursor-pointer"
                 >
-                  <span>Nástroje &amp; kalkulačky ({BONUSLY_TOOLS.length})</span>
+                  <span>Nástroje &amp; kalkulačky ({ZISKLY_TOOLS.length})</span>
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
                     viewBox="0 0 20 20"
@@ -170,7 +170,7 @@ export function MobileNav({ links }: MobileNavProps) {
                         <span>Všechny nástroje →</span>
                       </Link>
                     </li>
-                    {BONUSLY_TOOLS.map((tool) => (
+                    {ZISKLY_TOOLS.map((tool) => (
                       <li key={tool.id}>
                         <Link
                           href={tool.href}

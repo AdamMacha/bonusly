@@ -49,7 +49,7 @@ export function CashbackBanner({
     return null;
   }
 
-  const normalizedLabel = /^cashback|^bonusly/i.test(displayLabel)
+  const normalizedLabel = /^cashback|^ziskly/i.test(displayLabel)
     ? displayLabel
     : `Cashback ${displayLabel}`;
 
@@ -94,7 +94,7 @@ export function CashbackBanner({
           </span>
           <div className="text-sm leading-snug">
             <strong className="font-extrabold text-amber-300">{normalizedLabel} navíc</strong>{" "}
-            <span className="text-slate-200">do tvé BONUSLY peněženky po přihlášení zdarma.</span>
+            <span className="text-slate-200">do tvé ZISKLY peněženky po přihlášení zdarma.</span>
           </div>
         </div>
         <Link
@@ -111,8 +111,8 @@ export function CashbackBanner({
   if (isAuth) {
     return (
       <section
-        id="bonusly-cashback"
-        aria-label="Aktivní BONUSLY cashback"
+        id="ziskly-cashback"
+        aria-label="Aktivní ZISKLY cashback"
         className={`relative overflow-hidden rounded-2xl bg-gradient-to-br from-emerald-50 via-green/10 to-white border-2 border-emerald-400/70 p-5 sm:p-6 shadow-sm ${className}`}
       >
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
@@ -136,7 +136,7 @@ export function CashbackBanner({
                 href="/dashboard"
                 className="font-bold text-emerald-800 hover:text-emerald-950 underline underline-offset-2"
               >
-                BONUSLY peněženky
+                ZISKLY peněženky
               </Link>
               .
             </p>
@@ -168,7 +168,7 @@ export function CashbackBanner({
           <ul className="mt-2.5 grid grid-cols-1 sm:grid-cols-2 gap-2 text-[11px] leading-relaxed text-emerald-900">
             <li className="flex items-start gap-1.5">
               <span aria-hidden="true" className="text-emerald-600 font-bold">✓</span>
-              <span>Nakupujte přímo v okně otevřeném z BONUSLY bez přepínání na jiné srovnávače.</span>
+              <span>Nakupujte přímo v okně otevřeném z ZISKLY bez přepínání na jiné srovnávače.</span>
             </li>
             <li className="flex items-start gap-1.5">
               <span aria-hidden="true" className="text-emerald-600 font-bold">✓</span>
@@ -190,8 +190,8 @@ export function CashbackBanner({
 
   return (
     <section
-      id="bonusly-cashback"
-      aria-label="BONUSLY cashback navíc"
+      id="ziskly-cashback"
+      aria-label="ZISKLY cashback navíc"
       className={`relative overflow-hidden rounded-2xl bg-gradient-to-br from-navy via-navy-light to-[#152238] border border-amber-400/40 p-5 sm:p-6 text-white shadow-lg ${className}`}
     >
       <div
@@ -202,7 +202,7 @@ export function CashbackBanner({
         <div className="space-y-2.5">
           <div className="flex flex-wrap items-center gap-2">
             <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-400/15 border border-amber-400/35 px-3 py-0.5 text-[11px] font-bold uppercase tracking-wider text-amber-300">
-              <span aria-hidden="true">💰</span> BONUSLY Cashback 50/50 · Odměna navíc
+              <span aria-hidden="true">💰</span> ZISKLY Cashback 50/50 · Odměna navíc
             </span>
           </div>
 
@@ -211,7 +211,7 @@ export function CashbackBanner({
           </h2>
 
           <p className="text-sm text-slate-300 leading-relaxed max-w-2xl">
-            Kromě samotné nabídky partnera vám vrátíme peníze zpět do vaší BONUSLY peněženky — stačí
+            Kromě samotné nabídky partnera vám vrátíme peníze zpět do vaší ZISKLY peněženky — stačí
             se před proklikem za 20 sekund zdarma přihlásit.
           </p>
 
@@ -256,7 +256,7 @@ export function CashbackBanner({
         <ul className="mt-2.5 grid grid-cols-1 sm:grid-cols-2 gap-2 text-[11px] leading-relaxed text-slate-300">
           <li className="flex items-start gap-1.5">
             <span aria-hidden="true" className="text-amber-300 font-bold">✓</span>
-            <span>Přihlaste se do BONUSLY před proklikem a dokončete nákup v otevřeném okně.</span>
+            <span>Přihlaste se do ZISKLY před proklikem a dokončete nákup v otevřeném okně.</span>
           </li>
           <li className="flex items-start gap-1.5">
             <span aria-hidden="true" className="text-amber-300 font-bold">✓</span>
@@ -268,7 +268,7 @@ export function CashbackBanner({
           </li>
           <li className="flex items-start gap-1.5">
             <span aria-hidden="true" className="text-amber-300 font-bold">✓</span>
-            <span>Používejte pouze kódy z BONUSLY a dokončete objednávku v jedné relaci.</span>
+            <span>Používejte pouze kódy z ZISKLY a dokončete objednávku v jedné relaci.</span>
           </li>
         </ul>
       </details>

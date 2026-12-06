@@ -65,7 +65,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     openGraph: {
       type: "article",
       url: canonical,
-      title: `${title} | BONUSLY`,
+      title: `${title} | ZISKLY`,
       description,
       publishedTime: article.publishedAt?.toISOString(),
       modifiedTime: article.updatedAt.toISOString(),
@@ -74,7 +74,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     },
     twitter: {
       card: "summary_large_image",
-      title: `${title} | BONUSLY`,
+      title: `${title} | ZISKLY`,
       description,
       images: [ogImage],
     },
@@ -134,7 +134,7 @@ export default async function ArticlePage({ params }: Props) {
   const { html, toc, faqs, wordCount } = parseArticleMarkdown(article.content);
   const readingTime = calculateReadingTime(article.content);
   const comparisons = targetOffer ? getComparisonsForOffer(targetOffer.slug) : [];
-  const isOrgAuthor = /redakce|bonusly/i.test(article.author.name);
+  const isOrgAuthor = /redakce|ziskly/i.test(article.author.name);
 
   return (
     <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10 lg:py-14">
@@ -150,7 +150,7 @@ export default async function ArticlePage({ params }: Props) {
             : {
                 "@type": "Person",
                 name: article.author.name,
-                jobTitle: "Zakladatel a finanční analytik BONUSLY",
+                jobTitle: "Zakladatel a finanční analytik ZISKLY",
                 url: `${baseUrl}/o-nas`,
               },
           datePublished: article.publishedAt?.toISOString(),
@@ -164,7 +164,7 @@ export default async function ArticlePage({ params }: Props) {
           },
           publisher: {
             "@type": "Organization",
-            name: "BONUSLY",
+            name: "ZISKLY",
             url: `${baseUrl}/`,
             logo: {
               "@type": "ImageObject",
@@ -192,7 +192,7 @@ export default async function ArticlePage({ params }: Props) {
           "@context": "https://schema.org",
           "@type": "BreadcrumbList",
           itemListElement: [
-            { "@type": "ListItem", position: 1, name: "BONUSLY", item: `${baseUrl}/` },
+            { "@type": "ListItem", position: 1, name: "ZISKLY", item: `${baseUrl}/` },
             { "@type": "ListItem", position: 2, name: "Blog", item: `${baseUrl}/blog` },
             {
               "@type": "ListItem",

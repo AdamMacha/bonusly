@@ -129,7 +129,7 @@ V této aktualizované recenzi pro rok 2026 upřímně rozebíráme všechny pop
 
 ## Aktuální stav promo akce: Akcie zdarma až 100 EUR
 
-Na rozdíl od zastaralých článků na internetu hrajeme na BONUSLY vždy fér: **referral kampaň na náhodnou akcii zdarma až 100 EUR je ze strany Trading 212 momentálně dočasně pozastavena**. Broker ji otevírá v časově omezených vlnách během roku. Pokud aktuálně hledáte investiční platformu s aktivním uvítacím bonusem nebo akcí právě teď, podívejte se na náš přehled **[Nejlepší investiční bonusy 2026](/investicni-bonusy-2026)** (např. [Patria Finance pravidelné ETF bez poplatků](/nabidky/patria-finance) nebo [Investown +500 Kč](/nabidky/investown)).
+Na rozdíl od zastaralých článků na internetu hrajeme na ZISKLY vždy fér: **referral kampaň na náhodnou akcii zdarma až 100 EUR je ze strany Trading 212 momentálně dočasně pozastavena**. Broker ji otevírá v časově omezených vlnách během roku. Pokud aktuálně hledáte investiční platformu s aktivním uvítacím bonusem nebo akcí právě teď, podívejte se na náš přehled **[Nejlepší investiční bonusy 2026](/investicni-bonusy-2026)** (např. [Patria Finance pravidelné ETF bez poplatků](/nabidky/patria-finance) nebo [Investown +500 Kč](/nabidky/investown)).
 
 ## Poplatky u Trading 212: Kde broker reálně vydělává?
 
@@ -237,7 +237,7 @@ V tomto praktickém návodu vysvětlujeme přesný rozdíl mezi oběma částmi 
 Řada lidí udělá zásadní chybu: nejdříve si založí účet přímo na webu Tipsportu a až poté zjistí, že přišli o možnost zapojit se do programu **Přiveď kamaráda**.
 
 Tipsport vyžaduje, aby vám stávající ověřený člen **odeslal oficiální pozvánku na váš e-mail nebo telefon ještě před tím, než zahájíte registraci**:
-1. Přejděte na [stránku nabídky Tipsport na BONUSLY](/nabidky/tipsport).
+1. Přejděte na [stránku nabídky Tipsport na ZISKLY](/nabidky/tipsport).
 2. Do krátkého pozvánkového formuláře zadejte své jméno a e-mail (případně telefon).
 3. Obratem vám odešleme oficiální Tipsport pozvánku — teprve přes odkaz v ní založte svůj účet.
 
@@ -258,8 +258,8 @@ Uvítací bonus **300 Kč zdarma** připíše Tipsport ihned po dokončení pln�
 Program **Tipsport pozvi kamaráda** (Přiveď kamaráda) je skvělý jednorázový bonus pro nové plnoleté uživatele, pokud ale chcete jisté peníze zcela bez rizika a bez nutnosti sázet, kombinujte jej s ověřenými bankovními a investičními odměnami:
 - **[Raiffeisenbank účet zdarma](/nabidky/raiffeisenbank)** — bonus až **3 000 Kč** za aktivní placení kartou.
 - **[mBank mKonto](/nabidky/mbank)** — **1 000 Kč** za 10 běžných plateb kartou.
-- **[Revolut](/nabidky/revolut)** — **500 Kč odměna** do vaší BONUSLY peněženky + kurzy bez přirážky.
-- **[Portu.cz](/nabidky/portu)** nebo **[Vodafone tarify & internet](/nabidky/vodafone)** — až **1 000 Kč cashback** zpět přes BONUSLY.
+- **[Revolut](/nabidky/revolut)** — **500 Kč odměna** do vaší ZISKLY peněženky + kurzy bez přirážky.
+- **[Portu.cz](/nabidky/portu)** nebo **[Vodafone tarify & internet](/nabidky/vodafone)** — až **1 000 Kč cashback** zpět přes ZISKLY.
 
 ## Přehled benefitů plného účtu Tipsport mimo samotný bonus
 
@@ -290,7 +290,7 @@ Ano, 300 Kč v Netech získá každý nový uživatel starší 18 let zdarma hne
 ### Co když jsem si účet u Tipsportu založil už dříve?
 Registrační bonus i program Přiveď kamaráda jsou určeny výhradně pro nové uživatele, kteří u Tipsportu dosud neměli vedený účet.
 
-### Je zaslání pozvánky přes formulář na BONUSLY zdarma?
+### Je zaslání pozvánky přes formulář na ZISKLY zdarma?
 Ano, vyžádání oficiální pozvánky do programu Přiveď kamaráda je 100 % zdarma a vaše údaje slouží výhradně k odeslání pozvánky.
 
 ### Jak rychle dorazí výběr výhry z Tipsportu na bankovní účet?

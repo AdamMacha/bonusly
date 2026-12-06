@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: canonical,
-    title: "Kalkulačka bonusů 2026: Kolik si dnes vyděláte? | BONUSLY",
+    title: "Kalkulačka bonusů 2026: Kolik si dnes vyděláte? | ZISKLY",
     description:
       "Interaktivní kalkulačka českých bankovních a investičních bonusů 2026 — sestavte si vlastní akční plán krok za krokem.",
     images: [{ url: `${getBaseUrl()}/opengraph-image`, width: 1200, height: 630 }],
@@ -71,7 +71,7 @@ export default function KalkulackaBonusuPage() {
           "@context": "https://schema.org",
           "@type": "BreadcrumbList",
           itemListElement: [
-            { "@type": "ListItem", position: 1, name: "BONUSLY", item: `${baseUrl}/` },
+            { "@type": "ListItem", position: 1, name: "ZISKLY", item: `${baseUrl}/` },
             { "@type": "ListItem", position: 2, name: "Nástroje", item: `${baseUrl}/nastroje` },
             { "@type": "ListItem", position: 3, name: "Kalkulačka bonusů 2026", item: canonical },
           ],

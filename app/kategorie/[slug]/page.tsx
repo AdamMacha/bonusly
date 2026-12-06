@@ -48,7 +48,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   const title = cleanSeoTitle(category.seoTitle || category.name);
   const description =
-    category.seoDescription || `Procházejte ověřené nabídky a bonusy v kategorii ${category.name} na BONUSLY.`;
+    category.seoDescription || `Procházejte ověřené nabídky a bonusy v kategorii ${category.name} na ZISKLY.`;
   const canonical = buildCanonical(`/kategorie/${category.slug}`);
 
   return {
@@ -58,15 +58,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     openGraph: {
       type: "website",
       url: canonical,
-      title: `${title} | BONUSLY`,
+      title: `${title} | ZISKLY`,
       description,
       locale: "cs_CZ",
-      siteName: "BONUSLY",
+      siteName: "ZISKLY",
       images: [{ url: `${canonical}/opengraph-image`, width: 1200, height: 630, alt: category.name }],
     },
     twitter: {
       card: "summary_large_image",
-      title: `${title} | BONUSLY`,
+      title: `${title} | ZISKLY`,
       description,
       images: [`${canonical}/opengraph-image`],
     },
@@ -148,7 +148,7 @@ export default async function CategoryPage({ params }: Props) {
           "@context": "https://schema.org",
           "@type": "BreadcrumbList",
           itemListElement: [
-            { "@type": "ListItem", position: 1, name: "BONUSLY", item: baseUrl },
+            { "@type": "ListItem", position: 1, name: "ZISKLY", item: baseUrl },
             { "@type": "ListItem", position: 2, name: "Kategorie", item: `${baseUrl}/kategorie` },
             { "@type": "ListItem", position: 3, name: category.name, item: pageUrl },
           ],

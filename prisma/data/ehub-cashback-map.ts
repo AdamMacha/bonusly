@@ -1,7 +1,7 @@
 /**
  * Ověřená metadata pro evidenci provizí a pravidel cashbacku z eHUB.cz
  * (včetně tvrdého zámku cashbackAllowed: false pro programy zakazující cashback).
- * Uživatelské štítky počítají s výchozím dělením 50 % uživateli / 50 % BONUSLY.
+ * Uživatelské štítky počítají s výchozím dělením 50 % uživateli / 50 % ZISKLY.
  */
 
 import { NEW_EHUB_CASHBACK_MAP } from "./ehub-cashback-map-new";
@@ -22,7 +22,7 @@ export const OFFER_CASHBACK_MAP: Record<string, OfferCashbackMeta> = {
   revolut: {
     cashbackAllowed: true,
     partnerCommissionRate: "Referral 1 750 Kč",
-    userCashbackLabel: "BONUSLY odměna 500 Kč",
+    userCashbackLabel: "ZISKLY odměna 500 Kč",
   },
 
   // --- eHUB schválené programy: CASHBACK ZAKÁZÁN (tvrdý zámek!) ---

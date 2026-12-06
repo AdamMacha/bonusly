@@ -58,13 +58,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     openGraph: {
       type: "website",
       url: canonical,
-      title: `${title} | BONUSLY`,
+      title: `${title} | ZISKLY`,
       description,
       images: [{ url: `${canonical}/opengraph-image`, width: 1200, height: 630, alt: title }],
     },
     twitter: {
       card: "summary_large_image",
-      title: `${title} | BONUSLY`,
+      title: `${title} | ZISKLY`,
       description,
       images: [`${canonical}/opengraph-image`],
     },
@@ -104,7 +104,7 @@ export default async function PorovnaniSlugPage({ params }: Props) {
           "@context": "https://schema.org",
           "@type": "BreadcrumbList",
           itemListElement: [
-            { "@type": "ListItem", position: 1, name: "BONUSLY", item: baseUrl },
+            { "@type": "ListItem", position: 1, name: "ZISKLY", item: baseUrl },
             { "@type": "ListItem", position: 2, name: "Srovnání", item: `${baseUrl}/porovnani` },
             { "@type": "ListItem", position: 3, name: `${offerA.name} vs. ${offerB.name}`, item: pageUrl },
           ],

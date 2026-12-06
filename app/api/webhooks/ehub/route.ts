@@ -16,7 +16,7 @@ function parseAmount(rawAmount: unknown): number {
 
 /**
  * Záložní webhook endpoint (GET i POST) pro případné externí S2S callbacky.
- * Automaticky uplatňuje procentuální rozdělení provize (výchozí 50 % uživateli / 50 % BONUSLY)
+ * Automaticky uplatňuje procentuální rozdělení provize (výchozí 50 % uživateli / 50 % ZISKLY)
  * a respektuje zákaz cashbacku (cashbackAllowed).
  */
 async function handleWebhook(request: NextRequest) {

@@ -27,7 +27,7 @@ const canonical = buildCanonical("/");
 
 export const metadata: Metadata = {
   title: {
-    absolute: "BONUSLY — Ověřené bonusy, slevové kódy a cashback 2026",
+    absolute: "ZISKLY — Ověřené bonusy, slevové kódy a cashback 2026",
   },
   description:
     "Porovnáváme přes 450 ověřených nabídek a 190+ akcí a kupónů v ČR: Zalando, AliExpress, Raiffeisenbank až 3 000 Kč, LG, eObuv, Douglas, ČSOB i cashback z nákupů.",
@@ -35,10 +35,10 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: canonical,
-    title: "BONUSLY — Ověřené bonusy, slevové kódy a cashback 2026",
+    title: "ZISKLY — Ověřené bonusy, slevové kódy a cashback 2026",
     description:
       "Porovnáváme přes 450 ověřených nabídek a 190+ akcí a kupónů v ČR: Zalando, AliExpress, Raiffeisenbank až 3 000 Kč, LG, eObuv, Douglas, ČSOB a cashback z nákupů.",
-    images: [{ url: `${canonical}opengraph-image`, width: 1200, height: 630, alt: "BONUSLY" }],
+    images: [{ url: `${canonical}opengraph-image`, width: 1200, height: 630, alt: "ZISKLY" }],
   },
 };
 
@@ -133,7 +133,7 @@ export default async function Home() {
         data={{
           "@context": "https://schema.org",
           "@type": "WebSite",
-          name: "BONUSLY",
+          name: "ZISKLY",
           url: baseUrl,
           description:
             "Porovnáváme ověřené bankovní bonusy, investice, pojištění, slevové kódy a možnosti extra příjmu v ČR.",
@@ -153,7 +153,7 @@ export default async function Home() {
         data={{
           "@context": "https://schema.org",
           "@type": "Organization",
-          name: "BONUSLY",
+          name: "ZISKLY",
           url: baseUrl,
           logo: `${baseUrl}/logo.png`,
           identifier: { "@type": "PropertyValue", name: "IČO", value: "19421915" },
@@ -167,7 +167,7 @@ export default async function Home() {
           sameAs: SOCIAL_LINKS,
           contactPoint: {
             "@type": "ContactPoint",
-            email: "info@bonusly.cz",
+            email: "info@ziskly.cz",
             contactType: "customer support",
             areaServed: "CZ",
             availableLanguage: "Czech",
@@ -658,11 +658,11 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* Why BONUSLY */}
+      {/* Why ZISKLY */}
       <section className="bg-slate-50 border-y border-slate-100">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
           <h2 className="text-2xl font-bold text-navy tracking-tight text-center mb-10">
-            Proč BONUSLY?
+            Proč ZISKLY?
           </h2>
           <TrustBadges />
         </div>

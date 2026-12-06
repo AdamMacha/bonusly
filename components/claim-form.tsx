@@ -253,7 +253,7 @@ export function ClaimForm({ offers, initialClaims }: ClaimFormProps) {
                     </p>
                     {claim.adminNote && (
                       <p className="mt-1.5 text-xs text-slate-600 bg-slate-50 rounded-lg px-2.5 py-1.5 border border-slate-200/70">
-                        <strong>Vyjádření BONUSLY:</strong> {claim.adminNote}
+                        <strong>Vyjádření ZISKLY:</strong> {claim.adminNote}
                       </p>
                     )}
                   </div>

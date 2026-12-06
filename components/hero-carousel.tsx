@@ -203,7 +203,7 @@ export function HeroCarousel({ articles }: HeroCarouselProps) {
                       />
                     ) : (
                       <div className="w-full h-full bg-gradient-to-br from-navy via-navy-light to-navy flex items-center justify-center">
-                        <span className="text-4xl text-green/30 font-bold">BONUSLY</span>
+                        <span className="text-4xl text-green/30 font-bold">ZISKLY</span>
                       </div>
                     )}
 

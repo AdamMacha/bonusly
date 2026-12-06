@@ -12,14 +12,14 @@ const canonical = buildCanonical("/kontakt");
 export const metadata: Metadata = {
   title: "Kontakt a provozovatel portálu",
   description:
-    "Kontaktujte redakci a provozovatele BONUSLY.cz na info@bonusly.cz. Hlášení nefunkčních kódů, dotazy k bonusům, reklamace i návrhy na partnerskou spolupráci.",
+    "Kontaktujte redakci a provozovatele ZISKLY.cz na info@ziskly.cz. Hlášení nefunkčních kódů, dotazy k bonusům, reklamace i návrhy na partnerskou spolupráci.",
   alternates: { canonical },
   openGraph: {
     type: "website",
     url: canonical,
-    title: "Kontakt a provozovatel | BONUSLY",
+    title: "Kontakt a provozovatel | ZISKLY",
     description:
-      "Máte dotaz k bonusu, našli jste neaktuální podmínku nebo máte zájem o spolupráci? Napište týmu BONUSLY.cz.",
+      "Máte dotaz k bonusu, našli jste neaktuální podmínku nebo máte zájem o spolupráci? Napište týmu ZISKLY.cz.",
     images: [{ url: `${getBaseUrl()}/opengraph-image`, width: 1200, height: 630 }],
   },
 };
@@ -33,13 +33,13 @@ export default function KontaktPage() {
         data={{
           "@context": "https://schema.org",
           "@type": "ContactPage",
-          name: "Kontakt BONUSLY.cz",
+          name: "Kontakt ZISKLY.cz",
           url: canonical,
           mainEntity: {
             "@type": "Organization",
-            name: "BONUSLY",
+            name: "ZISKLY",
             url: `${baseUrl}/`,
-            email: "info@bonusly.cz",
+            email: "info@ziskly.cz",
             identifier: { "@type": "PropertyValue", name: "IČO", value: "19421915" },
             address: {
               "@type": "PostalAddress",
@@ -57,7 +57,7 @@ export default function KontaktPage() {
           "@context": "https://schema.org",
           "@type": "BreadcrumbList",
           itemListElement: [
-            { "@type": "ListItem", position: 1, name: "BONUSLY", item: `${baseUrl}/` },
+            { "@type": "ListItem", position: 1, name: "ZISKLY", item: `${baseUrl}/` },
             { "@type": "ListItem", position: 2, name: "Kontakt", item: canonical },
           ],
         }}
@@ -76,16 +76,16 @@ export default function KontaktPage() {
 
         <h2>Kontaktní údaje provozovatele</h2>
         <ul>
-          <li><strong>Provozovatel projektu:</strong> Adam Mácha — BONUSLY.cz</li>
+          <li><strong>Provozovatel projektu:</strong> Adam Mácha — ZISKLY.cz</li>
           <li><strong>IČO:</strong> 19421915</li>
           <li><strong>Sídlo:</strong> U smaltovny 1375/25, 170 00 Praha 7 – Holešovice</li>
           <li>
             <strong>E-mail pro uživatele, opravy a podporu:</strong>{" "}
-            <a href="mailto:info@bonusly.cz">info@bonusly.cz</a>
+            <a href="mailto:info@ziskly.cz">info@ziskly.cz</a>
           </li>
           <li>
             <strong>Nahlášení neaktuální nabídky či kódu:</strong> pošlete odkaz na stránku na{" "}
-            <a href="mailto:info@bonusly.cz?subject=Aktualizace%20nab%C3%ADdky%20BONUSLY">info@bonusly.cz</a>
+            <a href="mailto:info@ziskly.cz?subject=Aktualizace%20nab%C3%ADdky%20ZISKLY">info@ziskly.cz</a>
           </li>
         </ul>
 
@@ -99,7 +99,7 @@ export default function KontaktPage() {
 
         <h2>Obchodní a affiliate spolupráce</h2>
         <p>
-          Zastupujete banku, investiční platformu, pojišťovnu nebo kvalitní český e-shop a chcete svou nabídku zařadit do srovnání na BONUSLY.cz? Napište nám na <a href="mailto:info@bonusly.cz">info@bonusly.cz</a>. Každou nabídku posuzujeme podle naší <Link href="/jak-hodnotime">redakční metodiky</Link>.
+          Zastupujete banku, investiční platformu, pojišťovnu nebo kvalitní český e-shop a chcete svou nabídku zařadit do srovnání na ZISKLY.cz? Napište nám na <a href="mailto:info@ziskly.cz">info@ziskly.cz</a>. Každou nabídku posuzujeme podle naší <Link href="/jak-hodnotime">redakční metodiky</Link>.
         </p>
       </div>
     </div>

@@ -10,16 +10,16 @@ export const revalidate = 86400;
 const canonical = buildCanonical("/jak-funguje-cashback");
 
 export const metadata: Metadata = {
-  title: "Jak funguje cashback 50/50 na BONUSLY (návod 2026)",
+  title: "Jak funguje cashback 50/50 na ZISKLY (návod 2026)",
   description:
     "Získejte zpět 50 % z naší partnerské provize u více než 400 českých e-shopů. Přehledný návod, jak cashback aktivovat, jak nepřijít o odměnu a jak probíhá výplata.",
   alternates: { canonical },
   openGraph: {
     type: "website",
     url: canonical,
-    title: "Jak funguje cashback 50/50 na BONUSLY | BONUSLY",
+    title: "Jak funguje cashback 50/50 na ZISKLY | ZISKLY",
     description:
-      "Transparentní model 50/50: polovinu provize z každého vašeho nákupu u 400+ e-shopů vracíme přímo do vaší BONUSLY peněženky.",
+      "Transparentní model 50/50: polovinu provize z každého vašeho nákupu u 400+ e-shopů vracíme přímo do vaší ZISKLY peněženky.",
     images: [{ url: `${getBaseUrl()}/opengraph-image`, width: 1200, height: 630 }],
   },
 };
@@ -28,7 +28,7 @@ const cashbackFaqs = [
   {
     question: "Kolik přesně dostanu z nákupu zpět?",
     answer:
-      "Na BONUSLY používáme férový model 50/50 — přesně 50 % z čisté partnerské provize, kterou nám e-shop za váš nákup vyplatí, připisujeme rovnou do vaší BONUSLY peněženky. Orientační procento nebo částku v Kč vidíte vždy přímo u nabídky (např. Cashback 4 % nebo Cashback až 500 Kč).",
+      "Na ZISKLY používáme férový model 50/50 — přesně 50 % z čisté partnerské provize, kterou nám e-shop za váš nákup vyplatí, připisujeme rovnou do vaší ZISKLY peněženky. Orientační procento nebo částku v Kč vidíte vždy přímo u nabídky (např. Cashback 4 % nebo Cashback až 500 Kč).",
   },
   {
     question: "Za jak dlouho uvidím transakci v peněžence?",
@@ -48,7 +48,7 @@ const cashbackFaqs = [
   {
     question: "Můžu kombinovat cashback se slevovým kódem?",
     answer:
-      "Slevové kódy uvedené přímo na BONUSLY můžete u většiny e-shopů bez problémů použít. Použití cizího (nepartnerského) kódu z jiného portálu, newsletteru nebo influencer kampaně ale může způsobit, že e-shop provizi nepřipíše, případně sníží cashback sazbu podle podmínek programu.",
+      "Slevové kódy uvedené přímo na ZISKLY můžete u většiny e-shopů bez problémů použít. Použití cizího (nepartnerského) kódu z jiného portálu, newsletteru nebo influencer kampaně ale může způsobit, že e-shop provizi nepřipíše, případně sníží cashback sazbu podle podmínek programu.",
   },
   {
     question: "Jak funguje vstupní bonus +50 Kč a odměna +100 Kč za doporučení kamaráda?",
@@ -58,7 +58,7 @@ const cashbackFaqs = [
   {
     question: "Jak si vyplatím nasbírané peníze na bankovní účet?",
     answer:
-      "Jakmile máte v BONUSLY peněžence schválený zůstatek alespoň 250 Kč, stačí na stránce Moje peněženka zadat své číslo českého bankovního účtu a požádat o výplatu. Převod je zcela zdarma bez jakýchkoliv poplatků.",
+      "Jakmile máte v ZISKLY peněžence schválený zůstatek alespoň 250 Kč, stačí na stránce Moje peněženka zadat své číslo českého bankovního účtu a požádat o výplatu. Převod je zcela zdarma bez jakýchkoliv poplatků.",
   },
 ];
 
@@ -71,12 +71,12 @@ export default function JakFungujeCashbackPage() {
         data={{
           "@context": "https://schema.org",
           "@type": "WebPage",
-          name: "Jak funguje cashback 50/50 na BONUSLY",
+          name: "Jak funguje cashback 50/50 na ZISKLY",
           url: canonical,
           inLanguage: "cs-CZ",
           publisher: {
             "@type": "Organization",
-            name: "BONUSLY",
+            name: "ZISKLY",
             url: `${baseUrl}/`,
           },
         }}
@@ -86,7 +86,7 @@ export default function JakFungujeCashbackPage() {
           "@context": "https://schema.org",
           "@type": "BreadcrumbList",
           itemListElement: [
-            { "@type": "ListItem", position: 1, name: "BONUSLY", item: `${baseUrl}/` },
+            { "@type": "ListItem", position: 1, name: "ZISKLY", item: `${baseUrl}/` },
             { "@type": "ListItem", position: 2, name: "Jak funguje cashback", item: canonical },
           ],
         }}
@@ -110,11 +110,11 @@ export default function JakFungujeCashbackPage() {
           <span aria-hidden="true">💰</span> Férový model 50/50 · +50 Kč vstupní bonus · výplata od 250 Kč
         </span>
         <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-navy tracking-tight">
-          Jak funguje cashback na BONUSLY
+          Jak funguje cashback na ZISKLY
         </h1>
         <p className="mt-3 text-base sm:text-lg text-slate-600 leading-relaxed max-w-3xl">
-          Když nakoupíte v partnerském e-shopu přes náš odkaz, získá BONUSLY od obchodu provizi za doporučení.{" "}
-          <strong className="text-navy">Přesně 50 % z této provize vracíme zpět vám</strong> do vaší BONUSLY peněženky — bez skrytých poplatků a bez navýšení ceny nákupu.
+          Když nakoupíte v partnerském e-shopu přes náš odkaz, získá ZISKLY od obchodu provizi za doporučení.{" "}
+          <strong className="text-navy">Přesně 50 % z této provize vracíme zpět vám</strong> do vaší ZISKLY peněženky — bez skrytých poplatků a bez navýšení ceny nákupu.
         </p>
       </header>
 
@@ -143,7 +143,7 @@ export default function JakFungujeCashbackPage() {
             {
               step: "4",
               title: "Připíšeme 50 % provize a vyplatíme na účet",
-              text: "Po schválení objednávky e-shopem se odměna uvolní ve vaší BONUSLY peněžence a můžete si ji zdarma poslat na svůj bankovní účet.",
+              text: "Po schválení objednávky e-shopem se odměna uvolní ve vaší ZISKLY peněžence a můžete si ji zdarma poslat na svůj bankovní účet.",
             },
           ].map((item) => (
             <div
@@ -169,7 +169,7 @@ export default function JakFungujeCashbackPage() {
           <span aria-hidden="true">🛡️</span> Jak nepřijít o cashback (důležitá pravidla)
         </h2>
         <p className="mt-2 text-sm text-amber-900/90 leading-relaxed">
-          Aby e-shop spolehlivě spároval vaši objednávku s vaším účtem na BONUSLY, dodržte před nákupem těchto 5 drobností:
+          Aby e-shop spolehlivě spároval vaši objednávku s vaším účtem na ZISKLY, dodržte před nákupem těchto 5 drobností:
         </p>
         <ul className="mt-4 space-y-2.5 text-sm text-amber-950">
           <li className="flex items-start gap-2.5">
@@ -181,7 +181,7 @@ export default function JakFungujeCashbackPage() {
           <li className="flex items-start gap-2.5">
             <span className="font-bold text-amber-700 shrink-0">✓</span>
             <span>
-              <strong>Povolte cookies na webu e-shopu</strong> v cookie liště (hlavně marketingové/partnerské cookies), jinak e-shop nepozná, že jste přišli přes BONUSLY.
+              <strong>Povolte cookies na webu e-shopu</strong> v cookie liště (hlavně marketingové/partnerské cookies), jinak e-shop nepozná, že jste přišli přes ZISKLY.
             </span>
           </li>
           <li className="flex items-start gap-2.5">
@@ -193,13 +193,13 @@ export default function JakFungujeCashbackPage() {
           <li className="flex items-start gap-2.5">
             <span className="font-bold text-amber-700 shrink-0">✓</span>
             <span>
-              <strong>Nepoužívejte cizí slevové kódy mimo BONUSLY</strong> — u řady obchodů může externí kupón zrušit nárok na cashback provizi.
+              <strong>Nepoužívejte cizí slevové kódy mimo ZISKLY</strong> — u řady obchodů může externí kupón zrušit nárok na cashback provizi.
             </span>
           </li>
           <li className="flex items-start gap-2.5">
             <span className="font-bold text-amber-700 shrink-0">✓</span>
             <span>
-              <strong>Nákup začněte vždy přihlášeni na BONUSLY</strong> — v horní liště uvidíte svůj účet a u nabídky zelený pruh <em>„Cashback aktivní“</em>.
+              <strong>Nákup začněte vždy přihlášeni na ZISKLY</strong> — v horní liště uvidíte svůj účet a u nabídky zelený pruh <em>„Cashback aktivní“</em>.
             </span>
           </li>
         </ul>
@@ -233,7 +233,7 @@ export default function JakFungujeCashbackPage() {
 
       {/* FAQ */}
       <div className="mb-10">
-        <Faq items={cashbackFaqs} title="Časté dotazy k BONUSLY cashbacku" />
+        <Faq items={cashbackFaqs} title="Časté dotazy k ZISKLY cashbacku" />
       </div>
 
       <div className="pt-6 border-t border-slate-100 flex flex-wrap gap-4 text-sm">

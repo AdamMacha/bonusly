@@ -4,7 +4,7 @@ import { Breadcrumbs } from "@/components/breadcrumbs";
 import { Faq } from "@/components/faq";
 import { AffiliateDisclosure } from "@/components/affiliate-disclosure";
 import { JsonLd } from "@/components/json-ld";
-import { BONUSLY_TOOLS } from "@/lib/tools-data";
+import { ZISKLY_TOOLS } from "@/lib/tools-data";
 import { buildCanonical, getBaseUrl } from "@/lib/seo";
 
 export const revalidate = 3600;
@@ -19,16 +19,16 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: canonical,
-    title: "Finanční nástroje a kalkulačky 2026 | BONUSLY",
+    title: "Finanční nástroje a kalkulačky 2026 | ZISKLY",
     description:
       "Hypoteční kalkulačka, složené úročení & DIP, čistá mzda 2026, půjčka, spořicí účet i kalkulačka bonusů — zdarma a bez registrace.",
-    images: [{ url: `${getBaseUrl()}/opengraph-image`, width: 1200, height: 630, alt: "BONUSLY Nástroje" }],
+    images: [{ url: `${getBaseUrl()}/opengraph-image`, width: 1200, height: 630, alt: "ZISKLY Nástroje" }],
   },
 };
 
 const hubFaqs = [
   {
-    question: "Jsou všechny finanční kalkulačky na BONUSLY zdarma a bez registrace?",
+    question: "Jsou všechny finanční kalkulačky na ZISKLY zdarma a bez registrace?",
     answer:
       "Ano, všechny nástroje a kalkulačky můžete používat opakovaně, okamžitě a bez zadávání e-mailu nebo telefonního čísla. Výpočty probíhají přímo ve vašem prohlížeči.",
   },
@@ -40,7 +40,7 @@ const hubFaqs = [
   {
     question: "Jak mohu kromě výpočtu ušetřit i reálné peníze?",
     answer:
-      "Pod každou kalkulačkou najdete ověřené bankovní, investiční či pojistné nabídky s finančním bonusem až 3 000 Kč nebo cashbackem od BONUSLY. Využít můžete také naši Kalkulačku bankovních a investičních bonusů.",
+      "Pod každou kalkulačkou najdete ověřené bankovní, investiční či pojistné nabídky s finančním bonusem až 3 000 Kč nebo cashbackem od ZISKLY. Využít můžete také naši Kalkulačku bankovních a investičních bonusů.",
   },
 ];
 
@@ -62,7 +62,7 @@ export default function NastrojePage() {
           inLanguage: "cs-CZ",
           mainEntity: {
             "@type": "ItemList",
-            itemListElement: BONUSLY_TOOLS.map((tool, index) => ({
+            itemListElement: ZISKLY_TOOLS.map((tool, index) => ({
               "@type": "ListItem",
               position: index + 1,
               name: tool.name,
@@ -76,7 +76,7 @@ export default function NastrojePage() {
           "@context": "https://schema.org",
           "@type": "BreadcrumbList",
           itemListElement: [
-            { "@type": "ListItem", position: 1, name: "BONUSLY", item: `${baseUrl}/` },
+            { "@type": "ListItem", position: 1, name: "ZISKLY", item: `${baseUrl}/` },
             { "@type": "ListItem", position: 2, name: "Nástroje", item: canonical },
           ],
         }}
@@ -142,7 +142,7 @@ export default function NastrojePage() {
       {/* All Tools Grouped by Category */}
       <div className="space-y-12">
         {CATEGORIES.map((category) => {
-          const items = BONUSLY_TOOLS.filter((t) => t.category === category);
+          const items = ZISKLY_TOOLS.filter((t) => t.category === category);
           return (
             <section key={category} aria-labelledby={`cat-${category}`}>
               <div className="flex items-center justify-between mb-5">
@@ -207,7 +207,7 @@ export default function NastrojePage() {
       </div>
 
       <div className="mt-16 max-w-3xl">
-        <Faq items={hubFaqs} title="Často kladené otázky k nástrojům BONUSLY" />
+        <Faq items={hubFaqs} title="Často kladené otázky k nástrojům ZISKLY" />
       </div>
 
       <div className="mt-10 max-w-3xl">

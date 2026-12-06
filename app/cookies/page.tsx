@@ -9,14 +9,14 @@ const canonical = buildCanonical("/cookies");
 export const metadata: Metadata = {
   title: "Zásady používání cookies",
   description:
-    "Přehled technických, měřicích a partnerských cookies používaných na BONUSLY.cz a jednoduchý návod, jak cookies spravovat ve vašem prohlížeči.",
+    "Přehled technických, měřicích a partnerských cookies používaných na ZISKLY.cz a jednoduchý návod, jak cookies spravovat ve vašem prohlížeči.",
   alternates: { canonical },
   openGraph: {
     type: "website",
     url: canonical,
-    title: "Zásady používání cookies | BONUSLY",
+    title: "Zásady používání cookies | ZISKLY",
     description:
-      "Jaké soubory cookies používáme pro zabezpečení webu, přihlášení do peněženky a měření výkonnosti stránek BONUSLY.cz.",
+      "Jaké soubory cookies používáme pro zabezpečení webu, přihlášení do peněženky a měření výkonnosti stránek ZISKLY.cz.",
     images: [{ url: `${getBaseUrl()}/opengraph-image`, width: 1200, height: 630 }],
   },
 };
@@ -33,7 +33,7 @@ export default function CookiesPage() {
           <strong>Poslední aktualizace:</strong> 25. listopadu 2026
         </p>
         <p>
-          Portál <strong>BONUSLY.cz</strong> dbá na soukromí návštěvníků a používá soubory cookies pouze v nezbytném rozsahu pro spolehlivé fungování webu a uživatelského účtu.
+          Portál <strong>ZISKLY.cz</strong> dbá na soukromí návštěvníků a používá soubory cookies pouze v nezbytném rozsahu pro spolehlivé fungování webu a uživatelského účtu.
         </p>
 
         <h2>1. Nezbytné technické cookies</h2>

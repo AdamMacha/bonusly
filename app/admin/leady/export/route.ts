@@ -35,7 +35,7 @@ export async function GET() {
     status: 200,
     headers: {
       "Content-Type": "text/csv; charset=utf-8",
-      "Content-Disposition": `attachment; filename="bonusly-leady-${dateStr}.csv"`,
+      "Content-Disposition": `attachment; filename="ziskly-leady-${dateStr}.csv"`,
     },
   });
 }

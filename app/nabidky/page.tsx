@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: canonical,
-    title: "Všechny ověřené nabídky, bonusy a cashback 2026 | BONUSLY",
+    title: "Všechny ověřené nabídky, bonusy a cashback 2026 | ZISKLY",
     description:
       "Porovnejte přes 420 ověřených nabídek, finančních produktů, slevových kódů a e-shopů s cashbackem na jednom místě.",
     images: [{ url: `${getBaseUrl()}/opengraph-image`, width: 1200, height: 630 }],
@@ -74,7 +74,7 @@ export default async function NabidkyPage() {
         data={{
           "@context": "https://schema.org",
           "@type": "CollectionPage",
-          name: "Všechny ověřené nabídky na BONUSLY",
+          name: "Všechny ověřené nabídky na ZISKLY",
           description:
             "Procházejte ověřené nabídky, bonusy, slevové kódy, investice a možnosti extra příjmu.",
           url: canonical,
@@ -95,7 +95,7 @@ export default async function NabidkyPage() {
           "@context": "https://schema.org",
           "@type": "BreadcrumbList",
           itemListElement: [
-            { "@type": "ListItem", position: 1, name: "BONUSLY", item: baseUrl },
+            { "@type": "ListItem", position: 1, name: "ZISKLY", item: baseUrl },
             { "@type": "ListItem", position: 2, name: "Nabídky", item: canonical },
           ],
         }}

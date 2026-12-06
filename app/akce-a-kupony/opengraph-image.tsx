@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Aktuální akce a ověřené slevové kódy 2026 | BONUSLY";
+export const alt = "Aktuální akce a ověřené slevové kódy 2026 | ZISKLY";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -22,7 +22,7 @@ export default function AkceOpenGraphImage() {
       >
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
           <div style={{ fontSize: 36, fontWeight: 900, display: "flex" }}>
-            <span>BONUSLY</span>
+            <span>ZISKLY</span>
             <span style={{ color: "#22C55E" }}>.</span>
           </div>
           <div

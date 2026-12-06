@@ -7,7 +7,7 @@ export const WELCOME_BONUS_AMOUNT = 50;
 export const WELCOME_BONUS_THRESHOLD = 50;
 export const REFERRAL_BONUS_AMOUNT = 100;
 export const REFERRAL_BONUS_THRESHOLD = 100;
-export const REFERRAL_COOKIE_NAME = "bonusly_ref";
+export const REFERRAL_COOKIE_NAME = "ziskly_ref";
 
 export const BONUS_TRANSACTION_SOURCES = ["WELCOME_BONUS", "REFERRAL_BONUS"] as const;
 

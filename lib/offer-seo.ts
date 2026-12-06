@@ -191,7 +191,7 @@ export function buildOfferSeoMetadata(
   }
 
   if (cashbackLabel) {
-    parts.push(`cashback ${cashbackLabel} zpět z nákupu přes BONUSLY`);
+    parts.push(`cashback ${cashbackLabel} zpět z nákupu přes ZISKLY`);
   }
 
   const description = truncateMeta(
@@ -265,10 +265,10 @@ export function buildIntentFaqs(
 
   if (!/cashback/.test(combinedQuestions)) {
     extras.push({
-      question: `Jak funguje cashback na ${offer.name} přes BONUSLY?`,
+      question: `Jak funguje cashback na ${offer.name} přes ZISKLY?`,
       answer: cashbackLabel
-        ? `Při nákupu na ${offer.name} po prokliku z BONUSLY.cz vám vrátíme ${cashbackLabel} z ceny zboží (bez DPH a dopravy) zpět do vaší BONUSLY peněženky. Stačí být přihlášený, mít povolené cookies a dokončit objednávku v témže okně prohlížeče.`
-        : `Partner ${offer.name} v rámci svých podmínek aktuálně neumožňuje poskytování cashbacku. Přes BONUSLY.cz však můžete zdarma využívat všechny ověřené slevové kódy, výprodeje a akce na dopravu zdarma.`,
+        ? `Při nákupu na ${offer.name} po prokliku z ZISKLY.cz vám vrátíme ${cashbackLabel} z ceny zboží (bez DPH a dopravy) zpět do vaší ZISKLY peněženky. Stačí být přihlášený, mít povolené cookies a dokončit objednávku v témže okně prohlížeče.`
+        : `Partner ${offer.name} v rámci svých podmínek aktuálně neumožňuje poskytování cashbacku. Přes ZISKLY.cz však můžete zdarma využívat všechny ověřené slevové kódy, výprodeje a akce na dopravu zdarma.`,
     });
   }
 

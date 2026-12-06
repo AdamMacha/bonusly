@@ -45,7 +45,7 @@ const CALC_ITEMS: CalcItem[] = [
   },
   {
     id: "revolut",
-    name: "Revolut (+ BONUSLY odměna)",
+    name: "Revolut (+ ZISKLY odměna)",
     slug: "revolut",
     trackingSlug: "revolut",
     category: "Banky",
@@ -475,7 +475,7 @@ export function BonusCalculator() {
                     <li className="rounded-xl bg-amber-500/15 border border-amber-400/25 px-3.5 py-2.5 text-xs space-y-2">
                       <div className="flex items-center justify-between gap-2">
                         <span className="font-bold text-amber-200 truncate">
-                          💰 BONUSLY Cashback peněženka
+                          💰 ZISKLY Cashback peněženka
                         </span>
                         <span className="font-bold text-amber-300 shrink-0">
                           +{yearlyCashback.toLocaleString("cs-CZ")} Kč / rok

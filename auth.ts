@@ -37,7 +37,7 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
       : []),
     Resend({
       apiKey: process.env.RESEND_API_KEY,
-      from: process.env.EMAIL_FROM || "BONUSLY <onboarding@resend.dev>",
+      from: process.env.EMAIL_FROM || "ZISKLY <onboarding@resend.dev>",
     }),
     Credentials({
       id: "credentials",

@@ -25,7 +25,7 @@ export default function DashboardLoading() {
               d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z"
             />
           </svg>
-          <span>Načítám vaši BONUSLY peněženku…</span>
+          <span>Načítám vaši ZISKLY peněženku…</span>
         </div>
       </div>
 

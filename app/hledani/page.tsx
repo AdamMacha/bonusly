@@ -9,7 +9,7 @@ import { matchesSearchQuery, scoreOfferSearchMatch } from "@/lib/search";
 
 export const metadata: Metadata = {
   title: "Vyhledávání nabídek a článků",
-  description: "Vyhledejte ověřené bonusy, bankovní účty, investiční platformy, slevové kódy a články na BONUSLY.",
+  description: "Vyhledejte ověřené bonusy, bankovní účty, investiční platformy, slevové kódy a články na ZISKLY.",
   alternates: { canonical: buildCanonical("/hledani") },
   robots: { index: false, follow: true },
 };

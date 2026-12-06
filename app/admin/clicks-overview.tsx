@@ -77,7 +77,7 @@ function formatReferrerPath(referrer: string | null): string {
   if (!referrer) return "Přímý vstup";
   try {
     const u = new URL(referrer);
-    if (u.hostname.includes("bonusly.cz") || u.hostname === "localhost") {
+    if (u.hostname.includes("ziskly.cz") || u.hostname === "localhost") {
       return u.pathname || "/";
     }
     return `${u.hostname}${u.pathname === "/" ? "" : u.pathname}`;

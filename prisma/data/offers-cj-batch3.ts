@@ -9,18 +9,18 @@ export const CJ_BATCH3_OFFERS = [
     categorySlug: "zvirata-a-darky",
     priority: 850,
     shortDescription:
-      "Jedno z největších českých knihkupectví s desetitisíci knih, e-knih, audioknih, her a dárků a cashbackem až 5 % přes BONUSLY.",
+      "Jedno z největších českých knihkupectví s desetitisíci knih, e-knih, audioknih, her a dárků a cashbackem až 5 % přes ZISKLY.",
     description:
-      "**KnihyDobrovsky.cz** patří k nejznámějším českým knihkupectvím s bohatou sítí kamenných prodejen i velkým e-shopem. Najdete zde novinky, bestsellery, dětské knihy, deskové hry, papírnictví i edici vlastních nakladatelských titulů *Naše nakladatelství*.\n\n### Jak získat Cashback až 5 % na KnihyDobrovsky.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na KnihyDobrovsky.cz přes zelené tlačítko na této stránce a dokončete nákup v jednom okně prohlížeče.\n3. Po potvrzení objednávky vám připíšeme **1,5 %** ze standardního sortimentu nebo **5 %** na vlastní edice *Naše značka* do BONUSLY peněženky (výplata od 250 Kč).",
+      "**KnihyDobrovsky.cz** patří k nejznámějším českým knihkupectvím s bohatou sítí kamenných prodejen i velkým e-shopem. Najdete zde novinky, bestsellery, dětské knihy, deskové hry, papírnictví i edici vlastních nakladatelských titulů *Naše nakladatelství*.\n\n### Jak získat Cashback až 5 % na KnihyDobrovsky.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na KnihyDobrovsky.cz přes zelené tlačítko na této stránce a dokončete nákup v jednom okně prohlížeče.\n3. Po potvrzení objednávky vám připíšeme **1,5 %** ze standardního sortimentu nebo **5 %** na vlastní edice *Naše značka* do ZISKLY peněženky (výplata od 250 Kč).",
     logo: "/logos/knihydobrovsky.png",
     bonus: "Cashback až 5 % z nákupu knih",
     bonusDescription:
-      "Nakupujte knihy, hry a dárky na KnihyDobrovsky.cz přes BONUSLY a získejte 1,5 % až 5 % zpět do peněženky.",
+      "Nakupujte knihy, hry a dárky na KnihyDobrovsky.cz přes ZISKLY a získejte 1,5 % až 5 % zpět do peněženky.",
     promoCode: null,
     promoCodeNote: null,
     ctaLabel: "Přejít na KnihyDobrovsky.cz",
     requirements: [
-      "Přihlásit se do BONUSLY před proklikem na KnihyDobrovsky.cz.",
+      "Přihlásit se do ZISKLY před proklikem na KnihyDobrovsky.cz.",
       "Povolit cookies (délka měření 7 dní) a vypnout AdBlock.",
       "Nepoužívat neaffiliate slevové kódy (u cizích kódů partner provizi nepřiznává).",
     ],
@@ -48,7 +48,7 @@ export const CJ_BATCH3_OFFERS = [
     lastVerifiedAt: "2026-12-03T18:50:00.000Z",
     seoTitle: "KnihyDobrovsky.cz – Cashback až 5 % na knihy a hry 2026",
     seoDescription:
-      "Nakupujte knihy, deskové hry a dárky na KnihyDobrovsky.cz přes BONUSLY a získejte férový cashback 1,5 % až 5 % zpět do peněženky.",
+      "Nakupujte knihy, deskové hry a dárky na KnihyDobrovsky.cz přes ZISKLY a získejte férový cashback 1,5 % až 5 % zpět do peněženky.",
     faq: [
       {
         question: "Kolik činí cashback na KnihyDobrovsky.cz?",
@@ -57,7 +57,7 @@ export const CJ_BATCH3_OFFERS = [
       },
       {
         question: "Jak dlouho platí měřicí cookie u KnihyDobrovsky.cz?",
-        answer: "Měřicí okno je 7 dní od prokliku z BONUSLY.cz.",
+        answer: "Měřicí okno je 7 dní od prokliku z ZISKLY.cz.",
       },
     ],
     promos: [
@@ -82,16 +82,16 @@ export const CJ_BATCH3_OFFERS = [
     shortDescription:
       "Nejtradičnější česká cestovní kancelář s dovolenými u moře, exotikou, poznávacími zájezdy i lyžováním a cashbackem 1,9 %.",
     description:
-      "**Čedok.cz** je nejdéle působící česká cestovní kancelář s více než stoletou tradicí. Nabízí pobytové zájezdy k moři s přímými lety z Prahy, Brna, Ostravy i Českých Budějovic, exotické dovolené, poznávací zájezdy i zimní lyžování.\n\n### Jak získat Cashback 1,9 % na dovolenou u Čedok.cz\n1. Přihlaste se na **BONUSLY.cz** (vstupní bonus +50 Kč pro nové uživatele).\n2. Proklikněte se na Čedok.cz přes zelené tlačítko na této stránce a rezervujte zájezd online.\n3. Po uskutečnění zájezdu vám připíšeme **Cashback 1,9 %** z ceny rezervace (u dovolené za 40 000 Kč to dělá **760 Kč zpět**!).",
+      "**Čedok.cz** je nejdéle působící česká cestovní kancelář s více než stoletou tradicí. Nabízí pobytové zájezdy k moři s přímými lety z Prahy, Brna, Ostravy i Českých Budějovic, exotické dovolené, poznávací zájezdy i zimní lyžování.\n\n### Jak získat Cashback 1,9 % na dovolenou u Čedok.cz\n1. Přihlaste se na **ZISKLY.cz** (vstupní bonus +50 Kč pro nové uživatele).\n2. Proklikněte se na Čedok.cz přes zelené tlačítko na této stránce a rezervujte zájezd online.\n3. Po uskutečnění zájezdu vám připíšeme **Cashback 1,9 %** z ceny rezervace (u dovolené za 40 000 Kč to dělá **760 Kč zpět**!).",
     logo: "/logos/cedok.png",
     bonus: "Cashback 1,9 % z ceny dovolené",
     bonusDescription:
-      "Rezervujte dovolenou u Čedok.cz přes BONUSLY a získejte 1,9 % z ceny zájezdu zpět do peněženky.",
+      "Rezervujte dovolenou u Čedok.cz přes ZISKLY a získejte 1,9 % z ceny zájezdu zpět do peněženky.",
     promoCode: null,
     promoCodeNote: null,
     ctaLabel: "Přejít na Čedok.cz",
     requirements: [
-      "Přihlásit se do BONUSLY před proklikem na Čedok.cz.",
+      "Přihlásit se do ZISKLY před proklikem na Čedok.cz.",
       "Povolit cookies (délka měření 30 dní) a vypnout AdBlock.",
       "Dokončit nezávaznou poptávku či rezervaci zájezdu online.",
     ],
@@ -119,12 +119,12 @@ export const CJ_BATCH3_OFFERS = [
     lastVerifiedAt: "2026-12-03T18:50:00.000Z",
     seoTitle: "Čedok.cz – Cashback 1,9 % na dovolenou a zájezdy 2026",
     seoDescription:
-      "Vyberte si dovolenou u moře, exotiku nebo poznávací zájezd u Čedok.cz přes BONUSLY a získejte 1,9 % cashback zpět na účet.",
+      "Vyberte si dovolenou u moře, exotiku nebo poznávací zájezd u Čedok.cz přes ZISKLY a získejte 1,9 % cashback zpět na účet.",
     faq: [
       {
         question: "Kolik dostanu zpět za dovolenou u Čedoku?",
         answer:
-          "Získáte 1,9 % z ceny zájezdu. Například u rodinné dovolené za 50 000 Kč vám připíšeme 950 Kč zpět do BONUSLY peněženky.",
+          "Získáte 1,9 % z ceny zájezdu. Například u rodinné dovolené za 50 000 Kč vám připíšeme 950 Kč zpět do ZISKLY peněženky.",
       },
       {
         question: "Kdy se cashback za zájezd schvaluje?",
@@ -142,16 +142,16 @@ export const CJ_BATCH3_OFFERS = [
     shortDescription:
       "Přední světová cestovní kancelář TUI nabízí letecké i charterové dovolené v prověřených hotelech s cashbackem 2 %.",
     description:
-      "**TUI.cz** je česká pobočka největší světové turistické skupiny TUI. Nabízí špičkově hodnocené hotely v Řecku, Turecku, Španělsku, Egyptě i exotických destinacích s leteckou dopravou a vysokým standardem služeb.\n\n### Jak získat Cashback 2 % na TUI.cz\n1. Přihlaste se na **BONUSLY.cz** a proklikněte se na TUI.cz přes zelené tlačítko.\n2. Dokončete online rezervaci leteckého nebo charterového zájezdu v jednom okně (ne přes call centrum).\n3. Po uskutečnění dovolené získáte **Cashback 2 %** do své peněženky.",
+      "**TUI.cz** je česká pobočka největší světové turistické skupiny TUI. Nabízí špičkově hodnocené hotely v Řecku, Turecku, Španělsku, Egyptě i exotických destinacích s leteckou dopravou a vysokým standardem služeb.\n\n### Jak získat Cashback 2 % na TUI.cz\n1. Přihlaste se na **ZISKLY.cz** a proklikněte se na TUI.cz přes zelené tlačítko.\n2. Dokončete online rezervaci leteckého nebo charterového zájezdu v jednom okně (ne přes call centrum).\n3. Po uskutečnění dovolené získáte **Cashback 2 %** do své peněženky.",
     logo: "/logos/tui.png",
     bonus: "Cashback 2 % na letecké zájezdy",
     bonusDescription:
-      "Rezervujte leteckou nebo charterovou dovolenou na TUI.cz online přes BONUSLY a získejte 2 % zpět.",
+      "Rezervujte leteckou nebo charterovou dovolenou na TUI.cz online přes ZISKLY a získejte 2 % zpět.",
     promoCode: null,
     promoCodeNote: null,
     ctaLabel: "Přejít na TUI.cz",
     requirements: [
-      "Přihlásit se do BONUSLY před proklikem na TUI.cz.",
+      "Přihlásit se do ZISKLY před proklikem na TUI.cz.",
       "Povolit cookies (30 dní) a dokončit objednávku výhradně online (ne telefonicky).",
       "Cashback platí pro letecké a charterové zájezdy (neplatí na lyžování a vlastní dopravu).",
     ],
@@ -179,7 +179,7 @@ export const CJ_BATCH3_OFFERS = [
     lastVerifiedAt: "2026-12-03T18:50:00.000Z",
     seoTitle: "TUI.cz – Cashback 2 % na letecké zájezdy a dovolené 2026",
     seoDescription:
-      "Objednejte si leteckou dovolenou u TUI.cz online přes BONUSLY a získejte 2 % cashback zpět do své peněženky.",
+      "Objednejte si leteckou dovolenou u TUI.cz online přes ZISKLY a získejte 2 % cashback zpět do své peněženky.",
     faq: [
       {
         question: "Na jaké zájezdy na TUI.cz platí cashback 2 %?",
@@ -202,7 +202,7 @@ export const CJ_BATCH3_OFFERS = [
     shortDescription:
       "Největší český portál s audioknihami a superprodukcemi namluvenými předními herci — slevový kód AFFSLEVA5 (-5 %) a cashback až 5 %.",
     description:
-      "**Audioteka.cz** nabízí přes 10 000 audioknih v češtině i slovenštině — od detektivek, sci-fi a osobního rozvoje až po exkluzivní vícehlasé superprodukce. Poslouchat můžete kdykoliv v mobilní aplikaci i offline.\n\n### Jak získat Cashback až 5 % na Audioteka.cz\n1. Přihlaste se na **BONUSLY.cz** a proklikněte se přes zelené tlačítko na Audioteka.cz.\n2. Při nákupu bez kupónu získáte **Cashback 5 %**, při uplatnění našeho kódu **AFFSLEVA5** (-5 %) pak **2,5 % cashback** navíc.\n3. Odměnu si můžete vyplatit na bankovní účet už od 250 Kč.",
+      "**Audioteka.cz** nabízí přes 10 000 audioknih v češtině i slovenštině — od detektivek, sci-fi a osobního rozvoje až po exkluzivní vícehlasé superprodukce. Poslouchat můžete kdykoliv v mobilní aplikaci i offline.\n\n### Jak získat Cashback až 5 % na Audioteka.cz\n1. Přihlaste se na **ZISKLY.cz** a proklikněte se přes zelené tlačítko na Audioteka.cz.\n2. Při nákupu bez kupónu získáte **Cashback 5 %**, při uplatnění našeho kódu **AFFSLEVA5** (-5 %) pak **2,5 % cashback** navíc.\n3. Odměnu si můžete vyplatit na bankovní účet už od 250 Kč.",
     logo: "/logos/audioteka.png",
     bonus: "Kód AFFSLEVA5 (-5 %) + Cashback až 5 %",
     bonusDescription:
@@ -211,7 +211,7 @@ export const CJ_BATCH3_OFFERS = [
     promoCodeNote: "Sleva 5 % na nezlevněné produkty (do 31. 12. 2026)",
     ctaLabel: "Přejít na Audioteka.cz",
     requirements: [
-      "Přihlásit se do BONUSLY před proklikem na Audioteka.cz.",
+      "Přihlásit se do ZISKLY před proklikem na Audioteka.cz.",
       "Povolit cookies (30 dní) a dokončit nákup online na webu (ne přes in-app nákupy).",
       "Nepoužívat neveřejné partnerské kódy třetích stran.",
     ],
@@ -239,7 +239,7 @@ export const CJ_BATCH3_OFFERS = [
     lastVerifiedAt: "2026-12-03T18:50:00.000Z",
     seoTitle: "Audioteka.cz – Slevový kód AFFSLEVA5 (-5 %) a Cashback až 5 %",
     seoDescription:
-      "Nakupujte české audioknihy na Audioteka.cz s ověřeným kódem AFFSLEVA5 (-5 %) a cashbackem až 5 % zpět přes BONUSLY.",
+      "Nakupujte české audioknihy na Audioteka.cz s ověřeným kódem AFFSLEVA5 (-5 %) a cashbackem až 5 % zpět přes ZISKLY.",
     faq: [
       {
         question: "Mohu zkombinovat kód AFFSLEVA5 s cashbackem?",
@@ -281,9 +281,9 @@ export const CJ_BATCH3_OFFERS = [
     categorySlug: "moda-a-doplnky",
     priority: 775,
     shortDescription:
-      "Český světový hit v oblasti barefoot obuvi a ponožkobot — slevový kód cj15 (-15 %) a vysoký cashback 6,5 % přes BONUSLY.",
+      "Český světový hit v oblasti barefoot obuvi a ponožkobot — slevový kód cj15 (-15 %) a vysoký cashback 6,5 % přes ZISKLY.",
     description:
-      "**Skinners.cz** je úspěšná česká značka patentovaných ponožkobot a barefoot obuvi, která spojuje svobodu chůze naboso s odolnou ochranou chodidla. Ideální na cestování, sport, cvičení i každodenní nošení.\n\n### Jak získat slevu 15 % + Cashback 6,5 % na Skinners.cz\n1. Přihlaste se na **BONUSLY.cz** a zkopírujte si ověřený kód **cj15** (sleva 15 % nad 1 000 Kč).\n2. Proklikněte se na Skinners.cz přes zelené tlačítko a dokončete nákup v jednom okně.\n3. Po potvrzení objednávky vám připíšeme **Cashback 6,5 %** zpět do peněženky.",
+      "**Skinners.cz** je úspěšná česká značka patentovaných ponožkobot a barefoot obuvi, která spojuje svobodu chůze naboso s odolnou ochranou chodidla. Ideální na cestování, sport, cvičení i každodenní nošení.\n\n### Jak získat slevu 15 % + Cashback 6,5 % na Skinners.cz\n1. Přihlaste se na **ZISKLY.cz** a zkopírujte si ověřený kód **cj15** (sleva 15 % nad 1 000 Kč).\n2. Proklikněte se na Skinners.cz přes zelené tlačítko a dokončete nákup v jednom okně.\n3. Po potvrzení objednávky vám připíšeme **Cashback 6,5 %** zpět do peněženky.",
     logo: "/logos/skinners.png",
     bonus: "Kód cj15 (-15 %) + Cashback 6,5 %",
     bonusDescription:
@@ -292,7 +292,7 @@ export const CJ_BATCH3_OFFERS = [
     promoCodeNote: "15 % sleva na vše nad 1 000 Kč",
     ctaLabel: "Přejít na Skinners.cz",
     requirements: [
-      "Přihlásit se do BONUSLY před proklikem na Skinners.cz.",
+      "Přihlásit se do ZISKLY před proklikem na Skinners.cz.",
       "Povolit cookies (14 dní) a vypnout AdBlock.",
       "Pro slevu 15 % zadat v košíku kód cj15 (min. objednávka 1 000 Kč).",
     ],
@@ -320,7 +320,7 @@ export const CJ_BATCH3_OFFERS = [
     lastVerifiedAt: "2026-12-03T18:50:00.000Z",
     seoTitle: "Skinners.cz – Slevový kód cj15 (-15 %) + Cashback 6,5 %",
     seoDescription:
-      "Kupte české ponožkoboty a barefoot boty Skinners.cz se slevovým kódem cj15 (-15 %) a 6,5 % cashbackem přes BONUSLY.",
+      "Kupte české ponožkoboty a barefoot boty Skinners.cz se slevovým kódem cj15 (-15 %) a 6,5 % cashbackem přes ZISKLY.",
     faq: [
       {
         question: "Funguje kód cj15 společně s cashbackem 6,5 %?",
@@ -354,7 +354,7 @@ export const CJ_BATCH3_OFFERS = [
     shortDescription:
       "Populární ergonomické herní i kancelářské židle a stoly Diablo Chairs se slevami až 30 %, kódem HOHO10 a cashbackem 2,25 %.",
     description:
-      "**Diablo Chairs** patří k nejprodávanějším evropským značkám herních a ergonomických kancelářských židlí, herních stolů a příslušenství. Nabízí špičkovou oporu zad pro dlouhé hodiny u počítače v řadách X-One, X-Horn, X-Player či V-Basic.\n\n### Jak získat Cashback 2,25 % na Diablo Chairs\n1. Přihlaste se na **BONUSLY.cz** a zkopírujte případný aktivní slevový kód výše.\n2. Proklikněte se na Diablo Chairs přes zelené tlačítko a dokončete nákup v prohlížeči.\n3. Po potvrzení objednávky připíšeme **2,25 % cashback** zpět do peněženky.",
+      "**Diablo Chairs** patří k nejprodávanějším evropským značkám herních a ergonomických kancelářských židlí, herních stolů a příslušenství. Nabízí špičkovou oporu zad pro dlouhé hodiny u počítače v řadách X-One, X-Horn, X-Player či V-Basic.\n\n### Jak získat Cashback 2,25 % na Diablo Chairs\n1. Přihlaste se na **ZISKLY.cz** a zkopírujte případný aktivní slevový kód výše.\n2. Proklikněte se na Diablo Chairs přes zelené tlačítko a dokončete nákup v prohlížeči.\n3. Po potvrzení objednávky připíšeme **2,25 % cashback** zpět do peněženky.",
     logo: "/logos/diablochairs.png",
     bonus: "Kód HOHO10 (-10 %) + Cashback 2,25 %",
     bonusDescription:
@@ -363,7 +363,7 @@ export const CJ_BATCH3_OFFERS = [
     promoCodeNote: "Extra sleva 10 % na vybrané produkty (do 8. 12. 2026)",
     ctaLabel: "Přejít na Diablo Chairs",
     requirements: [
-      "Přihlásit se do BONUSLY před proklikem na Diablo Chairs.",
+      "Přihlásit se do ZISKLY před proklikem na Diablo Chairs.",
       "Povolit cookies (30 dní) a vypnout AdBlock.",
     ],
     pros: [
@@ -390,7 +390,7 @@ export const CJ_BATCH3_OFFERS = [
     lastVerifiedAt: "2026-12-03T18:50:00.000Z",
     seoTitle: "Diablo Chairs – Herní a kancelářské židle + Cashback 2,25 %",
     seoDescription:
-      "Nakupujte herní a ergonomické židle Diablo Chairs se slevovým kódem HOHO10 a cashbackem 2,25 % zpět přes BONUSLY.",
+      "Nakupujte herní a ergonomické židle Diablo Chairs se slevovým kódem HOHO10 a cashbackem 2,25 % zpět přes ZISKLY.",
     faq: [
       {
         question: "Kolik činí cashback na Diablo Chairs?",
@@ -434,16 +434,16 @@ export const CJ_BATCH3_OFFERS = [
     shortDescription:
       "Specializovaný český e-shop s čerstvě praženou výběrovou kávou, mlýnky, kávovary a baristickým vybavením — kód KAVAQ4 (-7 %) a cashback až 3,5 %.",
     description:
-      "**GourmetKáva.cz** nabízí široký výběr čerstvě pražené zrnkové kávy z celého světa, vlastní řadu *Naše GourmetKáva*, moka konvičky, french pressy, mlýnky i dárková balení pro milovníky kávy.\n\n### Jak získat Cashback až 3,5 % na GourmetKáva.cz\n1. Přihlaste se na **BONUSLY.cz** a zkopírujte slevový kód **KAVAQ4** (-7 % na Naše GourmetKáva).\n2. Proklikněte se přes zelené tlačítko na GourmetKáva.cz a dokončete nákup ihned v prohlížeči.\n3. Získáte **3,5 % cashback** na sortiment *Naše GourmetKáva* (0,5 % na ostatní značky).",
+      "**GourmetKáva.cz** nabízí široký výběr čerstvě pražené zrnkové kávy z celého světa, vlastní řadu *Naše GourmetKáva*, moka konvičky, french pressy, mlýnky i dárková balení pro milovníky kávy.\n\n### Jak získat Cashback až 3,5 % na GourmetKáva.cz\n1. Přihlaste se na **ZISKLY.cz** a zkopírujte slevový kód **KAVAQ4** (-7 % na Naše GourmetKáva).\n2. Proklikněte se přes zelené tlačítko na GourmetKáva.cz a dokončete nákup ihned v prohlížeči.\n3. Získáte **3,5 % cashback** na sortiment *Naše GourmetKáva* (0,5 % na ostatní značky).",
     logo: "/logos/gourmetkava.png",
     bonus: "Kód KAVAQ4 (-7 %) + Cashback až 3,5 %",
     bonusDescription:
-      "Sleva 7 % na Naše GourmetKáva s kódem KAVAQ4, 100 Kč za newsletter a cashback až 3,5 % přes BONUSLY.",
+      "Sleva 7 % na Naše GourmetKáva s kódem KAVAQ4, 100 Kč za newsletter a cashback až 3,5 % přes ZISKLY.",
     promoCode: "KAVAQ4",
     promoCodeNote: "Sleva 7 % na řadu Naše GourmetKáva (do 31. 12. 2026)",
     ctaLabel: "Přejít na GourmetKáva.cz",
     requirements: [
-      "Přihlásit se do BONUSLY před proklikem na GourmetKáva.cz.",
+      "Přihlásit se do ZISKLY před proklikem na GourmetKáva.cz.",
       "Povolit cookies (5 dní) a dokončit objednávku bez AdBlocku.",
       "Neplatí na velkoobchodní B2B objednávky.",
     ],
@@ -471,7 +471,7 @@ export const CJ_BATCH3_OFFERS = [
     lastVerifiedAt: "2026-12-03T18:50:00.000Z",
     seoTitle: "GourmetKáva.cz – Slevový kód KAVAQ4 (-7 %) + Cashback až 3,5 %",
     seoDescription:
-      "Objednejte si čerstvě praženou kávu a kávovary na GourmetKáva.cz s kódem KAVAQ4 (-7 %) a cashbackem až 3,5 % přes BONUSLY.",
+      "Objednejte si čerstvě praženou kávu a kávovary na GourmetKáva.cz s kódem KAVAQ4 (-7 %) a cashbackem až 3,5 % přes ZISKLY.",
     faq: [
       {
         question: "Jaká je sazba cashbacku na GourmetKáva.cz?",
@@ -515,16 +515,16 @@ export const CJ_BATCH3_OFFERS = [
     shortDescription:
       "Evropská jednička v obalových materiálech, krabicích, lepicích páskách a kancelářském vybavení pro e-shopy i firmy s cashbackem 5 %.",
     description:
-      "**Rajapack.cz** (skupina RAJA) dodává více než 4 000 druhů obalových materiálů skladem — kartonové krabice, bublinkové fólie, výplně, dárkové obaly, etikety i skladové vybavení s expedicí do 24–48 hodin.\n\n### Jak získat Cashback 5 % na Rajapack.cz\n1. Přihlaste se na **BONUSLY.cz** a proklikněte se na Rajapack.cz přes zelené tlačítko.\n2. Objednejte obaly pro váš e-shop nebo firmu (v košíku můžete navíc uplatnit vánoční kódy na dárky zdarma!).\n3. Získáte **Cashback 5 %** z hodnoty objednávky bez DPH zpět do BONUSLY peněženky.",
+      "**Rajapack.cz** (skupina RAJA) dodává více než 4 000 druhů obalových materiálů skladem — kartonové krabice, bublinkové fólie, výplně, dárkové obaly, etikety i skladové vybavení s expedicí do 24–48 hodin.\n\n### Jak získat Cashback 5 % na Rajapack.cz\n1. Přihlaste se na **ZISKLY.cz** a proklikněte se na Rajapack.cz přes zelené tlačítko.\n2. Objednejte obaly pro váš e-shop nebo firmu (v košíku můžete navíc uplatnit vánoční kódy na dárky zdarma!).\n3. Získáte **Cashback 5 %** z hodnoty objednávky bez DPH zpět do ZISKLY peněženky.",
     logo: "/logos/rajapack.png",
     bonus: "Cashback 5 % + vánoční dárky k objednávce",
     bonusDescription:
-      "Nakupujte obaly a krabice na Rajapack.cz přes BONUSLY a získejte 5 % zpět + hodnotné dárky k nákupu.",
+      "Nakupujte obaly a krabice na Rajapack.cz přes ZISKLY a získejte 5 % zpět + hodnotné dárky k nákupu.",
     promoCode: null,
     promoCodeNote: null,
     ctaLabel: "Přejít na Rajapack.cz",
     requirements: [
-      "Přihlásit se do BONUSLY před proklikem na Rajapack.cz.",
+      "Přihlásit se do ZISKLY před proklikem na Rajapack.cz.",
       "Povolit cookies (30 dní) a dokončit objednávku online.",
     ],
     pros: [
@@ -551,12 +551,12 @@ export const CJ_BATCH3_OFFERS = [
     lastVerifiedAt: "2026-12-03T18:50:00.000Z",
     seoTitle: "Rajapack.cz – Obalové materiály a krabice s Cashbackem 5 %",
     seoDescription:
-      "Objednávejte kartonové krabice, fólie a dárkové obaly na Rajapack.cz přes BONUSLY a získejte 5 % cashback zpět.",
+      "Objednávejte kartonové krabice, fólie a dárkové obaly na Rajapack.cz přes ZISKLY a získejte 5 % cashback zpět.",
     faq: [
       {
         question: "Kolik ušetřím na Rajapack.cz s cashbackem 5 %?",
         answer:
-          "Z každé objednávky za 10 000 Kč bez DPH získáte 500 Kč zpět do své BONUSLY peněženky.",
+          "Z každé objednávky za 10 000 Kč bez DPH získáte 500 Kč zpět do své ZISKLY peněženky.",
       },
       {
         question: "Jak dlouho platí cookie okno?",
@@ -615,7 +615,7 @@ export const CJ_BATCH3_OFFERS = [
     shortDescription:
       "Oficiální e-shop s originálními hračkami Tlapková patrola (PAW Patrol), Gábinin kouzelný domek, Rubikova kostka či Bakugan — kód AFF-SPIN10 (-10 %) a cashback 4 %.",
     description:
-      "**Spinkids.cz** je oficiální distribuční e-shop světového výrobce hraček Spin Master. Najdete zde kompletní licencovaný sortiment **Tlapková patrola (PAW Patrol)**, **Gábinin kouzelný domek**, **Hatchimals**, **Bakugan**, **Kinetic Sand** a klasické **Rubikovy kostky**.\n\n### Jak získat slevu 10 % + Cashback 4 % na Spinkids.cz\n1. Přihlaste se na **BONUSLY.cz** a zkopírujte slevový kód **AFF-SPIN10** (-10 % na nezlevněné hračky).\n2. Proklikněte se na Spinkids.cz přes zelené tlačítko a dokončete objednávku v prohlížeči.\n3. Po schválení objednávky získáte **Cashback 4 %** do své peněženky.",
+      "**Spinkids.cz** je oficiální distribuční e-shop světového výrobce hraček Spin Master. Najdete zde kompletní licencovaný sortiment **Tlapková patrola (PAW Patrol)**, **Gábinin kouzelný domek**, **Hatchimals**, **Bakugan**, **Kinetic Sand** a klasické **Rubikovy kostky**.\n\n### Jak získat slevu 10 % + Cashback 4 % na Spinkids.cz\n1. Přihlaste se na **ZISKLY.cz** a zkopírujte slevový kód **AFF-SPIN10** (-10 % na nezlevněné hračky).\n2. Proklikněte se na Spinkids.cz přes zelené tlačítko a dokončete objednávku v prohlížeči.\n3. Po schválení objednávky získáte **Cashback 4 %** do své peněženky.",
     logo: "/logos/spinkids.png",
     bonus: "Kód AFF-SPIN10 (-10 %) + Cashback 4 %",
     bonusDescription:
@@ -624,7 +624,7 @@ export const CJ_BATCH3_OFFERS = [
     promoCodeNote: "Sleva 10 % na nezlevněné produkty (do 30. 12. 2026)",
     ctaLabel: "Přejít na Spinkids.cz",
     requirements: [
-      "Přihlásit se do BONUSLY před proklikem na Spinkids.cz.",
+      "Přihlásit se do ZISKLY před proklikem na Spinkids.cz.",
       "Povolit cookies (14 dní) a vypnout AdBlock.",
     ],
     pros: [
@@ -695,7 +695,7 @@ export const CJ_BATCH3_OFFERS = [
     shortDescription:
       "E-shop s kreativními, vzdělávacími a Montessori hračkami pro děti — slevové kódy až -20 % (XMAS20, VIP15) a mimořádný cashback 7,5 %.",
     description:
-      "**Kiddo-World.cz** přináší pečlivě vybrané kreativní, senzorické a Montessori hračky, které rozvíjejí dětskou představivost a jemnou motoriku.\n\n### Jak získat slevu 20 % + Cashback 7,5 % na Kiddo-World.cz\n1. Přihlaste se na **BONUSLY.cz** a zkopírujte vánoční kód **XMAS20** (-20 % do 15. 12.) nebo dlouhodobý kód **VIP15** (-15 %).\n2. Proklikněte se přes zelené tlačítko na Kiddo-World.cz a dokončete nákup.\n3. Po potvrzení objednávky připíšeme **Cashback 7,5 %** zpět do peněženky.",
+      "**Kiddo-World.cz** přináší pečlivě vybrané kreativní, senzorické a Montessori hračky, které rozvíjejí dětskou představivost a jemnou motoriku.\n\n### Jak získat slevu 20 % + Cashback 7,5 % na Kiddo-World.cz\n1. Přihlaste se na **ZISKLY.cz** a zkopírujte vánoční kód **XMAS20** (-20 % do 15. 12.) nebo dlouhodobý kód **VIP15** (-15 %).\n2. Proklikněte se přes zelené tlačítko na Kiddo-World.cz a dokončete nákup.\n3. Po potvrzení objednávky připíšeme **Cashback 7,5 %** zpět do peněženky.",
     logo: "/logos/kiddo-world.png",
     bonus: "Kód XMAS20 (-20 %) + Cashback 7,5 %",
     bonusDescription:
@@ -704,7 +704,7 @@ export const CJ_BATCH3_OFFERS = [
     promoCodeNote: "Vánoční sleva 20 % do 15. 12. 2026 (dlouhodobě VIP15 na -15 %)",
     ctaLabel: "Přejít na Kiddo-World.cz",
     requirements: [
-      "Přihlásit se do BONUSLY před proklikem na Kiddo-World.cz.",
+      "Přihlásit se do ZISKLY před proklikem na Kiddo-World.cz.",
       "Povolit cookies (31 dní) a vypnout AdBlock.",
     ],
     pros: [
@@ -731,7 +731,7 @@ export const CJ_BATCH3_OFFERS = [
     lastVerifiedAt: "2026-12-03T18:50:00.000Z",
     seoTitle: "Kiddo-World.cz – Slevový kód XMAS20 (-20 %) + Cashback 7,5 %",
     seoDescription:
-      "Nakupujte kreativní hračky pro děti na Kiddo-World.cz s kódem XMAS20 (-20 %) a vysokým cashbackem 7,5 % přes BONUSLY.",
+      "Nakupujte kreativní hračky pro děti na Kiddo-World.cz s kódem XMAS20 (-20 %) a vysokým cashbackem 7,5 % přes ZISKLY.",
     faq: [
       {
         question: "Jaké slevové kódy fungují na Kiddo-World.cz?",
@@ -775,16 +775,16 @@ export const CJ_BATCH3_OFFERS = [
     shortDescription:
       "Jeden z největších českých rybářských a outdoorových e-shopů s desetitisíci produktů skladem a cashbackem až 3,5 %.",
     description:
-      "**PARYS.cz** je špičkový český obchod pro rybáře a milovníky pobytu v přírodě. Nabízí pruty, navijáky, boilies, bivaky, echoloty, kempingové vybavení i outdoorové oblečení od předních světových značek.\n\n### Jak získat Cashback až 3,5 % na PARYS.cz\n1. Přihlaste se na **BONUSLY.cz** a proklikněte se na PARYS.cz přes zelené tlačítko.\n2. Dokončete objednávku v prohlížeči s povolenými cookies (30 dní).\n3. Získáte **3,5 % cashback** jako nový zákazník nebo **1,75 %** u opakovaných nákupů.",
+      "**PARYS.cz** je špičkový český obchod pro rybáře a milovníky pobytu v přírodě. Nabízí pruty, navijáky, boilies, bivaky, echoloty, kempingové vybavení i outdoorové oblečení od předních světových značek.\n\n### Jak získat Cashback až 3,5 % na PARYS.cz\n1. Přihlaste se na **ZISKLY.cz** a proklikněte se na PARYS.cz přes zelené tlačítko.\n2. Dokončete objednávku v prohlížeči s povolenými cookies (30 dní).\n3. Získáte **3,5 % cashback** jako nový zákazník nebo **1,75 %** u opakovaných nákupů.",
     logo: "/logos/parys.png",
     bonus: "Cashback až 3,5 % na rybářské potřeby",
     bonusDescription:
-      "Nakupujte rybářské a outdoorové vybavení na PARYS.cz přes BONUSLY a získejte 3,5 % (nový klient) nebo 1,75 % zpět.",
+      "Nakupujte rybářské a outdoorové vybavení na PARYS.cz přes ZISKLY a získejte 3,5 % (nový klient) nebo 1,75 % zpět.",
     promoCode: null,
     promoCodeNote: null,
     ctaLabel: "Přejít na PARYS.cz",
     requirements: [
-      "Přihlásit se do BONUSLY před proklikem na PARYS.cz.",
+      "Přihlásit se do ZISKLY před proklikem na PARYS.cz.",
       "Povolit cookies (30 dní) a vypnout AdBlock.",
     ],
     pros: [
@@ -811,7 +811,7 @@ export const CJ_BATCH3_OFFERS = [
     lastVerifiedAt: "2026-12-03T18:50:00.000Z",
     seoTitle: "PARYS.cz – Rybářské potřeby a outdoor s Cashbackem až 3,5 %",
     seoDescription:
-      "Nakupujte rybářské vybavení a outdoor na PARYS.cz přes BONUSLY a získejte cashback až 3,5 % zpět do peněženky.",
+      "Nakupujte rybářské vybavení a outdoor na PARYS.cz přes ZISKLY a získejte cashback až 3,5 % zpět do peněženky.",
     faq: [
       {
         question: "Dostanu cashback na PARYS.cz i při opakovaném nákupu?",
@@ -834,16 +834,16 @@ export const CJ_BATCH3_OFFERS = [
     shortDescription:
       "Specializovaný evropský e-shop s prémiovým kuchyňským nádobím, noži, spotřebiči a pekařským vybavením s cashbackem 3 %.",
     description:
-      "**KitchenShop.eu** nabízí špičkové vybavení do kuchyně od světových značek (KitchenAid, Staub, Zwilling, Emile Henry, De Buyer, OXO a další) — litinové hrnce, profesionální nože, pánve i kuchyňské roboty.\n\n### Jak získat Cashback 3 % na KitchenShop.eu\n1. Přihlaste se na **BONUSLY.cz** a proklikněte se přes zelené tlačítko na KitchenShop.eu.\n2. Dokončete objednávku v prohlížeči s povolenými cookies (15 dní).\n3. Po potvrzení nákupu připíšeme **Cashback 3 %** zpět do peněženky.",
+      "**KitchenShop.eu** nabízí špičkové vybavení do kuchyně od světových značek (KitchenAid, Staub, Zwilling, Emile Henry, De Buyer, OXO a další) — litinové hrnce, profesionální nože, pánve i kuchyňské roboty.\n\n### Jak získat Cashback 3 % na KitchenShop.eu\n1. Přihlaste se na **ZISKLY.cz** a proklikněte se přes zelené tlačítko na KitchenShop.eu.\n2. Dokončete objednávku v prohlížeči s povolenými cookies (15 dní).\n3. Po potvrzení nákupu připíšeme **Cashback 3 %** zpět do peněženky.",
     logo: "/logos/kitchenshop.png",
     bonus: "Cashback 3 % na kuchyňské vybavení",
     bonusDescription:
-      "Nakupujte prémiové nádobí, nože a kuchyňské spotřebiče na KitchenShop.eu přes BONUSLY s 3 % cashbackem.",
+      "Nakupujte prémiové nádobí, nože a kuchyňské spotřebiče na KitchenShop.eu přes ZISKLY s 3 % cashbackem.",
     promoCode: null,
     promoCodeNote: null,
     ctaLabel: "Přejít na KitchenShop.eu",
     requirements: [
-      "Přihlásit se do BONUSLY před proklikem na KitchenShop.eu.",
+      "Přihlásit se do ZISKLY před proklikem na KitchenShop.eu.",
       "Povolit cookies (15 dní) a vypnout AdBlock.",
     ],
     pros: [
@@ -870,11 +870,11 @@ export const CJ_BATCH3_OFFERS = [
     lastVerifiedAt: "2026-12-03T18:50:00.000Z",
     seoTitle: "KitchenShop.eu – Prémiové nádobí a kuchyně s Cashbackem 3 %",
     seoDescription:
-      "Nakupujte nádobí KitchenAid, Staub, Zwilling a De Buyer na KitchenShop.eu přes BONUSLY a získejte 3 % cashback zpět.",
+      "Nakupujte nádobí KitchenAid, Staub, Zwilling a De Buyer na KitchenShop.eu přes ZISKLY a získejte 3 % cashback zpět.",
     faq: [
       {
         question: "Kolik činí cashback na KitchenShop.eu?",
-        answer: "Získáte 3 % z hodnoty objednávky bez DPH zpět do BONUSLY peněženky.",
+        answer: "Získáte 3 % z hodnoty objednávky bez DPH zpět do ZISKLY peněženky.",
       },
       {
         question: "Jak dlouho platí měřicí cookie?",
@@ -892,16 +892,16 @@ export const CJ_BATCH3_OFFERS = [
     shortDescription:
       "Přední český velkoobchod a e-shop s elektroinstalačním materiálem, svítidly, rozvaděči, jističi a kabeláží — výprodeje až -72 % a cashback 2 %.",
     description:
-      "**Argos.cz** patří k největším dodavatelům elektroinstalačního materiálu v České republice. Nabízí kabely, rozvaděče, jističe, vypínače a zásuvky, LED osvětlení i komponenty pro fotovoltaiku pro elektrikáře, firmy i domácí kutily.\n\n### Jak získat Cashback 2 % na Argos.cz\n1. Přihlaste se na **BONUSLY.cz** a proklikněte se přes zelené tlačítko na Argos.cz.\n2. Prohlédněte si také aktuální výprodejové akce níže (slevy až 72 % na vybrané kategorie) a dokončete objednávku online.\n3. Po potvrzení objednávky připíšeme **Cashback 2 %** do vaší peněženky.",
+      "**Argos.cz** patří k největším dodavatelům elektroinstalačního materiálu v České republice. Nabízí kabely, rozvaděče, jističe, vypínače a zásuvky, LED osvětlení i komponenty pro fotovoltaiku pro elektrikáře, firmy i domácí kutily.\n\n### Jak získat Cashback 2 % na Argos.cz\n1. Přihlaste se na **ZISKLY.cz** a proklikněte se přes zelené tlačítko na Argos.cz.\n2. Prohlédněte si také aktuální výprodejové akce níže (slevy až 72 % na vybrané kategorie) a dokončete objednávku online.\n3. Po potvrzení objednávky připíšeme **Cashback 2 %** do vaší peněženky.",
     logo: "/logos/argos.png",
     bonus: "Cashback 2 % + výprodeje až -72 %",
     bonusDescription:
-      "Nakupujte elektroinstalační materiál, svítidla a jističe na Argos.cz přes BONUSLY s 2 % cashbackem zpět.",
+      "Nakupujte elektroinstalační materiál, svítidla a jističe na Argos.cz přes ZISKLY s 2 % cashbackem zpět.",
     promoCode: null,
     promoCodeNote: null,
     ctaLabel: "Přejít na Argos.cz",
     requirements: [
-      "Přihlásit se do BONUSLY před proklikem na Argos.cz.",
+      "Přihlásit se do ZISKLY před proklikem na Argos.cz.",
       "Povolit cookies (30 dní) a vypnout AdBlock.",
     ],
     pros: [
@@ -928,11 +928,11 @@ export const CJ_BATCH3_OFFERS = [
     lastVerifiedAt: "2026-12-03T18:50:00.000Z",
     seoTitle: "Argos.cz – Elektroinstalační materiál s Cashbackem 2 %",
     seoDescription:
-      "Nakupujte kabely, jističe, rozvaděče a svítidla na Argos.cz přes BONUSLY s 2 % cashbackem a výprodeji až 72 %.",
+      "Nakupujte kabely, jističe, rozvaděče a svítidla na Argos.cz přes ZISKLY s 2 % cashbackem a výprodeji až 72 %.",
     faq: [
       {
         question: "Kolik činí cashback na Argos.cz?",
-        answer: "Získáte 2 % z hodnoty online objednávky bez DPH zpět do BONUSLY peněženky.",
+        answer: "Získáte 2 % z hodnoty online objednávky bez DPH zpět do ZISKLY peněženky.",
       },
       {
         question: "Jak dlouho platí cookie okno?",
@@ -981,7 +981,7 @@ export const CJ_BATCH3_OFFERS = [
     shortDescription:
       "Profesionální software pro správu disků, zálohování a kompatibilitu NTFS/APFS/extFS mezi Windows, macOS a Linuxem s cashbackem 4 %.",
     description:
-      "**Paragon Software** vyvíjí špičkové systémové nástroje pro správu pevných disků, klonování SSD, zálohování (Hard Disk Manager) a bezproblémový zápis na disky **NTFS pro Mac** či **APFS pro Windows**.\n\n### Jak získat Cashback 4 % na Paragon Software\n1. Přihlaste se na **BONUSLY.cz** a proklikněte se na Paragon Software přes zelené tlačítko.\n2. Zakupte licenci online v prohlížeči (měřicí cookie platí 45 dní).\n3. Po potvrzení nákupu připíšeme **Cashback 4 %** do vaší peněženky.",
+      "**Paragon Software** vyvíjí špičkové systémové nástroje pro správu pevných disků, klonování SSD, zálohování (Hard Disk Manager) a bezproblémový zápis na disky **NTFS pro Mac** či **APFS pro Windows**.\n\n### Jak získat Cashback 4 % na Paragon Software\n1. Přihlaste se na **ZISKLY.cz** a proklikněte se na Paragon Software přes zelené tlačítko.\n2. Zakupte licenci online v prohlížeči (měřicí cookie platí 45 dní).\n3. Po potvrzení nákupu připíšeme **Cashback 4 %** do vaší peněženky.",
     logo: "/logos/paragon-software.png",
     bonus: "Cashback 4 % na softwarové licence",
     bonusDescription:
@@ -990,7 +990,7 @@ export const CJ_BATCH3_OFFERS = [
     promoCodeNote: null,
     ctaLabel: "Přejít na Paragon Software",
     requirements: [
-      "Přihlásit se do BONUSLY před proklikem na Paragon Software.",
+      "Přihlásit se do ZISKLY před proklikem na Paragon Software.",
       "Povolit cookies (45 dní) a dokončit nákup online.",
     ],
     pros: [
@@ -1017,11 +1017,11 @@ export const CJ_BATCH3_OFFERS = [
     lastVerifiedAt: "2026-12-03T18:50:00.000Z",
     seoTitle: "Paragon Software – NTFS for Mac & Hard Disk Manager + Cashback 4 %",
     seoDescription:
-      "Kupte licence Paragon Software (NTFS for Mac, Hard Disk Manager) přes BONUSLY a získejte 4 % cashback zpět.",
+      "Kupte licence Paragon Software (NTFS for Mac, Hard Disk Manager) přes ZISKLY a získejte 4 % cashback zpět.",
     faq: [
       {
         question: "Kolik činí cashback na Paragon Software?",
-        answer: "Získáte 4 % z ceny zakoupené softwarové licence zpět do BONUSLY peněženky.",
+        answer: "Získáte 4 % z ceny zakoupené softwarové licence zpět do ZISKLY peněženky.",
       },
       {
         question: "Jak dlouho platí cookie okno?",
@@ -1057,7 +1057,7 @@ export const CJ_BATCH3_OFFERS = [
       "Velký výběr korejské a japonské kosmetiky a dětského sortimentu Rossmánek.",
     ],
     cons: [
-      "Podmínky partnerského programu neumožňují připsání dodatečného BONUSLY cashbacku.",
+      "Podmínky partnerského programu neumožňují připsání dodatečného ZISKLY cashbacku.",
     ],
     referralUrl: "https://www.tkqlhce.com/click-101942549-17236887",
     affiliateUrl: "https://www.tkqlhce.com/click-101942549-17236887",
@@ -1146,7 +1146,7 @@ export const CJ_BATCH3_OFFERS = [
       "Přímé lety z Prahy, Brna i Ostravy a silné zázemí CK.",
     ],
     cons: [
-      "Podmínky programu neumožňují připsání dodatečného BONUSLY cashbacku.",
+      "Podmínky programu neumožňují připsání dodatečného ZISKLY cashbacku.",
     ],
     referralUrl: "https://www.tkqlhce.com/click-101942549-15041940",
     affiliateUrl: "https://www.tkqlhce.com/click-101942549-15041940",
@@ -1204,7 +1204,7 @@ export const CJ_BATCH3_OFFERS = [
       "Oblíbený dětský Croco Club s českými animátory.",
     ],
     cons: [
-      "Podmínky programu neumožňují připsání dodatečného BONUSLY cashbacku.",
+      "Podmínky programu neumožňují připsání dodatečného ZISKLY cashbacku.",
     ],
     referralUrl: "https://www.tkqlhce.com/click-101942549-14358779",
     affiliateUrl: "https://www.tkqlhce.com/click-101942549-14358779",
@@ -1274,7 +1274,7 @@ export const CJ_BATCH3_OFFERS = [
       "Výhodné balíčky Let + Hotel pro krátké eurovíkendy i dovolené.",
     ],
     cons: [
-      "Podmínky programu neumožňují připsání dodatečného BONUSLY cashbacku.",
+      "Podmínky programu neumožňují připsání dodatečného ZISKLY cashbacku.",
     ],
     referralUrl: "https://www.anrdoezrs.net/click-101942549-15371402",
     affiliateUrl: "https://www.anrdoezrs.net/click-101942549-15371402",

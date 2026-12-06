@@ -51,7 +51,7 @@ export async function GET(
     userId = null;
   }
 
-  // Ochrana proti maskovaným HTTP scraperům s falešnými User-Agenty (nespouští JS -> nemají bonusly_h=1)
+  // Ochrana proti maskovaným HTTP scraperům s falešnými User-Agenty (nespouští JS -> nemají ziskly_h=1)
   if (!hasHumanVerification(request, userId)) {
     return createJsHumanChallengeResponse();
   }

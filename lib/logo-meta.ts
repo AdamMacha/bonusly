@@ -51,7 +51,7 @@ export const WIDE_LOGOS = new Set<string>([
   "/logos/bkshop.png",
   "/logos/blaire.png",
   "/logos/bondster.png",
-  "/logos/bonusly-logo.jpeg",
+  "/logos/ziskly-logo.jpeg",
   "/logos/bookshop.png",
   "/logos/bottlesandstories.png",
   "/logos/boty-dux.png",

@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: canonical,
-    title: "Blog & Magazín — Průvodci a recenze 2026 | BONUSLY",
+    title: "Blog & Magazín — Průvodci a recenze 2026 | ZISKLY",
     description:
       "Hloubkové průvodce, výpočty výdělků a srovnání bankovních bonusů, investic a možností přivýdělku v ČR.",
     images: [{ url: `${getBaseUrl()}/opengraph-image`, width: 1200, height: 630 }],
@@ -81,14 +81,14 @@ export default async function BlogPage() {
         data={{
           "@context": "https://schema.org",
           "@type": "Blog",
-          name: "BONUSLY Magazín",
+          name: "ZISKLY Magazín",
           description:
             "Praktické průvodce, recenze a srovnání bankovních bonusů, investic a extra příjmů v ČR.",
           url: canonical,
           inLanguage: "cs-CZ",
           publisher: {
             "@type": "Organization",
-            name: "BONUSLY",
+            name: "ZISKLY",
             url: `${baseUrl}/`,
             logo: { "@type": "ImageObject", url: `${baseUrl}/logo.png` },
           },
@@ -107,7 +107,7 @@ export default async function BlogPage() {
           "@context": "https://schema.org",
           "@type": "BreadcrumbList",
           itemListElement: [
-            { "@type": "ListItem", position: 1, name: "BONUSLY", item: `${baseUrl}/` },
+            { "@type": "ListItem", position: 1, name: "ZISKLY", item: `${baseUrl}/` },
             { "@type": "ListItem", position: 2, name: "Blog", item: canonical },
           ],
         }}
@@ -118,7 +118,7 @@ export default async function BlogPage() {
       <header className="mt-2 mb-8 sm:mb-10">
         <div className="inline-flex items-center gap-2 rounded-full bg-green/10 px-3.5 py-1.5 text-xs font-semibold text-green-dark mb-4">
           <span className="flex h-2 w-2 rounded-full bg-green animate-pulse" />
-          BONUSLY Magazín
+          ZISKLY Magazín
         </div>
         <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-navy tracking-tight">
           Průvodci, srovnání a ověřené návody
@@ -138,7 +138,7 @@ export default async function BlogPage() {
       <section className="mt-16 rounded-3xl bg-gradient-to-br from-navy via-navy-light to-navy p-8 sm:p-12 text-white shadow-xl relative overflow-hidden">
         <div className="relative z-10 max-w-2xl mx-auto text-center">
           <span className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-xs font-semibold text-green mb-4 border border-white/10">
-            ✉️ BONUSLY Newsletter
+            ✉️ ZISKLY Newsletter
           </span>
           <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-white mb-3">
             Nenechte si ujít žádný nový bonus a návod

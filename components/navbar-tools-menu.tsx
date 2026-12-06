@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { BONUSLY_TOOLS } from "@/lib/tools-data";
+import { ZISKLY_TOOLS } from "@/lib/tools-data";
 
 export function NavbarToolsMenu() {
   const [open, setOpen] = useState(false);
@@ -107,7 +107,7 @@ export function NavbarToolsMenu() {
           <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-2xl">
             <div className="flex items-center justify-between pb-2.5 mb-2.5 border-b border-slate-100">
               <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400">
-                Finanční kalkulačky ({BONUSLY_TOOLS.length})
+                Finanční kalkulačky ({ZISKLY_TOOLS.length})
               </span>
               <Link
                 href="/nastroje"
@@ -119,7 +119,7 @@ export function NavbarToolsMenu() {
             </div>
 
             <ul className="space-y-1">
-              {BONUSLY_TOOLS.map((tool) => (
+              {ZISKLY_TOOLS.map((tool) => (
                 <li key={tool.id}>
                   <Link
                     href={tool.href}

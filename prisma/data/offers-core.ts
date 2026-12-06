@@ -552,12 +552,12 @@ Aby vznikl nárok na kompletní kombinovanou odměnu **1 000 + 300 Kč**, vyžad
     name: "Revolut",
     categorySlug: "banky",
     shortDescription:
-      "Globální finanční superaplikace se směnou 30+ měn za mezibankovní kurzy, jednorázovými kartami, RevPoints a odměnou od BONUSLY.",
+      "Globální finanční superaplikace se směnou 30+ měn za mezibankovní kurzy, jednorázovými kartami, RevPoints a odměnou od ZISKLY.",
     description: `
 **Revolut** je nejoblíbenější cestovatelská a platební aplikace v Evropě. Umožňuje platit v zahraničí i na zahraničních e-shopech bez nevýhodných bankovních přirážek, chránit online nákupy jednorázovými virtuálními kartami a sbírat věrnostní body **RevPoints** směnitelné za letecké míle či slevy na ubytování.
 
-### Speciální odměna do peněženky BONUSLY
-Když se přihlásíte do svého účtu na BONUSLY a založíte si Revolut přes náš odkaz a splníte všechny podmínky níže, získáte **peněžitou odměnu do vaší BONUSLY peněženky**!
+### Speciální odměna do peněženky ZISKLY
+Když se přihlásíte do svého účtu na ZISKLY a založíte si Revolut přes náš odkaz a splníte všechny podmínky níže, získáte **peněžitou odměnu do vaší ZISKLY peněženky**!
 
 ### Přesné podmínky pro získání odměny krok za krokem
 1. **Zaregistrujte se přes náš odkaz** níže a ověřte svou totožnost v aplikaci Revolut.
@@ -569,7 +569,7 @@ Když se přihlásíte do svého účtu na BONUSLY a založíte si Revolut přes
 Věrnostní program Revolutu umožňuje automaticky sbírat body z každé platby kartou a proměnit je v letecké míle (Avios, Flying Blue aj.) nebo slevy na pobyty a zážitky přímo v aplikaci.
     `.trim(),
     logo: "/logos/revolut.svg",
-    bonus: "Odměna od BONUSLY + nejlepší kurzy měn",
+    bonus: "Odměna od ZISKLY + nejlepší kurzy měn",
     bonusDescription:
       "Založte Revolut přes náš odkaz, dobijte účet, proveďte 3 platby min. 100 Kč a objednejte fyzickou kartu — získáte odměnu do peněženky.",
     ctaLabel: "Založit Revolut a získat odměnu",
@@ -584,7 +584,7 @@ Věrnostní program Revolutu umožňuje automaticky sbírat body z každé platb
       "Směna více než 30 měn za mezibankovní kurzy ve všední dny",
       "Jednorázové virtuální karty pro maximální bezpečnost na internetu",
       "Věrnostní program RevPoints a okamžité platby mezi přáteli",
-      "Přímá peněžitá odměna od BONUSLY po splnění podmínek",
+      "Přímá peněžitá odměna od ZISKLY po splnění podmínek",
     ],
     cons: [
       "O víkendu účtuje standardní tarif 1% přirážku za směnu měn",
@@ -601,7 +601,7 @@ Věrnostní program Revolutu umožňuje automaticky sbírat body z každé platb
     verified: true,
     seoTitle: "Revolut recenze 2026: Bonus a RevPoints",
     seoDescription:
-      "Založte si Revolut přes náš odkaz, proveďte 3 platby min. 100 Kč, objednejte kartu a získejte odměnu od BONUSLY. Recenze kurzů a RevPoints.",
+      "Založte si Revolut přes náš odkaz, proveďte 3 platby min. 100 Kč, objednejte kartu a získejte odměnu od ZISKLY. Recenze kurzů a RevPoints.",
     faq: [
       {
         question: "Jaké platby se počítají do podmínky 3 plateb po 100 Kč u Revolutu?",

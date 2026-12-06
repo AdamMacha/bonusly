@@ -1,12 +1,12 @@
 import Link from "next/link";
-import { BONUSLY_TOOLS } from "@/lib/tools-data";
+import { ZISKLY_TOOLS } from "@/lib/tools-data";
 
 interface ToolCrossLinksProps {
   currentToolId: string;
 }
 
 export function ToolCrossLinks({ currentToolId }: ToolCrossLinksProps) {
-  const otherTools = BONUSLY_TOOLS.filter((tool) => tool.id !== currentToolId);
+  const otherTools = ZISKLY_TOOLS.filter((tool) => tool.id !== currentToolId);
 
   return (
     <section className="mt-16 pt-10 border-t border-slate-200" aria-labelledby="other-tools-heading">
@@ -16,7 +16,7 @@ export function ToolCrossLinks({ currentToolId }: ToolCrossLinksProps) {
             Další finanční nástroje a kalkulačky
           </h2>
           <p className="mt-1 text-sm text-slate-500">
-            Všechny kalkulačky BONUSLY zdarma, bez registrace a podle aktuálních pravidel 2026.
+            Všechny kalkulačky ZISKLY zdarma, bez registrace a podle aktuálních pravidel 2026.
           </p>
         </div>
         <Link

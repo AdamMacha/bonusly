@@ -17,11 +17,11 @@ export interface ArticleSeed {
 
 export const SEO_ARTICLES: ArticleSeed[] = [
   {
-    slug: "jak-si-privydelat-na-vanocni-darky-diky-bonusly",
-    title: "Jak si přivydělat na vánoční dárky v roce 2026 díky BONUSLY (návod až na 7 000+ Kč)",
+    slug: "jak-si-privydelat-na-vanocni-darky-diky-ziskly",
+    title: "Jak si přivydělat na vánoční dárky v roce 2026 díky ZISKLY (návod až na 7 000+ Kč)",
     seoTitle: "Jak si přivydělat na vánoční dárky 2026 (7 000+ Kč)",
     seoDescription:
-      "Nechcete si na Vánoce půjčovat? Zjistěte, jak si díky BONUSLY legálně přivydělat 5 000 až 10 000 Kč z bankovních bonusů, cashbacku 50/50 a slevových kódů.",
+      "Nechcete si na Vánoce půjčovat? Zjistěte, jak si díky ZISKLY legálně přivydělat 5 000 až 10 000 Kč z bankovních bonusů, cashbacku 50/50 a slevových kódů.",
     excerpt:
       "Průměrná česká domácnost utratí za vánoční dárky přes 10 000 Kč. Ukážeme vám ověřený a bezpečný plán, jak většinu tohoto rozpočtu pokrýt z bankovních bonusů za účty zdarma, 50/50 cashbacku na samotné dárky a rychlého přivýdělku — bez jediné půjčky.",
     featuredImage: "/blog/vanocni-darky-bonusy-2026.jpg",
@@ -38,12 +38,12 @@ export const SEO_ARTICLES: ArticleSeed[] = [
       "bankovní bonusy vánoce",
       "cashback na vánoční dárky",
       "slevové kódy vánoce 2026",
-      "bonusly cashback",
+      "ziskly cashback",
       "jak ušetřit na vánočních dárcích",
     ],
     content: `Vánoce jsou každoročně největší jednorázovou zátěží pro rodinný rozpočet. Podle průzkumů utratí průměrný Čech za vánoční dárky, stromek a sváteční nákupy **8 000 až 13 000 Kč** — a bohužel stále velké procento lidí sahá po nevýhodných spotřebitelských půjčkách nebo nákupech na splátky s vysokým RPSN.
 
-Přitom existuje mnohem chytřejší a 100% legální cesta, jak si na dárky během pár týdnů **přivydělat z pohodlí domova** a navíc výrazně ušetřit přímo při jejich nákupu. Na **BONUSLY** stačí správně zkombinovat tři osvědčené pilíře: **bankovní a registrační bonusy**, **cashback 50/50 + ověřené slevové kódy** a případně **krátký předvánoční přivýdělek**.
+Přitom existuje mnohem chytřejší a 100% legální cesta, jak si na dárky během pár týdnů **přivydělat z pohodlí domova** a navíc výrazně ušetřit přímo při jejich nákupu. Na **ZISKLY** stačí správně zkombinovat tři osvědčené pilíře: **bankovní a registrační bonusy**, **cashback 50/50 + ověřené slevové kódy** a případně **krátký předvánoční přivýdělek**.
 
 V tomto podrobném návodu vám krok za krokem ukážeme, jak si ještě před Štědrým dnem legálně přijít na **5 000 až 12 000 Kč** bez rizika, bez závazků a bez zadlužení.
 
@@ -51,15 +51,15 @@ V tomto podrobném návodu vám krok za krokem ukážeme, jak si ještě před �
 
 Nejdřív si pojďme položit na stůl konkrétní čísla. Všechny níže uvedené nabídky jsou aktuálně ověřené pro rok 2026 a vedení zmíněných bankovních účtů je **zcela zdarma za 0 Kč**:
 
-| Zdroj peněz přes BONUSLY | Potenciální zisk | Časová náročnost | Kdy peníze dorazí |
+| Zdroj peněz přes ZISKLY | Potenciální zisk | Časová náročnost | Kdy peníze dorazí |
 | --- | --- | --- | --- |
 | [Raiffeisenbank Chytrý účet](/nabidky/raiffeisenbank) (kód \`lWcT2P\`) | **až 3 000 Kč** | ~10 minut (BankID) | Postupně po splnění plateb kartou |
 | [mBank mKonto](/nabidky/mbank) (kód \`adamm1863\`) | **1 000 Kč** | ~8 minut online | 100 Kč za prvních 10 plateb kartou |
-| [Revolut + BONUSLY odměna](/nabidky/revolut) | **500 Kč** | ~10 minut v mobilu | Po 3 platbách kartou a ověření |
+| [Revolut + ZISKLY odměna](/nabidky/revolut) | **500 Kč** | ~10 minut v mobilu | Po 3 platbách kartou a ověření |
 | [Investown vstupní bonus](/nabidky/investown) (kód \`0G1ADBC5\`) | **500 Kč** | ~8 minut online | Po první investici od 5 000 Kč |
 | [Tipsport pozvánka](/nabidky/tipsport) (18+) | **až 1 300 Kč** | ~5 minut (BankID) | 300 Kč ihned + 1 000 Kč přes pozvánku |
 | [RB Podnikatelský účet](/nabidky/raiffeisenbank-podnikatelsky-ucet) (pro OSVČ) | **1 000 Kč + cashback** | ~10 minut online | Po aktivaci podnikatelského účtu |
-| **BONUSLY Cashback 50/50 + kupóny na dárky** | **1 000–3 000 Kč** | 1 klik před nákupem | Okamžitá sleva + cashback do peněženky |
+| **ZISKLY Cashback 50/50 + kupóny na dárky** | **1 000–3 000 Kč** | 1 klik před nákupem | Okamžitá sleva + cashback do peněženky |
 | [Wolt kurýr](/nabidky/wolt-kuryr) (2–3 víkendy + kód \`CPCJPUX\`) | **4 000–10 000 Kč** | Flexibilně o víkendu | Výplata každých 14 dní |
 
 > **Rychlý součet pro jednotlivce:** Pouhým založením tří bezplatných bankovních účtů (Raiffeisenbank, mBank, Revolut) a jedné registrace získáte **4 500 až 6 300 Kč**. Pokud to uděláte společně s partnerem nebo partnerkou, bavíme se o **9 000 až 12 600 Kč**, což bez problémů pokryje celé Vánoce!
@@ -76,11 +76,11 @@ Aktuálně nejštědřejší bankovní odměna na českém trhu. Založení pře
 ### 2. mBank mKonto — 1 000 Kč za běžné platby kartou (kód \`adamm1863\`)
 Skvělý druhý krok, který zvládnete za 8 minut. S kódem \`adamm1863\` u [mBank mKonto](/nabidky/mbank) dostanete **100 Kč zpět za každou z prvních 10 plateb kartou** (celkem rovných 1 000 Kč). Klidně si za těchto 10 plateb nakupte drobnosti pod stromeček nebo běžné nákupy v supermarketu — v podstatě dostanete tisícovku zpět do kapsy.
 
-### 3. Revolut — 500 Kč odměna od BONUSLY
-Pokud ještě nemáte účet u [Revolutu](/nabidky/revolut), jeho založení trvá pár minut. Po objednání fyzické karty a provedení 3 běžných plateb získáte odměnu přímo do své BONUSLY peněženky — a kartu navíc využijete na bezpečné jednorázové online platby v zahraničních e-shopech s vánočními dárky.
+### 3. Revolut — 500 Kč odměna od ZISKLY
+Pokud ještě nemáte účet u [Revolutu](/nabidky/revolut), jeho založení trvá pár minut. Po objednání fyzické karty a provedení 3 běžných plateb získáte odměnu přímo do své ZISKLY peněženky — a kartu navíc využijete na bezpečné jednorázové online platby v zahraničních e-shopech s vánočními dárky.
 
 ### 4. Podnikatelé a OSVČ: Extra 1 000 Kč + 500 Kč cashback
-Máte živnostenský list (IČO)? [Raiffeisenbank Podnikatelský účet](/nabidky/raiffeisenbank-podnikatelsky-ucet) nabízí vedení zdarma bez podmínek, 1 000 Kč bonus od banky a jako registrovaný uživatel BONUSLY navíc získáte **500 Kč cashback** do své peněženky.
+Máte živnostenský list (IČO)? [Raiffeisenbank Podnikatelský účet](/nabidky/raiffeisenbank-podnikatelsky-ucet) nabízí vedení zdarma bez podmínek, 1 000 Kč bonus od banky a jako registrovaný uživatel ZISKLY navíc získáte **500 Kč cashback** do své peněženky.
 
 ### 5. Další ověřené odměny (Investown a Tipsport 18+)
 - Pokud máte stranou alespoň 5 000 Kč, které můžete krátkodobě zainvestovat do zajištěných nemovitostních projektů, [Investown](/nabidky/investown) vám s kódem \`0G1ADBC5\` připíše **500 Kč uvítací bonus**.
@@ -90,12 +90,12 @@ Podrobné srovnání všech účtů zdarma najdete v našem velkém žebříčku
 
 ## Pilíř 2: Ušetřete tisíce přímo na vánočních dárcích (Cashback 50/50 + kupóny)
 
-Získat peníze navíc je první polovina úspěchu. Druhá polovina je **neutratit zbytečně moc při samotném nákupu dárků**. Na BONUSLY dnes najdete přes **220 ověřených partnerů a více než 80 platných slevových kódů**, u kterých kombinujete okamžité slevy s naším transparentním **50/50 cashbackem** (přesně polovinu naší partnerské provize vracíme do vaší peněženky).
+Získat peníze navíc je první polovina úspěchu. Druhá polovina je **neutratit zbytečně moc při samotném nákupu dárků**. Na ZISKLY dnes najdete přes **220 ověřených partnerů a více než 80 platných slevových kódů**, u kterých kombinujete okamžité slevy s naším transparentním **50/50 cashbackem** (přesně polovinu naší partnerské provize vracíme do vaší peněženky).
 
 Podívejte se, kolik ušetříte na nejčastějších kategoriích vánočních dárků:
 
 - **Apple a zánovní iPhony:** Na [Jabkolevně.cz](/nabidky/jabkolevne) ušetříte okamžitě **600 Kč** s kódem \`sleva600\` (nákup nad 2 000 Kč bez DPH), na [iPhoneMarket.cz](/nabidky/iphonemarket) získáte **400 Kč dolů** s kódem \`SLEVA400\` a navíc cashback 2 % do peněženky.
-- **Sluchátka a reproduktory:** Na oficiálním e-shopu [JBL.cz](/nabidky/jbl) platí sleva **20 % na nezlevněná sluchátka** + cashback **2,4 %** pro registrované uživatele BONUSLY.
+- **Sluchátka a reproduktory:** Na oficiálním e-shopu [JBL.cz](/nabidky/jbl) platí sleva **20 % na nezlevněná sluchátka** + cashback **2,4 %** pro registrované uživatele ZISKLY.
 - **Parfémy a kosmetika:** Na [Douglas.cz](/nabidky/douglas) dostanete **cashback 3,5 %** z každého nákupu a dva vzorky zdarma. Při nákupu parfémů za 4 000 Kč se vám vrátí 140 Kč zpět.
 - **Šperky a luxusní dárky:** U [Brilianty.cz](/nabidky/brilianty) uplatníte slevový kód \`BF2026\` na **15 % slevu** + **cashback 3,75 %** — u diamantového šperku za 12 000 Kč ušetříte přes 2 200 Kč!
 - **Móda, kabelky a obuv:** Na [eObuv.cz](/nabidky/eobuv) získáte **cashback až 3,5 %**, u českého obchodu [Blaire.cz](/nabidky/blaire) okamžitou slevu **15 % s kódem \`BF15\`**.
@@ -105,12 +105,12 @@ Podívejte se, kolik ušetříte na nejčastějších kategoriích vánočních 
 Všechny aktuální kupóny pohromadě sledujte v sekci [Akce a ověřené slevové kódy](/akce-a-kupony).
 
 ### Jak nepřijít ani o korunu cashbacku?
-Abyste o vrácené peníze z dárků zbytečně nepřišli, před proklikem z BONUSLY na e-shop vždy:
-1. **Přihlaste se do svého účtu na BONUSLY** (zdarma přes e-mail za 15 sekund).
+Abyste o vrácené peníze z dárků zbytečně nepřišli, před proklikem z ZISKLY na e-shop vždy:
+1. **Přihlaste se do svého účtu na ZISKLY** (zdarma přes e-mail za 15 sekund).
 2. **Vypněte AdBlock** a blokátory sledování po dobu nákupu.
 3. **Povolte cookies na webu e-shopu** a dokončete nákup ve stejném okně prohlížeče.
 
-Detailní postup krok za krokem jsme sepsali v průvodci [Jak funguje cashback 50/50 na BONUSLY](/jak-funguje-cashback).
+Detailní postup krok za krokem jsme sepsali v průvodci [Jak funguje cashback 50/50 na ZISKLY](/jak-funguje-cashback).
 
 ## Pilíř 3: Potřebujete na dárky ještě víc? 2 víkendy na rozvozu
 
@@ -127,14 +127,14 @@ Nenechávejte všechno na poslední týden před Štědrým dnem, kdy už bankov
 
 1. **Den 1 (30 minut večer):** Otevřete [Kalkulačku bonusů](/kalkulacka-bonusu), zaškrtněte banky, které ještě nemáte (ideálně Raiffeisenbank + mBank + Revolut) a založte účty online přes BankID.
 2. **Den 2–7 (běžné nákupy):** Aktivujte virtuální karty v Apple Pay / Google Pay a zaplaťte s nimi své běžné nákupy potravin a drobností, abyste co nejdříve splnili podmínku počtu plateb kartou.
-3. **Den 8–12 (nákup vánočních dárků):** Přihlaste se na BONUSLY, projděte si [katalog e-shopů s cashbackem](/nabidky) (zapněte filtr *„💰 Jen s cashbackem“*) a [akce a kupóny](/akce-a-kupony). Nakupte dárky se slevovými kódy a sbírejte 50/50 cashback do peněženky.
+3. **Den 8–12 (nákup vánočních dárků):** Přihlaste se na ZISKLY, projděte si [katalog e-shopů s cashbackem](/nabidky) (zapněte filtr *„💰 Jen s cashbackem“*) a [akce a kupóny](/akce-a-kupony). Nakupte dárky se slevovými kódy a sbírejte 50/50 cashback do peněženky.
 4. **Den 13–14 (volitelný extra boost):** Pokud chcete ještě navýšit rozpočet, přidejte 1–2 odpolední směny jako kurýr nebo nechte si zdarma spočítat levnější pojištění u [ČSOB Pojišťovny](/nabidky/csob-pojistovna) (k pojištění majetku získáte 500 Kč Alza poukázku — ideální dárek!).
 
 ## Na co si dát pozor, aby všechno klaplo
 
 - **Pohlídejte si lhůtu pro splnění podmínek:** Banky vyžadují splnění plateb kartou zpravidla do 30 dnů od založení účtu. Vždy platí reálně zaúčtované platby (vyhněte se dobíjení hazardních účtů nebo převodům mezi vlastními kartami).
 - **Nepůjčujte si na dárky:** Vánoční dárky udělají radost jen tehdy, když je nemusíte splácet ještě v létě. Bankovní bonusy a cashback jsou peníze navíc bez úroků a rizika.
-- **Zkontrolujte výjimky cashbacku:** Několik e-shopů (např. Jabkolevně.cz nebo Blaire.cz) podle podmínek programu neumožňuje cashback, ale nabízí silné okamžité slevové kódy v košíku — u každé nabídky na BONUSLY to vidíte jasně označené.
+- **Zkontrolujte výjimky cashbacku:** Několik e-shopů (např. Jabkolevně.cz nebo Blaire.cz) podle podmínek programu neumožňuje cashback, ale nabízí silné okamžité slevové kódy v košíku — u každé nabídky na ZISKLY to vidíte jasně označené.
 
 ## Často kladené otázky
 
@@ -144,24 +144,24 @@ Pokud účty založíte alespoň 3 až 5 týdnů před Štědrým dnem a ihned z
 ### Musím za založené bankovní účty něco platit nebo je rušit?
 Ne. Všechny doporučené běžné účty (Raiffeisenbank Chytrý účet, mBank mKonto, Air Bank, Revolut Standard) mají vedení zdarma za 0 Kč bez povinného minimálního obratu. Můžete si je nechat jako záložní účet nebo spořicí obálku, případně je kdykoliv zdarma zrušit online.
 
-### Kolik reálně ušetřím na vánočních dárcích díky BONUSLY cashbacku?
+### Kolik reálně ušetřím na vánočních dárcích díky ZISKLY cashbacku?
 Při vánočních nákupech v hodnotě 10 000 Kč u partnerských e-shopů s průměrným cashbackem 4 % získáte zpět zhruba 400 Kč v hotovosti do peněženky a dalších 1 000 až 2 500 Kč ušetříte přímo v košíku díky ověřeným slevovým kódům (např. 600 Kč na iPhone, 20 % na JBL nebo 15 % na šperky).
 
 ### Je přivýdělek přes bankovní bonusy legální a musím ho danit?
 Ano, jde o 100% legální marketingové a doporučovací akce bank pod dohledem ČNB. Běžné uvítací bonusy bank bývají buď již zdaněny bankou srážkovou daní, nebo spadají pod zákonný limit ostatních příjmů podle § 10 zákona o daních z příjmů.
 
 ### Funguje cashback i když použiji slevový kód?
-Slevové kódy uvedené přímo u daného partnera na BONUSLY můžete ve většině případů použít. Naopak vložení cizího nepartnerského kódu z jiného webu nebo newsletteru může u některých e-shopů způsobit zamítnutí cashbacku.
+Slevové kódy uvedené přímo u daného partnera na ZISKLY můžete ve většině případů použít. Naopak vložení cizího nepartnerského kódu z jiného webu nebo newsletteru může u některých e-shopů způsobit zamítnutí cashbacku.
 
 ### Co když už mám účet u Raiffeisenbank nebo mBank?
 Nevadí — vyberte si v naší Kalkulačce bonusů jen ty banky a platformy, kde ještě účet nemáte (například Revolut, Investown, Portu, RB Podnikatelský účet pro OSVČ), a zkombinujte je s 50/50 cashbackem při nákupu samotných dárků.`,
   },
   {
-    slug: "jak-si-privydelat-na-dovolenou-v-teple-diky-bonusly",
-    title: "Jak si přivydělat na dovolenou v teple díky BONUSLY: Plán na 15 000 až 25 000 Kč (2026)",
-    seoTitle: "Jak si vydělat na dovolenou v teple díky BONUSLY",
+    slug: "jak-si-privydelat-na-dovolenou-v-teple-diky-ziskly",
+    title: "Jak si přivydělat na dovolenou v teple díky ZISKLY: Plán na 15 000 až 25 000 Kč (2026)",
+    seoTitle: "Jak si vydělat na dovolenou v teple díky ZISKLY",
     seoDescription:
-      "Chcete k moři bez sahání do rezerv? Detailní plán, jak si přes BONUSLY našetřit 15 000 až 25 000 Kč z bankovních bonusů, cashbacku, energií a extra příjmu.",
+      "Chcete k moři bez sahání do rezerv? Detailní plán, jak si přes ZISKLY našetřit 15 000 až 25 000 Kč z bankovních bonusů, cashbacku, energií a extra příjmu.",
     excerpt:
       "Týden u moře v Řecku, Egyptě nebo na Kanárech vyjde dnes zhruba na 15 000 až 25 000 Kč na osobu. Ukážeme vám 60denní strategii, jak si na dovolenou v teple vydělat mimo běžnou výplatu kombinací bankovních bonusů, úspor na domácnosti, 50/50 cashbacku a chytrého přivýdělku.",
     featuredImage: "/blog/dovolena-v-teple-bonusy-2026.jpg",
@@ -179,19 +179,19 @@ Nevadí — vyberte si v naší Kalkulačce bonusů jen ty banky a platformy, kd
       "revolut na dovolenou",
       "bankovní bonusy 2026",
       "cashback na nákupy",
-      "bonusly přivýdělek",
+      "ziskly přivýdělek",
     ],
     content: `Slunce, teplé moře a týden bez pracovních e-mailů — ať už plánujete zimní únik do Egypta, Ománu nebo na Kanárské ostrovy, nebo letní dovolenou v Řecku a Španělsku, realita cen v roce 2026 je jasná: slušná dovolená v teple stojí zhruba **15 000 až 25 000 Kč na osobu**.
 
 Mnoho lidí si kvůli tomu dovolenou buď odřekne, nebo vybere železnou rezervu. Přitom když na to půjdete systematicky **60 až 90 dní předem**, dokážete si celý „fond na moře“ poskládat z peněz, které by jinak zůstaly ležet na stole.
 
-Na **BONUSLY** jsme spočítali kompletní 4krokový plán, který kombinuje **jednorázové bankovní a investiční bonusy**, **úsporu na pravidelných účtech domácnosti**, **roční 50/50 cashback z nákupů** a **krátkodobý flexibilní přivýdělek**. Navíc vám ukážeme, jak na samotné dovolené neprodělat další 2 000 až 3 000 Kč na špatných směnných kurzech.
+Na **ZISKLY** jsme spočítali kompletní 4krokový plán, který kombinuje **jednorázové bankovní a investiční bonusy**, **úsporu na pravidelných účtech domácnosti**, **roční 50/50 cashback z nákupů** a **krátkodobý flexibilní přivýdělek**. Navíc vám ukážeme, jak na samotné dovolené neprodělat další 2 000 až 3 000 Kč na špatných směnných kurzech.
 
 ## Rozpočet dovolené v teple: Kde přesně vezmete 15 000 až 25 000 Kč?
 
 Podívejte se na reálný rozpis pro jednotlivce i pro pár (dvě osoby si bankovní a registrační bonusy mohou posbírat každá zvlášť!):
 
-| Pilíř plánu přes BONUSLY | Zisk (1 osoba) | Zisk (pár / 2 osoby) | Náročnost |
+| Pilíř plánu přes ZISKLY | Zisk (1 osoba) | Zisk (pár / 2 osoby) | Náročnost |
 | --- | --- | --- | --- |
 | **1. Bankovní bonusy** (Raiffeisenbank, mBank, Revolut, OSVČ účet) | **4 500–5 500 Kč** | **9 000–11 000 Kč** | ~30 min online |
 | **2. Investiční a registrační bonusy** (Investown, Ronda, Tipsport 18+) | **1 500–2 300 Kč** | **3 000–4 600 Kč** | ~20 min online |
@@ -208,23 +208,23 @@ Největší chybou při šetření na dovolenou je nechávat peníze na hlavním
 
 1. **[Raiffeisenbank Chytrý účet](/nabidky/raiffeisenbank) (kód \`lWcT2P\`):** Získáte **až 3 000 Kč** jen za online založení přes BankID a běžné platby kartou. Vedení je za 0 Kč.
 2. **[mBank mKonto](/nabidky/mbank) (kód \`adamm1863\`) + [mSpořicí účet Plus](/nabidky/mbank-sporici-ucet):** Získáte **1 000 Kč** (100 Kč za prvních 10 plateb kartou) a navíc perfektní místo, kam ukládat peníze na dovolenou — mSpořicí účet Plus úročí vklady až **4,41 % p.a.**, takže peníze do odletu ještě samy pracují.
-3. **[Revolut](/nabidky/revolut):** Nejdůležitější karta každého cestovatele. Získáte **500 Kč odměnu od BONUSLY** do peněženky a zároveň nejlepší směnné kurzy pro platby v zahraničí.
-4. **[Raiffeisenbank Podnikatelský účet](/nabidky/raiffeisenbank-podnikatelsky-ucet) (pro OSVČ):** Pokud máte IČO, přidáte dalších **1 000 Kč od banky + 500 Kč cashback** z BONUSLY peněženky.
+3. **[Revolut](/nabidky/revolut):** Nejdůležitější karta každého cestovatele. Získáte **500 Kč odměnu od ZISKLY** do peněženky a zároveň nejlepší směnné kurzy pro platby v zahraničí.
+4. **[Raiffeisenbank Podnikatelský účet](/nabidky/raiffeisenbank-podnikatelsky-ucet) (pro OSVČ):** Pokud máte IČO, přidáte dalších **1 000 Kč od banky + 500 Kč cashback** z ZISKLY peněženky.
 
 **Tip pro páry:** Pokud jedete k moři ve dvou, bankovní bonusy platí pro každého nového klienta zvlášť. Jen na Raiffeisenbank, mBank a Revolutu tak dvojice posbírá **9 000 Kč za necelou hodinu čistého času** — to jsou zpáteční letenky do Španělska, Itálie nebo na Kanáry pro oba!
 
 ## Krok 2: Snižte měsíční účty a ušetřené peníze pošlete na letenky (3 000–6 000 Kč)
 
-Většina českých domácností zbytečně přeplácí 300 až 600 Kč měsíčně na starých tarifech, internetu, pojistkách a energiích. Stačí jedna hodina revize a rozdíl pošlete přímo do dovolenkového fondu — navíc u řady partnerů dostanete **vysoký fixní cashback do BONUSLY peněženky**:
+Většina českých domácností zbytečně přeplácí 300 až 600 Kč měsíčně na starých tarifech, internetu, pojistkách a energiích. Stačí jedna hodina revize a rozdíl pošlete přímo do dovolenkového fondu — navíc u řady partnerů dostanete **vysoký fixní cashback do ZISKLY peněženky**:
 
 - **Internet a televize:** Přes [NejPřipojení.cz](/nabidky/nejpripojeni) si zdarma srovnáte nejrychlejší internet na své adrese a při zřízení získáte **cashback až 625 Kč** (u optického internetu [ÚVTnet.cz](/nabidky/uvtnet) rovných **500 Kč cashback**).
-- **Mobilní tarif a domácí internet:** [Vodafone.cz](/nabidky/vodafone) má na BONUSLY akční tarify (např. BezLimitu M za 472 Kč nebo pevný internet za 299 Kč + cashback až 1 000 Kč).
+- **Mobilní tarif a domácí internet:** [Vodafone.cz](/nabidky/vodafone) má na ZISKLY akční tarify (např. BezLimitu M za 472 Kč nebo pevný internet za 299 Kč + cashback až 1 000 Kč).
 - **Pojištění auta, majetku i cestování:** U [ČSOB Pojišťovny](/nabidky/csob-pojistovna) získáte **online slevu až 20 %**, při sjednání pojištění majetku navíc **Alza poukázku 500 Kč** a cashback do peněženky.
 - **Elektřina a plyn:** Nezávazná kalkulace u [E.ON.cz](/nabidky/eon) nebo [innogy.cz](/nabidky/innogy) vás nic nestojí, často srazí roční fakturu o 2 000–4 000 Kč a přihodí **120–150 Kč cashback** už za schválenou poptávku.
 
 ## Krok 3: Cashback 50/50 z běžných nákupů i cestovní výbavy (2 000–4 000 Kč)
 
-Než odletíte k moři, stejně budete nakupovat oblečení, boty, opalovací kosmetiku, kufry, sluchátka do letadla, vitamíny nebo krmivo pro domácí mazlíčky. Pokud se před každým nákupem přihlásíte na BONUSLY a prokliknete se přes některý z **200+ cashback e-shopů**, vracíme vám **přesně 50 % naší provize** zpět v korunách:
+Než odletíte k moři, stejně budete nakupovat oblečení, boty, opalovací kosmetiku, kufry, sluchátka do letadla, vitamíny nebo krmivo pro domácí mazlíčky. Pokud se před každým nákupem přihlásíte na ZISKLY a prokliknete se přes některý z **200+ cashback e-shopů**, vracíme vám **přesně 50 % naší provize** zpět v korunách:
 
 - **Letní oblečení, sandály a kufry:** [eObuv.cz](/nabidky/eobuv) (cashback až 3,5 %), [Blaire.cz](/nabidky/blaire) (cestovní tašky a batohy se slevou 15 % s kódem \`BF15\`), [Lounge by Zalando](/nabidky/lounge-by-zalando) (slevy až 75 % na značkovou módu).
 - **Opalovací krémy a kosmetika:** [Douglas.cz](/nabidky/douglas) (cashback 3,5 %), [Myprotein](/nabidky/myprotein-cz-sk) (sleva 42 % s kódem \`MP42EHUB\` + cashback 4 %).
@@ -253,8 +253,8 @@ Vydělat si na dovolenou je jedna věc, ale zbytečně o tisíce korun nepřijí
 
 - **Týden 1–2:** Založte bankovní účty zdarma (Raiffeisenbank, mBank + mSpořicí účet 4,41 %, Revolut), aktivujte karty v mobilu a začněte plnit podmínky plateb. Nastavte si na spořicím účtu cíl „Dovolená 2026“.
 - **Týden 3–4:** Zkontrolujte tarif, internet, pojištění a energie přes sekci [Energie, Pojištění & Tarify](/kategorie/pojisteni-a-sluzby). Ušetřené peníze i připsané bonusy pošlete na spořicí účet.
-- **Týden 5–6:** Přihlaste se na BONUSLY před každým online nákupem a případně přidejte 2 víkendy přivýdělku na Woltu.
-- **Týden 7–8:** Připsané odměny a cashback z BONUSLY peněženky si vyplaťte na účet, směňte eura na Revolutu a rezervujte letenky i ubytování!
+- **Týden 5–6:** Přihlaste se na ZISKLY před každým online nákupem a případně přidejte 2 víkendy přivýdělku na Woltu.
+- **Týden 7–8:** Připsané odměny a cashback z ZISKLY peněženky si vyplaťte na účet, směňte eura na Revolutu a rezervujte letenky i ubytování!
 
 ## Často kladené otázky
 
@@ -265,26 +265,26 @@ Bez nutnosti měnit práci si jednotlivec jen z bankovních bonusů, investičn�
 Dlouhodobě nejlépe vychází kombinace karty **Revolut** (mezibankovní kurzy ve všední dny, jednorázové virtuální karty pro bezpečné rezervace hotelů a aut, bezplatné výběry do limitu) a záložní debetní karty od české banky (např. Raiffeisenbank nebo mBank).
 
 ### Vyplatí se si na dovolenou vzít půjčku?
-Rozhodně ne. Půjčka na dovolenou je jeden z nejhorších finančních návyků — po týdnu u moře ji splácíte další rok s úroky. Mnohem lepší je využít bankovní bonusy a cashback na BONUSLY, které vám přinesou peníze zdarma a bez rizika.
+Rozhodně ne. Půjčka na dovolenou je jeden z nejhorších finančních návyků — po týdnu u moře ji splácíte další rok s úroky. Mnohem lepší je využít bankovní bonusy a cashback na ZISKLY, které vám přinesou peníze zdarma a bez rizika.
 
-### Jak dlouho trvá schválení cashbacku v BONUSLY peněžence?
+### Jak dlouho trvá schválení cashbacku v ZISKLY peněžence?
 Transakce z e-shopů synchronizujeme automaticky každých 30 minut, takže svůj nákup vidíte v peněžence téměř okamžitě. Samotné schválení a uvolnění k výplatě trvá podle podmínek konkrétního e-shopu zpravidla 30 až 50 dní (po uplynutí lhůty na vrácení zboží). Proto je ideální sbírat cashback s předstihem 2–3 měsíců před dovolenou.
 
-### Můžu na BONUSLY sbírat bonusy společně s partnerem?
-Ano! Každá zletilá osoba s vlastním občanským průkazem a BankID má nárok na vlastní uvítací bankovní bonusy i vlastní BONUSLY cashback peněženku. Pro páry a rodiny je to nejrychlejší způsob, jak zdvojnásobit výtěžek na společnou dovolenou.
+### Můžu na ZISKLY sbírat bonusy společně s partnerem?
+Ano! Každá zletilá osoba s vlastním občanským průkazem a BankID má nárok na vlastní uvítací bankovní bonusy i vlastní ZISKLY cashback peněženku. Pro páry a rodiny je to nejrychlejší způsob, jak zdvojnásobit výtěžek na společnou dovolenou.
 
 ### Kde si spočítám, na kolik přesně dosáhnu já?
 Použijte naši bezplatnou [Kalkulačku bonusů a cashbacku 2026](/kalkulacka-bonusu), kde zaškrtnete jen ty banky a nabídky, které ještě nemáte, a přidáte svou běžnou měsíční útratu v e-shopech.`,
   },
   {
-    slug: "jak-si-vydelat-na-gta-6-diky-bonusly",
-    title: "Jak si vydělat na GTA 6 (a klidně i PS5) díky BONUSLY: Kompletní návod 2026",
-    seoTitle: "Jak si vydělat na GTA 6 zdarma díky BONUSLY (2026)",
+    slug: "jak-si-vydelat-na-gta-6-diky-ziskly",
+    title: "Jak si vydělat na GTA 6 (a klidně i PS5) díky ZISKLY: Kompletní návod 2026",
+    seoTitle: "Jak si vydělat na GTA 6 zdarma díky ZISKLY (2026)",
     seoDescription:
-      "Kolik bude stát GTA 6 v ČR a jak si na hru (nebo celou konzoli PS5/Xbox) legálně vydělat za jeden večer? Ověřený plán s bankovními bonusy a cashbackem BONUSLY.",
+      "Kolik bude stát GTA 6 v ČR a jak si na hru (nebo celou konzoli PS5/Xbox) legálně vydělat za jeden večer? Ověřený plán s bankovními bonusy a cashbackem ZISKLY.",
     excerpt:
-      "Grand Theft Auto VI je nejočekávanější hrou dekády — a levná rozhodně nebude. Ukážeme vám 100% legální návod, jak si přes BONUSLY vydělat 2 500 Kč na samotné GTA 6 během jediného večera, nebo až 15 000 Kč na celou novou konzoli PS5 / Xbox Series X a herní sluchátka.",
-    featuredImage: "/blog/jak-vydelat-na-gta6-bonusly.jpg",
+      "Grand Theft Auto VI je nejočekávanější hrou dekády — a levná rozhodně nebude. Ukážeme vám 100% legální návod, jak si přes ZISKLY vydělat 2 500 Kč na samotné GTA 6 během jediného večera, nebo až 15 000 Kč na celou novou konzoli PS5 / Xbox Series X a herní sluchátka.",
+    featuredImage: "/blog/jak-vydelat-na-gta6-ziskly.jpg",
     categorySlug: "bonusy",
     authorSlug: "adam-macha",
     offerSlug: "raiffeisenbank",
@@ -299,17 +299,17 @@ Použijte naši bezplatnou [Kalkulačku bonusů a cashbacku 2026](/kalkulacka-bo
       "gta vi cena",
       "peníze na hry online legálně",
       "bankovní bonusy pro studenty 18+",
-      "bonusly gta 6",
+      "ziskly gta 6",
     ],
     content: `**Grand Theft Auto VI (GTA 6)** je bez nadsázky největší událostí v historii herního průmyslu. Návrat do Vice City ale nebude zadarmo — herní vydavatelé posunuli ceny AAA titulů nahoru a pokud k tomu potřebujete ještě novou generaci konzole (PlayStation 5 nebo Xbox Series X), pořádný monitor nebo sluchátka, snadno se dostanete na částku **od 2 200 Kč až po 15 000+ Kč**.
 
-Dobrá zpráva? Nemusíte kvůli tomu klikat na podvodné „generátory GTA 6 klíčů“, vyplňovat nekonečné dotazníky za 5 korun ani brát peníze z běžné výplaty či kapesného. Pokud je vám alespoň **18 let**, ukážeme vám, jak si přes **BONUSLY** vyděláte na samotné **GTA 6 během jednoho večera** — a pokud chcete, poskládáte si i na celou novou **PS5**.
+Dobrá zpráva? Nemusíte kvůli tomu klikat na podvodné „generátory GTA 6 klíčů“, vyplňovat nekonečné dotazníky za 5 korun ani brát peníze z běžné výplaty či kapesného. Pokud je vám alespoň **18 let**, ukážeme vám, jak si přes **ZISKLY** vyděláte na samotné **GTA 6 během jednoho večera** — a pokud chcete, poskládáte si i na celou novou **PS5**.
 
 ## Kolik bude stát GTA 6 v ČR a jaký rozpočet potřebujete?
 
 Než začneme vydělávat, pojďme si realisticky nastavit cílovou částku podle toho, v jaké situaci jste:
 
-| Herní cíl pro GTA 6 | Odhadovaná cena v ČR | Co přesně potřebujete na BONUSLY |
+| Herní cíl pro GTA 6 | Odhadovaná cena v ČR | Co přesně potřebujete na ZISKLY |
 | --- | --- | --- |
 | **Scénář A:** GTA 6 Standard Edition (PS5 / Xbox) | **2 099–2 499 Kč** | Stačí **1 bankovní účet zdarma** (např. Raiffeisenbank 3 000 Kč) |
 | **Scénář B:** GTA 6 Deluxe / Collector's + PS Plus / Game Pass | **3 500–5 000 Kč** | 2–3 bezplatné bankovní účty (Raiffeisenbank + mBank + Revolut) |
@@ -330,9 +330,9 @@ Nejjednodušší cesta v ČR je [Raiffeisenbank Chytrý účet](/nabidky/raiffei
 - **Výsledek:** Celá hra GTA 6 zaplacená + minimálně 500–900 Kč k dobru na pizzu a drinky na den vydání!
 
 ### Varianta 2: Už Raiffeisenbank máte? Nakombinujte 2–3 rychlé bonusy
-Žádný problém — na BONUSLY máme hned několik dalších ověřených možností za 0 Kč:
+Žádný problém — na ZISKLY máme hned několik dalších ověřených možností za 0 Kč:
 1. **[mBank mKonto](/nabidky/mbank) (kód \`adamm1863\`):** Dostanete **1 000 Kč** (100 Kč zpět za každou z prvních 10 běžných plateb kartou). Založení trvá 8 minut.
-2. **[Revolut](/nabidky/revolut):** Založíte za 10 minut v mobilu, uděláte 3 drobné platby a získáte **500 Kč odměnu od BONUSLY** do své peněženky.
+2. **[Revolut](/nabidky/revolut):** Založíte za 10 minut v mobilu, uděláte 3 drobné platby a získáte **500 Kč odměnu od ZISKLY** do své peněženky.
 3. **[Tipsport bonus 1 300 Kč](/nabidky/tipsport) (pouze 18+):** 300 Kč zdarma ihned za online ověření přes BankID bez nutnosti vkladu + dalších 1 000 Kč přes ověřenou pozvánku. *(Upozornění: Určeno výhradně hráčům 18+, hrajte vždy zodpovědně.)*
 4. **[Investown](/nabidky/investown) (kód \`0G1ADBC5\`):** Pokud si můžete dočasně uložit 5 000 Kč do nemovitostních projektů, dostanete **500 Kč vstupní bonus**.
 
@@ -346,7 +346,7 @@ Hrajete zatím jen na starší PS4 nebo slabším PC a chcete si GTA 6 užít na
 Otevřete naši [Kalkulačku bonusů 2026](/kalkulacka-bonusu) a projděte si všechny nabídky, kde ještě nejste klientem:
 - Raiffeisenbank Chytrý účet (\`lWcT2P\`): **+3 000 Kč**
 - mBank mKonto (\`adamm1863\`): **+1 000 Kč**
-- Revolut (přes BONUSLY): **+500 Kč**
+- Revolut (přes ZISKLY): **+500 Kč**
 - Investown (\`0G1ADBC5\`): **+500 Kč**
 - Tipsport (18+): **+1 300 Kč**
 - Pokud jste OSVČ / student na živnosťák: [RB Podnikatelský účet](/nabidky/raiffeisenbank-podnikatelsky-ucet): **+1 000 Kč od banky + 500 Kč cashback**
@@ -362,7 +362,7 @@ Za tři prodloužené víkendy máte na účtu dohromady **15 000 až 19 000 Kč
 
 ## Jak ušetřit i při nákupu herního vybavení a elektroniky (Cashback 50/50)
 
-Když už budete kupovat herní příslušenství, sluchátka nebo novou techniku, nezapomeňte si před nákupem zapnout **BONUSLY cashback 50/50** (polovinu partnerské provize vracíme do vaší peněženky):
+Když už budete kupovat herní příslušenství, sluchátka nebo novou techniku, nezapomeňte si před nákupem zapnout **ZISKLY cashback 50/50** (polovinu partnerské provize vracíme do vaší peněženky):
 
 - **Herní sluchátka a zvuk pro Vice City:** Na oficiálním e-shopu [JBL.cz](/nabidky/jbl) (řada JBL Quantum) získáte **slevu 20 % na nezlevněná sluchátka** a navíc **cashback 2,4 %** do své peněženky.
 - **Výkonné telefony a příslušenství:** Na [Jabkolevně.cz](/nabidky/jabkolevne) ušetříte **600 Kč** s kódem \`sleva600\`, na [iPhoneMarket.cz](/nabidky/iphonemarket) **400 Kč** s kódem \`SLEVA400\` + **2 % cashback**.
@@ -377,19 +377,19 @@ S blížícím se vydáním GTA 6 zaplavují YouTube, TikTok i Discord podvodné
 
 1. Žádný funkční „generátor klíčů“ pro PlayStation Store, Xbox ani Steam neexistuje.
 2. Soubory označené jako „GTA 6 Beta / Crack“ téměř vždy obsahují **infostealer malware**, který vám vykrade Discord, Steam účet, e-mail i uložené platební karty.
-3. Na rozdíl od pochybných „survey“ webů jsou **bankovní bonusy a affiliate cashback na BONUSLY 100% legální finanční odměny** od velkých regulovaných institucí (Raiffeisenbank, mBank, Revolut, ČSOB), za které si koupíte originální kopii GTA 6 přímo v oficiálním obchodě.
+3. Na rozdíl od pochybných „survey“ webů jsou **bankovní bonusy a affiliate cashback na ZISKLY 100% legální finanční odměny** od velkých regulovaných institucí (Raiffeisenbank, mBank, Revolut, ČSOB), za které si koupíte originální kopii GTA 6 přímo v oficiálním obchodě.
 
 ## Rychlý herní checklist: Jak mít peníze připravené včas
 
 1. **Spočítejte si svůj cíl** v [Kalkulačce bonusů 2026](/kalkulacka-bonusu) (2 500 Kč na hru vs. 15 000 Kč na hru + PS5).
 2. **Založte 1–3 účty zdarma** hned teď — nečekejte na týden vydání, protože banky připisují bonusy typicky během 2 až 6 týdnů po splnění podmínek plateb kartou.
 3. **Odložte připsané bonusy stranou** (například na [mSpořicí účet Plus 4,41 %](/nabidky/mbank-sporici-ucet)), ať je do vydání GTA 6 neutratíte za nic jiného.
-4. **Při nákupu příslušenství nebo předobjednávky** sledujte sekci [Akce a slevové kódy](/akce-a-kupony) a aktivujte cashback v přihlášeném profilu BONUSLY.
+4. **Při nákupu příslušenství nebo předobjednávky** sledujte sekci [Akce a slevové kódy](/akce-a-kupony) a aktivujte cashback v přihlášeném profilu ZISKLY.
 
 ## Často kladené otázky
 
 ### Musím mít 18 let, abych si mohl vydělat na GTA 6 přes bankovní bonusy?
-Ano, pro založení běžného bankovního účtu s uvítacím bonusem (Raiffeisenbank, mBank, Revolut) i pro rozvoz jídla musíte být plnoletí (18+). Pokud je vám méně než 18 let, mohou nabídky na BONUSLY využít vaši rodiče — ušetřené peníze nebo část bonusu vám pak mohou dát na hru k narozeninám či Vánocům.
+Ano, pro založení běžného bankovního účtu s uvítacím bonusem (Raiffeisenbank, mBank, Revolut) i pro rozvoz jídla musíte být plnoletí (18+). Pokud je vám méně než 18 let, mohou nabídky na ZISKLY využít vaši rodiče — ušetřené peníze nebo část bonusu vám pak mohou dát na hru k narozeninám či Vánocům.
 
 ### Můžu bankovní účet po získání bonusu na GTA 6 zase zrušit?
 Ano, žádný z doporučených běžných účtů (Raiffeisenbank Chytrý účet, mBank mKonto, Revolut Standard) nemá vázací dobu ani poplatek za zrušení. Většina lidí si je ale nechává, protože vedení stojí 0 Kč a hodí se třeba jako oddělený účet na herní předplatné nebo cestování.
@@ -403,14 +403,14 @@ Založení jednoho účtu (např. Raiffeisenbank s bonusem až 3 000 Kč) zabere
 ### Kdy je nejlepší začít sbírat bonusy před vydáním GTA 6?
 Ideálně alespoň 1 až 2 měsíce předem. Bankovní bonusy se vyplácejí po splnění podmínek a konci vyhodnocovacího měsíce, takže s drobným předstihem budete mít peníze v klidu připravené na účtu ještě před spuštěním předobjednávek.
 
-### Opravdu za založení účtu přes BONUSLY nic neplatím?
-Neplatíte vůbec nic. BONUSLY je pro uživatele 100% zdarma. Portál je financován z partnerských provizí, a u více než 200 e-shopů a služeb se s vámi o naši provizi dokonce dělíme napůl (50/50 cashback).`,
+### Opravdu za založení účtu přes ZISKLY nic neplatím?
+Neplatíte vůbec nic. ZISKLY je pro uživatele 100% zdarma. Portál je financován z partnerských provizí, a u více než 200 e-shopů a služeb se s vámi o naši provizi dokonce dělíme napůl (50/50 cashback).`,
   },
   {
-    slug: "cashback-na-vanocni-darky-2026-bonusly",
-    title: "Cashback na vánoční dárky 2026: Jak získat zpět až 2 500 Kč z nákupů přes BONUSLY",
+    slug: "cashback-na-vanocni-darky-2026-ziskly",
+    title: "Cashback na vánoční dárky 2026: Jak získat zpět až 2 500 Kč z nákupů přes ZISKLY",
     excerpt:
-      "Do Vánoc zbývají necelé čtyři týdny. Zjistěte, jak přes BONUSLY získat 2 až 20 % cashback zpět z každého vánočního dárku u více než 330 ověřených e-shopů — a navíc ho zkombinovat s prosincovými slevovými kódy.",
+      "Do Vánoc zbývají necelé čtyři týdny. Zjistěte, jak přes ZISKLY získat 2 až 20 % cashback zpět z každého vánočního dárku u více než 330 ověřených e-shopů — a navíc ho zkombinovat s prosincovými slevovými kódy.",
     featuredImage: "/blog/cashback-vanocni-darky-2026.jpg",
     categorySlug: "bonusy",
     authorSlug: "adam-macha",
@@ -423,16 +423,16 @@ Neplatíte vůbec nic. BONUSLY je pro uživatele 100% zdarma. Portál je financo
       "jak ušetřit za vánoční dárky 2026",
       "cashback z nákupu dárků",
       "slevové kódy vánoce 2026",
-      "bonusly cashback vánoce",
+      "ziskly cashback vánoce",
       "vrácení peněz z nákupu e-shop",
     ],
     seoTitle: "Cashback na vánoční dárky 2026: Ušetřete až 2 500 Kč",
     seoDescription:
-      "Získejte zpět 2 až 20 % z každého vánočního dárku přes BONUSLY (50/50 cashback). Přehled TOP e-shopů, slevových kódů na prosinec 2026 a modelový rozpočet.",
+      "Získejte zpět 2 až 20 % z každého vánočního dárku přes ZISKLY (50/50 cashback). Přehled TOP e-shopů, slevových kódů na prosinec 2026 a modelový rozpočet.",
     content: `
 Do Štědrého dne zbývají necelé čtyři týdny a většina českých domácností právě teď řeší, co pořídit pod stromeček — a hlavně kolik to letos bude stát. Průměrná rodina v Česku utratí za vánoční dárky, kosmetiku, hračky a elektroniku mezi **10 000 a 25 000 Kč**. Většina lidí přitom nakoupí napřímo v e-shopech za plnou cenu a nechá ležet na stole stovky až tisíce korun, které by mohla dostat zpět.
 
-Na **BONUSLY.cz** dnes najdete už přes **350 ověřených partnerů** (včetně velkých českých značek jako Vivantis, BAMBULE, Lékárna.cz, inSPORTline, Gorenje, KÄRCHER, Douglas, Martinus nebo iStyle) a u drtivé většiny z nich funguje náš **férový 50/50 cashback** — polovinu z provize, kterou od e-shopu za váš nákup dostaneme, vracíme přímo na váš účet.
+Na **ZISKLY.cz** dnes najdete už přes **350 ověřených partnerů** (včetně velkých českých značek jako Vivantis, BAMBULE, Lékárna.cz, inSPORTline, Gorenje, KÄRCHER, Douglas, Martinus nebo iStyle) a u drtivé většiny z nich funguje náš **férový 50/50 cashback** — polovinu z provize, kterou od e-shopu za váš nákup dostaneme, vracíme přímo na váš účet.
 
 V tomto praktickém vánočním průvodci vám ukážeme:
 - **kolik reálně dostanete zpět** při běžném vánočním rozpočtu 20 000 Kč,
@@ -444,17 +444,17 @@ V tomto praktickém vánočním průvodci vám ukážeme:
 
 Princip je úplně jednoduchý a cena zboží v e-shopu se pro vás nikdy nemění (podrobné vysvětlení najdete na stránce [Jak funguje cashback 50/50](/jak-funguje-cashback)):
 
-1. **Přihlásíte se na BONUSLY.cz** (registrace e-mailem zdarma zabere 15 sekund, bez jakýchkoliv poplatků).
+1. **Přihlásíte se na ZISKLY.cz** (registrace e-mailem zdarma zabere 15 sekund, bez jakýchkoliv poplatků).
 2. **Vyberete si e-shop v katalogu** [Všechny nabídky](/nabidky) (můžete si rovnou zapnout filtr **Jen s cashbackem**) a kliknete na tlačítko pro přechod do obchodu.
-3. **Nakoupíte vánoční dárky úplně běžně** tak, jak jste zvyklí — a po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize** do vaší BONUSLY peněženky, odkud si peníze vyplatíte na bankovní účet.
+3. **Nakoupíte vánoční dárky úplně běžně** tak, jak jste zvyklí — a po potvrzení objednávky partnerem vám automaticky připíšeme **50 % naší provize** do vaší ZISKLY peněženky, odkud si peníze vyplatíte na bankovní účet.
 
-> **Proč se to vyplatí zrovna před Vánocemi?** Během roku nakupujete spíše drobnosti. V prosinci ale pořizujete dražší dárky (parfémy, šperky, elektroniku, hračky, sportovní vybavení, kávovary), takže jediný večer strávený nákupem dárků přes BONUSLY vám snadno vrátí **1 000 až 2 500 Kč zpět**.
+> **Proč se to vyplatí zrovna před Vánocemi?** Během roku nakupujete spíše drobnosti. V prosinci ale pořizujete dražší dárky (parfémy, šperky, elektroniku, hračky, sportovní vybavení, kávovary), takže jediný večer strávený nákupem dárků přes ZISKLY vám snadno vrátí **1 000 až 2 500 Kč zpět**.
 
 ## Modelový vánoční nákup 2026: Kolik peněz dostanete zpět?
 
-Podívejte se na reálný příklad běžné české rodiny, která nakoupí dárky pro partnera, děti, rodiče i domácího mazlíčka v celkové hodnotě **20 500 Kč** (uvedené částky vycházejí z aktuálně ověřených sazeb na BONUSLY k prosinci 2026):
+Podívejte se na reálný příklad běžné české rodiny, která nakoupí dárky pro partnera, děti, rodiče i domácího mazlíčka v celkové hodnotě **20 500 Kč** (uvedené částky vycházejí z aktuálně ověřených sazeb na ZISKLY k prosinci 2026):
 
-| Pro koho dárek | E-shop přes BONUSLY | Útrata | Slevový kód navíc | Váš cashback zpět |
+| Pro koho dárek | E-shop přes ZISKLY | Útrata | Slevový kód navíc | Váš cashback zpět |
 | :--- | :--- | :--- | :--- | :--- |
 | **Parfém & kosmetika pro partnerku** | [Vivantis.cz](/nabidky/vivantis) | 3 500 Kč | \`10VIVA\` (-10 %) | **až 192 Kč** (až 5,5 %) |
 | **Stavebnice & hračky pro děti** | [BAMBULE.cz](/nabidky/bambule) | 3 000 Kč | — | **150 Kč** (5 %) |
@@ -470,7 +470,7 @@ Výsledek? Jen kombinací **okamžitých ověřených kupónů (~2 070 Kč)** a 
 
 ## TOP e-shopy na vánoční dárky s cashbackem (prosinec 2026)
 
-Vybrali jsme ty nejlepší aktivní e-shopy na BONUSLY rozdělené přesně podle toho, pro koho dárky sháníte:
+Vybrali jsme ty nejlepší aktivní e-shopy na ZISKLY rozdělené přesně podle toho, pro koho dárky sháníte:
 
 ### 1. Parfémy, kosmetika a péče o pleť
 - **[Vivantis.cz](/nabidky/vivantis) (cashback až 5,5 %):** Jeden z největších českých e-shopů na parfémy, kosmetiku, hodinky a kabelky. Navíc s ověřenými kódy **\`10VIVA\`** (-10 % extra) a **\`OUTLET30\`** (outlet parfémů a kosmetiky).
@@ -527,22 +527,22 @@ Velký chyták cashback portálů bývá v tom, že když použijete náhodný s
 
 ## Profi trik: Spojte cashback s bankovními bonusy (až +4 500 Kč navíc)
 
-Chcete si letošní Vánoce zafinancovat skoro celé zdarma? Cashback z nákupů dárků můžete zkombinovat s **uvítacími bonusy za bezplatné bankovní účty** (např. [Raiffeisenbank až 3 000 Kč](/nabidky/raiffeisenbank), [mBank 1 000 Kč](/nabidky/mbank) a [Revolut 500 Kč](/nabidky/revolut)) — přesně ty platby, kterými koupíte vánoční dárky přes BONUSLY, vám totiž současně splní i podmínku plateb kartou u nové banky!
+Chcete si letošní Vánoce zafinancovat skoro celé zdarma? Cashback z nákupů dárků můžete zkombinovat s **uvítacími bonusy za bezplatné bankovní účty** (např. [Raiffeisenbank až 3 000 Kč](/nabidky/raiffeisenbank), [mBank 1 000 Kč](/nabidky/mbank) a [Revolut 500 Kč](/nabidky/revolut)) — přesně ty platby, kterými koupíte vánoční dárky přes ZISKLY, vám totiž současně splní i podmínku plateb kartou u nové banky!
 
-Detailní návod, jak si na dárky tímto způsobem během prosince přivydělat, najdete v našem sesterském článku **[Jak si přivydělat na vánoční dárky díky BONUSLY](/blog/jak-si-privydelat-na-vanocni-darky-diky-bonusly)**.
+Detailní návod, jak si na dárky tímto způsobem během prosince přivydělat, najdete v našem sesterském článku **[Jak si přivydělat na vánoční dárky díky ZISKLY](/blog/jak-si-privydelat-na-vanocni-darky-diky-ziskly)**.
 
 ## 5 pravidel, aby se vám vánoční cashback vždy 100 % připsal
 
-1. **Vždy buďte přihlášeni na BONUSLY.cz před proklikem** — jedině tak systém pozná, do které peněženky má odměnu spárovat.
+1. **Vždy buďte přihlášeni na ZISKLY.cz před proklikem** — jedině tak systém pozná, do které peněženky má odměnu spárovat.
 2. **Proklikněte se až těsně před nákupem** a dokončete objednávku v tom samém okně prohlížeče bez odskakování na srovnávače cen (Heureka, Zboží.cz), které by přepsaly affiliate cookie.
 3. **Dočasně vypněte AdBlock / přísné blokování cookies** v prohlížeči pro e-shop, ve kterém nakupujete.
-4. **Používejte jen kódy z BONUSLY** — cizí nepartnerské kupóny (např. z prohlížečových lišt) mohou způsobit zamítnutí cashbacku.
+4. **Používejte jen kódy z ZISKLY** — cizí nepartnerské kupóny (např. z prohlížečových lišt) mohou způsobit zamítnutí cashbacku.
 5. **Neplaťte dárkovými poukazy třetích stran** — u většiny e-shopů se cashback počítá jen z reálně zaplacené částky bez DPH a dopravy.
 
 ## Často kladené otázky
 
-### Stojí používání cashbacku na BONUSLY něco?
-Ne, registrace i používání BONUSLY je 100 % zdarma. Ceny v e-shopech jsou úplně stejné, jako když přijdete napřímo — jen vám z naší partnerské provize vrátíme rovnou polovinu (50/50 cashback).
+### Stojí používání cashbacku na ZISKLY něco?
+Ne, registrace i používání ZISKLY je 100 % zdarma. Ceny v e-shopech jsou úplně stejné, jako když přijdete napřímo — jen vám z naší partnerské provize vrátíme rovnou polovinu (50/50 cashback).
 
 ### Jak poznám, který e-shop cashback podporuje?
 Na stránce [Všechny nabídky](/nabidky) stačí zapnout filtr **Jen s cashbackem**, případně seřadit obchody podle **Nejvyšší cashback (%)**. U každé nabídky vidíte přesnou sazbu v procentech nebo korunách přímo na kartě.
@@ -550,20 +550,20 @@ Na stránce [Všechny nabídky](/nabidky) stačí zapnout filtr **Jen s cashback
 ### Kdy mi přijdou peníze z vánočního cashbacku na účet?
 Proklik evidujeme okamžitě. Samotné schválení cashbacku e-shopem trvá zpravidla 30 až 60 dnů (po uplynutí zákonné lhůty pro vrácení či výměnu vánočního dárku). Jakmile e-shop objednávku potvrdí, částka se vám odemkne k výplatě na bankovní účet — ideální malý povánoční bonus v lednu či únoru!
 
-### Můžu nakoupit dárky přes BONUSLY i na mobilu?
+### Můžu nakoupit dárky přes ZISKLY i na mobilu?
 Ano, cashback funguje na počítači i v mobilním prohlížeči (Chrome, Safari). Jen si dejte pozor, aby vás odkaz na mobilu nepřesměroval do nativní mobilní aplikace obchodu — některé aplikace totiž nepodporují webové cookies. Nákup proto vždy dokončete v mobilním prohlížeči.
 
 ### Co když budu muset nevhodný vánoční dárek vyměnit nebo vrátit?
 Pokud celou objednávku stornujete nebo zboží vrátíte ve 14denní lhůtě, e-shop provizi (a tím i cashback) zamítne. Při částečném vrácení jednoho kusu z větší objednávky se cashback automaticky přepočítá z hodnoty zboží, které jste si ponechali.
 
 ### Lze cashback zkombinovat se slevovým kódem?
-Ano, pokud použijete oficiální partnerský kód uvedený přímo na BONUSLY.cz (například \`SNEHULAK26\` na Trenýrkárně, \`10VIVA\` na Vivantisu nebo \`SLEVA400\` na iPhoneMarketu). Použití nepartnerských kódů z cizích webů může cashback zrušit.`,
+Ano, pokud použijete oficiální partnerský kód uvedený přímo na ZISKLY.cz (například \`SNEHULAK26\` na Trenýrkárně, \`10VIVA\` na Vivantisu nebo \`SLEVA400\` na iPhoneMarketu). Použití nepartnerských kódů z cizích webů může cashback zrušit.`,
   },
   {
     slug: "vanocni-darky-pro-muze-2026-cashback",
     title: "Vánoční dárky pro muže 2026: 18 ověřených tipů, na kterých získáte cashback až 20 %",
     excerpt:
-      "Nevíte, co letos koupit partnerovi, tátovi nebo bratrovi pod stromeček? Připravili jsme 18 nejžádanějších vánočních dárků pro muže pro rok 2026 — s přehledem prosincových slevových kódů a 50/50 cashbacku přes BONUSLY.",
+      "Nevíte, co letos koupit partnerovi, tátovi nebo bratrovi pod stromeček? Připravili jsme 18 nejžádanějších vánočních dárků pro muže pro rok 2026 — s přehledem prosincových slevových kódů a 50/50 cashbacku přes ZISKLY.",
     featuredImage: "/blog/vanocni-darky-pro-muze-2026.jpg",
     categorySlug: "bonusy",
     authorSlug: "adam-macha",
@@ -581,17 +581,17 @@ Ano, pokud použijete oficiální partnerský kód uvedený přímo na BONUSLY.c
     ],
     seoTitle: "Vánoční dárky pro muže 2026: 18 tipů + cashback až 20 %",
     seoDescription:
-      "Nejlepší vánoční dárky pro muže v roce 2026 podle rozpočtu i zájmů (elektro, dílna, móda, rumy, gaming) + aktivní prosincové kódy a 50/50 cashback přes BONUSLY.",
+      "Nejlepší vánoční dárky pro muže v roce 2026 podle rozpočtu i zájmů (elektro, dílna, móda, rumy, gaming) + aktivní prosincové kódy a 50/50 cashback přes ZISKLY.",
     content: `
 Vybrat dárek pro muže, který „nic nepotřebuje“, patří každý prosinec k nejtěžším vánočním úkolům. A když už konečně najdete kvalitní sluchátka, sadu nářadí, značkový parfém nebo herní židli, účet snadno vyskočí na několik tisíc korun.
 
-Právě u dárků pro muže se ale nejvíc vyplatí nakoupit chytře přes **BONUSLY.cz** — u všech 18 ověřených e-shopů v tomto průvodci totiž kromě aktuálních prosincových slevových kódů dostanete **50 % z naší partnerské provize zpět jako cashback** přímo na svůj účet (více na stránce [Jak funguje cashback 50/50](/jak-funguje-cashback)).
+Právě u dárků pro muže se ale nejvíc vyplatí nakoupit chytře přes **ZISKLY.cz** — u všech 18 ověřených e-shopů v tomto průvodci totiž kromě aktuálních prosincových slevových kódů dostanete **50 % z naší partnerské provize zpět jako cashback** přímo na svůj účet (více na stránce [Jak funguje cashback 50/50](/jak-funguje-cashback)).
 
 Níže najdete přehledně rozdělené tipy podle typu obdarovaného i cenového rozpočtu — od drobností do 1 000 Kč až po prémiové dárky, na kterých se vám vrátí stovky korun zpět.
 
 ## Rychlý přehled: Nejlepší dárky pro muže 2026 podle ceny
 
-| Rozpočet | Typ dárku | Ověřený e-shop přes BONUSLY | Kód navíc | Cashback zpět |
+| Rozpočet | Typ dárku | Ověřený e-shop přes ZISKLY | Kód navíc | Cashback zpět |
 | :--- | :--- | :--- | :--- | :--- |
 | **Do 1 000 Kč** | Chilli boxy, degustační rumy, trenýrky | [Hot-chip.cz](/nabidky/hot-chip), [DramRoom.cz](/nabidky/dramroom), [Trenýrkárna.cz](/nabidky/trenyrkarna) | \`vzorek5\`, \`SNEHULAK26\` | **2,25–10 %** |
 | **1 000 – 3 000 Kč** | MagSafe nabíječky, nože, knihy, parfémy | [Cubenest.cz](/nabidky/cubenest), [Mikov.cz](/nabidky/mikov), [Vivantis.cz](/nabidky/vivantis), [Martinus.cz](/nabidky/martinus) | \`OUTLET30\` | **2–5,5 %** |
@@ -640,13 +640,13 @@ Pokud hledáte dárek, který nezabere místo na poličce a spolehlivě potěš�
 
 ## Jak na vánočních dárcích pro muže ušetřit maximum (kombinace 3 výhod)
 
-1. **Aktivujte cashback přes BONUSLY:** Přihlaste se zdarma na BONUSLY.cz a proklikněte se na vybraný e-shop přímo z našeho webu. Přehled všech prosincových akcí najdete v sekci [Akce a slevové kódy](/akce-a-kupony).
+1. **Aktivujte cashback přes ZISKLY:** Přihlaste se zdarma na ZISKLY.cz a proklikněte se na vybraný e-shop přímo z našeho webu. Přehled všech prosincových akcí najdete v sekci [Akce a slevové kódy](/akce-a-kupony).
 2. **Zadejte oficiální partnerský kód:** Například u Trenýrkárny (\`SNEHULAK26\`, -26 %), iPhoneMarketu (\`SLEVA400\`, -400 Kč) nebo Počítače24 (\`mamslevu200\` až \`mamslevu600\`) získáte okamžitou slevu v košíku i cashback najednou.
-3. **Spočítejte si celkovou úsporu a přidejte bankovní bonusy:** V [Kalkulačce bonusů a cashbacku](/kalkulacka-bonusu) během 10 sekund uvidíte, kolik vám vrátí samotné vánoční nákupy — a pokud k tomu využijete i náš přehled [Cashback na vánoční dárky 2026](/blog/cashback-na-vanocni-darky-2026-bonusly) nebo [Jak si přivydělat na vánoční dárky](/blog/jak-si-privydelat-na-vanocni-darky-diky-bonusly), zaplatíte si podstatnou část dárků z bonusů.
+3. **Spočítejte si celkovou úsporu a přidejte bankovní bonusy:** V [Kalkulačce bonusů a cashbacku](/kalkulacka-bonusu) během 10 sekund uvidíte, kolik vám vrátí samotné vánoční nákupy — a pokud k tomu využijete i náš přehled [Cashback na vánoční dárky 2026](/blog/cashback-na-vanocni-darky-2026-ziskly) nebo [Jak si přivydělat na vánoční dárky](/blog/jak-si-privydelat-na-vanocni-darky-diky-ziskly), zaplatíte si podstatnou část dárků z bonusů.
 
 ## Často kladené otázky
 
-### Jaký vánoční dárek pro muže má na BONUSLY nejvyšší cashback?
+### Jaký vánoční dárek pro muže má na ZISKLY nejvyšší cashback?
 Nejvyšší procentní cashback mezi dárky pro muže nabízí digitální předplatné **[NordVPN](/nabidky/nordvpn) (20 %)**, dále **[Bushman.cz](/nabidky/bushman) (až 10 %)**, **[Hot-chip.cz](/nabidky/hot-chip) (10 %)** a **[Trenýrkárna.cz](/nabidky/trenyrkarna) (až 7,5 % + kód \`SNEHULAK26\` -26 %)**. V absolutních korunách ale často nejvíce vrátí dražší nákupy jako herní židle, Apple produkty, drony nebo bateriové stanice EcoFlow.
 
 ### Kdy nejpozději objednat vánoční dárky online, aby dorazily do Štědrého dne?
@@ -656,16 +656,16 @@ U českých e-shopů se zbožím skladem doporučujeme objednat nejpozději do *
 Ano, u většiny partnerů se cashback počítá z výsledné zaplacené ceny zboží (bez DPH a dopravy), a to i u akčních dárkových setů, pokud daný obchod nemá ve svých podmínkách konkrétní výjimku.
 
 ### Musím být přihlášený, aby se mi cashback z dárků připsal?
-Ano — před proklikem do e-shopu se vždy přihlaste do svého bezplatného účtu na BONUSLY.cz. Systém pak automaticky spáruje váš proklik s vaší peněženkou a po schválení objednávky e-shopem (obvykle 30–60 dní) si peníze vyplatíte na bankovní účet.
+Ano — před proklikem do e-shopu se vždy přihlaste do svého bezplatného účtu na ZISKLY.cz. Systém pak automaticky spáruje váš proklik s vaší peněženkou a po schválení objednávky e-shopem (obvykle 30–60 dní) si peníze vyplatíte na bankovní účet.
 
 ### Funguje slevový kód SNEHULAK26 na Trenýrkárně současně s cashbackem?
-Ano! Kód \`SNEHULAK26\` je oficiální partnerský kupón pro BONUSLY, takže získáte jak okamžitou 26 % slevu na celý sortiment, tak následný cashback až 7,5 % z výsledné ceny nákupu.`,
+Ano! Kód \`SNEHULAK26\` je oficiální partnerský kupón pro ZISKLY, takže získáte jak okamžitou 26 % slevu na celý sortiment, tak následný cashback až 7,5 % z výsledné ceny nákupu.`,
   },
   {
     slug: "vanocni-darky-pro-zeny-2026-cashback",
     title: "Vánoční dárky pro ženy 2026: 18 ověřených tipů s cashbackem až 10 %",
     excerpt:
-      "Nevíte, co letos nadělit partnerce, mamince, sestře nebo babičce pod stromeček? Přinášíme 18 konkrétních tipů na vánoční dárky pro ženy pro rok 2026 — s platnými prosincovými slevovými kódy až -35 % a 50/50 cashbackem přes BONUSLY.",
+      "Nevíte, co letos nadělit partnerce, mamince, sestře nebo babičce pod stromeček? Přinášíme 18 konkrétních tipů na vánoční dárky pro ženy pro rok 2026 — s platnými prosincovými slevovými kódy až -35 % a 50/50 cashbackem přes ZISKLY.",
     featuredImage: "/blog/vanocni-darky-pro-zeny-2026.jpg",
     categorySlug: "krasa-a-zdravi",
     authorSlug: "adam-macha",
@@ -683,19 +683,19 @@ Ano! Kód \`SNEHULAK26\` je oficiální partnerský kupón pro BONUSLY, takže z
     ],
     seoTitle: "Vánoční dárky pro ženy 2026: 18 tipů + cashback",
     seoDescription:
-      "Nejlepší vánoční dárky pro ženy 2026: parfémy, šperky, kosmetika, móda i knihy. Aktivní slevové kódy na prosinec a 50/50 cashback až 10 % přes BONUSLY.",
+      "Nejlepší vánoční dárky pro ženy 2026: parfémy, šperky, kosmetika, móda i knihy. Aktivní slevové kódy na prosinec a 50/50 cashback až 10 % přes ZISKLY.",
     content: `
 Vybrat vánoční dárek pro ženu, který neskončí zapomenutý na dně skříně, ale skutečně ji potěší a ještě nezruinuje váš prosincový rozpočet, chce trochu plánování. Ať už sháníte dárek pro partnerku, manželku, maminku, sestru nebo nejlepší kamarádku, právě u ženských kategorií — tedy u parfémů, pleťové kosmetiky, šperků, módy a wellness — se před Vánoci utrácí nejvíc.
 
-Dobrá zpráva je, že téměř každou z těchto položek můžete letos pořídit výrazně levněji. Pokud se před nákupem přihlásíte na **BONUSLY.cz** a prokliknete se do vybraného obchodu z našeho katalogu, získáte kromě prosincových akcí i **férový 50/50 cashback** (přesnou polovinu naší partnerské provize vracíme v korunách do vaší peněženky — podrobnosti najdete na stránce [Jak funguje cashback 50/50](/jak-funguje-cashback)).
+Dobrá zpráva je, že téměř každou z těchto položek můžete letos pořídit výrazně levněji. Pokud se před nákupem přihlásíte na **ZISKLY.cz** a prokliknete se do vybraného obchodu z našeho katalogu, získáte kromě prosincových akcí i **férový 50/50 cashback** (přesnou polovinu naší partnerské provize vracíme v korunách do vaší peněženky — podrobnosti najdete na stránce [Jak funguje cashback 50/50](/jak-funguje-cashback)).
 
 V tomto průvodci jsme vybrali **18 nejlepších ověřených e-shopů pro vánoční dárky pro ženy v roce 2026**, rozdělili je podle rozpočtu i vkusu obdarované a přidali konkrétní slevové kódy platné v prosinci.
 
 ## Rozpočet na vánoční dárky pro ženy 2026: Kolik ušetříte?
 
-Než se pustíte do výběru konkrétních obchodů, podívejte se na přehlednou tabulku v korunách. Ukazuje reálné cenové hladiny vánočních dárků pro ženy a to, kolik ušetříte kombinací platných partnerských kódů a 50/50 cashbacku na BONUSLY:
+Než se pustíte do výběru konkrétních obchodů, podívejte se na přehlednou tabulku v korunách. Ukazuje reálné cenové hladiny vánočních dárků pro ženy a to, kolik ušetříte kombinací platných partnerských kódů a 50/50 cashbacku na ZISKLY:
 
-| Cenová kategorie | Osvědčený dárek pro ženu | Ověřený e-shop přes BONUSLY | Kód navíc (prosinec 2026) | Odhad cashbacku zpět |
+| Cenová kategorie | Osvědčený dárek pro ženu | Ověřený e-shop přes ZISKLY | Kód navíc (prosinec 2026) | Odhad cashbacku zpět |
 | :--- | :--- | :--- | :--- | :--- |
 | **Do 1 000 Kč** | Výběrový čaj, čokoláda, kniha, minerály | [Čajová-zahrada.cz](/nabidky/cajova-zahrada), [Moonchocolate.eu](/nabidky/moonchocolate), [Martinus.cz](/nabidky/martinus) | \`Sleva5\` (-5 % od 500 Kč) | **30–60 Kč** (3,5–6 %) |
 | **1 000 – 2 500 Kč** | K-beauty péče, parfémy, domácí pyžamo, kytice | [Kocosbeauty.cz](/nabidky/kocosbeauty), [Vivantis.cz](/nabidky/vivantis), [Trenýrkárna.cz](/nabidky/trenyrkarna), [KvětinyExpres.cz](/nabidky/kvetinyexpres) | \`10VIVA\`, \`SNEHULAK26\`, \`VANOCECJ26\` | **60–190 Kč** (2,5–7,5 %) |
@@ -749,9 +749,9 @@ Pokud obdarovaná ráda sportuje, fotí nebo poslouchá hudbu při práci a běh
 
 ## Prosincové slevové kódy pro ženy, které lze kombinovat s cashbackem
 
-Velkou výhodou BONUSLY je, že všechny kódy uvedené v sekci [Akce a ověřené kupóny](/akce-a-kupony) jsou oficiální partnerské kódy — **nezruší vám nárok na cashback**, takže šetříte dvakrát najednou:
+Velkou výhodou ZISKLY je, že všechny kódy uvedené v sekci [Akce a ověřené kupóny](/akce-a-kupony) jsou oficiální partnerské kódy — **nezruší vám nárok na cashback**, takže šetříte dvakrát najednou:
 
-| E-shop | Partnerský kód | Co s kódem získáte | Platnost kódu | Cashback přes BONUSLY |
+| E-shop | Partnerský kód | Co s kódem získáte | Platnost kódu | Cashback přes ZISKLY |
 | :--- | :--- | :--- | :--- | :--- |
 | **[FOREO](/nabidky/foreo)** | \`BLKDROP35\` | **35 % sleva navíc** na zlevněné | do 31. 12. 2026 | **+ 1,75 %** |
 | **[Trenýrkárna.cz](/nabidky/trenyrkarna)** | \`SNEHULAK26\` | **26 % sleva** na celý sortiment | do 31. 12. 2026 | **+ až 7,5 %** |
@@ -764,13 +764,13 @@ Velkou výhodou BONUSLY je, že všechny kódy uvedené v sekci [Akce a ověřen
 
 ## Jak na vánočních dárcích neprodělat a zaplatit je bez půjčky?
 
-1. **Vždy nakupujte přihlášení:** Před kliknutím na tlačítko *Přejít do obchodu* se přihlaste do svého účtu na BONUSLY.cz, vypněte na chvíli AdBlock a povolte na cílovém e-shopu cookies. Nákup dokončete v tom samém okně prohlížeče.
-2. **Hledáte ještě dárky pro partnera, tátu nebo bratra?** Mrkněte na náš sesterský přehled **[Vánoční dárky pro muže 2026: 18 ověřených tipů s cashbackem](/blog/vanocni-darky-pro-muze-2026-cashback)** nebo na kompletní mapu **[Cashback na vánoční dárky 2026](/blog/cashback-na-vanocni-darky-2026-bonusly)**.
-3. **Nechcete sahat do úspor? Využijte bankovní uvítací bonusy:** Vánoční nákupy můžete platit novou kartou k bezplatnému účtu a získat uvítací bankovní bonus navíc — celý postup krok za krokem popisujeme v návodu **[Jak si přivydělat na vánoční dárky díky BONUSLY](/blog/jak-si-privydelat-na-vanocni-darky-diky-bonusly)**.
+1. **Vždy nakupujte přihlášení:** Před kliknutím na tlačítko *Přejít do obchodu* se přihlaste do svého účtu na ZISKLY.cz, vypněte na chvíli AdBlock a povolte na cílovém e-shopu cookies. Nákup dokončete v tom samém okně prohlížeče.
+2. **Hledáte ještě dárky pro partnera, tátu nebo bratra?** Mrkněte na náš sesterský přehled **[Vánoční dárky pro muže 2026: 18 ověřených tipů s cashbackem](/blog/vanocni-darky-pro-muze-2026-cashback)** nebo na kompletní mapu **[Cashback na vánoční dárky 2026](/blog/cashback-na-vanocni-darky-2026-ziskly)**.
+3. **Nechcete sahat do úspor? Využijte bankovní uvítací bonusy:** Vánoční nákupy můžete platit novou kartou k bezplatnému účtu a získat uvítací bankovní bonus navíc — celý postup krok za krokem popisujeme v návodu **[Jak si přivydělat na vánoční dárky díky ZISKLY](/blog/jak-si-privydelat-na-vanocni-darky-diky-ziskly)**.
 
 ## Často kladené otázky
 
-### Který obchod na dárky pro ženy má na BONUSLY nejvyšší cashback?
+### Který obchod na dárky pro ženy má na ZISKLY nejvyšší cashback?
 Nejvyšší procentní sazbu v módě a doplňcích nabízí **[Bushman.cz](/nabidky/bushman) (až 10 %)**, dále **[Trenýrkárna.cz](/nabidky/trenyrkarna) (až 7,5 % + 26 % kód \`SNEHULAK26\`)**, **[KvětinyExpres.cz](/nabidky/kvetinyexpres) (7,5 % + 15 % kód \`VANOCECJ26\`)** **[Moonchocolate.eu](/nabidky/moonchocolate) (6 %)** a z kosmetiky **[Vivantis.cz](/nabidky/vivantis) (až 5,5 %)**. U šperků pak vyniká **[Eppi.cz](/nabidky/eppi) (5 %)**, kde i jediný dárek vrátí stovky korun.
 
 ### Funguje cashback i při nákupu vánočních dárkových sad a setů?
@@ -782,7 +782,7 @@ Pokud v e-shopu po Vánocích zboží pouze vyměníte za jinou velikost v rámc
 ### Jak dlouho před Štědrým dnem je bezpečné objednat dárky online?
 U zboží skladem doporučujeme objednat nejpozději do **16.–18. prosince 2026**, u šperků vyráběných na zakázku (například gravírování či úprava velikosti prstenu) si nechte rezervu alespoň **2 až 3 týdny**. Pokud objednáváte na poslední chvíli kolem 22.–23. prosince, sáhněte po expresním doručení květin přes **[KvětinyExpres.cz](/nabidky/kvetinyexpres)** nebo po dárkovém poukazu.
 
-### Lze zkombinovat prosincový slevový kód a BONUSLY cashback?
+### Lze zkombinovat prosincový slevový kód a ZISKLY cashback?
 Ano! Všechny slevové kódy uvedené v tomto článku a v sekci [Akce a kupóny](/akce-a-kupony) jsou oficiální partnerské kódy schválené danými e-shopy pro náš portál. Při jejich zadání v košíku získáte okamžitou slevu i následný 50/50 cashback z výsledné ceny.
 
 ### Kdy si budu moct vyplatit cashback z vánočních dárků na svůj účet?
@@ -792,7 +792,7 @@ Samotný proklik a objednávku vidíte v peněžence téměř okamžitě (synchr
     slug: "hracky-a-vanocni-darky-pro-deti-2026-cashback",
     title: "Hračky a vánoční dárky pro děti 2026: 16 tipů pod stromeček s cashbackem až 6 %",
     excerpt:
-      "Nákup vánočních dárků pro děti dokáže před svátky pořádně zatížit rodinný rozpočet. Přinášíme 16 ověřených tipů na hračky, stavebnice, knihy, tvoření i dětskou elektroniku podle věku — s platnými prosincovými kódy a 50/50 cashbackem přes BONUSLY.",
+      "Nákup vánočních dárků pro děti dokáže před svátky pořádně zatížit rodinný rozpočet. Přinášíme 16 ověřených tipů na hračky, stavebnice, knihy, tvoření i dětskou elektroniku podle věku — s platnými prosincovými kódy a 50/50 cashbackem přes ZISKLY.",
     featuredImage: "/blog/hracky-a-vanocni-darky-pro-deti-2026.jpg",
     categorySlug: "nakupy-a-volny-cas",
     authorSlug: "adam-macha",
@@ -805,7 +805,7 @@ Samotný proklik a objednávku vidíte v peněžence téměř okamžitě (synchr
       "hračky pod stromeček cashback",
       "bambule slevový kód a cashback",
       "tipy na hračky pro děti k vánocům",
-      "pompo 4kids cashback bonusly",
+      "pompo 4kids cashback ziskly",
       "vánoční dárky pro teenagery 2026",
     ],
     seoTitle: "Hračky a dárky pro děti 2026: Tipy + cashback 6 %",
@@ -814,15 +814,15 @@ Samotný proklik a objednávku vidíte v peněžence téměř okamžitě (synchr
     content: `
 První adventní neděle je tady a s ní i chvíle, kdy většina českých rodin začíná naplno řešit dopisy Ježíškovi. Ať už doma máte batole, které objevuje první dřevěné kostky, předškoláka píšícího si o velké LEGO, nebo teenagera toužícího po nových bezdrátových sluchátkách, nákup dárků pro děti se snadno vyšplhá na pět až patnáct tisíc korun.
 
-Na rozdíl od impulzivního pobíhání po přeplněných nákupních centrech můžete většinu hraček, kreativních sad, knih i sportovní výbavy objednat z pohodlí domova přes **BONUSLY.cz**. Z každého takového nákupu u našich ověřených partnerů získáte **50 % z naší partnerské provize zpět jako cashback** přímo do své peněženky (podrobnosti si přečtěte v průvodci [Jak funguje cashback 50/50](/jak-funguje-cashback)).
+Na rozdíl od impulzivního pobíhání po přeplněných nákupních centrech můžete většinu hraček, kreativních sad, knih i sportovní výbavy objednat z pohodlí domova přes **ZISKLY.cz**. Z každého takového nákupu u našich ověřených partnerů získáte **50 % z naší partnerské provize zpět jako cashback** přímo do své peněženky (podrobnosti si přečtěte v průvodci [Jak funguje cashback 50/50](/jak-funguje-cashback)).
 
 V tomto velkém předvánočním průvodci jsme vybrali **16 konkrétních a ověřených e-shopů pro děti všech věkových kategorií**, přidali aktuální prosincové akce a spočítali, kolik korun vám rodinný nákup reálně vrátí zpět.
 
 ## Rozpočet na vánoční dárky pro děti 2026: Kolik ušetříte podle věku?
 
-Každý věk má své favority i jinou cenovou hladinu. Podívejte se na orientační tabulku rodinných nákupů v korunách, kde kombinujeme ověřené e-shopy na BONUSLY a aktuální akce platné na přelomu listopadu a prosince 2026:
+Každý věk má své favority i jinou cenovou hladinu. Podívejte se na orientační tabulku rodinných nákupů v korunách, kde kombinujeme ověřené e-shopy na ZISKLY a aktuální akce platné na přelomu listopadu a prosince 2026:
 
-| Věk dítěte | Nejoblíbenější vánoční dárky | Ověřený e-shop přes BONUSLY | Aktuální akce / kód | Odhad cashbacku zpět |
+| Věk dítěte | Nejoblíbenější vánoční dárky | Ověřený e-shop přes ZISKLY | Aktuální akce / kód | Odhad cashbacku zpět |
 | :--- | :--- | :--- | :--- | :--- |
 | **0–3 roky** | Pleny, výživa, první hračky, dřevěné vkládačky, lahve B.BOX | [Feedo.cz](/nabidky/feedo), [MinisterstvoHraček.cz](/nabidky/ministerstvo-hracek), [Lékárna.cz](/nabidky/lekarna) | \`B13BOX\` (-13 %), \`DOPRAVA12\` | **75–180 Kč** (až 3 %) |
 | **4–7 let** | Stavebnice LEGO, panenky, razítka, dětské knihy | [BAMBULE.cz](/nabidky/bambule), [Pompo.cz](/nabidky/pompo), [Aladine.cz](/nabidky/aladine), [4kids.cz](/nabidky/4kids) | prosincové akce | **150–350 Kč** (až 5 %) |
@@ -836,7 +836,7 @@ Každý věk má své favority i jinou cenovou hladinu. Podívejte se na orienta
 Pokud chcete mít jistotu širokého výběru hraček skladem od LEGO, Barbie, Hot Wheels, Schleich nebo Albi Kouzelného čtení, začněte u největších specializovaných obchodů v Česku. Právě tady navíc běží nejštědřejší cashbackové sazby:
 
 - **[BAMBULE.cz](/nabidky/bambule) (cashback 5 %):** Největší česká síť hračkářství nabízí kompletní sortiment od stavebnic LEGO Technic a City přes společenské deskové hry pro celou rodinu až po interaktivní roboty a panenky. Pětiprocentní cashback je v kategorii hraček nadstandardně vysoký — při objednávce za 4 000 Kč dostanete **200 Kč zpět**.
-- **[Pompo.cz](/nabidky/pompo) (cashback 2 %):** Skvělá alternativa ve chvíli, kdy hledáte konkrétní vyprodanou stavebnici nebo limitovanou sérii sběratelských figurek. I při kombinaci s předvánočními cenami vám nákup přes BONUSLY vrátí 2 % zpět do peněženky.
+- **[Pompo.cz](/nabidky/pompo) (cashback 2 %):** Skvělá alternativa ve chvíli, kdy hledáte konkrétní vyprodanou stavebnici nebo limitovanou sérii sběratelských figurek. I při kombinaci s předvánočními cenami vám nákup přes ZISKLY vrátí 2 % zpět do peněženky.
 - **[4kids.cz](/nabidky/4kids) (cashback až 1,75 %):** Oblíbený český e-shop s hračkami, dětským nábytkem do pokojíčku, odrážedly i deskovými hrami. Vyplatí se zejména při větším nákupu na jednom místě, kde ušetříte i na poštovném.
 - **[MinisterstvoHraček.cz](/nabidky/ministerstvo-hracek) (cashback 2,8 %):** Specialista na výraznější dárky, které pod stromečkem okamžitě vzbudí nadšení — od licencovaných elektrických autíček pro malé řidiče až po ručně zpracované dřevěné a Montessori hračky, které vydrží mladším sourozencům.
 
@@ -850,7 +850,7 @@ U nejmenších dětí ocení rodiče kombinaci rozvíjejících hraček a prakti
 
 ## 3. Kreativní tvoření, knihy a školní výbava (4–11 let)
 
-Děti ve školkovém a mladším školním věku milují tvoření rukama, příběhy a vlastní „dospělácké“ vybavení do školy či na kroužky. Tyto obchody nabízejí na BONUSLY jedny z nejvyšších odměn v celé kategorii:
+Děti ve školkovém a mladším školním věku milují tvoření rukama, příběhy a vlastní „dospělácké“ vybavení do školy či na kroužky. Tyto obchody nabízejí na ZISKLY jedny z nejvyšších odměn v celé kategorii:
 
 - **[Aladine.cz](/nabidky/aladine) (cashback 5 %):** Skvělý český obchod s kreativními potřebami pro malé i větší umělce — pěnová razítka, prstové barvy, zažehlovací korálky i sady na malování na textil. S **5 % cashbackem** a prosincovými akcemi snadno poskládáte kreativní box pod stromeček pod 1 000 Kč.
 - **[Davona.cz](/nabidky/davona) (cashback 4 %)** a **[Manumi.cz](/nabidky/manumi) (cashback 2,5 %):** Ráj pro malé tvůrce od 7 let výše. Najdete tu kompletní sady na výrobu náramků z minerálů, svíček, mýdel, scrapbooking nebo malování podle čísel — ideální aktivita na dlouhé vánoční prázdniny bez obrazovek.
@@ -860,7 +860,7 @@ Děti ve školkovém a mladším školním věku milují tvoření rukama, pří
 
 ## 4. Pro větší děti a teenagery (12+ let): Sport, audio a pohoda v pokoji
 
-Jakmile děti vyrostou z klasických hraček, výběr se přesouvá ke sportovnímu vybavení, módě a chytré elektronice. Právě u dražších položek pro teenagery dělá BONUSLY cashback v korunách největší rozdíl:
+Jakmile děti vyrostou z klasických hraček, výběr se přesouvá ke sportovnímu vybavení, módě a chytré elektronice. Právě u dražších položek pro teenagery dělá ZISKLY cashback v korunách největší rozdíl:
 
 - **[JBL.cz](/nabidky/jbl) (cashback 2,4 % + kód \`5hJC8X\`):** Bezdrátová sluchátka nebo voděodolný Bluetooth reproduktor jsou u teenagerů dlouhodobě dárek číslo jedna. Pokud objednáváte ještě do **30. 11. 2026**, nezapomeňte v košíku zadat kód **\`5hJC8X\`**, který sníží cenu všech nezlevněných sluchátek o **20 %** — a k tomu dostanete 2,4 % cashback.
 - **[iStyle.cz](/nabidky/istyle) (cashback až 3,2 %):** Pro starší školáky a studenty, kteří dostávají společný větší dárek od celé rodiny — například iPad do školy, AirPods nebo první Apple Watch SE. U nákupu za 10 000 Kč získáte zpět až **320 Kč**.
@@ -873,18 +873,18 @@ Jakmile děti vyrostou z klasických hraček, výběr se přesouvá ke sportovn�
 
 Aby se vám cashback ze všech objednávek spolehlivě načetl a zbytečně jste nepřišli ani o jednu korunu, držte se před každým nákupem tohoto jednoduchého postupu:
 
-1. **Nejdřív se přihlaste na BONUSLY.cz:** Každý proklik do e-shopu musí začít z vašeho přihlášeného účtu na BONUSLY.cz (jinak systém nepozná, komu odměnu připsat).
-2. **Vypněte AdBlock a povolte cookies:** Blokátory reklam umí zablokovat měřicí cookie mezi BONUSLY a e-shopem. Po prokliku na obchod přijměte na cílovém e-shopu cookies a objednávku dokončete rovnou v tom samém okně prohlížeče.
-3. **Používejte jen ověřené kódy ze sekce [Akce a kupóny](/akce-a-kupony):** Náhodný kupón z cizího slevového agregátu často přepíše partnerské měření a zruší nárok na cashback. Kódy uvedené na BONUSLY (například \`B13BOX\` nebo \`5hJC8X\`) jsou oficiální partnerské kupóny a s cashbackem se sčítají.
-4. **Propojte úsporu s dalšími vánočními průvodci:** Chystáte-li dárky pro celou rodinu, podívejte se i na náš výběr **[Vánoční dárky pro ženy 2026](/blog/vanocni-darky-pro-zeny-2026-cashback)**, **[Vánoční dárky pro muže 2026](/blog/vanocni-darky-pro-muze-2026-cashback)** nebo na velký rozcestník **[Cashback na vánoční dárky 2026](/blog/cashback-na-vanocni-darky-2026-bonusly)**. A pokud chcete část rodinného rozpočtu pokrýt bez sahání do rezerv či půjček, přečtěte si i návod **[Jak si přivydělat na vánoční dárky díky BONUSLY](/blog/jak-si-privydelat-na-vanocni-darky-diky-bonusly)**.
+1. **Nejdřív se přihlaste na ZISKLY.cz:** Každý proklik do e-shopu musí začít z vašeho přihlášeného účtu na ZISKLY.cz (jinak systém nepozná, komu odměnu připsat).
+2. **Vypněte AdBlock a povolte cookies:** Blokátory reklam umí zablokovat měřicí cookie mezi ZISKLY a e-shopem. Po prokliku na obchod přijměte na cílovém e-shopu cookies a objednávku dokončete rovnou v tom samém okně prohlížeče.
+3. **Používejte jen ověřené kódy ze sekce [Akce a kupóny](/akce-a-kupony):** Náhodný kupón z cizího slevového agregátu často přepíše partnerské měření a zruší nárok na cashback. Kódy uvedené na ZISKLY (například \`B13BOX\` nebo \`5hJC8X\`) jsou oficiální partnerské kupóny a s cashbackem se sčítají.
+4. **Propojte úsporu s dalšími vánočními průvodci:** Chystáte-li dárky pro celou rodinu, podívejte se i na náš výběr **[Vánoční dárky pro ženy 2026](/blog/vanocni-darky-pro-zeny-2026-cashback)**, **[Vánoční dárky pro muže 2026](/blog/vanocni-darky-pro-muze-2026-cashback)** nebo na velký rozcestník **[Cashback na vánoční dárky 2026](/blog/cashback-na-vanocni-darky-2026-ziskly)**. A pokud chcete část rodinného rozpočtu pokrýt bez sahání do rezerv či půjček, přečtěte si i návod **[Jak si přivydělat na vánoční dárky díky ZISKLY](/blog/jak-si-privydelat-na-vanocni-darky-diky-ziskly)**.
 
 ## Často kladené otázky
 
-### Který obchod s hračkami má na BONUSLY nejvyšší cashback?
+### Který obchod s hračkami má na ZISKLY nejvyšší cashback?
 Nejvyšší procentní odměnu mezi dětskými obchody aktuálně nabízí BAMBULE.cz a kreativní e-shop Aladine.cz (shodně 5 % cashback), případně Activa.cz (až 5 %) a pro sladké balíčky Moonchocolate.eu (6 %). Z dalších dětských kategorií pak vyniká Dětskéboty.cz, Davona.cz a Olpran.cz se 4 % cashbackem.
 
 ### Platí cashback na BAMBULE.cz a Pompo.cz i na stavebnice LEGO?
-Ano, u obou hračkářství se cashback standardně započítává z výsledné zaplacené ceny objednávky bez DPH a dopravy, včetně stavebnic LEGO, deskových her a akčního zboží. Stačí se před nákupem prokliknout z BONUSLY.cz a nepoužít nepartnerský slevový kód.
+Ano, u obou hračkářství se cashback standardně započítává z výsledné zaplacené ceny objednávky bez DPH a dopravy, včetně stavebnic LEGO, deskových her a akčního zboží. Stačí se před nákupem prokliknout z ZISKLY.cz a nepoužít nepartnerský slevový kód.
 
 ### Jaké prosincové slevové kódy lze na dětské dárky využít hned teď?
 Na Lékárna.cz platí do 9. 12. 2026 kód B13BOX na 13 % slevu na dětské lahve a boxy B.BOX a Jellystone, a do 2. 12. 2026 kód YUMEARTH20 na 20 % slevu na bio bonbony. Na JBL.cz běží do 30. 11. 2026 kód 5hJC8X na 20 % slevu na nezlevněná sluchátka a na Moonchocolate.eu dlouhodobě funguje kód Sleva5 na 5 % slevu nad 500 Kč.
@@ -895,15 +895,15 @@ Pro bezproblémové doručení do Vánoc doporučujeme objednat hračky označen
 ### Co když dítě dostane stejnou hračku dvakrát a budu ji po Vánocích vracet?
 Pokud nerozbalenou hračku vrátíte e-shopu v zákonné lhůtě nebo v rámci prodloužené vánoční výměny a obchod vám vrátí peníze, provize za danou položku se stornuje a cashback se nepřipíše. Jestliže ji ale v obchodě pouze vyměníte za jiné zboží v rámci původní objednávky, většina partnerů cashback ponechá.
 
-### Za jak dlouho uvidím cashback z vánočních nákupů na svém účtu BONUSLY?
-Samotný nákup se ve vaší peněžence na BONUSLY.cz zaznamená obvykle do 30 minut po dokončení objednávky (přes eHUB synchronizaci). Následně běží standardní schvalovací lhůta e-shopu (zpravidla 30 až 60 dní po uplynutí lhůty pro vrácení zboží), po které si peníze můžete vyplatit na bankovní účet.`,
+### Za jak dlouho uvidím cashback z vánočních nákupů na svém účtu ZISKLY?
+Samotný nákup se ve vaší peněžence na ZISKLY.cz zaznamená obvykle do 30 minut po dokončení objednávky (přes eHUB synchronizaci). Následně běží standardní schvalovací lhůta e-shopu (zpravidla 30 až 60 dní po uplynutí lhůty pro vrácení zboží), po které si peníze můžete vyplatit na bankovní účet.`,
   },
   {
     slug: "apple-a-elektronika-pod-stromecek-2026-cashback",
     title:
       "Apple a elektronika pod stromeček 2026: Jak ušetřit tisíce na iPhonu, audiu i spotřebičích",
     excerpt:
-      "Elektronika a produkty Apple patří pod stromečkem k nejdražším vánočním dárkům. Zjistěte, jak v prosinci 2026 ušetřit tisíce korun na iPhonu, AirPodech, sluchátkách JBL, repasovaných noteboocích i domácích spotřebičích díky 50/50 cashbacku a ověřeným slevovým kódům přes BONUSLY.",
+      "Elektronika a produkty Apple patří pod stromečkem k nejdražším vánočním dárkům. Zjistěte, jak v prosinci 2026 ušetřit tisíce korun na iPhonu, AirPodech, sluchátkách JBL, repasovaných noteboocích i domácích spotřebičích díky 50/50 cashbacku a ověřeným slevovým kódům přes ZISKLY.",
     featuredImage: "/blog/apple-a-elektronika-pod-stromecek-2026-cashback.jpg",
     categorySlug: "elektro",
     authorSlug: "adam-macha",
@@ -921,11 +921,11 @@ Samotný nákup se ve vaší peněžence na BONUSLY.cz zaznamená obvykle do 30 
     ],
     seoTitle: "Apple a elektronika pod stromeček 2026: Slevy + cashback",
     seoDescription:
-      "Kupte Apple, sluchátka JBL, repasované notebooky i spotřebiče pod stromeček levněji. Slevové kódy na prosinec 2026 a až 20 % cashback přes BONUSLY.",
+      "Kupte Apple, sluchátka JBL, repasované notebooky i spotřebiče pod stromeček levněji. Slevové kódy na prosinec 2026 a až 20 % cashback přes ZISKLY.",
     content: `
 Elektronika, chytré hodinky, sluchátka a produkty Apple se v českých domácnostech každoročně drží na špici vánočních přání — a zároveň představují nejvyšší položku na prosincovém účtu. Zatímco u drobného dárku za pětistovku znamená pár procent úspory jen desítky korun, u iPhonu, MacBooku, notebooku do školy nebo kuchyňského robota dokáže chytrý postup ušetřit **několik tisíc korun z jediné objednávky**.
 
-Právě dnes, na Cyber Monday 30. listopadu 2026, vrcholí podzimní výprodeje a plynule přecházejí v hlavní předvánoční vlnu nákupů. Pokud před objednávkou projdete přes **BONUSLY.cz**, získáte u partnerů v kategorii Elektro & Apple **férový 50/50 cashback** (polovinu naší partnerské provize vracíme v korunách do vaší peněženky — podrobnosti najdete na stránce [Jak funguje cashback 50/50](/jak-funguje-cashback)) a u vybraných obchodů navíc okamžité prosincové slevové kódy.
+Právě dnes, na Cyber Monday 30. listopadu 2026, vrcholí podzimní výprodeje a plynule přecházejí v hlavní předvánoční vlnu nákupů. Pokud před objednávkou projdete přes **ZISKLY.cz**, získáte u partnerů v kategorii Elektro & Apple **férový 50/50 cashback** (polovinu naší partnerské provize vracíme v korunách do vaší peněženky — podrobnosti najdete na stránce [Jak funguje cashback 50/50](/jak-funguje-cashback)) a u vybraných obchodů navíc okamžité prosincové slevové kódy.
 
 V tomto průvodci najdete přehled ověřených českých e-shopů s elektronikou, přesné částky v korunách, které se vám vrátí, i konkrétní tipy, kdy se vyplatí nový Apple, kdy prověřený zánovní iPhone nebo repasovaný notebook a jak ušetřit na spotřebičích pro celou domácnost.
 
@@ -933,20 +933,20 @@ V tomto průvodci najdete přehled ověřených českých e-shopů s elektroniko
 
 U elektroniky se ceny pohybují v tisících až desítkách tisíc korun, takže i zdánlivě nízké procento dělá v peněžence zásadní rozdíl. Podívejte se na modelové příklady podle vánočního rozpočtu:
 
-| Cenová hladina | Typický vánoční dárek | Ověřený e-shop přes BONUSLY | Kód nebo prosincová akce | Odhad cashbacku zpět |
+| Cenová hladina | Typický vánoční dárek | Ověřený e-shop přes ZISKLY | Kód nebo prosincová akce | Odhad cashbacku zpět |
 | :--- | :--- | :--- | :--- | :--- |
 | **1 000 – 2 500 Kč** | MagSafe nabíječka 3v1, tvrzené sklo, zabezpečení dat | [Cubenest.cz](/nabidky/cubenest), [TvrzenáSkla.eu](/nabidky/tvrzenaskla), [NordVPN](/nabidky/nordvpn) | Dnes 30. 11. na Cubenest slevy až -50 % | **40–450 Kč** (2–20 %) |
 | **2 500 – 6 000 Kč** | Sluchátka JBL, tyčový vysavač, kuchyňské elektro | [JBL.cz](/nabidky/jbl), [Sencor.cz](/nabidky/sencor), [Concept.cz](/nabidky/concept), [Gorenje.cz](/nabidky/gorenje) | \`5hJC8X\` (-20 % dnes), \`MALESPOTREBICE30-AFF\` (-30 %) | **85–220 Kč** (1,5–4 %) |
 | **6 000 – 15 000 Kč** | Zánovní iPhone, repasovaný notebook, wapka, bateriová stanice | [iPhoneMarket.cz](/nabidky/iphonemarket), [Počítače24.cz](/nabidky/pocitace24), [KÄRCHER.cz](/nabidky/karcher), [EcoFlow EU](/nabidky/ecoflow) | \`SLEVA400\` (-400 Kč), \`mamslevu600\` (-600 Kč) | **150–380 Kč** (2–2,5 %) |
 | **15 000 – 35 000 Kč** | Nový iPhone, MacBook Air, iPad Pro, dron DJI | [iStyle.cz](/nabidky/istyle), [DronPro.cz](/nabidky/dronpro) | Výkup na protiúčet Easy Upgrade / ISIC | **350–900+ Kč** (2,4–3,2 %) |
 
-> **Rychlý příklad:** Pořídíte-li zánovní iPhone za 14 000 Kč na iPhoneMarket.cz s kódem **\`SLEVA400\`** (-400 Kč), repasovaný notebook za 11 000 Kč na Počítače24.cz s kódem **\`mamslevu600\`** (-600 Kč) a malý spotřebič za 3 500 Kč (po slevě 30 % s kódem \`MALESPOTREBICE30-AFF\`) na Gorenje.cz, ušetříte okamžitě na slevách přes **2 500 Kč** a k tomu se vám na BONUSLY vrátí zhruba **550 Kč** zpět. Vlastní seznam si spočítejte v [Kalkulačce bonusů a cashbacku](/kalkulacka-bonusu).
+> **Rychlý příklad:** Pořídíte-li zánovní iPhone za 14 000 Kč na iPhoneMarket.cz s kódem **\`SLEVA400\`** (-400 Kč), repasovaný notebook za 11 000 Kč na Počítače24.cz s kódem **\`mamslevu600\`** (-600 Kč) a malý spotřebič za 3 500 Kč (po slevě 30 % s kódem \`MALESPOTREBICE30-AFF\`) na Gorenje.cz, ušetříte okamžitě na slevách přes **2 500 Kč** a k tomu se vám na ZISKLY vrátí zhruba **550 Kč** zpět. Vlastní seznam si spočítejte v [Kalkulačce bonusů a cashbacku](/kalkulacka-bonusu).
 
 ## 1. Apple pod stromeček: Nové kousky, zánovní iPhony i MagSafe doplňky
 
 Produkty Apple mají jednu známou vlastnost — oficiální ceny se před Vánoci prakticky nehýbou. O to větší smysl má nakupovat tam, kde dostanete buď oficiální záruku s cashbackem, nebo výrazně nižší cenu prověřeného zánovního kusu:
 
-- **iStyle.cz (cashback až 3,2 %):** Největší síť prodejen **Apple Premium Partner** v Česku. Pokud chcete darovat zbrusu nový iPhone, MacBook, iPad, Apple Watch nebo AirPods se 100% jistotou oficiální distribuce a autorizovaného servisu, nakupujte přes proklik z BONUSLY. Navíc tu můžete rovnou využít **výkup starého Apple zařízení na protiúčet (Easy Upgrade)** nebo studentské slevy **ISIC/ITIC**.
+- **iStyle.cz (cashback až 3,2 %):** Největší síť prodejen **Apple Premium Partner** v Česku. Pokud chcete darovat zbrusu nový iPhone, MacBook, iPad, Apple Watch nebo AirPods se 100% jistotou oficiální distribuce a autorizovaného servisu, nakupujte přes proklik z ZISKLY. Navíc tu můžete rovnou využít **výkup starého Apple zařízení na protiúčet (Easy Upgrade)** nebo studentské slevy **ISIC/ITIC**.
 - **iPhoneMarket.cz (cashback 2 % + kód \`SLEVA400\`):** Skvělá volba pro teenagery, studenty nebo každého, kdo nechce platit plnou cenu za nejnovější generaci. E-shop prodává důkladně otestované zánovní a použité iPhony se zárukou. S partnerským kódem **\`SLEVA400\`** (platným do **31. 12. 2026** při nákupu nad 2 000 Kč) odečtete rovnou **400 Kč** v košíku a navíc získáte **2 % cashback**.
 - **[Jabkolevně.cz](/nabidky/jabkolevne) (přímá sleva 600 Kč s kódem \`sleva600\`):** Další oblíbený český specialista na nové, rozbalené i zánovní iPhony a Apple příslušenství se zárukou. Tento partner nabízí jeden z nejvyšších přímých kupónů na trhu — po zadání kódu **\`sleva600\`** v košíku dostanete **okamžitou slevu 600 Kč** na jakýkoli nákup nad 2 000 Kč bez DPH (platí až do 31. 12. 2027).
 - **Cubenest.cz (cashback 2 %):** Česká značka, která vyrábí prémiové skládací MagSafe nabíječky 3v1 pro iPhone, Apple Watch i AirPods, hliníkové stojánky a powerbanky. Jako samostatný dárek pod stromeček do 2 000 Kč vypadá skvěle — a pokud nakoupíte ještě dnes **30. 11. 2026**, stihnete na Cubenest vrcholící Black Friday slevy až **50 %** (včetně slevy 900 Kč na skládací nabíječku Qi2.2).
@@ -983,7 +983,7 @@ Chcete-li darovat technologickou špičku nebo potřebujete vyřešit dárek tě
 
 Všechny níže uvedené kódy najdete v naší sekci [Akce a ověřené kupóny](/akce-a-kupony). U partnerů podporujících vrácení peněz se navíc obě výhody sčítají:
 
-| E-shop | Aktivní slevový kód | Výše slevy | Platnost do | Cashback přes BONUSLY |
+| E-shop | Aktivní slevový kód | Výše slevy | Platnost do | Cashback přes ZISKLY |
 | :--- | :--- | :--- | :--- | :--- |
 | **Gorenje.cz** | \`MALESPOTREBICE30-AFF\` | **30 % sleva** na malé spotřebiče | 31. 12. 2026 | **+ 1,5 %** |
 | **JBL.cz** | \`5hJC8X\` | **20 % sleva** na nezlevněná sluchátka | **30. 11. 2026** (jen dnes!) | **+ 2,4 %** |
@@ -995,24 +995,24 @@ Všechny níže uvedené kódy najdete v naší sekci [Akce a ověřené kupóny
 
 ## 4 pravidla, jak u elektroniky nepřijít ani o korunu
 
-1. **Vždy nakupujte přihlášení na BONUSLY.cz:** Přihlaste se, proklikněte se přímo na vybraný e-shop a objednávku dokončete v tom samém okně bez odskakování na cenové srovnávače.
+1. **Vždy nakupujte přihlášení na ZISKLY.cz:** Přihlaste se, proklikněte se přímo na vybraný e-shop a objednávku dokončete v tom samém okně bez odskakování na cenové srovnávače.
 2. **Vypněte AdBlock a povolte cookies:** Blokátory reklam mohou zablokovat měřicí cookie, kvůli které by obchod objednávku nespároval.
-3. **Používejte jen oficiální kódy z BONUSLY:** Nepartnerské kupóny z cizích webů mohou nárok na odměnu zrušit.
-4. **Propojte úsporu s dalšími průvodci:** Mrkněte i na rozcestník [Cashback na vánoční dárky 2026](/blog/cashback-na-vanocni-darky-2026-bonusly), tipy na [Vánoční dárky pro muže 2026](/blog/vanocni-darky-pro-muze-2026-cashback), [Vánoční dárky pro ženy 2026](/blog/vanocni-darky-pro-zeny-2026-cashback) nebo návod [Jak si přivydělat na vánoční dárky díky BONUSLY](/blog/jak-si-privydelat-na-vanocni-darky-diky-bonusly) pomocí uvítacích bankovních bonusů.
+3. **Používejte jen oficiální kódy z ZISKLY:** Nepartnerské kupóny z cizích webů mohou nárok na odměnu zrušit.
+4. **Propojte úsporu s dalšími průvodci:** Mrkněte i na rozcestník [Cashback na vánoční dárky 2026](/blog/cashback-na-vanocni-darky-2026-ziskly), tipy na [Vánoční dárky pro muže 2026](/blog/vanocni-darky-pro-muze-2026-cashback), [Vánoční dárky pro ženy 2026](/blog/vanocni-darky-pro-zeny-2026-cashback) nebo návod [Jak si přivydělat na vánoční dárky díky ZISKLY](/blog/jak-si-privydelat-na-vanocni-darky-diky-ziskly) pomocí uvítacích bankovních bonusů.
 
 ## Často kladené otázky
 
-### Který obchod s Apple produkty a elektronikou má na BONUSLY nejvyšší cashback?
+### Který obchod s Apple produkty a elektronikou má na ZISKLY nejvyšší cashback?
 Nejvyšší procentní sazbu v elektro kategorii nabízí digitální služby NordVPN (20 %) a NordPass (15 %), z fyzické elektroniky pak Smartyhodinky.cz (5 %) a KVelektro.cz (až 5 %). U Apple produktů je nejvýhodnější oficiální iStyle.cz (až 3,2 %) nebo iPhoneMarket.cz (2 % + sleva 400 Kč s kódem \`SLEVA400\`).
 
 ### Platí cashback na iStyle.cz i při využití výkupu na protiúčet nebo studentské slevy?
 Cashback se vždy počítá z konečné ceny reálně zaplacené v e-shopu bez DPH a ceny dopravy. Pokud uplatníte slevu nebo cenu ponížíte výkupním bonusem, e-shop schválí odměnu z výsledné uhrazené částky v dané objednávce.
 
 ### Jaký je rozdíl mezi iPhoneMarket.cz a Jabkolevně.cz při nákupu zánovního iPhonu?
-Oba e-shopy se specializují na prověřené zánovní iPhony se zárukou. Na iPhoneMarket.cz zkombinujete slevu 400 Kč (kód \`SLEVA400\` nad 2 000 Kč) s 2 % odměnou do vaší BONUSLY peněženky. Na Jabkolevně.cz naproti tomu získáte rovnou vyšší okamžitou slevu 600 Kč přímo v košíku po zadání kódu \`sleva600\` (nad 2 000 Kč bez DPH).
+Oba e-shopy se specializují na prověřené zánovní iPhony se zárukou. Na iPhoneMarket.cz zkombinujete slevu 400 Kč (kód \`SLEVA400\` nad 2 000 Kč) s 2 % odměnou do vaší ZISKLY peněženky. Na Jabkolevně.cz naproti tomu získáte rovnou vyšší okamžitou slevu 600 Kč přímo v košíku po zadání kódu \`sleva600\` (nad 2 000 Kč bez DPH).
 
 ### Funguje cashback i při koupi elektroniky na IČO nebo s platbou na prodejně?
-U většiny partnerů je podmínkou dokončení online objednávky přímo v prohlížeči po prokliku z BONUSLY.cz. U objednávek na IČO mohou mít některé obchody omezení, proto nakupujte jako běžný spotřebitel a zkontrolujte detail nabídky.
+U většiny partnerů je podmínkou dokončení online objednávky přímo v prohlížeči po prokliku z ZISKLY.cz. U objednávek na IČO mohou mít některé obchody omezení, proto nakupujte jako běžný spotřebitel a zkontrolujte detail nabídky.
 
 ### Kdy nejpozději objednat elektroniku před Vánoci, aby dorazila do 24. prosince?
 Menší elektroniku, sluchátka, telefony a repasované notebooky skladem objednejte nejpozději do **16.–18. prosince 2026**. U velkých spotřebičů jako lednice či pračky (např. na Gorenje.cz) si nechte rezervu alespoň do **11.–14. prosince 2026**. Digitální dárky typu NordVPN či NordPass doručíte okamžitě i na Štědrý den.
@@ -1025,7 +1025,7 @@ Pokud zboží po svátcích vrátíte a obchod vám vrátí peníze, partnerská
     title:
       "Vánoční dárky pro rodiče a prarodiče 2026: 18 praktických tipů s cashbackem až 7,5 %",
     excerpt:
-      "Vybrat dárek pro rodiče nebo babičku s dědou bývá nejtěžší část Vánoc. Přinášíme 18 ověřených tipů na zdraví, domácnost, knihy, kávu i kvalitní spánek — vše se slevovými kódy na prosinec 2026 a 50/50 cashbackem přes BONUSLY.",
+      "Vybrat dárek pro rodiče nebo babičku s dědou bývá nejtěžší část Vánoc. Přinášíme 18 ověřených tipů na zdraví, domácnost, knihy, kávu i kvalitní spánek — vše se slevovými kódy na prosinec 2026 a 50/50 cashbackem přes ZISKLY.",
     featuredImage: "/blog/vanocni-darky-pro-rodice-a-prarodice-2026-cashback.jpg",
     categorySlug: "zvirata-a-darky",
     authorSlug: "adam-macha",
@@ -1043,19 +1043,19 @@ Pokud zboží po svátcích vrátíte a obchod vám vrátí peníze, partnerská
     ],
     seoTitle: "Dárky pro rodiče a prarodiče 2026: Tipy + cashback",
     seoDescription:
-      "Praktické vánoční dárky pro rodiče i prarodiče na prosinec 2026. Zdraví, káva, knihy a elektro se slevovými kódy až -30 % a cashbackem přes BONUSLY.",
+      "Praktické vánoční dárky pro rodiče i prarodiče na prosinec 2026. Zdraví, káva, knihy a elektro se slevovými kódy až -30 % a cashbackem přes ZISKLY.",
     content: `
 Když se zeptáte rodičů nebo prarodičů, co si přejí pod stromeček, v devíti z deseti případů uslyšíte: *„Nic nepotřebujeme, hlavně ať jste zdraví.“* Právě proto bývá výběr dárků pro mámu, tátu, babičku a dědu nejtěžší částí Vánoc. Místo zbytečných lapačů prachu ale vždy potěší **praktické věci pro zdraví, pohodlnější domácnost, dobrý spánek nebo chvíle u kávy a knihy**.
 
-Začátkem prosince navíc nemusíte platit plné ceny. Přes **BONUSLY.cz** získáte u ověřených českých e-shopů **50/50 cashback** (polovinu partnerské provize vracíme do vaší peněženky — více na [Jak funguje cashback 50/50](/jak-funguje-cashback)) a u vybraných partnerů rovnou uplatníte prosincové slevové kódy.
+Začátkem prosince navíc nemusíte platit plné ceny. Přes **ZISKLY.cz** získáte u ověřených českých e-shopů **50/50 cashback** (polovinu partnerské provize vracíme do vaší peněženky — více na [Jak funguje cashback 50/50](/jak-funguje-cashback)) a u vybraných partnerů rovnou uplatníte prosincové slevové kódy.
 
 Připravili jsme **18 konkrétních tipů na vánoční dárky pro rodiče a prarodiče 2026** od drobností do tisícovky až po společné rodinné dárky.
 
 ## Kolik ušetříte na dárcích pro rodiče a prarodiče? (Rozpočet v Kč)
 
-U rodinných nákupů se jednotlivé položky rychle nasčítají. Podívejte se na reálný modelový rozpočet pro dvě generace — rodiče a prarodiče — při nákupu přes BONUSLY v prosinci 2026:
+U rodinných nákupů se jednotlivé položky rychle nasčítají. Podívejte se na reálný modelový rozpočet pro dvě generace — rodiče a prarodiče — při nákupu přes ZISKLY v prosinci 2026:
 
-| Kategorie dárku | Pro koho se hodí | Ověřený e-shop přes BONUSLY | Prosincová akce / slevový kód | Příklad útraty & odhad cashbacku |
+| Kategorie dárku | Pro koho se hodí | Ověřený e-shop přes ZISKLY | Prosincová akce / slevový kód | Příklad útraty & odhad cashbacku |
 | :--- | :--- | :--- | :--- | :--- |
 | **Zdraví, klouby & imunita** | Babička, děda, rodiče | [Lékárna.cz](/nabidky/lekarna), [KlubZdraví.cz](/nabidky/klubzdravi), [Enori.cz](/nabidky/enori) | \`DYNE20\` (vánoční edice), \`AFFIL5\` (-5 %) | 2 500 Kč → **75–125 Kč zpět** (3–5 %) |
 | **Káva, sypané čaje & víno** | Rodiče, dědeček, babička | [Čajová-zahrada.cz](/nabidky/cajova-zahrada), [vinisto.cz](/nabidky/vinisto), [OceněnáVína.cz](/nabidky/ocenenavina) | \`20-necas\` (-20 % vína), \`alkohol\` (-5 %) | 2 200 Kč → **80–105 Kč zpět** (3–4,8 %) |
@@ -1064,7 +1064,7 @@ U rodinných nákupů se jednotlivé položky rychle nasčítají. Podívejte se
 | **Kuchyně & chytrý úklid** | Celá domácnost rodičů | [Gorenje.cz](/nabidky/gorenje), [Concept.cz](/nabidky/concept), [KÄRCHER.cz](/nabidky/karcher) | \`MALESPOTREBICE30-AFF\` (-30 %) | 6 000 Kč → **150–240 Kč zpět** (1,5–4 %) |
 | **Zdravý spánek & textil** | Rodiče i prarodiče | [TopProstěradla.cz](/nabidky/topprosteradla), [Fajnspánek.cz](/nabidky/fajnspanek) | \`AF8542\` (-6 % nad 10 000 Kč) | 8 000 Kč → **240–560 Kč zpět** (3–7 %) |
 
-> **Tip pro sourozence:** Skládáte-li se na větší dárek (čistič oken, spotřebič nebo matraci), zaplaťte objednávku přes jeden účet na BONUSLY. Celý cashback i sleva z kupónu vám zůstanou pohromadě. Výši odměny si spočítáte v [Kalkulačce bonusů a cashbacku](/kalkulacka-bonusu).
+> **Tip pro sourozence:** Skládáte-li se na větší dárek (čistič oken, spotřebič nebo matraci), zaplaťte objednávku přes jeden účet na ZISKLY. Celý cashback i sleva z kupónu vám zůstanou pohromadě. Výši odměny si spočítáte v [Kalkulačce bonusů a cashbacku](/kalkulacka-bonusu).
 
 ## 1. Zdraví, kloubní výživa a každodenní pohoda (Tipy 1–5)
 
@@ -1107,9 +1107,9 @@ Nejlepší spotřebič pro rodiče je ten, který jim **ušetří fyzickou náma
 
 ## Přehled platných prosincových slevových kódů pro dárky rodičům (2026)
 
-Všechny aktuální kupóny průběžně aktualizujeme na stránce [Akce a ověřené slevové kódy](/akce-a-kupony). U následujících e-shopů se sleva v košíku kombinuje s 50/50 cashbackem na BONUSLY:
+Všechny aktuální kupóny průběžně aktualizujeme na stránce [Akce a ověřené slevové kódy](/akce-a-kupony). U následujících e-shopů se sleva v košíku kombinuje s 50/50 cashbackem na ZISKLY:
 
-| E-shop | Slevový kód | Výše slevy | Platnost do | Cashback přes BONUSLY |
+| E-shop | Slevový kód | Výše slevy | Platnost do | Cashback přes ZISKLY |
 | :--- | :--- | :--- | :--- | :--- |
 | **[Gorenje.cz](/nabidky/gorenje)** | \`MALESPOTREBICE30-AFF\` | **30 % sleva** na malé spotřebiče | 31. 12. 2026 | **+ 1,5 %** |
 | **[Nefertitis.cz](/nabidky/nefertitis)** | \`NCZ20AF\` | **20 % sleva** na celý sortiment | 31. 12. 2026 | **+ 5 %** |
@@ -1122,12 +1122,12 @@ Všechny aktuální kupóny průběžně aktualizujeme na stránce [Akce a ově�
 
 ## Jak nakoupit dárky pro celou rodinu bez ztráty jediné koruny cashbacku
 
-Aby se každá objednávka správně spárovala s vaším účtem na BONUSLY, držte se čtyř jednoduchých zásad:
+Aby se každá objednávka správně spárovala s vaším účtem na ZISKLY, držte se čtyř jednoduchých zásad:
 
-1. **Vždy začínejte přihlášení na BONUSLY.cz:** Vyberte si obchod, klikněte na tlačítko pro přechod do e-shopu a nákup dokončete v tom samém okně prohlížeče.
+1. **Vždy začínejte přihlášení na ZISKLY.cz:** Vyberte si obchod, klikněte na tlačítko pro přechod do e-shopu a nákup dokončete v tom samém okně prohlížeče.
 2. **Vypněte AdBlock a potvrďte cookies:** Blokátory reklam mohou zablokovat sledovací cookie, kvůli které e-shop objednávku nepřiřadí.
-3. **Nepoužívejte náhodné cizí kupóny:** Držte se kódů uvedených přímo u nabídky na BONUSLY nebo v sekci [Akce a kupóny](/akce-a-kupony).
-4. **Kombinujte s dalšími vánočními průvodci:** Sháníte-li dárky i pro další členy rodiny, projděte si také přehled [Cashback na vánoční dárky 2026](/blog/cashback-na-vanocni-darky-2026-bonusly), tipy pro [tátu a partnera](/blog/vanocni-darky-pro-muze-2026-cashback), [maminku a partnerku](/blog/vanocni-darky-pro-zeny-2026-cashback), [děti a teenagery](/blog/hracky-a-vanocni-darky-pro-deti-2026-cashback) nebo [elektroniku a Apple pod stromeček](/blog/apple-a-elektronika-pod-stromecek-2026-cashback). A pokud chcete vánoční rozpočet posílit bez půjček, mrkněte na návod [Jak si přivydělat na vánoční dárky díky BONUSLY](/blog/jak-si-privydelat-na-vanocni-darky-diky-bonusly).
+3. **Nepoužívejte náhodné cizí kupóny:** Držte se kódů uvedených přímo u nabídky na ZISKLY nebo v sekci [Akce a kupóny](/akce-a-kupony).
+4. **Kombinujte s dalšími vánočními průvodci:** Sháníte-li dárky i pro další členy rodiny, projděte si také přehled [Cashback na vánoční dárky 2026](/blog/cashback-na-vanocni-darky-2026-ziskly), tipy pro [tátu a partnera](/blog/vanocni-darky-pro-muze-2026-cashback), [maminku a partnerku](/blog/vanocni-darky-pro-zeny-2026-cashback), [děti a teenagery](/blog/hracky-a-vanocni-darky-pro-deti-2026-cashback) nebo [elektroniku a Apple pod stromeček](/blog/apple-a-elektronika-pod-stromecek-2026-cashback). A pokud chcete vánoční rozpočet posílit bez půjček, mrkněte na návod [Jak si přivydělat na vánoční dárky díky ZISKLY](/blog/jak-si-privydelat-na-vanocni-darky-diky-ziskly).
 
 ## Často kladené otázky
 
@@ -1135,7 +1135,7 @@ Aby se každá objednávka správně spárovala s vaším účtem na BONUSLY, dr
 Dlouhodobě nejvíce radosti udělají praktické dárky, které prarodiče využijí každý den, aniž by se jich museli bát používat. Patří sem kvalitní sypané čaje a čerstvá káva (např. Čajová-zahrada.cz nebo Manucafe.cz), certifikované pohodlné přezůvky ze Zdravé obuvi, vánoční balíčky kloubní výživy z KlubZdraví.cz nebo lehký okenní čistič KÄRCHER.
 
 ### Mohu při nákupu na Gorenje.cz nebo Nefertitis.cz spojit slevový kód s cashbackem?
-Ano. Všechny slevové kódy uvedené v tabulce výše (např. \`MALESPOTREBICE30-AFF\` na Gorenje.cz nebo \`NCZ20AF\` na Nefertitis.cz) jsou oficiální partnerské kódy, které jsou s 50/50 cashbackem na BONUSLY plně kompatibilní. Cashback se vypočítá z výsledné uhrazené částky po odečtení slevy (bez DPH a dopravy).
+Ano. Všechny slevové kódy uvedené v tabulce výše (např. \`MALESPOTREBICE30-AFF\` na Gorenje.cz nebo \`NCZ20AF\` na Nefertitis.cz) jsou oficiální partnerské kódy, které jsou s 50/50 cashbackem na ZISKLY plně kompatibilní. Cashback se vypočítá z výsledné uhrazené částky po odečtení slevy (bez DPH a dopravy).
 
 ### Do kdy nejpozději objednat dárky pro rodiče, aby dorazily do Štědrého dne?
 Většinu menších zásilek (knihy z Martinus.cz a Kosmas.cz, doplňky z Lékárna.cz, kávu, čaje či víno z vinisto.cz) objednejte nejpozději do **16.–18. prosince 2026**. U větších položek, jako jsou zdravotní matrace na Fajnspánek.cz nebo velké spotřebiče na Gorenje.cz, doporučujeme nákup vyřídit už do **10.–13. prosince 2026**. Expresní doručení kytic a dárkových košů přes KvětinyExpres.cz funguje i těsně před Vánoci.
@@ -1144,9 +1144,9 @@ Většinu menších zásilek (knihy z Martinus.cz a Kosmas.cz, doplňky z Léká
 Při online nákupu máte ze zákona 14 dní na vrácení či výměnu nepoužitého zboží. Pokud měníte velikost u téhož e-shopu v rámci výměny, původní objednávka většinou zůstává platná; při úplném vrácení peněz se partnerská provize i cashback za vrácené zboží stornují.
 
 ### Kde získat další peníze na vánoční dárky, pokud nechci sahat na rezervy?
-Pokud nechcete platit dárky ze spoření ani na splátky, můžete využít uvítací bankovní bonusy u účtů s vedením zdarma (např. Raiffeisenbank Chytrý účet nebo mBank mKonto), které podrobně popisujeme v článku [Jak si přivydělat na vánoční dárky](/blog/jak-si-privydelat-na-vanocni-darky-diky-bonusly). Kombinací bankovních bonusů a cashbacku z nákupů tak pokryjete velkou část prosincových výdajů.
+Pokud nechcete platit dárky ze spoření ani na splátky, můžete využít uvítací bankovní bonusy u účtů s vedením zdarma (např. Raiffeisenbank Chytrý účet nebo mBank mKonto), které podrobně popisujeme v článku [Jak si přivydělat na vánoční dárky](/blog/jak-si-privydelat-na-vanocni-darky-diky-ziskly). Kombinací bankovních bonusů a cashbacku z nákupů tak pokryjete velkou část prosincových výdajů.
 
-### Jak rychle se připíše cashback z prosincových nákupů do mé BONUSLY peněženky?
+### Jak rychle se připíše cashback z prosincových nákupů do mé ZISKLY peněženky?
 Nákup se v přehledu zobrazí obvykle během několika minut až 48 hodin po dokončení objednávky jako čekající na schválení. Po uplynutí zákonné lhůty pro vrácení zboží a potvrzení partnerem se odměna připíše k výplatě na váš bankovní účet.`,
   },
   {
@@ -1154,7 +1154,7 @@ Nákup se v přehledu zobrazí obvykle během několika minut až 48 hodin po do
     title:
       "Sportovní a fitness vánoční dárky 2026: 18 tipů s cashbackem až 7,5 %",
     excerpt:
-      "Hledáte vánoční dárek pro sportovce, lyžaře nebo nadšence do domácího cvičení? Přinášíme 18 ověřených tipů na vybavení, merino vrstvy i fitness výživu — s aktivními prosincovými kódy až -42 % a 50/50 cashbackem na BONUSLY.",
+      "Hledáte vánoční dárek pro sportovce, lyžaře nebo nadšence do domácího cvičení? Přinášíme 18 ověřených tipů na vybavení, merino vrstvy i fitness výživu — s aktivními prosincovými kódy až -42 % a 50/50 cashbackem na ZISKLY.",
     featuredImage: "/blog/sportovni-a-fitness-vanocni-darky-2026-cashback.jpg",
     categorySlug: "nakupy-a-volny-cas",
     authorSlug: "adam-macha",
@@ -1172,11 +1172,11 @@ Nákup se v přehledu zobrazí obvykle během několika minut až 48 hodin po do
     ],
     seoTitle: "Sportovní a fitness dárky 2026: 18 tipů + cashback",
     seoDescription:
-      "Nejlepší sportovní a fitness vánoční dárky 2026: domácí posilovna, hory, běh i výživa se slevou až 42 % a cashbackem až 7,5 % přes BONUSLY.cz.",
+      "Nejlepší sportovní a fitness vánoční dárky 2026: domácí posilovna, hory, běh i výživa se slevou až 42 % a cashbackem až 7,5 % přes ZISKLY.cz.",
     content: `
 Sportovní a fitness dárky patří každoročně mezi nejpraktičtější vánoční přání. Na rozdíl od dekoračních drobností nezapadnou prachem — pomáhají obdarovanému cítit se lépe, zvládnout zimní sezónu na horách nebo nastartovat lednové tréninky přímo doma. Zároveň ale jde o kategorii, kde se kvalitní bunda, rotoped, běžecké vybavení nebo zásoba suplementů snadno vyšplhají na několik tisíc korun.
 
-V prosinci 2026 proto nedává smysl platit plné katalogové ceny. Když se před objednávkou prokliknete přes **BONUSLY.cz**, získáte u ověřených sportovních e-shopů **50/50 cashback** zpět na svůj účet (podrobnosti najdete v průvodci [Jak funguje cashback 50/50](/jak-funguje-cashback)) a u vybraných značek navíc uplatníte platné prosincové slevové kódy až **42 %**.
+V prosinci 2026 proto nedává smysl platit plné katalogové ceny. Když se před objednávkou prokliknete přes **ZISKLY.cz**, získáte u ověřených sportovních e-shopů **50/50 cashback** zpět na svůj účet (podrobnosti najdete v průvodci [Jak funguje cashback 50/50](/jak-funguje-cashback)) a u vybraných značek navíc uplatníte platné prosincové slevové kódy až **42 %**.
 
 Vybrali jsme **18 konkrétních tipů na sportovní a fitness vánoční dárky 2026** podle typu sportu a rozpočtu — od drobných doplňků pod tisícovku až po stroje do domácí posilovny.
 
@@ -1184,7 +1184,7 @@ Vybrali jsme **18 konkrétních tipů na sportovní a fitness vánoční dárky 
 
 U sportovního vybavení hraje procentní úspora velkou roli, protože průměrná hodnota košíku bývá vyšší než u běžných dárků. Podívejte se na modelový rozpočet pěti nejčastějších kategorií:
 
-| Kategorie dárku | Ideální pro koho | Hlavní e-shopy přes BONUSLY | Prosincový kód / výhoda | Příklad košíku & odměna zpět |
+| Kategorie dárku | Ideální pro koho | Hlavní e-shopy přes ZISKLY | Prosincový kód / výhoda | Příklad košíku & odměna zpět |
 | :--- | :--- | :--- | :--- | :--- |
 | **Domácí fitko & stroje** | Partner, rodiče, domácí cvičení | inSPORTline.cz | Zimní akce na trenažéry a činky | 12 000 Kč → **270 Kč cashback** (2,25 %) |
 | **Lyže, běžky & hory** | Lyžaři, běžkaři, snowboardisté | Swix.cz, Meatfly.cz, Kilpi.cz | Zimní kolekce skladem | 6 500 Kč → **163–260 Kč cashback** (2,5–4 %) |
@@ -1200,14 +1200,14 @@ Ne každý má čas nebo chuť jezdit v lednu po práci do přeplněného fitnes
 
 - **1. Skládací rotoped, veslovací trenažér nebo běžecký pás:** Největší český specialista **[inSPORTline.cz](/nabidky/insportline) (cashback 2,25 %)** nabízí kompletní škálu strojů od kompaktních chodících pásů pod pracovní stůl až po robustní veslovací trenažéry a eliptikaly. Při nákupu trenažéru za 14 000 Kč získáte zpět **315 Kč** a k tomu máte jistotu dostupných náhradních dílů.
 - **2. Nakládací činky, litinový kettlebell a posilovací lavice:** Pokud má obdarovaný doma méně místa, místo velkého stroje sáhněte po sadě nakládacích jednoruček, kettlebellu nebo bradlech na kliky. Na inSPORTline.cz poskládáte celý základní set do obýváku či garáže v jedné objednávce se stejným **2,25 % cashbackem**.
-- **3. Funkční oblečení do posilovny i na běh:** Česká fitness značka **[Exalted.com](/nabidky/exalted) (cashback až 7,5 % + kód \`AFFIL20\`)** je v prosinci jedním z nejvýhodnějších sportovních partnerů na BONUSLY. V košíku zadáte partnerský kód **\`AFFIL20\`** pro okamžitou **20 % slevu** a k tomu získáte až **7,5 % cashback** zpět. Legíny, sportovní podprsenky, trička nebo mikiny tak vyjdou s kombinovanou úsporou přes čtvrtinu ceny.
+- **3. Funkční oblečení do posilovny i na běh:** Česká fitness značka **[Exalted.com](/nabidky/exalted) (cashback až 7,5 % + kód \`AFFIL20\`)** je v prosinci jedním z nejvýhodnějších sportovních partnerů na ZISKLY. V košíku zadáte partnerský kód **\`AFFIL20\`** pro okamžitou **20 % slevu** a k tomu získáte až **7,5 % cashback** zpět. Legíny, sportovní podprsenky, trička nebo mikiny tak vyjdou s kombinovanou úsporou přes čtvrtinu ceny.
 - **4. Masážní válec, odporové gumy a pomůcky pro regeneraci:** Praktický dárek do 1 500 Kč, který ocení začátečníci i zkušení sportovci po těžkém tréninku. Na **[Svetfyzioterapie.cz](/nabidky/svetfyzioterapie) (cashback 4 %)** vyberete rehabilitační pomůcky, masážní pistole, foam rollery, balanční čočky i kineziologické tejpy. Sedavému zaměstnání i sportovcům tak ulevíte od ztuhlých zad.
 
 ## 2. Zimní sporty, hory a funkční vrstvy (Tipy 5–9)
 
 Prosinec startuje hlavní sezónu na horách. Vybavení na sjezdovku, snowboard nebo běžky patří k dárkům, které obdarovaný vyzkouší hned mezi svátky:
 
-- **5. Běžkařské hole, rukavice a vosky:** Norská legenda **[Swix.cz](/nabidky/swix) (cashback 2,5 %)** je sázkou na jistotu pro každého běžkaře i vyznavače zimního běhu. Karbonové hole, zateplené rukavice, termoledvinky na pití nebo voskovací sady vydrží mnoho sezón a přes BONUSLY získáte **2,5 % cashback** z celé objednávky.
+- **5. Běžkařské hole, rukavice a vosky:** Norská legenda **[Swix.cz](/nabidky/swix) (cashback 2,5 %)** je sázkou na jistotu pro každého běžkaře i vyznavače zimního běhu. Karbonové hole, zateplené rukavice, termoledvinky na pití nebo voskovací sady vydrží mnoho sezón a přes ZISKLY získáte **2,5 % cashback** z celé objednávky.
 - **6. Lyžařská či snowboardová bunda a batoh na hory:** Pro mladší sportovce, snowboardisty a milovníky freeridu se skvěle hodí **[Meatfly.cz](/nabidky/meatfly) (cashback 4 %)** — česká značka s velkým výběrem zimních bund s vysokým vodním sloupcem, lyžařských brýlí i batohů. U zimní bundy za 4 500 Kč se vám vrátí **180 Kč** zpět.
 - **7. Membránové kalhoty, péřovka a skialp vrstvy:** Pro milovníky zimní turistiky, skialpů a alpského lyžování doporučujeme českou značku **[Kilpi.cz](/nabidky/kilpi) (cashback 4 %)**. Najdete tu propracované membránové bundy, zateplené sukně pro ženy, funkční mikiny i rukavice pro děti.
 - **8. Spodní termoprádlo a ponožky ze 100 % merino vlny:** Merino vlna hřeje i ve chvíli, kdy se zpotíte, a přirozeně odolává zápachu při vícedenních výletech. Na **[Merinoshop.cz](/nabidky/merinoshop) (cashback 2 %)** pořídíte trika, spodky, kukly i teplé ponožky, které pod stromečkem nezklamou nikoho od babičky až po skialpinistu.
@@ -1217,7 +1217,7 @@ Prosinec startuje hlavní sezónu na horách. Vybavení na sjezdovku, snowboard 
 
 Pokud kupujete dárek pro někoho, kdo už má plnou skříň oblečení i nářadí, sportovní výživa se nikdy nezkazí a ušetří reálné měsíční výdaje:
 
-- **10. Velký balíček proteinu, kreatinu a shakeru:** Na **[Myprotein CZ SK](/nabidky/myprotein-cz-sk) (sleva 42 % s kódem \`MP42EHUB\` + cashback 4 %)** platí až do **31. 1. 2027** partnerský kód **\`MP42EHUB\`**, který z původních cen (mimo vybrané vyloučené produkty) srazí **42 %**. Přes proklik z BONUSLY navíc získáte ještě **4 % cashback**. Skvělé na syrovátkový či veganský protein, kreatin, oříšková másla i dárkové boxy.
+- **10. Velký balíček proteinu, kreatinu a shakeru:** Na **[Myprotein CZ SK](/nabidky/myprotein-cz-sk) (sleva 42 % s kódem \`MP42EHUB\` + cashback 4 %)** platí až do **31. 1. 2027** partnerský kód **\`MP42EHUB\`**, který z původních cen (mimo vybrané vyloučené produkty) srazí **42 %**. Přes proklik z ZISKLY navíc získáte ještě **4 % cashback**. Skvělé na syrovátkový či veganský protein, kreatin, oříšková másla i dárkové boxy.
 - **11. Česká sportovní výživa a kloubní doplňky:** Pro příznivce tuzemské výroby je výbornou volbou **[Maxxwin.cz](/nabidky/maxxwin) (cashback 6 % + kód \`SMARTMW10\`)**. S kódem **\`SMARTMW10\`** získáte **10 % slevu** na neakční sortiment (platí do 31. 12. 2027), nad 1 500 Kč máte dopravu zdarma a z nákupu se vrátí **6 %**.
 - **12. Veganské suplementy, zdravé snídaně a SmartFuel:** Široký výběr od proteinů přes hořčík bisglycinát až po tyčinky a ořechové krémy nabízí **[Fitness007.cz](/nabidky/fitness007) (cashback až 5 %)**.
 - **13. Zásoby pro silové i vytrvalostní sportovce:** Pro větší balení na první kvartál 2027 porovnejte nabídku na **[Nejlevnějšíprotein.cz](/nabidky/nejlevnejsiprotein) (cashback až 6,5 %)**, ProfiDoplňkyStravy.cz (cashback 4 %) a u oficiálního e-shopu Amix-store.cz (cashback 3,5 %) s iontovými nápoji a vitamíny.
@@ -1234,9 +1234,9 @@ Sportovní dárek nemusí být jen o činkách a sjezdovce. Tady je pět nápad�
 
 ## Přehled platných prosincových kódů pro sport a fitness (2026)
 
-Všechny ověřené slevy najdete v sekci [Akce a ověřené kupóny](/akce-a-kupony). U těchto partnerů v prosinci 2026 zkombinujete slevu v košíku s **50/50 cashbackem** přes BONUSLY:
+Všechny ověřené slevy najdete v sekci [Akce a ověřené kupóny](/akce-a-kupony). U těchto partnerů v prosinci 2026 zkombinujete slevu v košíku s **50/50 cashbackem** přes ZISKLY:
 
-| E-shop | Aktivní slevový kód | Výše slevy / výhoda | Platnost do | Cashback přes BONUSLY |
+| E-shop | Aktivní slevový kód | Výše slevy / výhoda | Platnost do | Cashback přes ZISKLY |
 | :--- | :--- | :--- | :--- | :--- |
 | **Myprotein CZ SK** | \`MP42EHUB\` | **42 % sleva** z původních cen (mimo vyloučené produkty) | 31. 1. 2027 | **+ 4 %** |
 | **Exalted.com** | \`AFFIL20\` | **20 % sleva** na funkční fitness oblečení | Dlouhodobě | **+ až 7,5 %** |
@@ -1245,18 +1245,18 @@ Všechny ověřené slevy najdete v sekci [Akce a ověřené kupóny](/akce-a-ku
 
 ## 4 pravidla, jak na sportovních dárcích vydělat maximum
 
-1. **Vždy nakupujte po prokliku z BONUSLY.cz:** Přihlaste se, přejděte do vybraného obchodu a objednávku dokončete ve stejném okně prohlížeče bez odskakování na srovnávače.
+1. **Vždy nakupujte po prokliku z ZISKLY.cz:** Přihlaste se, přejděte do vybraného obchodu a objednávku dokončete ve stejném okně prohlížeče bez odskakování na srovnávače.
 2. **Vypněte AdBlock a potvrďte cookies:** Blokátory reklam mohou zablokovat měřicí cookie, bez které partner objednávku nespáruje.
-3. **Používejte jen oficiální kódy z BONUSLY:** Kódy z cizích webů mohou cashback zrušit — kombinovatelné jsou oficiální kódy jako \`MP42EHUB\`, \`AFFIL20\` nebo \`SMARTMW10\`.
-4. **Propojte nákupy s dalšími průvodci:** Mrkněte na přehled [Cashback na vánoční dárky 2026](/blog/cashback-na-vanocni-darky-2026-bonusly), tipy pro [muže](/blog/vanocni-darky-pro-muze-2026-cashback), [ženy](/blog/vanocni-darky-pro-zeny-2026-cashback) a [rodiče s prarodiči](/blog/vanocni-darky-pro-rodice-a-prarodice-2026-cashback), nebo na návod [Jak si přivydělat na vánoční dárky](/blog/jak-si-privydelat-na-vanocni-darky-diky-bonusly) pomocí uvítacích bankovních bonusů.
+3. **Používejte jen oficiální kódy z ZISKLY:** Kódy z cizích webů mohou cashback zrušit — kombinovatelné jsou oficiální kódy jako \`MP42EHUB\`, \`AFFIL20\` nebo \`SMARTMW10\`.
+4. **Propojte nákupy s dalšími průvodci:** Mrkněte na přehled [Cashback na vánoční dárky 2026](/blog/cashback-na-vanocni-darky-2026-ziskly), tipy pro [muže](/blog/vanocni-darky-pro-muze-2026-cashback), [ženy](/blog/vanocni-darky-pro-zeny-2026-cashback) a [rodiče s prarodiči](/blog/vanocni-darky-pro-rodice-a-prarodice-2026-cashback), nebo na návod [Jak si přivydělat na vánoční dárky](/blog/jak-si-privydelat-na-vanocni-darky-diky-ziskly) pomocí uvítacích bankovních bonusů.
 
 ## Často kladené otázky
 
-### Který sportovní a fitness obchod na BONUSLY nabízí nejvyšší cashback?
+### Který sportovní a fitness obchod na ZISKLY nabízí nejvyšší cashback?
 Nejvyšší procentní odměnu v této kategorii nabízí fitness oblečení Exalted.com (**až 7,5 %** navíc ke kódu \`AFFIL20\` na 20 % slevu), ze sportovní výživy pak Nejlevnějšíprotein.cz (**až 6,5 %**) a Maxxwin.cz (**6 %** + kód \`SMARTMW10\`). U sportovního vybavení a oblečení vyniká také HS-sport.cz (**5,5 %**) a Eleven-sportswear.cz (**5,2 %**).
 
 ### Platí slevový kód MP42EHUB na Myprotein i v prosinci 2026 a sčítá se s cashbackem?
-Ano. Kód \`MP42EHUB\` je oficiálně platný až do **31. ledna 2027** a poskytuje slevu 42 % z původních cen (vyjma vybraných vyloučených produktů). Při prokliku z BONUSLY.cz se sleva v košíku kombinuje se **4 % cashbackem** počítaným z výsledné uhrazené částky bez DPH a dopravy.
+Ano. Kód \`MP42EHUB\` je oficiálně platný až do **31. ledna 2027** a poskytuje slevu 42 % z původních cen (vyjma vybraných vyloučených produktů). Při prokliku z ZISKLY.cz se sleva v košíku kombinuje se **4 % cashbackem** počítaným z výsledné uhrazené částky bez DPH a dopravy.
 
 ### Do kdy nejpozději objednat velké fitness stroje a kola, aby stihly Štědrý den?
 U těžších a objemnějších zásilek, jako jsou rotopedy, běžecké pásy, posilovací lavice z inSPORTline.cz nebo jízdní kola z TrailStore.cz a Olpran.cz, doporučujeme objednat nejpozději do **10.–13. prosince 2026** kvůli vytíženosti nadrozměrné přepravy. Menší balíky (suplementy, merino prádlo, čelenky, terče na šipky) stíhají doručení při objednávce do **16.–18. prosince 2026**.
@@ -1267,7 +1267,7 @@ Při online nákupu platí zákonná 14denní lhůta pro odstoupení od smlouvy,
 ### Získám cashback i při nákupu zlevněného zboží v zimních výprodejích?
 Ano, u většiny partnerských e-shopů (včetně inSPORTline.cz, Swix.cz, Meatfly.cz, Kilpi.cz nebo Fitness007.cz) platí cashback i na zlevněné zboží z výprodejů. Výsledná odměna se vždy vypočítá z reálně zaplacené ceny objednávky bez DPH a ceny dopravy.
 
-### Jak rychle uvidím připsaný cashback ze sportovních nákupů na BONUSLY?
+### Jak rychle uvidím připsaný cashback ze sportovních nákupů na ZISKLY?
 Po dokončení objednávky se transakce zaznamená ve vašem přehledu obvykle během několika minut až 48 hodin jako čekající na schválení. Jakmile uplyne lhůta pro vrácení zboží a e-shop nákup potvrdí, odměna se uvolní k bezplatné výplatě na váš bankovní účet.`,
   },
   {
@@ -1275,7 +1275,7 @@ Po dokončení objednávky se transakce zaznamená ve vašem přehledu obvykle b
     title:
       "Vánoční dárky pro domácí mazlíčky 2026: 16 tipů pro psy a kočky s cashbackem až 5 %",
     excerpt:
-      "Hledáte vánoční dárek pro psa, kočku nebo drobného mazlíčka? Vybrali jsme 16 praktických tipů od ortopedických pelíšků a přírodních pamlsků až po zklidňující péči na Silvestra — s 50/50 cashbackem až 5 % přes BONUSLY.",
+      "Hledáte vánoční dárek pro psa, kočku nebo drobného mazlíčka? Vybrali jsme 16 praktických tipů od ortopedických pelíšků a přírodních pamlsků až po zklidňující péči na Silvestra — s 50/50 cashbackem až 5 % přes ZISKLY.",
     featuredImage: "/blog/vanocni-darky-pro-domaci-mazlicky-2026-cashback.jpg",
     categorySlug: "zvirata-a-darky",
     authorSlug: "adam-macha",
@@ -1297,15 +1297,15 @@ Po dokončení objednávky se transakce zaznamená ve vašem přehledu obvykle b
     content: `
 Pro většinu českých domácností jsou pes, kočka nebo třeba papoušek právoplatnými členy rodiny — a podle toho vypadají i nákupy pod stromeček. Za pelíšky, škrabadla, prémiové pamlsky, zimní oblečky, interaktivní hračky a zásoby kvalitního krmiva nechají chovatelé v prosinci běžně **1 500 až 5 000 Kč**. A protože na konci roku stejně přikupujete i přípravky na silvestrovský stres nebo kloubní výživu na zimu, vyplatí se nákup spojit s chytrou úsporou.
 
-Když se před objednávkou přihlásíte na **BONUSLY.cz** a do e-shopu vstoupíte přes náš odkaz, vrátíme vám formou **50/50 cashbacku** přesně polovinu partnerské provize přímo v korunách (princip popisujeme na stránce [Jak funguje cashback 50/50](/jak-funguje-cashback)). U ověřených chovatelských obchodů tak v prosinci 2026 získáte zpět **1 % až 5 %** z každého nákupu — navíc k běžným vánočním slevám a výhodným balením přímo v e-shopech.
+Když se před objednávkou přihlásíte na **ZISKLY.cz** a do e-shopu vstoupíte přes náš odkaz, vrátíme vám formou **50/50 cashbacku** přesně polovinu partnerské provize přímo v korunách (princip popisujeme na stránce [Jak funguje cashback 50/50](/jak-funguje-cashback)). U ověřených chovatelských obchodů tak v prosinci 2026 získáte zpět **1 % až 5 %** z každého nákupu — navíc k běžným vánočním slevám a výhodným balením přímo v e-shopech.
 
 Připravili jsme **16 konkrétních tipů na vánoční dárky pro psy, kočky i další mazlíčky**, rozdělených podle typu dárku i rozpočtu v Kč.
 
 ## Rozpočet na vánoční dárky pro mazlíčky v Kč: Kolik vrátí cashback?
 
-Zatímco u jedné malé hračky jde o desetikoruny, při spojení většího pelíšku, zásoby granulí a pamlsků dokáže 50/50 cashback zaplatit několik pytlíků dobrot nebo poštovné navíc. Podívejte se na orientační rozpočet pěti nejoblíbenějších kategorií podle aktuálně ověřených sazeb na BONUSLY k prosinci 2026:
+Zatímco u jedné malé hračky jde o desetikoruny, při spojení většího pelíšku, zásoby granulí a pamlsků dokáže 50/50 cashback zaplatit několik pytlíků dobrot nebo poštovné navíc. Podívejte se na orientační rozpočet pěti nejoblíbenějších kategorií podle aktuálně ověřených sazeb na ZISKLY k prosinci 2026:
 
-| Kategorie dárku | Pro koho se hodí | Doporučené e-shopy přes BONUSLY | Sazba cashbacku | Příklad košíku & odměna zpět |
+| Kategorie dárku | Pro koho se hodí | Doporučené e-shopy přes ZISKLY | Sazba cashbacku | Příklad košíku & odměna zpět |
 | :--- | :--- | :--- | :--- | :--- |
 | **Pamlsky, sušené maso & adventní boxy** | Psi, kočky, hlodavci | Akinu.cz, Krmeni.cz, SUPER ZOO | **1 – 5 %** | 1 200 Kč → **48–60 Kč zpět** |
 | **Pelíšky, matrace & kočičí škrabadla** | Psi všech velikostí, bytové kočky | Reedog.cz, Springos.cz, SUPER ZOO | **1 – 2,6 %** | 3 000 Kč → **60–78 Kč zpět** |
@@ -1319,7 +1319,7 @@ Zatímco u jedné malé hračky jde o desetikoruny, při spojení většího pel
 
 Jedlý dárek má u psů a koček stoprocentní úspěšnost — pod stromečkem vzbudí nadšení okamžitě a nezůstane ležet v koutě. Klíčem je číst složení a vyhnout se levným pamlskům plným obilovin, cukrů a barviv:
 
-- **1. Český vánoční balíček sušeného masa a pamlsků:** Domácí rodinná firma **[Akinu.cz](/nabidky/akinu) (cashback až 5 %)** vyrábí pamlsky a potřeby pro mazlíčky už přes 30 let. Najdete tu čisté masové pochoutky, dentální tyčinky i speciální vánoční dárkové sady pro psy a kočky. Pro nové zákazníky je sazba na BONUSLY nejvyšší v kategorii — až **5 % zpět**.
+- **1. Český vánoční balíček sušeného masa a pamlsků:** Domácí rodinná firma **[Akinu.cz](/nabidky/akinu) (cashback až 5 %)** vyrábí pamlsky a potřeby pro mazlíčky už přes 30 let. Najdete tu čisté masové pochoutky, dentální tyčinky i speciální vánoční dárkové sady pro psy a kočky. Pro nové zákazníky je sazba na ZISKLY nejvyšší v kategorii — až **5 % zpět**.
 - **2. Velký výběr funkčních pamlsků a konzerv pro mlsné jazýčky:** E-shop s tradicí od roku 1992 **[Krmeni.cz](/nabidky/krmeni) (cashback 4 %)** nabízí tisíce položek od mrazem sušeného masa přes masové kapsičky pro kočky až po pamlskové adventní kalendáře. Při nákupu za 1 500 Kč se vám do peněženky vrátí rovných **60 Kč**.
 - **3. Široký sortiment hraček a vánočních limitovaných edic:** Pokud chcete nakoupit vše od pamlsků přes pískací hračky až po krmivo pro křečka nebo rybičky pod jednou střechou, sázkou na jistotu je **[SUPER ZOO](/nabidky/superzoo) (cashback 1 %)**. Nejznámější síť chovatelských potřeb v ČR mívá v prosinci atraktivní vánoční edice hraček i dárkové boxy.
 - **4. Přírodní pamlsky a kvalitní krmivo bez kompromisů:** Chcete-li obdarovat pejskaře, kteří přísně hlídají původ surovin, podívejte se na **[Rufruf.cz](/nabidky/rufruf) (cashback až 0,75 %)**, kde se zaměřují na poctivá psí krmiva a dobroty bez zbytečných náhražek.
@@ -1347,15 +1347,15 @@ Hned týden po Štědrém dnu přichází pro mnoho psů a koček nejnáročněj
 Chovatelé si často nejvíc oddychnou ve chvíli, kdy mají doma zásobu kvalitního krmiva nebo steliva na několik týdnů dopředu a nemusí mezi svátky řešit zavřené prodejny:
 
 - **13. Velký pytel certifikovaných granulí pro psy i kočky:** Holandská receptura s certifikáty kvality GMP a IFS na **[Granulebardog.cz](/nabidky/granulebardog) (cashback 3,5 %)** potěší každého majitele aktivního psa nebo kočky. Při koupi dvou velkých pytlů na zimu ušetříte nejen množstevní slevou, ale i slušným cashbackem.
-- **14. Krmiva a chovatelské potřeby od zkušených chovatelů:** Firma s více než 30letou praxí **[SvětChovatelů.cz](/nabidky/svetchovatelu) (cashback 4 %)** nabízí širokou škálu granulí, konzerv, pamlsků i pomůcek pro psy, kočky, hlodavce a ptactvo — se solidní **4 % odměnou** na BONUSLY.
+- **14. Krmiva a chovatelské potřeby od zkušených chovatelů:** Firma s více než 30letou praxí **[SvětChovatelů.cz](/nabidky/svetchovatelu) (cashback 4 %)** nabízí širokou škálu granulí, konzerv, pamlsků i pomůcek pro psy, kočky, hlodavce a ptactvo — se solidní **4 % odměnou** na ZISKLY.
 - **15. Kompletní vánoční nákup do misky s rychlým doručením:** Hledáte kombinaci granulí, hlavolamů pro psy, škrabadel a podestýlek s rychlou expedicí? Porovnejte nabídku e-shopů **[Bezednámiska.cz](/nabidky/bezednamiska) (cashback 2 %)** a **[Dobrá-miska.cz](/nabidky/dobra-miska) (cashback 2 %)**, kde pohodlně vyřešíte celý nákup na jednom místě.
 - **16. Prémiová česká krmiva a steliva v jednom balíku:** Pro majitele více koček nebo větších plemen psů stojí za kontrolu také **[MagnumDogFood.cz](/nabidky/magnumdogfood) (cashback 0,4 %)**, který kombinuje české receptury krmiv pro psy s praktickými baleními steliv.
 
-## Srovnání chovatelských e-shopů na BONUSLY (Prosinec 2026)
+## Srovnání chovatelských e-shopů na ZISKLY (Prosinec 2026)
 
 Níže najdete přehled ověřených partnerů seřazený podle výše cashbacku, abyste si během pár sekund vybrali nejvýhodnější obchod přesně podle toho, co nakupujete:
 
-| Chovatelský e-shop | Na co je nejlepší | Cashback přes BONUSLY |
+| Chovatelský e-shop | Na co je nejlepší | Cashback přes ZISKLY |
 | :--- | :--- | :--- |
 | **Akinu.cz** | Český výrobce pamlsků, vánoční boxy, hračky | **až 5 %** |
 | **Baron.cz** | 100 % přírodní lékárna, oleje, bylinky pro psy a kočky | **5 %** |
@@ -1372,21 +1372,21 @@ Níže najdete přehled ověřených partnerů seřazený podle výše cashbacku
 
 ## 4 jednoduché kroky, jak z nákupů pro mazlíčky vytěžit maximum
 
-1. **Vždy nakupujte po prokliku z BONUSLY.cz:** Přihlaste se do svého bezplatného účtu, najděte vybraný e-shop a objednávku dokončete ve stejném okně prohlížeče.
+1. **Vždy nakupujte po prokliku z ZISKLY.cz:** Přihlaste se do svého bezplatného účtu, najděte vybraný e-shop a objednávku dokončete ve stejném okně prohlížeče.
 2. **Neotevírejte cizí kupónové weby ani srovnávače:** Pokud před zaplacením vložíte nepartnerský kupón z cizího webu nebo odskočíte na jiný portál, e-shop může provizi připsat jinému zprostředkovateli. Aktuální slevové akce napříč kategoriemi sledujte přímo v sekci [Akce a ověřené slevové kódy](/akce-a-kupony).
 3. **Spojte více drobností do jedné objednávky:** Ušetříte za dopravu (většina e-shopů nabízí poštovné zdarma od 1 000–1 500 Kč) a cashback se vám započítá z celé hodnoty zboží bez DPH a dopravy.
-4. **Propojte úsporu s dalšími vánočními průvodci:** Chystáte ještě dárky pro zbytek rodiny? Podívejte se na náš velký rozcestník [Cashback na vánoční dárky 2026](/blog/cashback-na-vanocni-darky-2026-bonusly), tipy na [Vánoční dárky pro rodiče a prarodiče](/blog/vanocni-darky-pro-rodice-a-prarodice-2026-cashback), [Sportovní a fitness dárky](/blog/sportovni-a-fitness-vanocni-darky-2026-cashback) nebo na plán [Jak si přivydělat na vánoční dárky bez půjčky](/blog/jak-si-privydelat-na-vanocni-darky-diky-bonusly).
+4. **Propojte úsporu s dalšími vánočními průvodci:** Chystáte ještě dárky pro zbytek rodiny? Podívejte se na náš velký rozcestník [Cashback na vánoční dárky 2026](/blog/cashback-na-vanocni-darky-2026-ziskly), tipy na [Vánoční dárky pro rodiče a prarodiče](/blog/vanocni-darky-pro-rodice-a-prarodice-2026-cashback), [Sportovní a fitness dárky](/blog/sportovni-a-fitness-vanocni-darky-2026-cashback) nebo na plán [Jak si přivydělat na vánoční dárky bez půjčky](/blog/jak-si-privydelat-na-vanocni-darky-diky-ziskly).
 
 ## Často kladené otázky
 
-### Který obchod s potřebami pro mazlíčky nabízí na BONUSLY nejvyšší cashback?
+### Který obchod s potřebami pro mazlíčky nabízí na ZISKLY nejvyšší cashback?
 Nejvyšší procentní odměnu aktuálně získáte na **Akinu.cz** (až **5 %** pro nové zákazníky) a v přírodní lékárně pro psy a kočky **Baron.cz** (**5 %**). Velmi vysokou sazbu **4 %** pak drží také **Krmeni.cz**, **SvětChovatelů.cz**, **CBDway.cz** a **Pomáhámežítlépe.cz** (až 4 %).
 
-### Získám cashback na BONUSLY i při osobním vyzvednutí na prodejně SUPER ZOO?
-Cashback se vždy eviduje u **online objednávek vytvořených přes proklik z BONUSLY.cz** a zaplacených v e-shopu (případně dle podmínek konkrétního partnera). U kamenných prodejen bez předchozí online objednávky přes affiliate odkaz není možné nákup technicky spárovat.
+### Získám cashback na ZISKLY i při osobním vyzvednutí na prodejně SUPER ZOO?
+Cashback se vždy eviduje u **online objednávek vytvořených přes proklik z ZISKLY.cz** a zaplacených v e-shopu (případně dle podmínek konkrétního partnera). U kamenných prodejen bez předchozí online objednávky přes affiliate odkaz není možné nákup technicky spárovat.
 
 ### Platí cashback i na zlevněná velká balení granulí a vánoční akce?
-Ano, u naprosté většiny chovatelských e-shopů na BONUSLY se cashback počítá i ze zlevněného zboží a vánočních balíčků. Odměna se vždy vypočítává z výsledné zaplacené ceny zboží po odečtení slev, bez DPH a bez ceny dopravy.
+Ano, u naprosté většiny chovatelských e-shopů na ZISKLY se cashback počítá i ze zlevněného zboží a vánočních balíčků. Odměna se vždy vypočítává z výsledné zaplacené ceny zboží po odečtení slev, bez DPH a bez ceny dopravy.
 
 ### Do kdy objednat pelíšek, škrabadlo nebo krmivo, aby balík dorazil do Štědrého dne?
 Menší zásilky s pamlsky, hračkami či doplňky stravy doporučujeme objednat nejpozději do **16.–18. prosince 2026**. U těžších pytlů granulí (12–15 kg a více) nebo rozměrných pelíšků, škrabadel a venkovních bud z Reedog.cz či Springos.cz je bezpečnější nakoupit už do **10.–14. prosince 2026**.
@@ -1394,7 +1394,7 @@ Menší zásilky s pamlsky, hračkami či doplňky stravy doporučujeme objednat
 ### Kdy nejlépe pořídit přírodní přípravky na zklidnění psa před Silvestrem?
 Ideálně v první polovině prosince. Přírodní bylinné směsi a oleje z Baron.cz nebo produkty z CBDway.cz často potřebují několik dní až dva týdny pravidelného podávání před 31. prosincem, aby si organismus zvířete zvykl a efekt byl co nejlepší.
 
-### Jak rychle se mi připsaný cashback objeví na účtu BONUSLY?
+### Jak rychle se mi připsaný cashback objeví na účtu ZISKLY?
 Po odeslání objednávky se transakce v přehledu vašeho účtu zobrazí obvykle během několika minut až **48 hodin** jako čekající na schválení. Po uplynutí zákonné lhůty pro vrácení zboží a potvrzení obchodem se peníze uvolní k bezplatné výplatě na váš bankovní účet.`,
   },
   {
@@ -1402,7 +1402,7 @@ Po odeslání objednávky se transakce v přehledu vašeho účtu zobrazí obvyk
     title:
       "Vánoční slevové kódy prosinec 2026: 25+ ověřených kupónů až -42 % + cashback",
     excerpt:
-      "Hledáte funkční vánoční slevové kódy na prosinec 2026 bez neplatných kupónů z agregátů? Přinášíme přes 25 ověřených kódů se slevou až 42 % na dárky, elektro, módu, šperky i kávu — navíc kombinovatelných s 50/50 cashbackem přes BONUSLY.",
+      "Hledáte funkční vánoční slevové kódy na prosinec 2026 bez neplatných kupónů z agregátů? Přinášíme přes 25 ověřených kódů se slevou až 42 % na dárky, elektro, módu, šperky i kávu — navíc kombinovatelných s 50/50 cashbackem přes ZISKLY.",
     featuredImage: "/blog/vanocni-slevove-kody-prosinec-2026-cashback.jpg",
     categorySlug: "bonusy",
     authorSlug: "adam-macha",
@@ -1416,15 +1416,15 @@ Po odeslání objednávky se transakce v přehledu vašeho účtu zobrazí obvyk
       "vánoční kupóny e-shopy cashback",
       "slevový kód gorenje trenýrkárna eppi",
       "jak kombinovat slevový kód a cashback",
-      "bonusly akce a kupóny prosinec",
+      "ziskly akce a kupóny prosinec",
     ],
     seoTitle: "Vánoční slevové kódy prosinec 2026: Až -42 %",
     seoDescription:
-      "Přehled 25+ ověřených vánočních slevových kódů na prosinec 2026 se slevou až 42 % — navíc kombinovatelných s 50/50 cashbackem přes BONUSLY.cz.",
+      "Přehled 25+ ověřených vánočních slevových kódů na prosinec 2026 se slevou až 42 % — navíc kombinovatelných s 50/50 cashbackem přes ZISKLY.cz.",
     content: `
 Každý prosinec se opakuje stejný scénář: naplníte košík vánočními dárky, před zaplacením vyhledáte *„název e-shopu slevový kód“* a během deseti minut vyzkoušíte několik nefunkčních kupónů z anonymních slevových agregátů. Výsledek? Ztracený čas — a návštěva cizího kupónového webu navíc často přepíše měřicí cookie a zruší nárok na vrácení peněz.
 
-Na **BONUSLY.cz** proto držíme pravidlo nulových falešných kódů. Všechny kupóny v sekci [Akce a ověřené slevové kódy](/akce-a-kupony) pocházejí přímo z partnerských programů e-shopů, mají ověřené datum platnosti a u zapojených obchodů se **plně sčítají s naším 50/50 cashbackem** (polovinu provize vracíme v korunách na váš účet — princip popisujeme na stránce [Jak funguje cashback 50/50](/jak-funguje-cashback)).
+Na **ZISKLY.cz** proto držíme pravidlo nulových falešných kódů. Všechny kupóny v sekci [Akce a ověřené slevové kódy](/akce-a-kupony) pocházejí přímo z partnerských programů e-shopů, mají ověřené datum platnosti a u zapojených obchodů se **plně sčítají s naším 50/50 cashbackem** (polovinu provize vracíme v korunách na váš účet — princip popisujeme na stránce [Jak funguje cashback 50/50](/jak-funguje-cashback)).
 
 Dnes je **4. prosince 2026** — před námi je mikulášský víkend a hlavní předvánoční nákupní špička. Přinášíme výběr **nejvýhodnějších platných prosincových slevových kódů** podle expirace i kategorií, včetně modelového rozpočtu úspory v Kč.
 
@@ -1432,7 +1432,7 @@ Dnes je **4. prosince 2026** — před námi je mikulášský víkend a hlavní 
 
 Podívejte se na modelový vánoční košík jedné české rodiny v prosinci 2026. U všech pěti e-shopů níže platí slevový kód v košíku i 50/50 cashback současně:
 
-| Kategorie dárků | Ověřený e-shop | Aktivní prosincový kód | Sleva v košíku | Cashback přes BONUSLY | Celková úspora |
+| Kategorie dárků | Ověřený e-shop | Aktivní prosincový kód | Sleva v košíku | Cashback přes ZISKLY | Celková úspora |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Šperk (6 000 Kč)** | Eppi.cz | \`XMAS15\` (-15 %) | **-900 Kč** | **+255 Kč** (5 % z 5 100 Kč) | **1 155 Kč** |
 | **Malé spotřebiče (5 000 Kč)** | Gorenje.cz | \`MALESPOTREBICE30-AFF\` (-30 %) | **-1 500 Kč** | **+53 Kč** (1,5 % z 3 500 Kč) | **1 553 Kč** |
@@ -1499,7 +1499,7 @@ Další inspiraci najdete v přehledech [Vánoční dárky pro ženy 2026](/blog
 - **[vstupenky.MuseumofBricks.cz](/nabidky/vstupenky-museumofbricks) — kód \`PARTNER30\` (do 31. 1. 2027):** Vstupenky do muzea LEGO se slevou **30 %** + **12 % cashback**.
 - **Audioteka.cz — kód \`AFFSLEVA5\` (do 31. 12. 2026):** **5 % sleva** na nezlevněné audioknihy + **až 5 % cashback**.
 
-Pro posílení rozpočtu bez půjček mrkněte na návod [Jak si přivydělat na vánoční dárky díky BONUSLY](/blog/jak-si-privydelat-na-vanocni-darky-diky-bonusly) a přehled [Cashback na vánoční dárky 2026](/blog/cashback-na-vanocni-darky-2026-bonusly).
+Pro posílení rozpočtu bez půjček mrkněte na návod [Jak si přivydělat na vánoční dárky díky ZISKLY](/blog/jak-si-privydelat-na-vanocni-darky-diky-ziskly) a přehled [Cashback na vánoční dárky 2026](/blog/cashback-na-vanocni-darky-2026-ziskly).
 
 ---
 
@@ -1507,8 +1507,8 @@ Pro posílení rozpočtu bez půjček mrkněte na návod [Jak si přivydělat na
 
 Abyste v prosinci skutečně získali **obě výhody najednou** (okamžitou slevu v košíku i 50/50 cashback v peněžence), dodržte před placením tento krátký postup:
 
-1. **Vždy začínejte na BONUSLY.cz:** Přihlaste se ke svému účtu a do e-shopu přejděte kliknutím z nabídky nebo ze sekce **Akce a slevové kódy**.
-2. **Vypněte AdBlock a povolte cookies:** Blokátory reklam dokážou zablokovat sledovací cookie mezi BONUSLY a e-shopem. Po přesměrování na obchod cookies potvrďte a objednávku dokončete ve stejném okně.
+1. **Vždy začínejte na ZISKLY.cz:** Přihlaste se ke svému účtu a do e-shopu přejděte kliknutím z nabídky nebo ze sekce **Akce a slevové kódy**.
+2. **Vypněte AdBlock a povolte cookies:** Blokátory reklam dokážou zablokovat sledovací cookie mezi ZISKLY a e-shopem. Po přesměrování na obchod cookies potvrďte a objednávku dokončete ve stejném okně.
 3. **Neotevírejte cizí kupónové portály:** Pokud těsně před zaplacením odskočíte na cizí slevový agregát nebo vložíte nepartnerský kód z náhodného webu, e-shop přiřadí provizi jinému zprostředkovateli a váš cashback zamítne.
 4. **Hlídejte si datum platnosti a minimální útratu:** Například \`AFP10N26\` vyžaduje nákup nad 3 000 Kč a \`Sleva10\` na Moonchocolate.eu nad 1 000 Kč — pokud jste těsně pod limitem, vyplatí se přihodit drobný dárek navíc.
 
@@ -1516,30 +1516,30 @@ Abyste v prosinci skutečně získali **obě výhody najednou** (okamžitou slev
 
 ## Často kladené otázky
 
-### Mohu všechny uvedené prosincové slevové kódy spojit s 50/50 cashbackem na BONUSLY?
-Ano. Všechny kupóny uvedené v tomto přehledu pocházejí přímo z oficiálních partnerských programů daných e-shopů, takže jsou s naším 50/50 cashbackem plně kompatibilní. Stačí se nejprve přihlásit na BONUSLY.cz, prokliknout se do obchodu a kód vložit v košíku.
+### Mohu všechny uvedené prosincové slevové kódy spojit s 50/50 cashbackem na ZISKLY?
+Ano. Všechny kupóny uvedené v tomto přehledu pocházejí přímo z oficiálních partnerských programů daných e-shopů, takže jsou s naším 50/50 cashbackem plně kompatibilní. Stačí se nejprve přihlásit na ZISKLY.cz, prokliknout se do obchodu a kód vložit v košíku.
 
 ### Z jaké částky se cashback vypočítá, když v košíku uplatním slevový kód?
 Cashback se vždy počítá z **výsledné částky, kterou reálně zaplatíte po odečtení slevy z kupónu**, bez DPH a bez ceny dopravy. Například u šperku na Eppi.cz za 6 000 Kč po 15% slevě zaplatíte 5 100 Kč a 5 % cashback se spočítá právě z těchto 5 100 Kč (bez DPH).
 
 ### Proč se mi někdy po použití slevového kódu cashback nepřipíše?
-Nejčastější příčinou bývá použití **nepartnerského kódu** z cizího kupónového webu, individuálního jednorázového poukazu z e-mailového newsletteru nebo proklik na cenový srovnávač těsně před placením. Proto vždy kopírujte kódy přímo z BONUSLY.cz a po prokliku už neotevírejte jiné slevové portály.
+Nejčastější příčinou bývá použití **nepartnerského kódu** z cizího kupónového webu, individuálního jednorázového poukazu z e-mailového newsletteru nebo proklik na cenový srovnávač těsně před placením. Proto vždy kopírujte kódy přímo z ZISKLY.cz a po prokliku už neotevírejte jiné slevové portály.
 
 ### Které prosincové kódy končí nejdříve a neměl bych je odkládat?
 Nejkratší platnost mají mikulášský kód \`MIKULAS12\` na Cool-coffee.cz (končí **6. 12. 2026**), elektro kódy \`AFP10N26\` a \`AFP05N26\` na KVelektro.cz (**7. 12. 2026**), \`HOHO10\` na Diablo Chairs (**8. 12. 2026**) a \`B13BOX\` na Lékárna.cz (**9. 12. 2026**). Výrazný kód \`DAREK40\` (-40 %) na francobene.cz pak končí **13. 12. 2026** a \`XMAS20\` na Kiddo-World.cz **15. 12. 2026**.
 
 ### Fungují prosincové slevové kódy i na již zlevněné vánoční zboží?
-Záleží na konkrétním e-shopu a podmínkách kupónu. Například \`SNEHULAK26\` na Trenýrkárna.cz nebo \`NCZ20AF\` na Nefertitis.cz platí na celý sortiment, zatímco \`if2w4t\` na JBL.cz nebo \`AFFSLEVA5\` na Audioteka.cz platí pouze na nezlevněné položky. Přesné podmínky vždy vidíte v detailu dané akce na BONUSLY.cz.
+Záleží na konkrétním e-shopu a podmínkách kupónu. Například \`SNEHULAK26\` na Trenýrkárna.cz nebo \`NCZ20AF\` na Nefertitis.cz platí na celý sortiment, zatímco \`if2w4t\` na JBL.cz nebo \`AFFSLEVA5\` na Audioteka.cz platí pouze na nezlevněné položky. Přesné podmínky vždy vidíte v detailu dané akce na ZISKLY.cz.
 
 ### Jak dlouho trvá schválení a výplata cashbacku z prosincových nákupů?
-Po odeslání objednávky se transakce ve vaší BONUSLY peněžence zobrazí zpravidla během **30 minut až 48 hodin** jako čekající na schválení. Jakmile uplyne zákonná 14denní (případně prodloužená vánoční) lhůta pro vrácení zboží a e-shop nákup potvrdí, peníze se uvolní k bezplatné výplatě na váš bankovní účet.`,
+Po odeslání objednávky se transakce ve vaší ZISKLY peněžence zobrazí zpravidla během **30 minut až 48 hodin** jako čekající na schválení. Jakmile uplyne zákonná 14denní (případně prodloužená vánoční) lhůta pro vrácení zboží a e-shop nákup potvrdí, peníze se uvolní k bezplatné výplatě na váš bankovní účet.`,
   },
   {
     slug: "jak-usetrit-na-vanocni-dovolene-a-horach-2026-cashback",
     title:
       "Jak ušetřit na vánoční dovolené a horách 2026: Cashback až 20 % na zájezdy, vlaky i výbavu",
     excerpt:
-      "Chystáte se na vánoční lyžování, Silvestr na horách nebo zimní únik za sluncem? Ukážeme vám, jak v prosinci 2026 ušetřit několik tisíc korun na zájezdech, jízdenkách Leo Express, cestovním pojištění, zimní výbavě i platbách v eurech přes BONUSLY.",
+      "Chystáte se na vánoční lyžování, Silvestr na horách nebo zimní únik za sluncem? Ukážeme vám, jak v prosinci 2026 ušetřit několik tisíc korun na zájezdech, jízdenkách Leo Express, cestovním pojištění, zimní výbavě i platbách v eurech přes ZISKLY.",
     featuredImage: "/blog/jak-usetrit-na-vanocni-dovolene-a-horach-2026-cashback.jpg",
     categorySlug: "nakupy-a-volny-cas",
     authorSlug: "adam-macha",
@@ -1557,19 +1557,19 @@ Po odeslání objednávky se transakce ve vaší BONUSLY peněžence zobrazí zp
     ],
     seoTitle: "Vánoční dovolená a hory 2026: Cashback až 20 %",
     seoDescription:
-      "Plánujete Vánoce na horách, Silvestr nebo zimní únik za teplem? Zjistěte, jak přes BONUSLY ušetřit tisíce na zájezdech, vlacích, pojištění i ski výbavě.",
+      "Plánujete Vánoce na horách, Silvestr nebo zimní únik za teplem? Zjistěte, jak přes ZISKLY ušetřit tisíce na zájezdech, vlacích, pojištění i ski výbavě.",
     content: `
 Vánoční svátky na zasněžených horách, silvestrovský wellness pobyt nebo lednový únik za sluncem znějí skvěle až do chvíle, kdy začnete sčítat všechny položky: ubytování nebo zájezd, cestu autem či vlakem, skipasy, zimní bundy pro děti, pojištění léčebných výloh na sjezdovku a nakonec i nevýhodné směny korun na eura. U čtyřčlenné rodiny se zimní dovolená v prosinci 2026 snadno vyšplhá na **35 000 až 70 000 Kč** — a i víkend v Krkonoších či Tatrách ve dvou dnes stojí přes patnáct tisíc.
 
-Dobrá zpráva je, že právě u dražších cestovních výdajů vrací **BONUSLY.cz** nejvyšší částky v korunách. Díky našemu férovému modelu **50/50 cashback** (přesně polovinu partnerské provize vracíme do vaší peněženky — podrobnosti najdete na stránce [Jak funguje cashback 50/50](/jak-funguje-cashback)) a ověřeným prosincovým kupónům ze sekce [Akce a slevové kódy](/akce-a-kupony) dokážete z rozpočtu zimní cesty dostat zpět **2 000 až 6 000 Kč**, aniž byste slevili z komfortu.
+Dobrá zpráva je, že právě u dražších cestovních výdajů vrací **ZISKLY.cz** nejvyšší částky v korunách. Díky našemu férovému modelu **50/50 cashback** (přesně polovinu partnerské provize vracíme do vaší peněženky — podrobnosti najdete na stránce [Jak funguje cashback 50/50](/jak-funguje-cashback)) a ověřeným prosincovým kupónům ze sekce [Akce a slevové kódy](/akce-a-kupony) dokážete z rozpočtu zimní cesty dostat zpět **2 000 až 6 000 Kč**, aniž byste slevili z komfortu.
 
 Připravili jsme kompletní praktický plán rozdělený podle jednotlivých kroků zimní cesty — od výběru pobytu přes dopravu, pojištění a lyžařské oblečení až po placení v zahraničí.
 
 ## Kolik reálně ušetříte na vánoční dovolené? (Rozpočet v Kč)
 
-Podívejte se na modelový rozpočet zimní dovolené (například týden na horách v Alpách nebo v českých či slovenských horách, případně zimní letecký zájezd) při objednání všech částí přes BONUSLY v prosinci 2026:
+Podívejte se na modelový rozpočet zimní dovolené (například týden na horách v Alpách nebo v českých či slovenských horách, případně zimní letecký zájezd) při objednání všech částí přes ZISKLY v prosinci 2026:
 
-| Položka zimní dovolené | Orientační útrata | Ověřený partner přes BONUSLY | Aktuální výhoda / kód | Odhadovaná úspora & cashback |
+| Položka zimní dovolené | Orientační útrata | Ověřený partner přes ZISKLY | Aktuální výhoda / kód | Odhadovaná úspora & cashback |
 | :--- | :--- | :--- | :--- | :--- |
 | **Zájezd / pobyt na horách** | 32 000 Kč | Čedok.cz, Atis.cz, TUI.cz | Cashback **1,9 – 2,4 %** z ceny | **608–768 Kč zpět** |
 | **Vlak na hory pro 2–4 osoby** | 3 200 Kč | Leo Express | Kód \`10LEOVLAK\` (**-10 %**) + **2,5 %** | **320 Kč sleva + 72 Kč zpět** |
@@ -1585,7 +1585,7 @@ Podívejte se na modelový rozpočet zimní dovolené (například týden na hor
 
 ## 1. Zájezdy na hory, wellness v ČR i zimní únik za teplem (Cashback 1,9–2,4 %)
 
-Právě u dovolených a pobytů bývají ceny v řádu desítek tisíc korun, takže každé procento vrácené zpět představuje stovky až tisíce korun v kapse. V prosinci 2026 máte na BONUSLY tři silné cestovní partnery s aktivním 50/50 cashbackem:
+Právě u dovolených a pobytů bývají ceny v řádu desítek tisíc korun, takže každé procento vrácené zpět představuje stovky až tisíce korun v kapse. V prosinci 2026 máte na ZISKLY tři silné cestovní partnery s aktivním 50/50 cashbackem:
 
 - **[Atis.cz](/nabidky/atis) (cashback 2,4 %):** Koncesovaná česká cestovní kancelář s více než 34letou tradicí, která je dlouhodobě specialistou na **pobyty v českých a slovenských horách, lázně, wellness hotely, rodinné pobyty i lyžování v Alpách**. U vánočního nebo silvestrovského pobytu pro rodinu za 25 000 Kč vám 2,4 % cashback vrátí rovných **600 Kč zpět**.
 - **[Čedok.cz](/nabidky/cedok) (cashback 1,9 %):** Nejtradičnější česká cestovka nabízí v zimní sezóně jak **lyžařské zájezdy do Itálie, Rakouska a Francie**, tak přímé lety do tepla (Kanárské ostrovy, Egypt, Omán nebo exotika). Při ceně rodinné dovolené 50 000 Kč získáte zpět **950 Kč** čistého cashbacku.
@@ -1598,7 +1598,7 @@ Právě u dovolených a pobytů bývají ceny v řádu desítek tisíc korun, ta
 ## 2. Cesta na hory levněji: Vlak se slevou 10 % i připravené auto
 
 ### Pohodlně vlakem do Tater nebo Beskyd s kódem \`10LEOVLAK\`
-Pokud míříte na Slovensko (Poprad-Tatry, Žilina, Košice), do Beskyd nebo směrem na Ostravu a Polsko, zkontrolujte spoje u **[Leo Express](/nabidky/leo-express) (cashback 2,5 % + kód \`10LEOVLAK\`)**. Až do **31. prosince 2026** odečte oficiální kupón **\`10LEOVLAK\`** rovných **10 % z ceny vlakových jízdenek** v tarifu Dospělý ve třídě Economy (platí na komerční spoje) — a přes proklik z BONUSLY přibude **2,5 % cashback**.
+Pokud míříte na Slovensko (Poprad-Tatry, Žilina, Košice), do Beskyd nebo směrem na Ostravu a Polsko, zkontrolujte spoje u **[Leo Express](/nabidky/leo-express) (cashback 2,5 % + kód \`10LEOVLAK\`)**. Až do **31. prosince 2026** odečte oficiální kupón **\`10LEOVLAK\`** rovných **10 % z ceny vlakových jízdenek** v tarifu Dospělý ve třídě Economy (platí na komerční spoje) — a přes proklik z ZISKLY přibude **2,5 % cashback**.
 
 ### Zimní pneumatiky a servis před odjezdem
 V alpských zemích hrozí bez zimních pneu se vzorkem alespoň 4 mm vysoké pokuty i krácení pojistky:
@@ -1610,7 +1610,7 @@ V alpských zemích hrozí bez zimních pneu se vzorkem alespoň 4 mm vysoké po
 
 ## 3. Cestovní a autopojištění na hory: Proč nepodcenit sjezdovku (-20 %)
 
-Zásah horské služby a vrtulník v Rakousku či Itálii vyjde na **150 000 až 400 000 Kč** a evropský průkaz EHIC ho nepokrývá. Přes BONUSLY sjednáte pojistku online za pár minut:
+Zásah horské služby a vrtulník v Rakousku či Itálii vyjde na **150 000 až 400 000 Kč** a evropský průkaz EHIC ho nepokrývá. Přes ZISKLY sjednáte pojistku online za pár minut:
 
 - **[ČSOB Pojišťovna](/nabidky/csob-pojistovna) (online sleva 20 % + cashback až 32 %):** Do **31. prosince 2026** platí **20 % online sleva na cestovní pojištění** i **autopojištění** a **10 % sleva na pojištění odpovědnosti** (vhodné pro srážku na svahu).
 - **[ePojištění.cz](/nabidky/epojisteni) (cashback až 325 Kč nebo 7,5 % z cestovního):** Srovnání více pojišťoven včetně připojištění zimních sportů a storna zájezdu se **7,5 % cashbackem** z cestovní pojistky.
@@ -1630,7 +1630,7 @@ Spojte předvánoční nákup zimní výbavy s aktivními akcemi (další tipy n
 
 ## 5. Jak v zahraničí neprodělat na kurzech a hotelové Wi-Fi
 
-1. **Plaťte v eurech kartou [Revolut](/nabidky/revolut) (BONUSLY odměna 500 Kč):** Běžné banky mají u eura kurzovou přirážku 2,5–3,5 % (při útratě 20 000 Kč tedy **500 až 700 Kč** navíc). S Revolutem směňujete ve všední dny za mezibankovní kurz — více v [Revolut recenzi 2026](/blog/revolut-recenze-a-zkusenosti).
+1. **Plaťte v eurech kartou [Revolut](/nabidky/revolut) (ZISKLY odměna 500 Kč):** Běžné banky mají u eura kurzovou přirážku 2,5–3,5 % (při útratě 20 000 Kč tedy **500 až 700 Kč** navíc). S Revolutem směňujete ve všední dny za mezibankovní kurz — více v [Revolut recenzi 2026](/blog/revolut-recenze-a-zkusenosti).
 2. **Na terminálu odmítněte DCC:** Vždy zvolte **platbu v místní měně (EUR)** místo nevýhodného přepočtu do CZK.
 3. **Chraňte si bankovnictví s [NordVPN](/nabidky/nordvpn) (cashback 20 %):** Zabezpečení na hotelových a horských Wi-Fi sítích pro celou rodinu.
 4. **Rodinný výlet v Krkonoších — [vstupenky.MuseumofBricks.cz](/nabidky/vstupenky-museumofbricks) (cashback 12 % + kód \`PARTNER30\`):** Pobočka přímo ve **Špindlerově Mlýně** (i v Praze či Poděbradech) nabízí do **31. 1. 2027** kód **\`PARTNER30\`** (-30 % na vstupenky) + **12 % cashback**.
@@ -1639,7 +1639,7 @@ Spojte předvánoční nákup zimní výbavy s aktivními akcemi (další tipy n
 
 ## Přehled aktivních prosincových kódů a cashbacků pro zimní cestování (2026)
 
-| Partner | Zaměření | Slevový kód / prosincová akce | Cashback přes BONUSLY |
+| Partner | Zaměření | Slevový kód / prosincová akce | Cashback přes ZISKLY |
 | :--- | :--- | :--- | :--- |
 | **Leo Express** | Vlaky po ČR, SR a Evropě | Kód \`10LEOVLAK\` (**-10 %** do 31. 12. 2026) | **+ 2,5 %** |
 | **Nejoutdoor.cz** | Zimní a outdoor oblečení | Kód \`VA10\` (**-10 % na vše** do 13. 12. 2026) | **+ 2,4 %** |
@@ -1652,10 +1652,10 @@ Spojte předvánoční nákup zimní výbavy s aktivními akcemi (další tipy n
 
 ## 4 pravidla, aby se cashback z dovolené připsal na 100 %
 
-1. **Vždy se nejprve přihlaste na BONUSLY.cz:** Klikněte na vybraného partnera z přihlášeného profilu a objednávku dokončete ve stejném okně prohlížeče.
-2. **Vypněte AdBlock a potvrďte cookies:** Blokátory reklam mohou zablokovat sledovací cookie mezi BONUSLY a cestovkou či e-shopem.
-3. **Nepoužívejte cizí kupónové weby:** Odskok na nepartnerský slevový portál před platbou přepíše měření. Platné kódy najdete přímo na BONUSLY.cz.
-4. **Propojte úsporu s dalšími návody:** Mrkněte i na plán [Jak si přivydělat na vánoční dárky](/blog/jak-si-privydelat-na-vanocni-darky-diky-bonusly), strategii [Jak si přivydělat na dovolenou v teple](/blog/jak-si-privydelat-na-dovolenou-v-teple-diky-bonusly) a [Vánoční slevové kódy prosinec 2026](/blog/vanocni-slevove-kody-prosinec-2026-cashback).
+1. **Vždy se nejprve přihlaste na ZISKLY.cz:** Klikněte na vybraného partnera z přihlášeného profilu a objednávku dokončete ve stejném okně prohlížeče.
+2. **Vypněte AdBlock a potvrďte cookies:** Blokátory reklam mohou zablokovat sledovací cookie mezi ZISKLY a cestovkou či e-shopem.
+3. **Nepoužívejte cizí kupónové weby:** Odskok na nepartnerský slevový portál před platbou přepíše měření. Platné kódy najdete přímo na ZISKLY.cz.
+4. **Propojte úsporu s dalšími návody:** Mrkněte i na plán [Jak si přivydělat na vánoční dárky](/blog/jak-si-privydelat-na-vanocni-darky-diky-ziskly), strategii [Jak si přivydělat na dovolenou v teple](/blog/jak-si-privydelat-na-dovolenou-v-teple-diky-ziskly) a [Vánoční slevové kódy prosinec 2026](/blog/vanocni-slevove-kody-prosinec-2026-cashback).
 
 ## Často kladené otázky
 
@@ -1682,7 +1682,7 @@ Při online nákupu máte ze zákona **14 dnů na vrácení nebo výměnu** neno
     title:
       "Digitální vánoční dárky a dárky na poslední chvíli 2026: Audioknihy, předplatné i zážitky s cashbackem až 20 %",
     excerpt:
-      "Nechcete stát fronty v přeplněných nákupních centrech ani se stresovat, zda kurýr balík doručí do Štědrého dne? Digitální vánoční dárky, e-knihy, audioknihy, softwarové licence a zážitkové poukazy vyřídíte za pět minut z gauče — a přes BONUSLY z nich v prosinci 2026 získáte cashback až 20 %.",
+      "Nechcete stát fronty v přeplněných nákupních centrech ani se stresovat, zda kurýr balík doručí do Štědrého dne? Digitální vánoční dárky, e-knihy, audioknihy, softwarové licence a zážitkové poukazy vyřídíte za pět minut z gauče — a přes ZISKLY z nich v prosinci 2026 získáte cashback až 20 %.",
     featuredImage: "/blog/digitalni-vanocni-darky-a-darky-na-posledni-chvili-2026.jpg",
     categorySlug: "zvirata-a-darky",
     authorSlug: "adam-macha",
@@ -1704,7 +1704,7 @@ Při online nákupu máte ze zákona **14 dnů na vrácení nebo výměnu** neno
     content: `
 V prosinci se každý rok opakuje stejný scénář: přeplněné výdejní boxy, zpoždění dopravců a nervózní kontrolování sledovacího čísla zásilky pár dní před Štědrým dnem. Zároveň přibývá lidí, kteří si pod stromečkem přejí **praktické dárky bez zbytečného balastu** — kvalitní poslech do auta, e-knihy do čtečky, ochranu soukromí na internetu nebo společný výlet.
 
-Právě tady excelují **digitální vánoční dárky a elektronické poukazy**. Dorazí do e-mailu během několika sekund (klidně i 24. prosince dopoledne), nezaberou místo ve skříni a navíc na nich na **BONUSLY.cz** často získáte jedny z nejvyšších sazeb v našem katalogu — od **3,5 až 6 % u knih, hudby a audioknih** přes **12 % na vstupenky** až po **15 a 20 % u digitální bezpečnosti**. Díky našemu férovému modelu **50/50 cashback** (přesně polovinu partnerské provize vracíme do vaší peněženky — viz [Jak funguje cashback 50/50](/jak-funguje-cashback)) a ověřeným prosincovým kupónům v sekci [Akce a slevové kódy](/akce-a-kupony) dokážete za last-minute dárky utratit citelně méně.
+Právě tady excelují **digitální vánoční dárky a elektronické poukazy**. Dorazí do e-mailu během několika sekund (klidně i 24. prosince dopoledne), nezaberou místo ve skříni a navíc na nich na **ZISKLY.cz** často získáte jedny z nejvyšších sazeb v našem katalogu — od **3,5 až 6 % u knih, hudby a audioknih** přes **12 % na vstupenky** až po **15 a 20 % u digitální bezpečnosti**. Díky našemu férovému modelu **50/50 cashback** (přesně polovinu partnerské provize vracíme do vaší peněženky — viz [Jak funguje cashback 50/50](/jak-funguje-cashback)) a ověřeným prosincovým kupónům v sekci [Akce a slevové kódy](/akce-a-kupony) dokážete za last-minute dárky utratit citelně méně.
 
 Vybrali jsme **15 ověřených tipů na digitální a rychlé vánoční dárky pro rok 2026** rozdělených podle typu obdarovaného — od technologických nadšenců přes knihomoly až po cestovatele a rodiny s dětmi.
 
@@ -1712,7 +1712,7 @@ Vybrali jsme **15 ověřených tipů na digitální a rychlé vánoční dárky 
 
 Podívejte se na modelový košík pro pět obdarovaných, kde všechny dárky objednáte online bez čekání na balíkovou službu:
 
-| Typ digitálního / rychlého dárku | Běžná cena dárku | Partner na BONUSLY | Platná prosincová výhoda / kód | Kolik ušetříte & získáte zpět |
+| Typ digitálního / rychlého dárku | Běžná cena dárku | Partner na ZISKLY | Platná prosincová výhoda / kód | Kolik ušetříte & získáte zpět |
 | :--- | :--- | :--- | :--- | :--- |
 | **Ochrana soukromí & Wi-Fi na 2 roky** | 2 400 Kč | NordVPN | Cashback **20 %** z nákupu | **480 Kč zpět** |
 | **Správce hesel pro rodinu** | 1 200 Kč | NordPass | Cashback **15 %** z nákupu | **180 Kč zpět** |
@@ -1730,12 +1730,12 @@ Podívejte se na modelový košík pro pět obdarovaných, kde všechny dárky o
 
 ## 1. Kyberbezpečnost a software pod stromeček (Cashback 4 až 20 %)
 
-Digitální bezpečnost je dárek, který si většina lidí sama nekoupí, přestože chrání jejich internetové bankovnictví, fotografie i pracovní účty každý den v roce. A právě zde vyplácí partneři na BONUSLY **nejvyšší procentuální odměny**.
+Digitální bezpečnost je dárek, který si většina lidí sama nekoupí, přestože chrání jejich internetové bankovnictví, fotografie i pracovní účty každý den v roce. A právě zde vyplácí partneři na ZISKLY **nejvyšší procentuální odměny**.
 
 - **[NordVPN](/nabidky/nordvpn) — předplatné bezpečného internetu (cashback 20 %):** Ideální dárek pro studenty, remote pracovníky, cestovatele i rodiče připojující se na veřejnou Wi-Fi v kavárnách nebo hotelech. Jeden účet ochrání **až 10 zařízení současně** a licence dorazí okamžitě e-mailem. Z dvouletého balíčku za 2 400 Kč vám 20 % cashback vrátí **480 Kč zpět**.
 - **[NordPass](/nabidky/nordpass) — rodinný správce hesel (cashback 15 %):** Bezpečně uloží hesla i platební karty v šifrovaném trezoru a automaticky je vyplňuje na mobilu i počítači. Rodinný tarif vyřeší dárek pro partnera i rodiče jedním nákupem se slevou skrze **15 % cashback**.
 - **[Paragon Software](/nabidky/paragon-software) — zálohování a správa disků (cashback 4 %):** Pro každého, kdo pracuje s větším množstvím fotek či videí na Windows nebo Macu. Licenční klíč pro zálohování systému a klonování disků dostanete ihned online se **4 % cashbackem**.
-- **[Vodafone.cz](/nabidky/vodafone) — tarif či internet s Disney+ na 3 měsíce zdarma (cashback až 1 000 Kč):** Do **31. prosince 2026** běží na Vodafone.cz akce, kdy k nové službě získáte **Disney+ na 3 měsíce zdarma** jako dárek pro celou rodinu a přes BONUSLY navíc **cashback až 1 000 Kč**.
+- **[Vodafone.cz](/nabidky/vodafone) — tarif či internet s Disney+ na 3 měsíce zdarma (cashback až 1 000 Kč):** Do **31. prosince 2026** běží na Vodafone.cz akce, kdy k nové službě získáte **Disney+ na 3 měsíce zdarma** jako dárek pro celou rodinu a přes ZISKLY navíc **cashback až 1 000 Kč**.
 
 ---
 
@@ -1756,7 +1756,7 @@ Tištěné bestsellery bývají před svátky vyprodané a balíky v prosinci v�
 
 Společný čas pod stromečkem potěší víc než další dekorace na poličku. Poukaz nebo vstupenky vytisknete doma na pěkný papír a z vyšších částek získáte stovky korun zpět.
 
-- **[vstupenky.MuseumofBricks.cz](/nabidky/vstupenky-museumofbricks) — rodinný výlet do světa LEGO (kód \`PARTNER30\` -30 % + cashback 12 %):** Expozice najdete v **Praze, Špindlerově Mlýně, Kutné Hoře i Poděbradech**. S kódem **\`PARTNER30\`** (platí do **31. ledna 2027**) získáte okamžitou **slevu 30 % na vstupenky** a přes BONUSLY ještě **12 % cashback**.
+- **[vstupenky.MuseumofBricks.cz](/nabidky/vstupenky-museumofbricks) — rodinný výlet do světa LEGO (kód \`PARTNER30\` -30 % + cashback 12 %):** Expozice najdete v **Praze, Špindlerově Mlýně, Kutné Hoře i Poděbradech**. S kódem **\`PARTNER30\`** (platí do **31. ledna 2027**) získáte okamžitou **slevu 30 % na vstupenky** a přes ZISKLY ještě **12 % cashback**.
 - **[Leo Express](/nabidky/leo-express) — jízdenky na jarní výlet (kód \`10LEOVLAK\` -10 % + cashback 2,5 %):** Darujte víkend v Krakově, Praze nebo v Tatrách. Do **31. 12. 2026** platí kód **\`10LEOVLAK\`** na **10 % slevu** v Economy třídě (tarif Dospělý, komerční spoje) + **2,5 % cashback**.
 - **[Atis.cz](/nabidky/atis) (cashback 2,4 %) & [Čedok.cz](/nabidky/cedok) (cashback 1,9 %):** Vložte pod stromeček obálku s poukazem na lázně, wellness hotel v českých či slovenských horách (Atis.cz) nebo zálohou na eurovíkend či letní dovolenou u moře (Čedok.cz). Další zimní tipy najdete v článku [Jak ušetřit na vánoční dovolené a horách 2026](/blog/jak-usetrit-na-vanocni-dovolene-a-horach-2026-cashback).
 
@@ -1768,7 +1768,7 @@ Pro plnoleté děti (18+), mladé páry nebo partnery, kteří chtějí budovat 
 
 - **[Portu.cz](/nabidky/portu) — 3 měsíce investování zdarma (kód \`VYZKOUSEJPORTU\` + cashback až 200 Kč):** Skvělý start dlouhodobého investování do globálních ETF od 500 Kč. S kódem **\`VYZKOUSEJPORTU\`** (platí do **31. 12. 2026**) získáte **3 měsíce bez poplatku** a navíc **cashback až 200 Kč**.
 - **[Portu Gallery](/nabidky/portu-gallery) — podíl na sběratelském unikátu (cashback 100 Kč):** Pro fanoušky veteránů, vzácných hodinek nebo umění — investiční podíl již od 1 Kč se **100 Kč cashbackem**. *(Každá investice nese tržní riziko a její hodnota může kolísat.)*
-- **[Revolut](/nabidky/revolut) — karta na cesty bez kurzových přirážek (odměna 500 Kč od BONUSLY):** Posílejte dárkové převody okamžitě, měňte eura ve všední dny za mezibankovní kurz a nakupujte bezpečně jednorázovými virtuálními kartami. Po splnění podmínek (3 běžné platby kartou) získáte **500 Kč odměnu** od BONUSLY.
+- **[Revolut](/nabidky/revolut) — karta na cesty bez kurzových přirážek (odměna 500 Kč od ZISKLY):** Posílejte dárkové převody okamžitě, měňte eura ve všední dny za mezibankovní kurz a nakupujte bezpečně jednorázovými virtuálními kartami. Po splnění podmínek (3 běžné platby kartou) získáte **500 Kč odměnu** od ZISKLY.
 
 ---
 
@@ -1792,9 +1792,9 @@ Další platné slevy na elektroniku a módu sledujte v přehledu [Vánoční sl
 
 ## 4 pravidla, aby se cashback z digitálních dárků připsal na 100 %
 
-1. **Vždy se nejprve přihlaste na BONUSLY.cz** a proklikněte se přímo z detailu nabídky.
+1. **Vždy se nejprve přihlaste na ZISKLY.cz** a proklikněte se přímo z detailu nabídky.
 2. **Vypněte AdBlock a potvrďte cookies:** U online licencí a poukazů probíhá měření čistě v prohlížeči během několika sekund.
-3. **Používejte jen kódy z BONUSLY.cz:** Cizí kupónové lišty a portály před platbou přepíšou sledovací odkaz.
+3. **Používejte jen kódy z ZISKLY.cz:** Cizí kupónové lišty a portály před platbou přepíšou sledovací odkaz.
 4. **Dokončete objednávku ve stejném okně** a neplaťte ji dříve nabitým dárkovým kreditem daného e-shopu.
 
 ## Často kladené otázky
@@ -1806,7 +1806,7 @@ Ano, u všech zmíněných partnerů (NordVPN 20 %, NordPass 15 %, Audioteka až
 U digitálních licencí, audioknih, hudby, elektronických knih a vstupenek dorazí kód, soubor nebo PDF poukaz na váš e-mail **obvykle během 1 až 5 minut po zaplacení kartou**. Dárek tak bezpečně vyřídíte i na Štědrý den dopoledne.
 
 ### Mohu kódy AFFSLEVA5, PARTNER30 nebo VANOCECJ26 zkombinovat s cashbackem?
-Ano. Všechny uvedené kódy pocházejí z oficiálních partnerských programů pro prosinec 2026 a s 50/50 cashbackem na BONUSLY.cz se běžně sčítají. Jen dodržte podmínky kupónu (např. \`AFFSLEVA5\` platí na nezlevněné audioknihy a \`10LEOVLAK\` na komerční spoje Leo Express v tarifu Dospělý / Economy).
+Ano. Všechny uvedené kódy pocházejí z oficiálních partnerských programů pro prosinec 2026 a s 50/50 cashbackem na ZISKLY.cz se běžně sčítají. Jen dodržte podmínky kupónu (např. \`AFFSLEVA5\` platí na nezlevněné audioknihy a \`10LEOVLAK\` na komerční spoje Leo Express v tarifu Dospělý / Economy).
 
 ### Kdy si mohu cashback z digitálních dárků vyplatit na bankovní účet?
 Transakce se v peněžence zobrazí zpravidla do **30 minut až 48 hodin** jako čekající. Jakmile uplyne lhůta pro odstoupení od nákupu (obvykle 14 až 30 dní podle podmínek partnera) a e-shop objednávku potvrdí, vyplatíte si peníze bez poplatku na svůj účet.

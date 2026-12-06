@@ -5,20 +5,20 @@ export const CJ_BATCH2_OFFERS = [
     "name": "Bestdrive.cz",
     "categoryId": "cmwvbgk8d00068zpemaag29zv",
     "shortDescription": "Přední česká síť pneuservisů a autoservisů nabízející široký sortiment pneumatik, alu kol i servisních služeb pro osobní a užitková vozidla.",
-    "description": "**Bestdrive.cz** — Přední česká síť pneuservisů a autoservisů nabízející široký sortiment pneumatik, alu kol i servisních služeb pro osobní a užitková vozidla.\n\n### Jak získat Cashback až 2,5 % na Bestdrive.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na Bestdrive.cz přes zelené tlačítko na této stránce a dokončete nákup v jednom okně.\n3. Po schválení objednávky partnerem vám připíšeme **Cashback až 2,5 %** do BONUSLY peněženky (výplata na účet už od 250 Kč).",
+    "description": "**Bestdrive.cz** — Přední česká síť pneuservisů a autoservisů nabízející široký sortiment pneumatik, alu kol i servisních služeb pro osobní a užitková vozidla.\n\n### Jak získat Cashback až 2,5 % na Bestdrive.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na Bestdrive.cz přes zelené tlačítko na této stránce a dokončete nákup v jednom okně.\n3. Po schválení objednávky partnerem vám připíšeme **Cashback až 2,5 %** do ZISKLY peněženky (výplata na účet už od 250 Kč).",
     "logo": "/logos/bestdrive.png",
     "bonus": "Cashback až 2,5 % z nákupu",
-    "bonusDescription": "Nakupujte na Bestdrive.cz přes BONUSLY a získejte cashback až 2,5 % zpět do své peněženky.",
+    "bonusDescription": "Nakupujte na Bestdrive.cz přes ZISKLY a získejte cashback až 2,5 % zpět do své peněženky.",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na Bestdrive.cz",
     "requirements": [
-      "Přihlásit se do BONUSLY před proklikem na Bestdrive.cz pro připsání cashbacku.",
+      "Přihlásit se do ZISKLY před proklikem na Bestdrive.cz pro připsání cashbacku.",
       "Povolit cookies v prohlížeči (délka měření 30 dní) a vypnout AdBlock.",
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback až 2,5 % zpět do BONUSLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback až 2,5 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -45,11 +45,11 @@ export const CJ_BATCH2_OFFERS = [
     "faq": [
       {
         "question": "Jak funguje cashback na Bestdrive.cz?",
-        "answer": "Přihlaste se na BONUSLY.cz, klikněte na tlačítko a nakupte na Bestdrive.cz. Po potvrzení objednávky partnerem vám připíšeme Cashback až 2,5 % do peněženky (výplata od 250 Kč)."
+        "answer": "Přihlaste se na ZISKLY.cz, klikněte na tlačítko a nakupte na Bestdrive.cz. Po potvrzení objednávky partnerem vám připíšeme Cashback až 2,5 % do peněženky (výplata od 250 Kč)."
       },
       {
         "question": "Jak dlouho platí měřicí cookie u Bestdrive.cz?",
-        "answer": "Měřicí cookie okno u Bestdrive.cz má délku 30 dní od prokliku z BONUSLY.cz."
+        "answer": "Měřicí cookie okno u Bestdrive.cz má délku 30 dní od prokliku z ZISKLY.cz."
       }
     ],
     "promos": [
@@ -77,20 +77,20 @@ export const CJ_BATCH2_OFFERS = [
     "name": "Bottlesandstories.cz",
     "categoryId": "cmwwn3pep000a8zi1oa5vdzj8",
     "shortDescription": "E-shop s výběrem prémiových alkoholických nápojů, destilátů, likérů a unikátních dárkových doplňků a balení.",
-    "description": "**Bottlesandstories.cz** — E-shop s výběrem prémiových alkoholických nápojů, destilátů, likérů a unikátních dárkových doplňků a balení.\n\n### Jak získat Cashback 2,5 % na Bottlesandstories.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na Bottlesandstories.cz přes zelené tlačítko na této stránce a dokončete nákup v jednom okně.\n3. Po schválení objednávky partnerem vám připíšeme **Cashback 2,5 %** do BONUSLY peněženky (výplata na účet už od 250 Kč).",
+    "description": "**Bottlesandstories.cz** — E-shop s výběrem prémiových alkoholických nápojů, destilátů, likérů a unikátních dárkových doplňků a balení.\n\n### Jak získat Cashback 2,5 % na Bottlesandstories.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na Bottlesandstories.cz přes zelené tlačítko na této stránce a dokončete nákup v jednom okně.\n3. Po schválení objednávky partnerem vám připíšeme **Cashback 2,5 %** do ZISKLY peněženky (výplata na účet už od 250 Kč).",
     "logo": "/logos/bottlesandstories.png",
     "bonus": "Cashback 2,5 % z nákupu",
-    "bonusDescription": "Nakupujte na Bottlesandstories.cz přes BONUSLY a získejte cashback 2,5 % zpět do své peněženky.",
+    "bonusDescription": "Nakupujte na Bottlesandstories.cz přes ZISKLY a získejte cashback 2,5 % zpět do své peněženky.",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na Bottlesandstories.cz",
     "requirements": [
-      "Přihlásit se do BONUSLY před proklikem na Bottlesandstories.cz pro připsání cashbacku.",
+      "Přihlásit se do ZISKLY před proklikem na Bottlesandstories.cz pro připsání cashbacku.",
       "Povolit cookies v prohlížeči (délka měření 30 dní) a vypnout AdBlock.",
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 2,5 % zpět do BONUSLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 2,5 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -117,11 +117,11 @@ export const CJ_BATCH2_OFFERS = [
     "faq": [
       {
         "question": "Jak funguje cashback na Bottlesandstories.cz?",
-        "answer": "Přihlaste se na BONUSLY.cz, klikněte na tlačítko a nakupte na Bottlesandstories.cz. Po potvrzení objednávky partnerem vám připíšeme Cashback 2,5 % do peněženky (výplata od 250 Kč)."
+        "answer": "Přihlaste se na ZISKLY.cz, klikněte na tlačítko a nakupte na Bottlesandstories.cz. Po potvrzení objednávky partnerem vám připíšeme Cashback 2,5 % do peněženky (výplata od 250 Kč)."
       },
       {
         "question": "Jak dlouho platí měřicí cookie u Bottlesandstories.cz?",
-        "answer": "Měřicí cookie okno u Bottlesandstories.cz má délku 30 dní od prokliku z BONUSLY.cz."
+        "answer": "Měřicí cookie okno u Bottlesandstories.cz má délku 30 dní od prokliku z ZISKLY.cz."
       }
     ],
     "promos": [
@@ -140,20 +140,20 @@ export const CJ_BATCH2_OFFERS = [
     "name": "Byrokko World",
     "categoryId": "cmwwn3p8f00098zi15a4j5ru3",
     "shortDescription": "Značka kosmetiky pro dokonalé opálení (např. Shine Brown), vlasové péče a tělové kosmetiky.",
-    "description": "**Byrokko World** — Značka kosmetiky pro dokonalé opálení (např. Shine Brown), vlasové péče a tělové kosmetiky.\n\n### Jak získat Cashback až 4 % na Byrokko World\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na Byrokko World přes zelené tlačítko na této stránce a dokončete nákup v jednom okně.\n3. Po schválení objednávky partnerem vám připíšeme **Cashback až 4 %** do BONUSLY peněženky (výplata na účet už od 250 Kč).",
+    "description": "**Byrokko World** — Značka kosmetiky pro dokonalé opálení (např. Shine Brown), vlasové péče a tělové kosmetiky.\n\n### Jak získat Cashback až 4 % na Byrokko World\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na Byrokko World přes zelené tlačítko na této stránce a dokončete nákup v jednom okně.\n3. Po schválení objednávky partnerem vám připíšeme **Cashback až 4 %** do ZISKLY peněženky (výplata na účet už od 250 Kč).",
     "logo": "/logos/byrokko.png",
     "bonus": "Cashback až 4 % + kód BYROKKO10",
-    "bonusDescription": "Nakupujte na Byrokko World přes BONUSLY a získejte cashback až 4 % zpět do své peněženky (navíc se slevovým kódem BYROKKO10).",
+    "bonusDescription": "Nakupujte na Byrokko World přes ZISKLY a získejte cashback až 4 % zpět do své peněženky (navíc se slevovým kódem BYROKKO10).",
     "promoCode": "BYROKKO10",
     "promoCodeNote": "Sleva 10 % na jednotlivé produkty na Byrokko pro Českou republiku.",
     "ctaLabel": "Využít kód BYROKKO10",
     "requirements": [
-      "Přihlásit se do BONUSLY před proklikem na Byrokko World pro připsání cashbacku.",
+      "Přihlásit se do ZISKLY před proklikem na Byrokko World pro připsání cashbacku.",
       "Povolit cookies v prohlížeči (délka měření 30 dní) a vypnout AdBlock.",
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback až 4 % zpět do BONUSLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback až 4 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
       "Délka měřicího cookie okna 30 dní.",
       "Platný slevový kód BYROKKO10 přímo u partnera."
     ],
@@ -181,11 +181,11 @@ export const CJ_BATCH2_OFFERS = [
     "faq": [
       {
         "question": "Jak funguje cashback na Byrokko World?",
-        "answer": "Přihlaste se na BONUSLY.cz, klikněte na tlačítko a nakupte na Byrokko World. Po potvrzení objednávky partnerem vám připíšeme Cashback až 4 % do peněženky (výplata od 250 Kč)."
+        "answer": "Přihlaste se na ZISKLY.cz, klikněte na tlačítko a nakupte na Byrokko World. Po potvrzení objednávky partnerem vám připíšeme Cashback až 4 % do peněženky (výplata od 250 Kč)."
       },
       {
         "question": "Jak dlouho platí měřicí cookie u Byrokko World?",
-        "answer": "Měřicí cookie okno u Byrokko World má délku 30 dní od prokliku z BONUSLY.cz."
+        "answer": "Měřicí cookie okno u Byrokko World má délku 30 dní od prokliku z ZISKLY.cz."
       }
     ],
     "promos": [
@@ -206,20 +206,20 @@ export const CJ_BATCH2_OFFERS = [
     "name": "Kabelecky.cz",
     "categoryId": "cmwwn3p2f00088zi103kpnwol",
     "shortDescription": "Rodinný e-shop s módními koženými doplňky – kabelkami, taškami, batohy, peněženkami, kufry a opasky světových i českých značek.",
-    "description": "**Kabelecky.cz** — Rodinný e-shop s módními koženými doplňky – kabelkami, taškami, batohy, peněženkami, kufry a opasky světových i českých značek.\n\n### Jak získat Cashback 2 % na Kabelecky.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na Kabelecky.cz přes zelené tlačítko na této stránce a dokončete nákup v jednom okně.\n3. Po schválení objednávky partnerem vám připíšeme **Cashback 2 %** do BONUSLY peněženky (výplata na účet už od 250 Kč).",
+    "description": "**Kabelecky.cz** — Rodinný e-shop s módními koženými doplňky – kabelkami, taškami, batohy, peněženkami, kufry a opasky světových i českých značek.\n\n### Jak získat Cashback 2 % na Kabelecky.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na Kabelecky.cz přes zelené tlačítko na této stránce a dokončete nákup v jednom okně.\n3. Po schválení objednávky partnerem vám připíšeme **Cashback 2 %** do ZISKLY peněženky (výplata na účet už od 250 Kč).",
     "logo": "/logos/kabelecky.png",
     "bonus": "Cashback 2 % z nákupu",
-    "bonusDescription": "Nakupujte na Kabelecky.cz přes BONUSLY a získejte cashback 2 % zpět do své peněženky.",
+    "bonusDescription": "Nakupujte na Kabelecky.cz přes ZISKLY a získejte cashback 2 % zpět do své peněženky.",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na Kabelecky.cz",
     "requirements": [
-      "Přihlásit se do BONUSLY před proklikem na Kabelecky.cz pro připsání cashbacku.",
+      "Přihlásit se do ZISKLY před proklikem na Kabelecky.cz pro připsání cashbacku.",
       "Povolit cookies v prohlížeči (délka měření 7 dní) a vypnout AdBlock.",
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 2 % zpět do BONUSLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 2 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
       "Délka měřicího cookie okna 7 dní."
     ],
     "cons": [
@@ -246,11 +246,11 @@ export const CJ_BATCH2_OFFERS = [
     "faq": [
       {
         "question": "Jak funguje cashback na Kabelecky.cz?",
-        "answer": "Přihlaste se na BONUSLY.cz, klikněte na tlačítko a nakupte na Kabelecky.cz. Po potvrzení objednávky partnerem vám připíšeme Cashback 2 % do peněženky (výplata od 250 Kč)."
+        "answer": "Přihlaste se na ZISKLY.cz, klikněte na tlačítko a nakupte na Kabelecky.cz. Po potvrzení objednávky partnerem vám připíšeme Cashback 2 % do peněženky (výplata od 250 Kč)."
       },
       {
         "question": "Jak dlouho platí měřicí cookie u Kabelecky.cz?",
-        "answer": "Měřicí cookie okno u Kabelecky.cz má délku 7 dní od prokliku z BONUSLY.cz."
+        "answer": "Měřicí cookie okno u Kabelecky.cz má délku 7 dní od prokliku z ZISKLY.cz."
       }
     ],
     "promos": [
@@ -269,20 +269,20 @@ export const CJ_BATCH2_OFFERS = [
     "name": "Kaspersky",
     "categoryId": "cmwvbgk2d00058zpeauttpcxf",
     "shortDescription": "Světový lídr v oblasti kybernetické bezpečnosti nabízející antivirové a komplexní bezpečnostní softwarové plány pro domácnosti a zařízení.",
-    "description": "**Kaspersky** — Světový lídr v oblasti kybernetické bezpečnosti nabízející antivirové a komplexní bezpečnostní softwarové plány pro domácnosti a zařízení.\n\n### Jak získat Cashback 15 % na Kaspersky\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na Kaspersky přes zelené tlačítko na této stránce a dokončete nákup v jednom okně.\n3. Po schválení objednávky partnerem vám připíšeme **Cashback 15 %** do BONUSLY peněženky (výplata na účet už od 250 Kč).",
+    "description": "**Kaspersky** — Světový lídr v oblasti kybernetické bezpečnosti nabízející antivirové a komplexní bezpečnostní softwarové plány pro domácnosti a zařízení.\n\n### Jak získat Cashback 15 % na Kaspersky\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na Kaspersky přes zelené tlačítko na této stránce a dokončete nákup v jednom okně.\n3. Po schválení objednávky partnerem vám připíšeme **Cashback 15 %** do ZISKLY peněženky (výplata na účet už od 250 Kč).",
     "logo": "/logos/kaspersky.png",
     "bonus": "Cashback 15 % z nákupu",
-    "bonusDescription": "Nakupujte na Kaspersky přes BONUSLY a získejte cashback 15 % zpět do své peněženky.",
+    "bonusDescription": "Nakupujte na Kaspersky přes ZISKLY a získejte cashback 15 % zpět do své peněženky.",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na Kaspersky",
     "requirements": [
-      "Přihlásit se do BONUSLY před proklikem na Kaspersky pro připsání cashbacku.",
+      "Přihlásit se do ZISKLY před proklikem na Kaspersky pro připsání cashbacku.",
       "Povolit cookies v prohlížeči (délka měření 30 dní) a vypnout AdBlock.",
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 15 % zpět do BONUSLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 15 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -309,11 +309,11 @@ export const CJ_BATCH2_OFFERS = [
     "faq": [
       {
         "question": "Jak funguje cashback na Kaspersky?",
-        "answer": "Přihlaste se na BONUSLY.cz, klikněte na tlačítko a nakupte na Kaspersky. Po potvrzení objednávky partnerem vám připíšeme Cashback 15 % do peněženky (výplata od 250 Kč)."
+        "answer": "Přihlaste se na ZISKLY.cz, klikněte na tlačítko a nakupte na Kaspersky. Po potvrzení objednávky partnerem vám připíšeme Cashback 15 % do peněženky (výplata od 250 Kč)."
       },
       {
         "question": "Jak dlouho platí měřicí cookie u Kaspersky?",
-        "answer": "Měřicí cookie okno u Kaspersky má délku 30 dní od prokliku z BONUSLY.cz."
+        "answer": "Měřicí cookie okno u Kaspersky má délku 30 dní od prokliku z ZISKLY.cz."
       }
     ],
     "promos": []
@@ -326,12 +326,12 @@ export const CJ_BATCH2_OFFERS = [
     "description": "**LAMAX / Lauben / TrueLife** — Oficiální e-shopy značek LAMAX Electronics (audio, kamery, elektrokoloběžky), Lauben (kuchyňské a domácí spotřebiče) a TrueLife (péče o děti, zdraví a krásu).\n\n### Jak využít nabídku LAMAX / Lauben / TrueLife\n1. Klikněte na zelené tlačítko **Přejít na LAMAX / Lauben / TrueLife** přímo bez nutnosti registrace.\n2. Vyberte si produkty přímo na oficiálním webu LAMAX / Lauben / TrueLife.\n3. Nakupujete za oficiální ceny partnera bez jakéhokoli navýšení.",
     "logo": "/logos/lamax-lauben-truelife.png",
     "bonus": "Ověřená nabídka LAMAX / Lauben / TrueLife",
-    "bonusDescription": "Využijte oficiální nabídku LAMAX / Lauben / TrueLife přes ověřený partnerský odkaz BONUSLY bez nutnosti registrace.",
+    "bonusDescription": "Využijte oficiální nabídku LAMAX / Lauben / TrueLife přes ověřený partnerský odkaz ZISKLY bez nutnosti registrace.",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na LAMAX / Lauben / TrueLife",
     "requirements": [
-      "Přejít na LAMAX / Lauben / TrueLife přes ověřený odkaz na BONUSLY.cz.",
+      "Přejít na LAMAX / Lauben / TrueLife přes ověřený odkaz na ZISKLY.cz.",
       "Dokončit objednávku přímo na oficiálním webu partnera."
     ],
     "pros": [
@@ -366,7 +366,7 @@ export const CJ_BATCH2_OFFERS = [
       },
       {
         "question": "Jak dlouho platí měřicí cookie u LAMAX / Lauben / TrueLife?",
-        "answer": "Měřicí cookie okno u LAMAX / Lauben / TrueLife má délku 30 dní od prokliku z BONUSLY.cz."
+        "answer": "Měřicí cookie okno u LAMAX / Lauben / TrueLife má délku 30 dní od prokliku z ZISKLY.cz."
       }
     ],
     "promos": []
@@ -376,20 +376,20 @@ export const CJ_BATCH2_OFFERS = [
     "name": "LG.cz",
     "categoryId": "cmwvbgk2d00058zpeauttpcxf",
     "shortDescription": "Oficiální český e-shop výrobce LG Electronics s kompletní nabídkou televizorů (OLED, QNED), monitorů, audia a domácích spotřebičů (pračky, sušičky, lednice, myčky).",
-    "description": "**LG.cz** — Oficiální český e-shop výrobce LG Electronics s kompletní nabídkou televizorů (OLED, QNED), monitorů, audia a domácích spotřebičů (pračky, sušičky, lednice, myčky).\n\n### Jak získat Cashback 1,65 % na LG.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na LG.cz přes zelené tlačítko na této stránce a dokončete nákup v jednom okně.\n3. Po schválení objednávky partnerem vám připíšeme **Cashback 1,65 %** do BONUSLY peněženky (výplata na účet už od 250 Kč).",
+    "description": "**LG.cz** — Oficiální český e-shop výrobce LG Electronics s kompletní nabídkou televizorů (OLED, QNED), monitorů, audia a domácích spotřebičů (pračky, sušičky, lednice, myčky).\n\n### Jak získat Cashback 1,65 % na LG.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na LG.cz přes zelené tlačítko na této stránce a dokončete nákup v jednom okně.\n3. Po schválení objednávky partnerem vám připíšeme **Cashback 1,65 %** do ZISKLY peněženky (výplata na účet už od 250 Kč).",
     "logo": "/logos/lg-cz.png",
     "bonus": "Cashback 1,65 % z nákupu",
-    "bonusDescription": "Nakupujte na LG.cz přes BONUSLY a získejte cashback 1,65 % zpět do své peněženky.",
+    "bonusDescription": "Nakupujte na LG.cz přes ZISKLY a získejte cashback 1,65 % zpět do své peněženky.",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na LG.cz",
     "requirements": [
-      "Přihlásit se do BONUSLY před proklikem na LG.cz pro připsání cashbacku.",
+      "Přihlásit se do ZISKLY před proklikem na LG.cz pro připsání cashbacku.",
       "Povolit cookies v prohlížeči (délka měření 30 dní) a vypnout AdBlock.",
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 1,65 % zpět do BONUSLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 1,65 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -416,11 +416,11 @@ export const CJ_BATCH2_OFFERS = [
     "faq": [
       {
         "question": "Jak funguje cashback na LG.cz?",
-        "answer": "Přihlaste se na BONUSLY.cz, klikněte na tlačítko a nakupte na LG.cz. Po potvrzení objednávky partnerem vám připíšeme Cashback 1,65 % do peněženky (výplata od 250 Kč)."
+        "answer": "Přihlaste se na ZISKLY.cz, klikněte na tlačítko a nakupte na LG.cz. Po potvrzení objednávky partnerem vám připíšeme Cashback 1,65 % do peněženky (výplata od 250 Kč)."
       },
       {
         "question": "Jak dlouho platí měřicí cookie u LG.cz?",
-        "answer": "Měřicí cookie okno u LG.cz má délku 30 dní od prokliku z BONUSLY.cz."
+        "answer": "Měřicí cookie okno u LG.cz má délku 30 dní od prokliku z ZISKLY.cz."
       }
     ],
     "promos": [
@@ -458,20 +458,20 @@ export const CJ_BATCH2_OFFERS = [
     "name": "Lubiwood",
     "categoryId": "cmwvbgken00078zpez7tcrty3",
     "shortDescription": "E-shop s prémiovými dřevěnými uměleckými puzzle pro dospělé s motivy zvířat, mandal a přírody.",
-    "description": "**Lubiwood** — E-shop s prémiovými dřevěnými uměleckými puzzle pro dospělé s motivy zvířat, mandal a přírody.\n\n### Jak získat Cashback 7,5 % na Lubiwood\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na Lubiwood přes zelené tlačítko na této stránce a dokončete nákup v jednom okně.\n3. Po schválení objednávky partnerem vám připíšeme **Cashback 7,5 %** do BONUSLY peněženky (výplata na účet už od 250 Kč).",
+    "description": "**Lubiwood** — E-shop s prémiovými dřevěnými uměleckými puzzle pro dospělé s motivy zvířat, mandal a přírody.\n\n### Jak získat Cashback 7,5 % na Lubiwood\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na Lubiwood přes zelené tlačítko na této stránce a dokončete nákup v jednom okně.\n3. Po schválení objednávky partnerem vám připíšeme **Cashback 7,5 %** do ZISKLY peněženky (výplata na účet už od 250 Kč).",
     "logo": "/logos/lubiwood.png",
     "bonus": "Cashback 7,5 % z nákupu",
-    "bonusDescription": "Nakupujte na Lubiwood přes BONUSLY a získejte cashback 7,5 % zpět do své peněženky.",
+    "bonusDescription": "Nakupujte na Lubiwood přes ZISKLY a získejte cashback 7,5 % zpět do své peněženky.",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na Lubiwood",
     "requirements": [
-      "Přihlásit se do BONUSLY před proklikem na Lubiwood pro připsání cashbacku.",
+      "Přihlásit se do ZISKLY před proklikem na Lubiwood pro připsání cashbacku.",
       "Povolit cookies v prohlížeči (délka měření 30 dní) a vypnout AdBlock.",
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 7,5 % zpět do BONUSLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 7,5 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -498,11 +498,11 @@ export const CJ_BATCH2_OFFERS = [
     "faq": [
       {
         "question": "Jak funguje cashback na Lubiwood?",
-        "answer": "Přihlaste se na BONUSLY.cz, klikněte na tlačítko a nakupte na Lubiwood. Po potvrzení objednávky partnerem vám připíšeme Cashback 7,5 % do peněženky (výplata od 250 Kč)."
+        "answer": "Přihlaste se na ZISKLY.cz, klikněte na tlačítko a nakupte na Lubiwood. Po potvrzení objednávky partnerem vám připíšeme Cashback 7,5 % do peněženky (výplata od 250 Kč)."
       },
       {
         "question": "Jak dlouho platí měřicí cookie u Lubiwood?",
-        "answer": "Měřicí cookie okno u Lubiwood má délku 30 dní od prokliku z BONUSLY.cz."
+        "answer": "Měřicí cookie okno u Lubiwood má délku 30 dní od prokliku z ZISKLY.cz."
       }
     ],
     "promos": [
@@ -525,12 +525,12 @@ export const CJ_BATCH2_OFFERS = [
     "description": "**Marshall Headphones** — Oficiální e-shop značky Marshall nabízející prémiová bezdrátová sluchátka a ikonické Bluetooth reproduktory.\n\n### Jak využít nabídku Marshall Headphones\n1. Klikněte na zelené tlačítko **Přejít na Marshall Headphones** přímo bez nutnosti registrace.\n2. Vyberte si produkty přímo na oficiálním webu Marshall Headphones.\n3. Nakupujete za oficiální ceny partnera bez jakéhokoli navýšení.",
     "logo": "/logos/marshall.png",
     "bonus": "Ověřená nabídka Marshall Headphones",
-    "bonusDescription": "Využijte oficiální nabídku Marshall Headphones přes ověřený partnerský odkaz BONUSLY bez nutnosti registrace.",
+    "bonusDescription": "Využijte oficiální nabídku Marshall Headphones přes ověřený partnerský odkaz ZISKLY bez nutnosti registrace.",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na Marshall Headphones",
     "requirements": [
-      "Přejít na Marshall Headphones přes ověřený odkaz na BONUSLY.cz.",
+      "Přejít na Marshall Headphones přes ověřený odkaz na ZISKLY.cz.",
       "Dokončit objednávku přímo na oficiálním webu partnera."
     ],
     "pros": [
@@ -565,7 +565,7 @@ export const CJ_BATCH2_OFFERS = [
       },
       {
         "question": "Jak dlouho platí měřicí cookie u Marshall Headphones?",
-        "answer": "Měřicí cookie okno u Marshall Headphones má délku 45 dní od prokliku z BONUSLY.cz."
+        "answer": "Měřicí cookie okno u Marshall Headphones má délku 45 dní od prokliku z ZISKLY.cz."
       }
     ],
     "promos": []
@@ -575,20 +575,20 @@ export const CJ_BATCH2_OFFERS = [
     "name": "Nejfuton.cz",
     "categoryId": "cmwvbgk8d00068zpemaag29zv",
     "shortDescription": "Český výrobce a e-shop přírodních matrací (futonů), postelí, rozkládacích pohovek a doplňků do ložnice z bavlny, vlny, kokosového vlákna a latexu bez lepidel.",
-    "description": "**Nejfuton.cz** — Český výrobce a e-shop přírodních matrací (futonů), postelí, rozkládacích pohovek a doplňků do ložnice z bavlny, vlny, kokosového vlákna a latexu bez lepidel.\n\n### Jak získat Cashback až 7,5 % na Nejfuton.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na Nejfuton.cz přes zelené tlačítko na této stránce a dokončete nákup v jednom okně.\n3. Po schválení objednávky partnerem vám připíšeme **Cashback až 7,5 %** do BONUSLY peněženky (výplata na účet už od 250 Kč).",
+    "description": "**Nejfuton.cz** — Český výrobce a e-shop přírodních matrací (futonů), postelí, rozkládacích pohovek a doplňků do ložnice z bavlny, vlny, kokosového vlákna a latexu bez lepidel.\n\n### Jak získat Cashback až 7,5 % na Nejfuton.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na Nejfuton.cz přes zelené tlačítko na této stránce a dokončete nákup v jednom okně.\n3. Po schválení objednávky partnerem vám připíšeme **Cashback až 7,5 %** do ZISKLY peněženky (výplata na účet už od 250 Kč).",
     "logo": "/logos/nejfuton.png",
     "bonus": "Cashback až 7,5 % z nákupu",
-    "bonusDescription": "Nakupujte na Nejfuton.cz přes BONUSLY a získejte cashback až 7,5 % zpět do své peněženky.",
+    "bonusDescription": "Nakupujte na Nejfuton.cz přes ZISKLY a získejte cashback až 7,5 % zpět do své peněženky.",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na Nejfuton.cz",
     "requirements": [
-      "Přihlásit se do BONUSLY před proklikem na Nejfuton.cz pro připsání cashbacku.",
+      "Přihlásit se do ZISKLY před proklikem na Nejfuton.cz pro připsání cashbacku.",
       "Povolit cookies v prohlížeči (délka měření 45 dní) a vypnout AdBlock.",
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback až 7,5 % zpět do BONUSLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback až 7,5 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
       "Délka měřicího cookie okna 45 dní."
     ],
     "cons": [
@@ -615,11 +615,11 @@ export const CJ_BATCH2_OFFERS = [
     "faq": [
       {
         "question": "Jak funguje cashback na Nejfuton.cz?",
-        "answer": "Přihlaste se na BONUSLY.cz, klikněte na tlačítko a nakupte na Nejfuton.cz. Po potvrzení objednávky partnerem vám připíšeme Cashback až 7,5 % do peněženky (výplata od 250 Kč)."
+        "answer": "Přihlaste se na ZISKLY.cz, klikněte na tlačítko a nakupte na Nejfuton.cz. Po potvrzení objednávky partnerem vám připíšeme Cashback až 7,5 % do peněženky (výplata od 250 Kč)."
       },
       {
         "question": "Jak dlouho platí měřicí cookie u Nejfuton.cz?",
-        "answer": "Měřicí cookie okno u Nejfuton.cz má délku 45 dní od prokliku z BONUSLY.cz."
+        "answer": "Měřicí cookie okno u Nejfuton.cz má délku 45 dní od prokliku z ZISKLY.cz."
       }
     ],
     "promos": [
@@ -639,20 +639,20 @@ export const CJ_BATCH2_OFFERS = [
     "name": "Rajnabytku.cz",
     "categoryId": "cmwvbgk8d00068zpemaag29zv",
     "shortDescription": "E-shop se širokým sortimentem bytového nábytku (laminátový i čalouněný nábytek, postele z masivu, kuchyně) a krbových kamen či sporáků na tuhá paliva.",
-    "description": "**Rajnabytku.cz** — E-shop se širokým sortimentem bytového nábytku (laminátový i čalouněný nábytek, postele z masivu, kuchyně) a krbových kamen či sporáků na tuhá paliva.\n\n### Jak získat Cashback až 5 % na Rajnabytku.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na Rajnabytku.cz přes zelené tlačítko na této stránce a dokončete nákup v jednom okně.\n3. Po schválení objednávky partnerem vám připíšeme **Cashback až 5 %** do BONUSLY peněženky (výplata na účet už od 250 Kč).",
+    "description": "**Rajnabytku.cz** — E-shop se širokým sortimentem bytového nábytku (laminátový i čalouněný nábytek, postele z masivu, kuchyně) a krbových kamen či sporáků na tuhá paliva.\n\n### Jak získat Cashback až 5 % na Rajnabytku.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na Rajnabytku.cz přes zelené tlačítko na této stránce a dokončete nákup v jednom okně.\n3. Po schválení objednávky partnerem vám připíšeme **Cashback až 5 %** do ZISKLY peněženky (výplata na účet už od 250 Kč).",
     "logo": "/logos/rajnabytku.png",
     "bonus": "Cashback až 5 % z nákupu",
-    "bonusDescription": "Nakupujte na Rajnabytku.cz přes BONUSLY a získejte cashback až 5 % zpět do své peněženky.",
+    "bonusDescription": "Nakupujte na Rajnabytku.cz přes ZISKLY a získejte cashback až 5 % zpět do své peněženky.",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na Rajnabytku.cz",
     "requirements": [
-      "Přihlásit se do BONUSLY před proklikem na Rajnabytku.cz pro připsání cashbacku.",
+      "Přihlásit se do ZISKLY před proklikem na Rajnabytku.cz pro připsání cashbacku.",
       "Povolit cookies v prohlížeči (délka měření 30 dní) a vypnout AdBlock.",
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback až 5 % zpět do BONUSLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback až 5 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -679,11 +679,11 @@ export const CJ_BATCH2_OFFERS = [
     "faq": [
       {
         "question": "Jak funguje cashback na Rajnabytku.cz?",
-        "answer": "Přihlaste se na BONUSLY.cz, klikněte na tlačítko a nakupte na Rajnabytku.cz. Po potvrzení objednávky partnerem vám připíšeme Cashback až 5 % do peněženky (výplata od 250 Kč)."
+        "answer": "Přihlaste se na ZISKLY.cz, klikněte na tlačítko a nakupte na Rajnabytku.cz. Po potvrzení objednávky partnerem vám připíšeme Cashback až 5 % do peněženky (výplata od 250 Kč)."
       },
       {
         "question": "Jak dlouho platí měřicí cookie u Rajnabytku.cz?",
-        "answer": "Měřicí cookie okno u Rajnabytku.cz má délku 30 dní od prokliku z BONUSLY.cz."
+        "answer": "Měřicí cookie okno u Rajnabytku.cz má délku 30 dní od prokliku z ZISKLY.cz."
       }
     ],
     "promos": []
@@ -693,20 +693,20 @@ export const CJ_BATCH2_OFFERS = [
     "name": "SCANQUILT.cz",
     "categoryId": "cmwvbgk8d00068zpemaag29zv",
     "shortDescription": "Český výrobce a prodejce kvalitního ložního povlečení, lůžkovin, přikrývek, polštářů a bytového textilu.",
-    "description": "**SCANQUILT.cz** — Český výrobce a prodejce kvalitního ložního povlečení, lůžkovin, přikrývek, polštářů a bytového textilu.\n\n### Jak získat Cashback 2,5 % na SCANQUILT.cz\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na SCANQUILT.cz přes zelené tlačítko na této stránce a dokončete nákup v jednom okně.\n3. Po schválení objednávky partnerem vám připíšeme **Cashback 2,5 %** do BONUSLY peněženky (výplata na účet už od 250 Kč).",
+    "description": "**SCANQUILT.cz** — Český výrobce a prodejce kvalitního ložního povlečení, lůžkovin, přikrývek, polštářů a bytového textilu.\n\n### Jak získat Cashback 2,5 % na SCANQUILT.cz\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na SCANQUILT.cz přes zelené tlačítko na této stránce a dokončete nákup v jednom okně.\n3. Po schválení objednávky partnerem vám připíšeme **Cashback 2,5 %** do ZISKLY peněženky (výplata na účet už od 250 Kč).",
     "logo": "/logos/scanquilt.png",
     "bonus": "Cashback 2,5 % z nákupu",
-    "bonusDescription": "Nakupujte na SCANQUILT.cz přes BONUSLY a získejte cashback 2,5 % zpět do své peněženky.",
+    "bonusDescription": "Nakupujte na SCANQUILT.cz přes ZISKLY a získejte cashback 2,5 % zpět do své peněženky.",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na SCANQUILT.cz",
     "requirements": [
-      "Přihlásit se do BONUSLY před proklikem na SCANQUILT.cz pro připsání cashbacku.",
+      "Přihlásit se do ZISKLY před proklikem na SCANQUILT.cz pro připsání cashbacku.",
       "Povolit cookies v prohlížeči (délka měření 14 dní) a vypnout AdBlock.",
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 2,5 % zpět do BONUSLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 2,5 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
       "Délka měřicího cookie okna 14 dní."
     ],
     "cons": [
@@ -733,11 +733,11 @@ export const CJ_BATCH2_OFFERS = [
     "faq": [
       {
         "question": "Jak funguje cashback na SCANQUILT.cz?",
-        "answer": "Přihlaste se na BONUSLY.cz, klikněte na tlačítko a nakupte na SCANQUILT.cz. Po potvrzení objednávky partnerem vám připíšeme Cashback 2,5 % do peněženky (výplata od 250 Kč)."
+        "answer": "Přihlaste se na ZISKLY.cz, klikněte na tlačítko a nakupte na SCANQUILT.cz. Po potvrzení objednávky partnerem vám připíšeme Cashback 2,5 % do peněženky (výplata od 250 Kč)."
       },
       {
         "question": "Jak dlouho platí měřicí cookie u SCANQUILT.cz?",
-        "answer": "Měřicí cookie okno u SCANQUILT.cz má délku 14 dní od prokliku z BONUSLY.cz."
+        "answer": "Měřicí cookie okno u SCANQUILT.cz má délku 14 dní od prokliku z ZISKLY.cz."
       }
     ],
     "promos": []
@@ -747,20 +747,20 @@ export const CJ_BATCH2_OFFERS = [
     "name": "TOUS",
     "categoryId": "cmwvbgken00078zpez7tcrty3",
     "shortDescription": "Oficiální e-shop španělské značky TOUS nabízející šperky, kabelky, hodinky a módní doplňky.",
-    "description": "**TOUS** — Oficiální e-shop španělské značky TOUS nabízející šperky, kabelky, hodinky a módní doplňky.\n\n### Jak získat Cashback 3,31 % na TOUS\n1. Přihlaste se ke svému účtu na **BONUSLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na TOUS přes zelené tlačítko na této stránce a dokončete nákup v jednom okně.\n3. Po schválení objednávky partnerem vám připíšeme **Cashback 3,31 %** do BONUSLY peněženky (výplata na účet už od 250 Kč).",
+    "description": "**TOUS** — Oficiální e-shop španělské značky TOUS nabízející šperky, kabelky, hodinky a módní doplňky.\n\n### Jak získat Cashback 3,31 % na TOUS\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na TOUS přes zelené tlačítko na této stránce a dokončete nákup v jednom okně.\n3. Po schválení objednávky partnerem vám připíšeme **Cashback 3,31 %** do ZISKLY peněženky (výplata na účet už od 250 Kč).",
     "logo": "/logos/tous.png",
     "bonus": "Cashback 3,31 % z nákupu",
-    "bonusDescription": "Nakupujte na TOUS přes BONUSLY a získejte cashback 3,31 % zpět do své peněženky.",
+    "bonusDescription": "Nakupujte na TOUS přes ZISKLY a získejte cashback 3,31 % zpět do své peněženky.",
     "promoCode": null,
     "promoCodeNote": null,
     "ctaLabel": "Přejít na TOUS",
     "requirements": [
-      "Přihlásit se do BONUSLY před proklikem na TOUS pro připsání cashbacku.",
+      "Přihlásit se do ZISKLY před proklikem na TOUS pro připsání cashbacku.",
       "Povolit cookies v prohlížeči (délka měření 30 dní) a vypnout AdBlock.",
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 3,31 % zpět do BONUSLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 3,31 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -787,11 +787,11 @@ export const CJ_BATCH2_OFFERS = [
     "faq": [
       {
         "question": "Jak funguje cashback na TOUS?",
-        "answer": "Přihlaste se na BONUSLY.cz, klikněte na tlačítko a nakupte na TOUS. Po potvrzení objednávky partnerem vám připíšeme Cashback 3,31 % do peněženky (výplata od 250 Kč)."
+        "answer": "Přihlaste se na ZISKLY.cz, klikněte na tlačítko a nakupte na TOUS. Po potvrzení objednávky partnerem vám připíšeme Cashback 3,31 % do peněženky (výplata od 250 Kč)."
       },
       {
         "question": "Jak dlouho platí měřicí cookie u TOUS?",
-        "answer": "Měřicí cookie okno u TOUS má délku 30 dní od prokliku z BONUSLY.cz."
+        "answer": "Měřicí cookie okno u TOUS má délku 30 dní od prokliku z ZISKLY.cz."
       }
     ],
     "promos": []

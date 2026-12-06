@@ -10,7 +10,7 @@ export interface ToolDefinition {
   highlights: string[];
 }
 
-export const BONUSLY_TOOLS: ToolDefinition[] = [
+export const ZISKLY_TOOLS: ToolDefinition[] = [
   {
     id: "hypotecni-kalkulacka",
     href: "/nastroje/hypotecni-kalkulacka",

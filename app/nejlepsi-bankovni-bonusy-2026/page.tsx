@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: canonical,
-    title: "Nejlepší bankovní bonusy za založení účtu 2026 | BONUSLY",
+    title: "Nejlepší bankovní bonusy za založení účtu 2026 | ZISKLY",
     description:
       "Která banka dává nejvyšší bonus za založení účtu online? Přehledná tabulka podmínek, kódů a úroků pro rok 2026.",
     images: [{ url: `${getBaseUrl()}/opengraph-image`, width: 1200, height: 630 }],
@@ -84,7 +84,7 @@ export default async function NejlepsiBankovniBonusyPage() {
           "@context": "https://schema.org",
           "@type": "BreadcrumbList",
           itemListElement: [
-            { "@type": "ListItem", position: 1, name: "BONUSLY", item: `${baseUrl}/` },
+            { "@type": "ListItem", position: 1, name: "ZISKLY", item: `${baseUrl}/` },
             { "@type": "ListItem", position: 2, name: "Banky & Účty", item: `${baseUrl}/kategorie/banky` },
             { "@type": "ListItem", position: 3, name: "Nejlepší bankovní bonusy 2026", item: canonical },
           ],
@@ -192,7 +192,7 @@ export default async function NejlepsiBankovniBonusyPage() {
         <div className="lg:col-span-2 prose">
           <h2>Jak z bankovních bonusů získat 4 500+ Kč bez rizika</h2>
           <p>
-            Založení druhého či třetího bezpoplatkového účtu přes <strong>BankID</strong> dnes trvá méně než 10 minut z gauče. Pokud zkombinujete <strong>Raiffeisenbank Chytrý účet (+3 000 Kč)</strong>, <strong>mBank mKonto (+1 000 Kč)</strong> a cestovatelský <strong>Revolut (+500 Kč od BONUSLY)</strong>, získáte za běžné nákupy, které byste stejně udělali, přes <strong>4 500 Kč čistého navíc</strong> — a živnostníci s IČO mohou přidat dalších 1 000 Kč u podnikatelského účtu.
+            Založení druhého či třetího bezpoplatkového účtu přes <strong>BankID</strong> dnes trvá méně než 10 minut z gauče. Pokud zkombinujete <strong>Raiffeisenbank Chytrý účet (+3 000 Kč)</strong>, <strong>mBank mKonto (+1 000 Kč)</strong> a cestovatelský <strong>Revolut (+500 Kč od ZISKLY)</strong>, získáte za běžné nákupy, které byste stejně udělali, přes <strong>4 500 Kč čistého navíc</strong> — a živnostníci s IČO mohou přidat dalších 1 000 Kč u podnikatelského účtu.
           </p>
           <h3>Na co si dát při sbírání bankovních bonusů pozor</h3>
           <ul>

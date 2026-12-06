@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "BONUSLY — Ověřené bonusy, slevové kódy, investice a extra příjem";
+export const alt = "ZISKLY — Ověřené bonusy, slevové kódy, investice a extra příjem";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -30,7 +30,7 @@ export default function OpenGraphImage() {
               letterSpacing: "-0.03em",
             }}
           >
-            <span>BONUSLY</span>
+            <span>ZISKLY</span>
             <span style={{ color: "#22C55E" }}>.</span>
           </div>
           <div

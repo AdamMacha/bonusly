@@ -230,7 +230,7 @@ Investown podléhá licenci ČNB a prostředky investorů i pohledávky jsou ú�
     content: `
 Pokud na dovolené v Chorvatsku, Itálii nebo při nákupech na zahraničních e-shopech (Amazon, AliExpress, Booking) stále platíte běžnou kartou od tradiční české banky, přicházíte u každé platby zbytečně o **2,5 % až 4 %** na nevýhodném směnném kurzu. Právě tento problém elegantně vyřešil **Revolut**, který dnes v Evropě využívají desítky milionů klientů.
 
-V této aktualizované recenzi pro rok 2026 se podíváme na **skutečnou úsporu na dovolené v korunách**, srovnáme jednotlivé tarify, rozebereme věrnostní program **RevPoints** a ukážeme si, jak při založení účtu získat **přímou odměnu do vaší BONUSLY peněženky**.
+V této aktualizované recenzi pro rok 2026 se podíváme na **skutečnou úsporu na dovolené v korunách**, srovnáme jednotlivé tarify, rozebereme věrnostní program **RevPoints** a ukážeme si, jak při založení účtu získat **přímou odměnu do vaší ZISKLY peněženky**.
 
 ## Kolik s Revolutem reálně ušetříte v zahraničí?
 
@@ -270,8 +270,8 @@ Hledáte k Revolutu ideální český hlavní účet nebo další ověřené ús
 
 ## Přesný návod, jak získat bonus za založení Revolutu
 
-Abyste získali přímou odměnu do své BONUSLY peněženky, postupujte přesně v tomto pořadí:
-1. Přihlaste se na BONUSLY a přejděte na [detail nabídky Revolut](/nabidky/revolut).
+Abyste získali přímou odměnu do své ZISKLY peněženky, postupujte přesně v tomto pořadí:
+1. Přihlaste se na ZISKLY a přejděte na [detail nabídky Revolut](/nabidky/revolut).
 2. Zaregistrujte si nový účet přes náš odkaz a ověřte totožnost dokladem (OP nebo pas).
 3. Dobijte si peníze na Revolut (okamžitě platební kartou nebo bankovním převodem).
 4. **Objednejte si fyzickou platební kartu Revolut** (přidat do Apple Pay / Google Pay ji můžete hned bez čekání na poštu).

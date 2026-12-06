@@ -137,7 +137,7 @@ body {
 .animate-pulse-green { animation: pulse-green 2s infinite; }
 
 /* Brand-consistent accessible range slider (separate WebKit/Firefox blocks) */
-input[type="range"].bonusly-range {
+input[type="range"].ziskly-range {
   --slider-track-size: 0.5rem;
   --slider-thumb-size: 1.375rem;
   --slider-track-radius: 999px;
@@ -159,7 +159,7 @@ input[type="range"].bonusly-range {
   cursor: pointer;
 }
 
-input[type="range"].bonusly-range::-webkit-slider-runnable-track {
+input[type="range"].ziskly-range::-webkit-slider-runnable-track {
   block-size: var(--slider-track-size);
   border: 0;
   border-radius: var(--slider-track-radius);
@@ -170,7 +170,7 @@ input[type="range"].bonusly-range::-webkit-slider-runnable-track {
   );
 }
 
-input[type="range"].bonusly-range::-webkit-slider-thumb {
+input[type="range"].ziskly-range::-webkit-slider-thumb {
   -webkit-appearance: none;
   appearance: none;
   inline-size: var(--slider-thumb-size);
@@ -183,25 +183,25 @@ input[type="range"].bonusly-range::-webkit-slider-thumb {
   transition: transform 0.15s ease, background-color 0.15s ease;
 }
 
-input[type="range"].bonusly-range::-webkit-slider-thumb:hover {
+input[type="range"].ziskly-range::-webkit-slider-thumb:hover {
   transform: scale(1.08);
   background: #22c55e;
 }
 
-input[type="range"].bonusly-range::-moz-range-track {
+input[type="range"].ziskly-range::-moz-range-track {
   block-size: var(--slider-track-size);
   border: 0;
   border-radius: var(--slider-track-radius);
   background: var(--slider-track-color);
 }
 
-input[type="range"].bonusly-range::-moz-range-progress {
+input[type="range"].ziskly-range::-moz-range-progress {
   block-size: var(--slider-track-size);
   border-radius: var(--slider-track-radius);
   background: var(--slider-fill-color);
 }
 
-input[type="range"].bonusly-range::-moz-range-thumb {
+input[type="range"].ziskly-range::-moz-range-thumb {
   inline-size: var(--slider-thumb-size);
   block-size: var(--slider-thumb-size);
   border: 3px solid #ffffff;
@@ -211,12 +211,12 @@ input[type="range"].bonusly-range::-moz-range-thumb {
   transition: transform 0.15s ease, background-color 0.15s ease;
 }
 
-input[type="range"].bonusly-range::-moz-range-thumb:hover {
+input[type="range"].ziskly-range::-moz-range-thumb:hover {
   transform: scale(1.08);
   background: #22c55e;
 }
 
-input[type="range"].bonusly-range:focus-visible {
+input[type="range"].ziskly-range:focus-visible {
   outline: 2px solid #16a34a;
   outline-offset: 4px;
   border-radius: 6px;

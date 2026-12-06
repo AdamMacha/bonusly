@@ -21,7 +21,7 @@ export default function OvereniPage() {
         </div>
         <h1 className="text-3xl font-bold text-navy tracking-tight mb-3">Zkontrolujte svůj e-mail</h1>
         <p className="text-sm text-slate-500 leading-relaxed mb-8">
-          Právě jsme vám odeslali kouzelný přihlašovací odkaz (Magic Link). Klikněte na tlačítko v e-mailu pro okamžité přihlášení do vaší BONUSLY peněženky.
+          Právě jsme vám odeslali kouzelný přihlašovací odkaz (Magic Link). Klikněte na tlačítko v e-mailu pro okamžité přihlášení do vaší ZISKLY peněženky.
         </p>
 
         <div className="rounded-2xl border border-slate-200 bg-white p-6 text-left shadow-sm mb-6">

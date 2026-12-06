@@ -46,8 +46,20 @@ const nextConfig: NextConfig = {
     return [
       {
         source: "/:path*",
+        has: [{ type: "host", value: "www.ziskly.cz" }],
+        destination: "https://ziskly.cz/:path*",
+        permanent: true,
+      },
+      {
+        source: "/:path((?!api/webhooks).*)",
+        has: [{ type: "host", value: "bonusly.cz" }],
+        destination: "https://ziskly.cz/:path",
+        permanent: true,
+      },
+      {
+        source: "/:path((?!api/webhooks).*)",
         has: [{ type: "host", value: "www.bonusly.cz" }],
-        destination: "https://bonusly.cz/:path*",
+        destination: "https://ziskly.cz/:path",
         permanent: true,
       },
       {

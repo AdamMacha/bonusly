@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: canonical,
-    title: "Hypoteční kalkulačka 2026 — splátka, LTV a fixace | BONUSLY",
+    title: "Hypoteční kalkulačka 2026 — splátka, LTV a fixace | ZISKLY",
     description:
       "Okamžitý výpočet hypotéky pro rok 2026 včetně splátkového kalendáře, kontroly limitů ČNB a stresového testu sazby.",
     images: [{ url: `${getBaseUrl()}/opengraph-image`, width: 1200, height: 630, alt: "Hypoteční kalkulačka 2026" }],
@@ -72,7 +72,7 @@ export default function HypotecniKalkulackaPage() {
           "@context": "https://schema.org",
           "@type": "BreadcrumbList",
           itemListElement: [
-            { "@type": "ListItem", position: 1, name: "BONUSLY", item: `${baseUrl}/` },
+            { "@type": "ListItem", position: 1, name: "ZISKLY", item: `${baseUrl}/` },
             { "@type": "ListItem", position: 2, name: "Nástroje", item: `${baseUrl}/nastroje` },
             { "@type": "ListItem", position: 3, name: "Hypoteční kalkulačka", item: canonical },
           ],

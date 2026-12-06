@@ -5,7 +5,7 @@ export function getBaseUrl(): string {
       ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
       : process.env.VERCEL_URL
         ? `https://${process.env.VERCEL_URL}`
-        : "https://bonusly.cz");
+        : "https://ziskly.cz");
 
   // Vždy kanonická apex doména (bez www.) pro sjednocení SEO signálů v GSC
   return raw.replace(/^https?:\/\/www\./i, "https://").replace(/\/+$/, "");
@@ -18,17 +18,17 @@ export function buildCanonical(path: string): string {
 }
 
 /**
- * Odstraní případný duplicitní suffix "| BONUSLY" z titulku,
- * protože šablona v RootLayout přidává "%s | BONUSLY" automaticky.
+ * Odstraní případný duplicitní suffix "| ZISKLY" z titulku,
+ * protože šablona v RootLayout přidává "%s | ZISKLY" automaticky.
  */
 export function cleanSeoTitle(title: string): string {
-  return title.replace(/\s*[|–—-]\s*BONUSLY\s*$/i, "").trim();
+  return title.replace(/\s*[|–—-]\s*(ZISKLY|BONUSLY)\s*$/i, "").trim();
 }
 
 export const SOCIAL_LINKS = [
-  "https://www.instagram.com/bonusly.cz",
-  "https://www.facebook.com/bonusly.cz",
-  "https://www.tiktok.com/@bonusly.cz",
+  "https://www.instagram.com/ziskly.cz",
+  "https://www.facebook.com/ziskly.cz",
+  "https://www.tiktok.com/@ziskly.cz",
 ];
 
 export interface CuratedComparison {

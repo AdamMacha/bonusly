@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 import { prisma } from "@/lib/db";
 
-export const alt = "Detail nabídky na BONUSLY";
+export const alt = "Detail nabídky na ZISKLY";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -27,7 +27,7 @@ export default async function OfferOpenGraphImage({
   const title = offer?.name || "Ověřená nabídka";
   const subtitle = offer?.shortDescription || "Podrobné podmínky, výhody a návod krok za krokem.";
   const bonus = offer?.bonus || "Ověřená partnerská nabídka";
-  const categoryName = offer?.category?.name || "BONUSLY";
+  const categoryName = offer?.category?.name || "ZISKLY";
 
   return new ImageResponse(
     (
@@ -47,7 +47,7 @@ export default async function OfferOpenGraphImage({
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
           <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
             <div style={{ fontSize: 34, fontWeight: 900, letterSpacing: "-0.03em", display: "flex" }}>
-              <span>BONUSLY</span>
+              <span>ZISKLY</span>
               <span style={{ color: "#22C55E" }}>.</span>
             </div>
             <div

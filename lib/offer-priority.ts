@@ -1,5 +1,5 @@
 /**
- * Obchodní a konverzní priorita nabídek na BONUSLY (vyšší číslo = výše v seznamech).
+ * Obchodní a konverzní priorita nabídek na ZISKLY (vyšší číslo = výše v seznamech).
  *
  * Skóre kombinuje:
  * 1) Čistý výnos na 1 dokončenou konverzi (provize/referral po případném 50/50 cashbacku)

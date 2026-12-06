@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: canonical,
-    title: "Kalkulačka čisté mzdy 2026 (ČR) | BONUSLY",
+    title: "Kalkulačka čisté mzdy 2026 (ČR) | ZISKLY",
     description:
       "Rychlý a přesný výpočet čisté mzdy 2026 včetně slev na děti, daňového bonusu a odvodů zaměstnavatele.",
     images: [{ url: `${getBaseUrl()}/opengraph-image`, width: 1200, height: 630, alt: "Kalkulačka čisté mzdy 2026" }],
@@ -67,7 +67,7 @@ export default function KalkulackaCisteMzdyPage() {
           "@context": "https://schema.org",
           "@type": "BreadcrumbList",
           itemListElement: [
-            { "@type": "ListItem", position: 1, name: "BONUSLY", item: `${baseUrl}/` },
+            { "@type": "ListItem", position: 1, name: "ZISKLY", item: `${baseUrl}/` },
             { "@type": "ListItem", position: 2, name: "Nástroje", item: `${baseUrl}/nastroje` },
             { "@type": "ListItem", position: 3, name: "Kalkulačka čisté mzdy 2026", item: canonical },
           ],

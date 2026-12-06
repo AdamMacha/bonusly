@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: canonical,
-    title: "Kalkulačka půjčky a refinancování 2026 | BONUSLY",
+    title: "Kalkulačka půjčky a refinancování 2026 | ZISKLY",
     description:
       "Okamžitý výpočet splátky půjčky, RPSN a úspory při refinancování dražších úvěrů.",
     images: [{ url: `${getBaseUrl()}/opengraph-image`, width: 1200, height: 630, alt: "Kalkulačka půjčky 2026" }],
@@ -68,7 +68,7 @@ export default function KalkulackaPujckyPage() {
           "@context": "https://schema.org",
           "@type": "BreadcrumbList",
           itemListElement: [
-            { "@type": "ListItem", position: 1, name: "BONUSLY", item: `${baseUrl}/` },
+            { "@type": "ListItem", position: 1, name: "ZISKLY", item: `${baseUrl}/` },
             { "@type": "ListItem", position: 2, name: "Nástroje", item: `${baseUrl}/nastroje` },
             { "@type": "ListItem", position: 3, name: "Kalkulačka půjčky", item: canonical },
           ],
@@ -111,7 +111,7 @@ export default function KalkulackaPujckyPage() {
       <ToolPartnerCards
         slugs={["zonky-pujcka", "home-credit", "raiffeisenbank-pujcka", "flexifin", "provident", "razdvapujcka"]}
         title="Ověřené bankovní i rychlé online půjčky (s cashbackem až 950 Kč)"
-        subtitle="Porovnejte licencované poskytovatele půjček v ČR a získejte u vybraných partnerů férový cashback do BONUSLY peněženky."
+        subtitle="Porovnejte licencované poskytovatele půjček v ČR a získejte u vybraných partnerů férový cashback do ZISKLY peněženky."
         gaLocation="tool_loan_partners"
       />
 

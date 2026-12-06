@@ -9,14 +9,14 @@ const canonical = buildCanonical("/ochrana-soukromi");
 export const metadata: Metadata = {
   title: "Ochrana soukromí a GDPR",
   description:
-    "Zásady zpracování osobních údajů (GDPR) na portálu BONUSLY.cz: jaké údaje zpracováváme, k jakému účelu, doba uchování a vaše práva subjektu údajů.",
+    "Zásady zpracování osobních údajů (GDPR) na portálu ZISKLY.cz: jaké údaje zpracováváme, k jakému účelu, doba uchování a vaše práva subjektu údajů.",
   alternates: { canonical },
   openGraph: {
     type: "website",
     url: canonical,
-    title: "Ochrana soukromí a GDPR | BONUSLY",
+    title: "Ochrana soukromí a GDPR | ZISKLY",
     description:
-      "Transparentní informace o ochraně osobních údajů, přihlášení k newsletteru, peněžence a vašich právech podle GDPR na BONUSLY.cz.",
+      "Transparentní informace o ochraně osobních údajů, přihlášení k newsletteru, peněžence a vašich právech podle GDPR na ZISKLY.cz.",
     images: [{ url: `${getBaseUrl()}/opengraph-image`, width: 1200, height: 630 }],
   },
 };
@@ -30,7 +30,7 @@ export default function OchranaSoukromiPage() {
       </h1>
       <div className="prose">
         <p>
-          <strong>Poslední aktualizace:</strong> 25. listopadu 2026 · <strong>Správce údajů:</strong> Adam Mácha — BONUSLY.cz, IČO: 19421915, sídlo: U smaltovny 1375/25, 170 00 Praha 7 – Holešovice (<a href="mailto:info@bonusly.cz">info@bonusly.cz</a>)
+          <strong>Poslední aktualizace:</strong> 25. listopadu 2026 · <strong>Správce údajů:</strong> Adam Mácha — ZISKLY.cz, IČO: 19421915, sídlo: U smaltovny 1375/25, 170 00 Praha 7 – Holešovice (<a href="mailto:info@ziskly.cz">info@ziskly.cz</a>)
         </p>
 
         <h2>1. Jaké osobní údaje zpracováváme</h2>
@@ -57,7 +57,7 @@ export default function OchranaSoukromiPage() {
         <h2>4. Vaše práva podle GDPR</h2>
         <p>
           Máte právo požadovat přístup ke svým údajům, jejich opravu, výmaz („právo být zapomenut“), omezení zpracování či podání stížnosti u Úřadu pro ochranu osobních údajů (ÚOOÚ). Jakýkoliv požadavek vyřídíme obratem na{" "}
-          <a href="mailto:info@bonusly.cz">info@bonusly.cz</a>.
+          <a href="mailto:info@ziskly.cz">info@ziskly.cz</a>.
         </p>
       </div>
     </div>

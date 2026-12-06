@@ -15,7 +15,7 @@ export function Breadcrumbs({ items }: BreadcrumbsProps) {
       <ol className="flex flex-wrap items-center gap-1.5 text-sm text-slate-500">
         <li>
           <Link href="/" className="hover:text-green-dark transition-colors">
-            BONUSLY
+            ZISKLY
           </Link>
         </li>
         {items.map((item, i) => (
