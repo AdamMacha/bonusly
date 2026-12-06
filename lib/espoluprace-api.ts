@@ -280,58 +280,88 @@ export async function syncEspolupraceTransactions(options?: {
   const startDate = new Date(endDate.getTime() - lookbackDays * 86_400_000);
   const fmt = (d: Date) => d.toISOString().slice(0, 10);
 
-  const params = new URLSearchParams();
-  params.set("Target", "Affiliate_Report");
-  params.set("Method", "getConversions");
-  params.set("api_key", apiKey);
-  params.set("limit", "500");
-  params.set("page", "1");
-  params.set("filters[Stat.date][conditional]", "BETWEEN");
-  params.append("filters[Stat.date][values][]", fmt(startDate));
-  params.append("filters[Stat.date][values][]", fmt(endDate));
-
-  for (const field of [
+  // HasOffers/TUNE Affiliate_Report.getConversions: Stat.amount neexistuje (správně Stat.sale_amount).
+  // Některé sítě navíc omezují nepovinná pole (např. Stat.sale_amount nebo ConversionsMobile.*),
+  // proto při zamítnutí konkrétního pole ho automaticky vyřadíme a dotaz zopakujeme.
+  let activeFields = [
     "Stat.id",
     "Stat.ad_id",
     "Stat.offer_id",
     "Stat.payout",
-    "Stat.amount",
+    "Stat.sale_amount",
     "Stat.status",
     "Stat.affiliate_info1",
     "Stat.affiliate_info2",
     "ConversionsMobile.affiliate_click_id",
     "Stat.datetime",
     "Offer.name",
-  ]) {
-    params.append("fields[]", field);
-  }
+  ];
+
+  const buildParams = (fields: string[]) => {
+    const params = new URLSearchParams();
+    params.set("Target", "Affiliate_Report");
+    params.set("Method", "getConversions");
+    params.set("api_key", apiKey);
+    params.set("limit", "500");
+    params.set("page", "1");
+    params.set("filters[Stat.date][conditional]", "BETWEEN");
+    params.append("filters[Stat.date][values][]", fmt(startDate));
+    params.append("filters[Stat.date][values][]", fmt(endDate));
+    for (const field of fields) {
+      params.append("fields[]", field);
+    }
+    return params;
+  };
 
   let rows: HasOffersRow[] = [];
   try {
-    const res = await fetch(`${ESPOLUPRACE_API_ENDPOINT}?${params.toString()}`, {
-      method: "GET",
-      headers: { Accept: "application/json" },
-      cache: "no-store",
-    });
+    let dataObj: { data?: HasOffersRow[] } | HasOffersRow[] | undefined;
+    let succeeded = false;
+    let lastErr = "eSpolupráce API vrátilo chybu";
 
-    if (!res.ok) {
-      const text = await res.text().catch(() => "");
-      throw new Error(`eSpolupráce API HTTP ${res.status}: ${text.slice(0, 200)}`);
-    }
+    for (let attempt = 0; attempt < 6; attempt++) {
+      const params = buildParams(activeFields);
+      const res = await fetch(`${ESPOLUPRACE_API_ENDPOINT}?${params.toString()}`, {
+        method: "GET",
+        headers: { Accept: "application/json" },
+        cache: "no-store",
+      });
 
-    const json = (await res.json()) as {
-      response?: {
-        status?: number;
-        errorMessage?: string | null;
-        data?: { data?: HasOffersRow[] } | HasOffersRow[];
+      if (!res.ok) {
+        const text = await res.text().catch(() => "");
+        throw new Error(`eSpolupráce API HTTP ${res.status}: ${text.slice(0, 200)}`);
+      }
+
+      const json = (await res.json()) as {
+        response?: {
+          status?: number;
+          errorMessage?: string | null;
+          data?: { data?: HasOffersRow[] } | HasOffersRow[];
+        };
       };
-    };
 
-    if (json.response?.status !== 1) {
-      throw new Error(json.response?.errorMessage || "eSpolupráce API vrátilo chybu");
+      if (json.response?.status === 1) {
+        dataObj = json.response.data;
+        succeeded = true;
+        break;
+      }
+
+      lastErr = json.response?.errorMessage || "eSpolupráce API vrátilo chybu";
+      const badFieldMatch = lastErr.match(
+        /Field\s+['"]([^'"]+)['"]\s+does not exist or is not allowed/i
+      );
+      if (badFieldMatch && activeFields.includes(badFieldMatch[1]) && activeFields.length > 1) {
+        activeFields = activeFields.filter((f) => f !== badFieldMatch[1]);
+        continue;
+      }
+
+      throw new Error(lastErr);
     }
 
-    const dataObj = json.response.data;
+    if (!succeeded) {
+      throw new Error(lastErr);
+    }
+
     if (Array.isArray(dataObj)) {
       rows = dataObj;
     } else if (dataObj && Array.isArray(dataObj.data)) {
@@ -377,7 +407,7 @@ export async function syncEspolupraceTransactions(options?: {
       offerIdParam: stat.offer_id ? String(stat.offer_id) : null,
       offerName: row.Offer?.name || null,
       grossCommission: parseNumber(stat.payout),
-      saleAmount: parseNumber(stat.amount ?? stat.sale_amount),
+      saleAmount: parseNumber(stat.sale_amount ?? stat.amount),
       rawStatus: stat.status || "pending",
     });
 
