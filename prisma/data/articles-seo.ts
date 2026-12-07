@@ -1817,4 +1817,160 @@ Při objednávce si zkontrolujte, zda kupujete dárkový kód k pozdější akti
 ### Co když potřebuji dárek doručit fyzicky až domů na poslední chvíli?
 Využijte expresní kurýrní doručení u KvětinyExpres.cz (kód \`VANOCECJ26\` -15 % + 7,5 % cashback), kde doručují čerstvé kytice i dárkové boxy s vínem a pralinkami přímo do rukou obdarovaného v přesně zvolený den.`,
   },
+  {
+    slug: "vanocni-darky-do-500-a-1000-kc-2026-cashback",
+    title:
+      "Vánoční dárky do 500 Kč a do 1 000 Kč (2026): 20 chytrých tipů pro kolegy, kamarády i rodinu s cashbackem až 10 %",
+    excerpt:
+      "Hledáte hezké vánoční dárky pro kolegy z práce, paní učitelku, sousedy nebo širší rodinu, aniž byste přepálili rozpočet? Připravili jsme 20 konkrétních tipů do 500 Kč a do 1 000 Kč pro prosinec 2026 — od výběrové kávy a bean-to-bar čokolády přes vlněné čepice až po drobné šperky — se slevovými kódy až -40 % a 50/50 cashbackem přes ZISKLY.",
+    featuredImage: "/blog/vanocni-darky-do-500-a-1000-kc-2026-cashback.jpg",
+    categorySlug: "zvirata-a-darky",
+    authorSlug: "adam-macha",
+    offerSlug: "gourmetkava",
+    publishedAt: "2026-12-07",
+    featured: true,
+    draft: false,
+    keywords: [
+      "vánoční dárky do 500 kč 2026",
+      "vánoční dárky do 1000 kč",
+      "drobné vánoční dárky pro kolegy",
+      "levné vánoční dárky s cashbackem",
+      "dárek pro učitelku k vánocům",
+      "ziskly cashback vánoce 2026",
+    ],
+    seoTitle: "Vánoční dárky do 500 a 1 000 Kč 2026: Cashback 10 %",
+    seoDescription:
+      "Chytré vánoční dárky do 500 Kč a 1 000 Kč pro kolegy, kamarády i rodinu (2026). Káva, čokoláda, ponožky a kosmetika se slevovými kódy a cashbackem.",
+    content: `
+Největší vánoční pastí na rodinný rozpočet nebývá jeden velký dárek pro partnera nebo děti, ale **deset až patnáct menších dárků okolo** — pro kolegy při kancelářském losování, pro paní učitelku ve školce, kamarády, sousedy nebo širší rodinu. Když u každé pozornosti přihodíte jen pár stovek navíc, prosincový účet nepozorovaně vyskočí o tisíce korun.
+
+Cenový strop **500 Kč nebo 1 000 Kč** přitom neznamená nouzový dárek ze supermarketu. Právě v této hladině nejlépe fungují věci, které obdarovaný skutečně vypije, sní, nosí nebo denně použije. A když je v prosinci 2026 nakoupíte přes **ZISKLY.cz**, spojíte platné kupóny ze sekce [Akce a slevové kódy](/akce-a-kupony) s naším modelem [50/50 cashbacku](/jak-funguje-cashback), kdy polovinu partnerské provize vracíme zpět do vaší peněženky.
+
+Vybrali jsme **20 konkrétních tipů na vánoční dárky do 500 Kč a do 1 000 Kč**, které udělají radost a nezůstanou ležet v šuplíku.
+
+## Rozpočet na drobné dárky v Kč: Kolik v prosinci 2026 ušetříte?
+
+Modelový prosincový nákup: šest dárků do 500 Kč (kolegové, učitelka, sousedé) a čtyři dárky do 1 000 Kč (kamarádi, sourozenci, teta). Takhle vypadá úspora přes ZISKLY:
+
+| Skupina dárků | Počet & orientační cena | Ověření partneři přes ZISKLY | Platný kód / akce | Úspora v košíku + cashback |
+| :--- | :--- | :--- | :--- | :--- |
+| **Gurmánské dobroty do 500 Kč** | 3× cca 450 Kč (1 350 Kč) | GourmetKáva.cz, Moonchocolate.eu, Hot-chip.cz | \`KAVAQ4\` (-7 %), \`Sleva5\` nad 500 Kč | **~95 Kč sleva + až 10 % CB** |
+| **Čaj, ořechy & čokoláda do 500 Kč** | 3× cca 400 Kč (1 200 Kč) | Čajová-zahrada.cz, NATU.cz, Lindt.cz | Zimní sety a kolekce | **~45 Kč zpět (2,5–4,8 % CB)** |
+| **Ponožky, prádlo & textil do 1 000 Kč** | 2× cca 800 Kč (1 600 Kč) | Trenýrkárna.cz, Slippsy.cz, Doke.cz | \`SNEHULAK26\` (**-26 % na vše**) | **416 Kč sleva + 5–7,5 % CB** |
+| **Šperky & kosmetika do 1 000 Kč** | 2× cca 900 Kč (1 800 Kč) | Nefertitis.cz, francobene.cz | \`NCZ20AF\` (-20 %), \`DAREK40\` (-40 %) | **360 Kč sleva + 5–7,5 % CB** |
+| **Celkový košík (10 dárků)** | **5 950 Kč před slevami** | **10 českých a EU e-shopů** | **Kupóny + 50/50 cashback** | **přes 1 100 Kč úspora** |
+
+> **Rychlý výpočet:** Zadejte vlastní předvánoční útratu do naší [Kalkulačky bonusů a cashbacku](/kalkulacka-bonusu) a během 20 sekund uvidíte odhadovanou návratnost v korunách.
+
+---
+
+## Část 1: 10 osvědčených vánočních dárků do 500 Kč
+
+Ideální rozpočet pro kancelářské losování (Secret Santa), poděkování učitelům, kolegům nebo milou pozornost pro známé.
+
+### 1. Čerstvě pražená výběrová káva — [GourmetKáva.cz](/nabidky/gourmetkava) (kód \`KAVAQ4\` -7 % + cashback až 3,5 %)
+Místo anonymní kávy ze supermarketu darujte čerstvě pražená zrna (250 g za 220–390 Kč) nebo degustační balíček. Do **31. 12. 2026** platí kód **\`KAVAQ4\`** na **7 % slevu na řadu Naše GourmetKáva** plus cashback až 3,5 %. (Alternativně mrkněte i na Cool-coffee.cz s kódem \`MIKULAS12\` a 4 % cashbackem.)
+
+### 2. Česká bean-to-bar čokoláda — [Moonchocolate.eu](/nabidky/moonchocolate) (cashback 6 % + \`Sleva5\` / \`Sleva10\`)
+Rodinná čokoládovna z Hrabyně praží a mele kakaové boby přímo v Česku. Tabulky vyjdou pod 300 Kč; při objednávce nad 500 Kč použijte do **17. 12. 2026** kód **\`Sleva5\`** (nad 1 000 Kč **\`Sleva10\`**) a získáte **6 % cashback**.
+
+### 3. Švýcarské pralinky v dárkové dóze — [Lindt.cz](/nabidky/lindt) (cashback 2,5 %)
+Pro paní učitelku, lékaře nebo sousedku je dárková krabička LINDOR či sezónní plechová dóza do 500 Kč sázkou na jistotu. Na oficiálním e-shopu najdete limitované sváteční edice s **2,5 % cashbackem**.
+
+### 4. Pikantní výzva pro milovníky chilli — [Hot-chip.cz](/nabidky/hot-chip) (cashback 10 %)
+Pro kolegu či kamaráda, který si všechno rád přiostří, jsou sušené chilli snacky, omáčky nebo pálivý chips v rakvičce vtipným dárkem kolem 200–450 Kč — navíc s rekordním **10 % cashbackem**.
+
+### 5. Voňavý sypaný čaj na zimní večery — [Čajová-zahrada.cz](/nabidky/cajova-zahrada) (cashback 4,8 %)
+Vánoční sypaný čaj se skořicí a pomerančem doplněný o nerezové sítko pořídíte za 250–450 Kč a přes ZISKLY se vám vrátí **4,8 % cashback**.
+
+### 6. Zdravé mlsání bez rafinovaného cukru — [NATU.cz](/nabidky/natu) (cashback 4 %)
+Pistáciové či kešu krémy, lyofilizované maliny v hořké čokoládě a křupavá granola nadchnou každého, kdo hlídá čisté složení. Do pětistovky sestavíte hezký balíček se **4 % cashbackem**.
+
+### 7. Řemeslné kimchi ze severu Čech — [Czech-kimchi.cz](/nabidky/czech-kimchi) (cashback 5 %)
+Netradiční jedlý dárek pro gurmány a kuchaře, kteří ocení poctivou českou fermentaci bez chemie. Dvě sklenice poctivého kimchi vyjdou pod 400 Kč s **5 % cashbackem**.
+
+### 8. Veselé i teplé české ponožky — [Ponožkožrout.cz](/nabidky/ponozkozrout) (cashback 4 %)
+Kvalitní české značky (VoXX, Lonka, Bambox) s hravými motivy nebo hřejivou merino vlnou na zimu. Jeden až dva páry se pohodlně vejdou do 450 Kč a vrátí **4 % cashback**.
+
+### 9. Tvořivá sada pro šikovné ruce — [Kreativnísvět.cz](/nabidky/kreativnisvet) (kód \`TVORIM5\` -5 % + cashback 3 %)
+Sady na výrobu svíček, macramé, akrylové fixy nebo materiál na dekorace pro kamarádku či kolegyni. S kódem **\`TVORIM5\`** odečtete **5 % z ceny** a získáte **3 % cashback**.
+
+### 10. Knižní bestseller nebo karetní hra — [Martinus.cz](/nabidky/martinus) (cashback 3,5 %)
+Paperback, cestopis, kuchařka nebo rychlá párty karetní hra na silvestrovský večer vyjde na 300–490 Kč a přinese **3,5 % cashback**.
+
+---
+
+## Část 2: 10 hodnotných vánočních dárků do 1 000 Kč
+
+Rozpočet od 500 do 1 000 Kč už otevírá dveře k dárkům, které působí opravdu hodnotně — často jde o stylové doplňky, přírodní kosmetiku, šperky nebo dárkové degustační sety, na kterých díky prosincovým kódům ušetříte stovky korun.
+
+### 11. Stylové spodní prádlo a pyžamové šortky — [Trenýrkárna.cz](/nabidky/trenyrkarna) (kód \`SNEHULAK26\` -26 % + cashback až 7,5 %)
+Díky prosincovému kódu **\`SNEHULAK26\`** (platí na vše až do **31. 12. 2026**) dostanete v košíku dolů **26 %**, takže značkové multipacky Styx, Nedeto nebo Calvin Klein za běžných 1 200 Kč pořídíte pod hranici **900 Kč** — a navrch ještě získáte **cashback až 7,5 %**.
+
+### 12. Designové domácí pantofle a barevné sety — [Slippsy.cz](/nabidky/slippsy) (cashback 5 %)
+Česko-slovenská značka hravých teplých pantoflí, barevných trenýrek a ladících ponožek. Hřejivé domácí pantofle nebo sladěný dárkový box pořídíte do tisícovky a získáte **5 % cashback**.
+
+### 13. Ručně šitá vlněná čepice z Jeseníků — [Doke.cz](/nabidky/doke) (cashback 4 %)
+Lokální česká výroba z Jeseníků s důrazem na kvalitní materiály a pohodlí. Stylového kulicha nebo merino čelenku do mrazu pořídíte za **550 až 950 Kč** — praktický a poctivý dárek na celou zimu se **4 % cashbackem**.
+
+### 14. České barefoot ponožkoboty na cesty i cvičení — [Skinners.cz](/nabidky/skinners) (kód \`cj15\` -15 % + cashback 6,5 %)
+Světový český hit pro cestovatele, sportovce i lidi, kteří milují chůzi naboso. S kódem **\`cj15\`** (platí nad 1 000 Kč) spadne cena základního modelu pohodlně kolem tisícikoruny a z čisté ceny získáte navíc **6,5 % cashback**.
+
+### 15. Šperky ze stříbra a chirurgické oceli — [francobene.cz](/nabidky/francobene) (až -40 % + cashback až 7,5 %)
+U české značky **francobene.cz** platí do **13. 12. 2026** kód **\`DAREK40\` (-40 % na vše)** a do konce roku kód **\`SLEVA100\`** (-100 Kč nad 500 Kč) plus **cashback až 7,5 %**. Alternativou na hypoalergenní ocelové šperky je Ocelovesperky1.cz (kód \`DAREK26\` -10 % + 5 % cashback).
+
+### 16. Minerální náramky a aromaterapie — [Nefertitis.cz](/nabidky/nefertitis) (kód \`NCZ20AF\` -20 % + cashback 5 %)
+Náramek z ametystu či růženínu, vonné tyčinky nebo bytový difuzér. Do **31. 12. 2026** uplatníte kód **\`NCZ20AF\`** na **20 % slevu na vše** a **5 % cashback**.
+
+### 17. Korejská a přírodní kosmetika — [Kocosbeauty.cz](/nabidky/kocosbeauty) (kód \`KOREAN5\` -5 % + cashback 2,5 %)
+Sada korejských plátýnkových masek, pleťové sérum nebo čisticí balzám (kód **\`KOREAN5\`** platí na nezlevněné produkty do 31. 12. 2026). Pro fanynky rostlinné kosmetiky doporučujeme i 100percentpure.cz (6 % cashback + dárek nad 500 Kč) nebo Byrokko World (\`BYROKKO10\` -10 % + až 4 % cashback).
+
+### 18. Degustační miniatury rumu, whisky či ginu (18+) — [DramRoom.cz](/nabidky/dramroom) (kód \`vzorek5\` + \`vzoreknavic\` + cashback 2,25 %)
+Proč kupovat jednu drahou láhev, když můžete za **600 až 950 Kč** darovat degustační set pěti prémiových vzorků z Karibiku, Skotska nebo Japonska? Do **31. 12. 2026** uplatníte kód **\`vzorek5\`** (-5 % na degustační vzorky) nebo kód **\`vzoreknavic\`** (vzorek navíc zdarma) a k tomu **2,25 % cashback**.
+
+### 19. Výběrová moravská i světová vína (18+) — [vinisto.cz](/nabidky/vinisto) (kód \`20-necas\` -20 % + cashback 3 %)
+Sestavte dvě až tři lahve z moravských i zahraničních vinařství v jedné pojištěné zásilce. S kódem **\`20-necas\`** pořídíte vína z Vinařství Nečas o **20 % levněji** (nebo s **\`alkohol\`** ušetříte 5 % na destiláty) a ještě získáte **3 % cashback**.
+
+### 20. Kytice nebo dárková vazba kurýrem — KvětinyExpres.cz (kód \`VANOCECJ26\` -15 % + cashback 7,5 %)
+Pokud se před svátky nestihnete potkat osobně, pošlete kytici nebo menší dárkovou vazbu přes ZISKLY s kódem **\`VANOCECJ26\` (-15 % do 31. 12. 2026)** pod tisícikorunu a s **7,5 % cashbackem**.
+
+---
+
+## Jak ušetřit na poštovném a balení
+
+U nákupů do 500 Kč dokáže poštovné snadno ukrojit 15–20 % ceny dárku. Držte se tří praktických pravidel:
+
+1. **Spojujte objednávky pro více lidí:** Na Lidl-shop.cz (1,5 % cashback) získáte do 31. 12. 2026 dopravu zdarma nad 1 300 Kč (a do 11. 12. kód \`Dilna20\` -20 % na dílnu a zahradu). Když spojíte dva či tři drobné dárky do jednoho košíku, ušetříte na dopravě stovky korun.
+2. **Dárkové krabičky nakupujte v jednom balíku:** Při balení firemních či rodinných dárků využijte na Rajapack.cz 15 % slevu na vybrané dárkové obaly (5 % cashback).
+3. **Inspirujte se i u větších dárků:** Prohlédněte si také naše průvodce [Vánoční dárky pro muže 2026](/blog/vanocni-darky-pro-muze-2026-cashback) a [Vánoční dárky pro ženy 2026](/blog/vanocni-darky-pro-zeny-2026-cashback) nebo souhrn [Vánoční slevové kódy prosinec 2026](/blog/vanocni-slevove-kody-prosinec-2026-cashback).
+
+## 4 kroky, aby se vám cashback připsal u každé malé objednávky
+
+U drobných dárků za 400–800 Kč se odměna nasčítá hlavně z počtu úspěšně zaznamenaných nákupů. Držte se před každou platbou tohoto postupu:
+
+1. **Vždy se nejprve přihlaste na ZISKLY.cz** a do každého e-shopu se proklikněte z detailu konkrétní nabídky.
+2. **Vypněte AdBlock a povolte cookies:** Blokátory reklam umí zablokovat měřicí cookie, kvůli které obchod objednávku nespáruje.
+3. **Kopírujte jen kódy ze ZISKLY.cz:** Nepřeklikávejte před zaplacením na cizí slevové portály ani prohlížečové lišty — přepsaly by sledovací odkaz.
+4. **Plaťte standardně kartou nebo online bankovnictvím** ve stejném okně prohlížeče a nepoužívejte k úhradě dříve zakoupený dárkový poukaz.
+
+## Často kladené otázky
+
+### Připíše se cashback na ZISKLY i u malé objednávky do 500 Kč?
+Ano. Výše cashbacku se počítá procentuálně z hodnoty zaplaceného zboží (bez DPH a ceny dopravy) bez ohledu na to, zda objednávka stála 350 Kč nebo 5 000 Kč. Když takto nakoupíte deset menších dárků přes ZISKLY.cz, drobné částky se vám v peněžence rychle sečtou a snadno dosáhnete limitu pro bezplatnou výplatu na bankovní účet.
+
+### Jaký vánoční dárek do 500 Kč je nejlepší jako univerzální pro kolegu nebo paní učitelku?
+Nejjistější volbou jsou kvalitní spotřební dárky, které nezabírají místo na poličce — čerstvě pražená výběrová káva z GourmetKáva.cz (kód \`KAVAQ4\` -7 % + cashback až 3,5 %), česká bean-to-bar čokoláda z Moonchocolate.eu (6 % cashback), švýcarské pralinky z Lindt.cz (2,5 % cashback) nebo voňavý sypaný čaj z Čajová-zahrada.cz (4,8 % cashback).
+
+### Mohu prosincové slevové kódy jako SNEHULAK26 nebo NCZ20AF kombinovat s cashbackem?
+Ano. Všechny kódy uvedené v tomto článku pocházejí přímo z oficiálních partnerských programů pro prosinec 2026 a s naším 50/50 cashbackem se normálně sčítají. Cashback se pouze vypočítá ze snížené ceny po odečtení slevy z kupónu.
+
+### Do kdy nejpozději objednat drobné vánoční dárky, aby dorazily do 24. prosince?
+U českých e-shopů s kávou, čokoládou, ponožkami nebo kosmetikou (GourmetKáva.cz, Trenýrkárna.cz, Nefertitis.cz, Martinus.cz) doporučujeme objednat nejpozději do **16.–18. prosince 2026**, protože dopravci mívají v posledním týdnu před Štědrým dnem zpoždění. Expresní doručení kytic a dárkových boxů přes KvětinyExpres.cz zvládnete i těsně před Vánoci.
+
+### Platí všechny uvedené slevy i na již zlevněné zboží v e-shopech?
+Záleží na podmínkách konkrétního kupónu. Například \`SNEHULAK26\` na Trenýrkárna.cz (-26 %) nebo \`NCZ20AF\` na Nefertitis.cz (-20 %) platí na celý sortiment, zatímco \`KOREAN5\` na Kocosbeauty.cz (-5 %) se vztahuje jen na nezlevněné položky mimo dárkové sady a vzorky. Přesné podmínky vidíte vždy v detailu dané akce na ZISKLY.cz.
+
+### Kdy si mohu nasbíraný cashback z vánočních nákupů vyplatit?
+Objednávka se ve vaší ZISKLY peněžence objeví obvykle během **30 minut až 48 hodin** jako čekající. Jakmile uplyne zákonná 14denní (u některých obchodů prodloužená povánoční) lhůta pro vrácení zboží a e-shop nákup schválí, odměna se uvolní k bezplatné výplatě na váš bankovní účet.`,
+  },
 ];
