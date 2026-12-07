@@ -16,7 +16,7 @@ const canonical = buildCanonical("/investicni-bonusy-2026");
 export const metadata: Metadata = {
   title: "Nejlepší investiční platformy a bonusy 2026",
   description:
-    "Srovnání nejlepších investičních platforem v ČR pro rok 2026: Portu, Patria Finance (ETF bez poplatku), Investown (+500 Kč), Ronda Invest (+1 %), Roier a Trading 212.",
+    "Srovnání nejlepších investičních platforem v ČR pro rok 2026: Portu, Patria Finance (ETF bez poplatku), Investown (+1 500 Kč), Ronda Invest (+1 %), Roier a Trading 212.",
   alternates: { canonical },
   openGraph: {
     type: "website",
@@ -32,7 +32,7 @@ const investFaqs = [
   {
     question: "Kde v roce 2026 získám nejvyšší vstupní investiční bonus?",
     answer:
-      "Pro drobné investory od 5 000 Kč je nejlepší Investown (500 Kč bonus = okamžitých +10 % s kódem 0G1ADBC5). Pro vyšší investice nad 50 000 Kč vede Ronda Invest s 1% vstupním bonusem ze všech investic za prvních 30 dnů. U pravidelných ETF zase Patria Finance odpouští nákupní poplatky do 31. 12. 2026.",
+      "Pro drobné investory od 7 500 Kč je nejlepší Investown (1 000 Kč bonus + 500 Kč ZISKLY odměna = celkem 1 500 Kč s kódem 0G1ADBC5). Pro vyšší investice nad 50 000 Kč vede Ronda Invest s 1% vstupním bonusem ze všech investic za prvních 30 dnů. U pravidelných ETF zase Patria Finance odpouští nákupní poplatky do 31. 12. 2026.",
   },
   {
     question: "Jaký je rozdíl mezi ETF (Portu / Patria) a nemovitostním crowdfundingem (Investown / Roier / Ronda)?",
@@ -190,7 +190,7 @@ export default async function InvesticniBonusyPage() {
               <strong>Jádro portfolia (60–80 %) — Globální ETF & DIP:</strong> Pro bezstarostný automatizovaný start zvolte <Link href="/nabidky/portu">Portu.cz</Link> nebo <Link href="/nabidky/patria-finance">Patria Finance</Link> (pravidelné ETF bez nákupních poplatků do 31. 12. 2026); zkušení investoři ocení 0% komise na <Link href="/nabidky/trading-212">Trading 212</Link>.
             </li>
             <li>
-              <strong>Měsíční cashflow (15–30 %) — Úvěry zajištěné nemovitostmi:</strong> Rozložte vklady napříč <Link href="/nabidky/investown">Investownem (+500 Kč bonus)</Link>, <Link href="/nabidky/rondainvest">Ronda Invest (+1 % vstupní bonus)</Link> a konzervativním <Link href="/nabidky/roier">Roierem (LTV max. 70 %)</Link>.
+              <strong>Měsíční cashflow (15–30 %) — Úvěry zajištěné nemovitostmi:</strong> Rozložte vklady napříč <Link href="/nabidky/investown">Investownem (+1 500 Kč bonus)</Link>, <Link href="/nabidky/rondainvest">Ronda Invest (+1 % vstupní bonus)</Link> a konzervativním <Link href="/nabidky/roier">Roierem (LTV max. 70 %)</Link>.
             </li>
             <li>
               <strong>Diverzifikace (5–10 %) — Alternativní aktiva:</strong> Pro milovníky sběratelských předmětů a nízké korelace s burzou je tu <Link href="/nabidky/portu-gallery">Portu Gallery</Link> již od 1 Kč.

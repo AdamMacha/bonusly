@@ -109,7 +109,7 @@ export default function PorovnaniIndexPage() {
             Investiční platformy 2026 →
           </h2>
           <p className="mt-1 text-xs text-slate-500">
-            Portu, Patria Finance, Investown +500 Kč, Bondster a Ronda Invest.
+            Portu, Patria Finance, Investown +1 500 Kč, Bondster a Ronda Invest.
           </p>
         </Link>
       </div>

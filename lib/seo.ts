@@ -48,7 +48,7 @@ export const CURATED_COMPARISONS: CuratedComparison[] = [
     title: "Wolt kurýr vs. foodora kurýr",
     category: "Extra příjem",
     description:
-      "Kde si jako kurýr vyděláte více peněz? Porovnání hodinových sazeb, flexibility směn, aplikace a vstupního bonusu 4 000 Kč.",
+      "Kde si jako kurýr vyděláte více peněz? Porovnání hodinových sazeb, flexibility směn, aplikace a vstupních bonusů 6 500 Kč (Wolt) vs. 4 000 Kč (foodora).",
   },
   {
     slug: "raiffeisenbank-vs-mbank",
@@ -111,7 +111,7 @@ export const CURATED_COMPARISONS: CuratedComparison[] = [
     title: "Investown vs. Ronda Invest",
     category: "Investice & Finance",
     description:
-      "Investown s bonusem 500 Kč od 500 Kč vs. Ronda Invest bez poplatků s výnosem až 9 % p.a. a 1% vstupním bonusem.",
+      "Investown s celkovým bonusem 1 500 Kč (1 000 Kč + 500 Kč ZISKLY) vs. Ronda Invest bez poplatků s výnosem až 9 % p.a. a 1% vstupním bonusem.",
   },
   {
     slug: "roier-vs-rondainvest",
@@ -156,7 +156,7 @@ export const CURATED_COMPARISONS: CuratedComparison[] = [
     title: "Airbnb Hostitel vs. Booking.com Partner",
     category: "Extra příjem",
     description:
-      "Kde lépe pronajímat byt, pokoj nebo chalupu? Porovnání ochrany AirCover, bonusu 500 Kč a 0% provize na prvních 50 rezervací.",
+      "Kde lépe pronajímat byt, pokoj nebo chalupu? Porovnání ochrany AirCover, ZISKLY odměny 2 000 Kč u Airbnb a 0% provize na prvních 50 rezervací.",
   },
   {
     slug: "cedok-vs-fischer",

@@ -295,7 +295,7 @@ export default async function Home() {
                 Investiční platformy a bonusy →
               </h2>
               <p className="mt-1.5 text-xs text-slate-500 leading-relaxed">
-                Portu, Patria Finance (ETF zdarma), Investown +500 Kč, Ronda Invest +1 % a DIP.
+                Portu, Patria Finance (ETF zdarma), Investown +1 500 Kč, Ronda Invest +1 % a DIP.
               </p>
             </Link>
           </div>
