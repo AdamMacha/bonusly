@@ -16,6 +16,7 @@ const adminLinks = [
   { href: "/admin/reklamace", label: "Reklamace", icon: "🛡️" },
   { href: "/admin/nabidky", label: "Nabídky", icon: "🎯" },
   { href: "/admin/poradi", label: "Pořadí značek", icon: "🔀" },
+  { href: "/admin/homepage", label: "Homepage sekce", icon: "🏠" },
   { href: "/admin/clanky", label: "Články", icon: "📝" },
   { href: "/admin/leady", label: "Zájemci (Leady)", icon: "📋" },
 ];

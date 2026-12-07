@@ -256,6 +256,12 @@ input[type="range"].ziskly-range:focus-visible {
   }
 }
 
+/* Offscreen homepage sections defer layout work for fast initial paint */
+.home-section-deferred {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 460px;
+}
+
 /* Native <dialog> modal scroll containment & backdrop (modern-web-guidance) */
 dialog:modal {
   overscroll-behavior: contain;
