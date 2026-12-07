@@ -223,6 +223,39 @@ input[type="range"].ziskly-range:focus-visible {
   border-radius: 6px;
 }
 
+/* Hero partner monochrome marquee (compositor-only transform + reduced-motion opt-in) */
+@keyframes hero-marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.hero-marquee-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-marquee-track {
+    animation: hero-marquee 42s linear infinite;
+  }
+  .hero-marquee-container:hover .hero-marquee-track,
+  .hero-marquee-container:focus-within .hero-marquee-track,
+  .hero-marquee-track[data-paused="true"] {
+    animation-play-state: paused;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-marquee-container {
+    overflow-x: auto;
+  }
+}
+
 /* Native <dialog> modal scroll containment & backdrop (modern-web-guidance) */
 dialog:modal {
   overscroll-behavior: contain;

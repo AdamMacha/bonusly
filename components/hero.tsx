@@ -1,12 +1,18 @@
 import Link from "next/link";
 import { HeroCarousel, type HeroArticle } from "./hero-carousel";
+import { HeroPartnerMarquee, type HeroPartnerLogo } from "./hero-partner-marquee";
 
 interface HeroProps {
   articles?: HeroArticle[];
   totalOfferCount?: number;
+  partners?: HeroPartnerLogo[];
 }
 
-export function Hero({ articles = [], totalOfferCount = 355 }: HeroProps) {
+export function Hero({
+  articles = [],
+  totalOfferCount = 355,
+  partners = [],
+}: HeroProps) {
   const roundedOfferCount = Math.floor(totalOfferCount / 10) * 10;
   return (
     <section className="relative overflow-hidden bg-navy">
@@ -21,7 +27,7 @@ export function Hero({ articles = [], totalOfferCount = 355 }: HeroProps) {
       {/* Green glow background */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[650px] h-[650px] rounded-full bg-green/5 blur-[140px] pointer-events-none" />
 
-      <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-28">
+      <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-14 pb-10 sm:pt-18 sm:pb-12 lg:pt-24 lg:pb-14">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
           {/* Left Column: Hero Text & CTAs */}
           <div className="lg:col-span-7 xl:col-span-7 max-w-2xl">
@@ -125,6 +131,9 @@ export function Hero({ articles = [], totalOfferCount = 355 }: HeroProps) {
           )}
         </div>
       </div>
+
+      {/* Bottom Monochrome Auto-Scrolling Partner Carousel */}
+      {partners.length > 0 && <HeroPartnerMarquee partners={partners} />}
     </section>
   );
 }

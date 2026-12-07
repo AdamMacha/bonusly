@@ -200,7 +200,14 @@ export default async function Home() {
 
       {/* Desktop Hero (na mobilu nahrazeno kompaktním MobileHomeView výše) */}
       <div className="hidden md:block">
-        <Hero articles={carouselArticles} totalOfferCount={totalOfferCount} />
+        <Hero
+          articles={carouselArticles}
+          totalOfferCount={totalOfferCount}
+          partners={topOffers
+            .filter((o): o is typeof o & { logo: string } => Boolean(o.logo))
+            .slice(0, 18)
+            .map((o) => ({ slug: o.slug, name: o.name, logo: o.logo }))}
+        />
       </div>
 
       {/* Top Trusted Brands Showcase Strip (desktop — na mobilu je již 2sloupcová mřížka výše) */}
