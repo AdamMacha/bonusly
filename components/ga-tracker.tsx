@@ -20,9 +20,11 @@ export function GaTracker() {
 
   useEffect(() => {
     setGaDisabledForPath(pathname);
-    // Lehká 1st-party cookie potvrzující reálný prohlížeč se spuštěným JS (proti HTTP scraperům na /go/*)
-    const secure = window.location.protocol === "https:" ? "; Secure" : "";
-    document.cookie = `ziskly_h=1; Path=/; Max-Age=86400; SameSite=Lax${secure}`;
+    // Lehká 1st-party cookie potvrzující reálný prohlížeč (ne webdriver/headless) pro /go/*
+    if (!navigator.webdriver) {
+      const secure = window.location.protocol === "https:" ? "; Secure" : "";
+      document.cookie = `ziskly_h=1; Path=/; Max-Age=86400; SameSite=Lax${secure}`;
+    }
   }, [pathname]);
 
   useEffect(() => {
