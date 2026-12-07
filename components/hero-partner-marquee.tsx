@@ -24,9 +24,11 @@ function getCompactPartnerLabel(name: string): string {
 function PartnerLogoItem({
   partner,
   duplicate = false,
+  compact = false,
 }: {
   partner: HeroPartnerLogo;
   duplicate?: boolean;
+  compact?: boolean;
 }) {
   const isWide = WIDE_LOGOS.has(partner.logo);
   const isSvg = partner.logo.endsWith(".svg");
@@ -36,32 +38,46 @@ function PartnerLogoItem({
       href={`/nabidky/${partner.slug}`}
       tabIndex={duplicate ? -1 : undefined}
       title={partner.name}
-      className="group/logo relative flex items-center justify-center gap-2.5 px-6 sm:px-8 py-2 shrink-0 rounded-lg"
+      className={`group/logo relative flex items-center justify-center gap-2 shrink-0 rounded-lg ${
+        compact ? "px-4 py-1.5" : "px-6 sm:px-8 py-2"
+      }`}
     >
       {isWide ? (
-        <div className="relative h-6 sm:h-7 w-28 sm:w-32 flex items-center justify-center">
+        <div
+          className={`relative flex items-center justify-center ${
+            compact ? "h-5 w-24" : "h-6 sm:h-7 w-28 sm:w-32"
+          }`}
+        >
           <Image
             src={partner.logo}
             alt={duplicate ? "" : partner.name}
             fill
-            sizes="128px"
+            sizes={compact ? "96px" : "128px"}
             unoptimized={isSvg}
             className="object-contain object-center select-none pointer-events-none grayscale invert contrast-125 brightness-115 mix-blend-screen opacity-65 group-hover/logo:opacity-100 group-focus-visible/logo:opacity-100 transition-opacity duration-200"
           />
         </div>
       ) : (
-        <div className="flex items-center gap-2.5 opacity-65 group-hover/logo:opacity-100 group-focus-visible/logo:opacity-100 transition-opacity duration-200">
-          <div className="relative h-7 w-7 shrink-0 rounded-md overflow-hidden bg-white/10 ring-1 ring-white/15 flex items-center justify-center">
+        <div className="flex items-center gap-2 opacity-65 group-hover/logo:opacity-100 group-focus-visible/logo:opacity-100 transition-opacity duration-200">
+          <div
+            className={`relative shrink-0 rounded-md overflow-hidden bg-white/10 ring-1 ring-white/15 flex items-center justify-center ${
+              compact ? "h-6 w-6" : "h-7 w-7"
+            }`}
+          >
             <Image
               src={partner.logo}
               alt={duplicate ? "" : partner.name}
               fill
-              sizes="28px"
+              sizes={compact ? "24px" : "28px"}
               unoptimized={isSvg}
               className="object-contain p-0.5 select-none pointer-events-none grayscale contrast-125 brightness-110"
             />
           </div>
-          <span className="text-sm font-semibold tracking-tight text-white/90 whitespace-nowrap">
+          <span
+            className={`font-semibold tracking-tight text-white/90 whitespace-nowrap ${
+              compact ? "text-xs" : "text-sm"
+            }`}
+          >
             {getCompactPartnerLabel(partner.name)}
           </span>
         </div>
@@ -72,8 +88,10 @@ function PartnerLogoItem({
 
 export function HeroPartnerMarquee({
   partners,
+  compact = false,
 }: {
   partners: HeroPartnerLogo[];
+  compact?: boolean;
 }) {
   const [paused, setPaused] = useState(false);
 
@@ -84,9 +102,19 @@ export function HeroPartnerMarquee({
       className="relative border-t border-white/[0.07] bg-navy"
       aria-label="Naši nejznámější partneři"
     >
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-5 pb-6 sm:pt-6 sm:pb-7">
-        <div className="flex items-center justify-between gap-3 mb-3.5">
-          <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-400/80">
+      <div
+        className={
+          compact
+            ? "px-4 pt-3.5 pb-4"
+            : "mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-5 pb-6 sm:pt-6 sm:pb-7"
+        }
+      >
+        <div
+          className={`flex items-center justify-between gap-3 ${
+            compact ? "mb-2.5" : "mb-3.5"
+          }`}
+        >
+          <p className="text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.14em] text-slate-400/80">
             Ověření partneři &amp; nejznámější značky
           </p>
           <button
@@ -98,7 +126,7 @@ export function HeroPartnerMarquee({
                 : "Pozastavit posouvání log partnerů"
             }
             title={paused ? "Spustit posouvání" : "Pozastavit posouvání"}
-            className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.03] px-2.5 py-1 text-[11px] font-medium text-slate-400 hover:border-white/20 hover:text-white transition-colors cursor-pointer"
+            className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.03] px-2.5 py-1 text-[10px] sm:text-[11px] font-medium text-slate-400 hover:border-white/20 hover:text-white transition-colors cursor-pointer shrink-0"
           >
             {paused ? (
               <>
@@ -131,11 +159,15 @@ export function HeroPartnerMarquee({
           {/* Edge fade overlays */}
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-y-0 left-0 z-10 w-14 sm:w-24 bg-gradient-to-r from-navy to-transparent"
+            className={`pointer-events-none absolute inset-y-0 left-0 z-10 bg-gradient-to-r from-navy to-transparent ${
+              compact ? "w-8" : "w-14 sm:w-24"
+            }`}
           />
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-y-0 right-0 z-10 w-14 sm:w-24 bg-gradient-to-l from-navy to-transparent"
+            className={`pointer-events-none absolute inset-y-0 right-0 z-10 bg-gradient-to-l from-navy to-transparent ${
+              compact ? "w-8" : "w-14 sm:w-24"
+            }`}
           />
 
           <div
@@ -144,7 +176,11 @@ export function HeroPartnerMarquee({
           >
             <div className="flex items-center shrink-0">
               {partners.map((partner) => (
-                <PartnerLogoItem key={partner.slug} partner={partner} />
+                <PartnerLogoItem
+                  key={partner.slug}
+                  partner={partner}
+                  compact={compact}
+                />
               ))}
             </div>
             <div className="flex items-center shrink-0" aria-hidden="true">
@@ -153,6 +189,7 @@ export function HeroPartnerMarquee({
                   key={`dup-${partner.slug}`}
                   partner={partner}
                   duplicate
+                  compact={compact}
                 />
               ))}
             </div>

@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import { MobileShopCard, type MobileShopCardItem } from "./mobile-shop-card";
+import { HeroPartnerMarquee } from "./hero-partner-marquee";
 
 interface MobileCategoryPill {
   slug: string;
@@ -43,11 +44,20 @@ export function MobileHomeView({
       : categories.find((c) => c.slug === selectedCategory)?.name || "Vybraná kategorie";
 
   const roundedOfferCount = Math.floor(totalOfferCount / 10) * 10;
+  const marqueePartners = useMemo(
+    () =>
+      offers
+        .filter((o): o is MobileShopCardItem & { logo: string } => Boolean(o.logo))
+        .slice(0, 18)
+        .map((o) => ({ slug: o.slug, name: o.name, logo: o.logo })),
+    [offers]
+  );
 
   return (
     <section className="md:hidden bg-white">
       {/* Moderní, vzdušná mobilní Hero sekce */}
-      <div className="relative overflow-hidden bg-navy px-5 pt-8 pb-9 text-white">
+      <div className="relative overflow-hidden bg-navy text-white">
+        <div className="relative px-5 pt-8 pb-6">
         {/* Jemný mřížkový vzor sladěný s desktopovým Hero */}
         <div
           aria-hidden="true"
@@ -154,6 +164,12 @@ export function MobileHomeView({
             </Link>
           </div>
         </div>
+        </div>
+
+        {/* Černobílý běžící carousel partnerů i v mobilní Hero sekci */}
+        {marqueePartners.length > 0 && (
+          <HeroPartnerMarquee partners={marqueePartners} compact />
+        )}
       </div>
 
       {/* Horizontálně posouvatelné pilulky kategorií hned pod Hero */}
