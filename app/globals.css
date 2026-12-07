@@ -262,6 +262,72 @@ input[type="range"].ziskly-range:focus-visible {
   contain-intrinsic-size: auto 460px;
 }
 
+/* Modern accessible loading spinner (<progress> without value) & search bar shimmer */
+@keyframes ziskly-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes ziskly-indeterminate-bar {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(300%);
+  }
+}
+
+progress.ziskly-spinner {
+  appearance: none;
+  -webkit-appearance: none;
+  display: inline-block;
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: 9999px;
+  border: 2.5px solid rgba(34, 197, 94, 0.22);
+  border-top-color: var(--color-green-dark);
+  background: transparent;
+  overflow: hidden;
+  flex-shrink: 0;
+  animation: ziskly-spin 0.7s linear infinite;
+}
+
+progress.ziskly-spinner:indeterminate::-webkit-progress-bar,
+progress.ziskly-spinner:indeterminate::-webkit-progress-value,
+progress.ziskly-spinner:indeterminate::-moz-progress-bar {
+  display: none;
+  background: transparent;
+}
+
+.ziskly-search-bar-loader {
+  position: relative;
+  height: 2px;
+  width: 100%;
+  overflow: hidden;
+  background: rgba(34, 197, 94, 0.12);
+}
+
+.ziskly-search-bar-loader::after {
+  content: "";
+  position: absolute;
+  inset-block: 0;
+  left: 0;
+  width: 35%;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, transparent, var(--color-green), var(--color-green-dark), transparent);
+  animation: ziskly-indeterminate-bar 1.05s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  progress.ziskly-spinner {
+    animation-duration: 2.4s;
+  }
+  .ziskly-search-bar-loader::after {
+    animation-duration: 2.8s;
+  }
+}
+
 /* Native <dialog> modal scroll containment & backdrop (modern-web-guidance) */
 dialog:modal {
   overscroll-behavior: contain;

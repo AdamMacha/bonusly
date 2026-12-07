@@ -4,6 +4,7 @@ import { Prisma } from "@prisma/client";
 import { OfferGrid } from "@/components/offer-grid";
 import { ArticleGrid } from "@/components/article-grid";
 import { Breadcrumbs } from "@/components/breadcrumbs";
+import { SearchPageForm } from "@/components/search-page-form";
 import { buildCanonical } from "@/lib/seo";
 import { matchesSearchQuery, scoreOfferSearchMatch } from "@/lib/search";
 
@@ -68,25 +69,7 @@ export default async function HledaniPage({ searchParams }: Props) {
         {query ? `Výsledky pro „${query}“` : "Hledání"}
       </h1>
 
-      <form action="/hledani" method="GET" className="mb-6 flex max-w-xl gap-2">
-        <label htmlFor="search-page-input" className="sr-only">
-          Hledat obchod, bonus nebo článek
-        </label>
-        <input
-          id="search-page-input"
-          name="q"
-          type="search"
-          defaultValue={query}
-          placeholder="Např. AliExpress, Zalando, Raiffeisenbank, Bambule..."
-          className="flex-1 rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm text-navy placeholder:text-slate-400 focus:border-green focus:outline-none focus:ring-2 focus:ring-green/20"
-        />
-        <button
-          type="submit"
-          className="shrink-0 rounded-xl bg-green px-5 py-3 text-sm font-bold text-navy hover:bg-green-light transition-colors cursor-pointer"
-        >
-          Hledat
-        </button>
-      </form>
+      <SearchPageForm initialQuery={query} />
 
       {query ? (
         <p className="text-slate-500 mb-10">
