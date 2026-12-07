@@ -8,6 +8,9 @@
  */
 
 export const CURATED_OFFER_PRIORITIES: Record<string, number> = {
+  // === TOP 1 FLAGSHIP MARKETPLACE ===
+  allegro: 1010, // CJ.com (CID 6464420): Největší online tržiště v ČR, cashback až 2 %, 10 kategorií
+
   // === TIER 1: Banky & účty zdarma (nejvyšší čistý výnos × nejvyšší konverzní poměr) ===
   raiffeisenbank: 1000, // Direct referral + 3 000 Kč bonus pro uživatele (absolutní konverzní lídr)
   revolut: 985, // Referral až 1 750 Kč (čistý zisk ~1 250 Kč), 5 min v mobilu, masová poptávka

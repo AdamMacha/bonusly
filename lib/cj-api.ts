@@ -7,6 +7,7 @@ import { TransactionStatus } from "@prisma/client";
 
 const CJ_GRAPHQL_ENDPOINT = "https://commissions.api.cj.com/query";
 const CJ_ACCOUNTS_GRAPHQL_ENDPOINT = "https://accounts.api.cj.com/graphql";
+const CJ_PROGRAMS_GRAPHQL_ENDPOINT = "https://programs.api.cj.com/query";
 const DEFAULT_CJ_COMPANY_ID = "8138753";
 const DEFAULT_CJ_WEBSITE_ID = "101942549";
 
@@ -506,4 +507,139 @@ export async function syncCjTransactions(options?: {
     skippedCount,
     message: `CJ.com sync hotový: staženo ${uniqueById.size}, nově vytvořeno ${createdCount}, aktualizováno ${updatedCount}, přeskočeno ${skippedCount}.`,
   };
+}
+
+export interface CjActiveContract {
+  advertiserId: string;
+  status: string;
+  startTime: string | null;
+  programName: string | null;
+  actionSummary: string[];
+}
+
+/**
+ * Stáhne všechny aktivní schválené programy a jejich provizní podmínky z CJ.com
+ * Program Terms GraphQL API (`https://programs.api.cj.com/query`).
+ */
+export async function fetchCjActiveContracts(options?: {
+  onlyActive?: boolean;
+}): Promise<{ totalCount: number; contracts: CjActiveContract[] }> {
+  const token = process.env.CJ_PERSONAL_ACCESS_TOKEN?.trim();
+  const companyId = (process.env.CJ_COMPANY_ID?.trim() || DEFAULT_CJ_COMPANY_ID).replace(
+    /[^0-9]/g,
+    ""
+  );
+  if (!token) {
+    throw new Error("CJ_PERSONAL_ACCESS_TOKEN není nastaven.");
+  }
+
+  const onlyActive = options?.onlyActive ?? true;
+  const contracts: CjActiveContract[] = [];
+  let totalCount = 0;
+  let offset = 0;
+  const limit = 100;
+
+  for (let page = 0; page < 10; page++) {
+    const query = `{
+      publisher {
+        contracts(publisherId: "${companyId}", limit: ${limit}, offset: ${offset}) {
+          count
+          totalCount
+          resultList {
+            advertiserId
+            status
+            startTime
+            programTerms {
+              name
+              actionTerms {
+                id
+                actionTracker { name type }
+                commissions {
+                  rate { value type }
+                }
+              }
+            }
+          }
+        }
+      }
+    }`;
+
+    const res = await fetch(CJ_PROGRAMS_GRAPHQL_ENDPOINT, {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${token}`,
+        "Content-Type": "application/json",
+        Accept: "application/json",
+      },
+      body: JSON.stringify({ query }),
+      cache: "no-store",
+    });
+
+    if (!res.ok) {
+      const errText = await res.text().catch(() => "");
+      throw new Error(`CJ Program Terms API HTTP ${res.status}: ${errText.slice(0, 180)}`);
+    }
+
+    const json = (await res.json()) as {
+      data?: {
+        publisher?: {
+          contracts?: {
+            count?: number;
+            totalCount?: number;
+            resultList?: Array<{
+              advertiserId?: string | null;
+              status?: string | null;
+              startTime?: string | null;
+              programTerms?: {
+                name?: string | null;
+                actionTerms?: Array<{
+                  actionTracker?: { name?: string | null; type?: string | null } | null;
+                  commissions?: Array<{
+                    rate?: { value?: number | null; type?: string | null } | null;
+                  }> | null;
+                }> | null;
+              } | null;
+            }>;
+          };
+        };
+      };
+      errors?: Array<{ message?: string }>;
+    };
+
+    if (json.errors && json.errors.length > 0) {
+      throw new Error(`CJ Program Terms API chyba: ${json.errors.map((e) => e.message).join("; ")}`);
+    }
+
+    const block = json.data?.publisher?.contracts;
+    const list = block?.resultList ?? [];
+    totalCount = block?.totalCount ?? totalCount;
+
+    for (const item of list) {
+      if (!item.advertiserId) continue;
+      if (onlyActive && item.status !== "ACTIVE") continue;
+
+      const actionSummary = (item.programTerms?.actionTerms ?? []).map((at) => {
+        const rates = (at.commissions ?? [])
+          .map((c) => c.rate)
+          .filter((r): r is { value: number; type?: string | null } => typeof r?.value === "number")
+          .map((r) => (r.type === "PERCENT" ? `${r.value} %` : `${r.value} ${r.type || ""}`.trim()));
+        const uniqueRates = [...new Set(rates)];
+        const tracker = at.actionTracker?.name || at.actionTracker?.type || "action";
+        return `${tracker}: ${uniqueRates.join(" / ") || "—"}`;
+      });
+
+      contracts.push({
+        advertiserId: item.advertiserId,
+        status: item.status || "UNKNOWN",
+        startTime: item.startTime || null,
+        programName: item.programTerms?.name || null,
+        actionSummary,
+      });
+    }
+
+    offset += list.length;
+    if (list.length < limit || offset >= totalCount) break;
+  }
+
+  return { totalCount, contracts };
 }

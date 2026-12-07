@@ -569,7 +569,7 @@ export async function syncCjCoupons(
   const seenLinkIds = new Set<string>();
 
   try {
-    for (const promoType of ["coupon", "sale/discount"]) {
+    for (const promoType of ["coupon", "sale/discount", "free shipping"]) {
       for (let page = 1; page <= 4; page++) {
         const params = new URLSearchParams({
           "website-id": websiteId,

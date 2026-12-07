@@ -105,11 +105,11 @@ export function Hero({
             <div className="mt-7 flex flex-wrap items-center gap-2 text-xs text-slate-400">
               <span className="font-medium text-slate-500">Populární:</span>
               {[
+                { label: "Allegro.cz", href: "/nabidky/allegro" },
+                { label: "Answear.cz", href: "/nabidky/answear" },
                 { label: "Lidl-shop.cz", href: "/nabidky/lidl" },
                 { label: "Lounge by Zalando", href: "/nabidky/lounge-by-zalando" },
-                { label: "AliExpress až 3,5 %", href: "/nabidky/aliexpress" },
                 { label: "Raiffeisenbank 3 000 Kč", href: "/nabidky/raiffeisenbank" },
-                { label: "eObuv.cz", href: "/nabidky/eobuv" },
                 { label: "Slevové kódy", href: "/akce-a-kupony" },
               ].map((tag) => (
                 <Link

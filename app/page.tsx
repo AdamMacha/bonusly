@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     absolute: "ZISKLY — Ověřené bonusy, slevové kódy a cashback 2026",
   },
   description:
-    "Porovnáváme přes 490 ověřených nabídek a 200+ akcí a kupónů v ČR: Answear, Lelosi (-15 %), Bauer, Zalando, Lidl, Čedok, Raiffeisenbank až 3 000 Kč i cashback z nákupů.",
+    "Porovnáváme přes 495 ověřených nabídek a stovky akcí a kupónů v ČR: Allegro.cz, Answear, Lelosi (-15 %), Lidl, Zalando, Čedok, Raiffeisenbank až 3 000 Kč i cashback z nákupů.",
   alternates: { canonical },
   openGraph: {
     type: "website",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     url: canonical,
     title: "ZISKLY — Ověřené bonusy, slevové kódy a cashback 2026",
     description:
-      "Porovnáváme přes 490 ověřených nabídek a 200+ akcí a kupónů v ČR: Answear, Lelosi (-15 %), Bauer, Zalando, Lidl, Čedok, Raiffeisenbank až 3 000 Kč a cashback z nákupů.",
+      "Porovnáváme přes 495 ověřených nabídek a stovky akcí a kupónů v ČR: Allegro.cz, Answear, Lelosi (-15 %), Lidl, Zalando, Čedok, Raiffeisenbank až 3 000 Kč a cashback z nákupů.",
     images: [{ url: `${canonical}opengraph-image`, width: 1200, height: 630, alt: "ZISKLY" }],
   },
 };
