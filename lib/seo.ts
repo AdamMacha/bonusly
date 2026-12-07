@@ -194,6 +194,60 @@ export const CURATED_COMPARISONS: CuratedComparison[] = [
     description:
       "Srovnání dvou obřích zahraničních e-shopů: doprava z EU skladů bez cla, ceny elektroniky, doručení do ČR a ochrana kupujícího.",
   },
+  {
+    slug: "answear-vs-lounge-by-zalando",
+    slugA: "answear",
+    slugB: "lounge-by-zalando",
+    title: "Answear.cz vs. Lounge by Zalando",
+    category: "Móda & Doplňky",
+    description:
+      "Kde pořídit značkovou módu nejvýhodněji v roce 2026? Srovnání Answear.cz s cashbackem 4 % a XMAS výprodeji až -50 % proti nákupnímu klubu Lounge by Zalando.",
+  },
+  {
+    slug: "answear-vs-eobuv",
+    slugA: "answear",
+    slugB: "eobuv",
+    title: "Answear.cz vs. eObuv.cz",
+    category: "Móda & Doplňky",
+    description:
+      "Answear.cz (cashback 4 %, 600+ světových značek) nebo eObuv.cz se specializací na obuv a kabelky? Přehled dopravy, vrácení zdarma a slevových kódů.",
+  },
+  {
+    slug: "lelosi-vs-answear",
+    slugA: "lelosi",
+    slugB: "answear",
+    title: "Lelosi.cz vs. Answear.cz",
+    category: "Móda & Doplňky",
+    description:
+      "Ikonické pohodlné legíny Lelosi s ověřeným slevovým kódem AFFCJ15 (-15 %) a cashbackem 2,5 % vs. široká značková móda na Answear.cz s cashbackem 4 %.",
+  },
+  {
+    slug: "bauerhockey-vs-insportline",
+    slugA: "bauerhockey",
+    slugB: "insportline",
+    title: "Bauerhockey.cz vs. inSPORTline.cz",
+    category: "Šperky, Sport & Děti",
+    description:
+      "Oficiální hokejová výstroj Bauer (brusle, hokejky, výprodej Cenový gól až -50 % a cashback 2,5 %) vs. univerzální sportovní e-shop inSPORTline.cz.",
+  },
+  {
+    slug: "cedok-vs-eximtours",
+    slugA: "cedok",
+    slugB: "eximtours",
+    title: "Čedok.cz vs. EXIM tours",
+    category: "Dovolená & Cestování",
+    description:
+      "Srovnání dvou předních českých cestovních kanceláří pro rok 2026: destinace u moře, exotika, First & Last Minute slevy a 1,9 % cashback u Čedoku.",
+  },
+  {
+    slug: "axa-assistance-vs-csob-pojistovna",
+    slugA: "axa-assistance",
+    slugB: "csob-pojistovna",
+    title: "AXA Assistance vs. ČSOB Pojišťovna",
+    category: "Energie, Pojištění & Tarify",
+    description:
+      "Které cestovní pojištění vyjde nejlépe? Srovnání AXA Assistance (online sleva 50 % + cashback 9 %) a ČSOB Pojišťovny s limity léčebných výloh a asistencí.",
+  },
 ];
 
 export function getComparisonsForOffer(offerSlug: string): CuratedComparison[] {

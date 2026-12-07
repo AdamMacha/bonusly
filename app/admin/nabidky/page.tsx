@@ -14,6 +14,12 @@ export default async function AdminNabidkyPage() {
           Nabídky <span className="text-sm font-normal text-slate-400">({offers.length})</span>
         </h2>
         <div className="flex items-center gap-2">
+          <Link
+            href="/admin/poradi"
+            className="rounded-lg border border-emerald-200 bg-emerald-50 px-4 py-2 text-sm font-semibold text-emerald-800 hover:bg-emerald-100 transition-colors"
+          >
+            🔀 Pořadí značek
+          </Link>
           <a
             href="/admin/nabidky/export"
             download

@@ -49,7 +49,7 @@ const investFaqs = [
 export default async function InvesticniBonusyPage() {
   const financeOffers = await prisma.offer.findMany({
     where: { active: true, category: { slug: "finance" } },
-    orderBy: [{ featured: "desc" }, { rating: "desc" }],
+    orderBy: [{ priority: "desc" }, { featured: "desc" }, { rating: "desc" }],
   });
 
   const baseUrl = getBaseUrl();

@@ -54,7 +54,7 @@ const bankFaqs = [
 export default async function NejlepsiBankovniBonusyPage() {
   const bankOffers = await prisma.offer.findMany({
     where: { active: true, category: { slug: "banky" } },
-    orderBy: [{ featured: "desc" }, { rating: "desc" }],
+    orderBy: [{ priority: "desc" }, { featured: "desc" }, { rating: "desc" }],
   });
 
   const baseUrl = getBaseUrl();

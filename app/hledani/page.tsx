@@ -33,7 +33,7 @@ export default async function HledaniPage({ searchParams }: Props) {
       prisma.offer.findMany({
         where: { active: true },
         include: { category: true },
-        orderBy: [{ featured: "desc" }, { rating: "desc" }],
+        orderBy: [{ priority: "desc" }, { featured: "desc" }, { rating: "desc" }],
       }),
       prisma.article.findMany({
         where: { draft: false },

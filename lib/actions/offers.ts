@@ -1,10 +1,12 @@
 "use server";
 
+import { Prisma } from "@prisma/client";
 import { prisma } from "@/lib/db";
 import { offerSchema } from "@/lib/validations";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { requireAdminAuth } from "@/lib/auth";
+import { z } from "zod";
 
 export async function createOffer(formData: FormData) {
   await requireAdminAuth();
@@ -77,10 +79,59 @@ export async function deleteOffer(id: string) {
   await prisma.offer.delete({ where: { id } });
   revalidatePath("/");
   revalidatePath("/admin/nabidky");
+  revalidatePath("/admin/poradi");
   revalidatePath("/nabidky");
   revalidatePath("/akce-a-kupony");
   revalidatePath("/sitemap.xml");
   revalidatePath("/sitemap_index.xml");
   revalidatePath("/nabidky-sitemap.xml");
   redirect("/admin/nabidky");
+}
+
+const reorderSchema = z.array(z.string().min(1)).min(1);
+
+/**
+ * Hromadně uloží nové globální pořadí značek (priority) v jediném SQL dotazu
+ * a okamžitě revaliduje homepage, katalog, kategorie, kupóny i vyhledávání.
+ */
+export async function saveOfferOrder(orderedIds: string[]) {
+  await requireAdminAuth();
+
+  const parsed = reorderSchema.parse(orderedIds);
+  const seen = new Set<string>();
+  const uniqueIds: string[] = [];
+  for (const id of parsed) {
+    if (!seen.has(id)) {
+      seen.add(id);
+      uniqueIds.push(id);
+    }
+  }
+
+  const total = uniqueIds.length;
+  const values = uniqueIds.map(
+    (id, idx) => Prisma.sql`(${id}, ${(total - idx) * 10}::int)`
+  );
+
+  const updatedCount = await prisma.$executeRaw`
+    UPDATE "Offer" AS o
+    SET "priority" = v.prio
+    FROM (VALUES ${Prisma.join(values)}) AS v(id, prio)
+    WHERE o."id" = v.id AND o."priority" IS DISTINCT FROM v.prio
+  `;
+
+  revalidatePath("/");
+  revalidatePath("/nabidky");
+  revalidatePath("/akce-a-kupony");
+  revalidatePath("/hledani");
+  revalidatePath("/kategorie/[slug]", "page");
+  revalidatePath("/investicni-bonusy-2026");
+  revalidatePath("/nejlepsi-bankovni-bonusy-2026");
+  revalidatePath("/admin/poradi");
+  revalidatePath("/admin/nabidky");
+
+  return {
+    ok: true as const,
+    updatedCount: Number(updatedCount),
+    total,
+  };
 }
