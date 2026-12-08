@@ -5,6 +5,7 @@ import { articleSchema } from "@/lib/validations";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { requireAdminAuth } from "@/lib/auth";
+import { submitIndexNow } from "@/lib/indexnow";
 
 export async function createArticle(formData: FormData) {
   await requireAdminAuth();
@@ -40,6 +41,9 @@ export async function createArticle(formData: FormData) {
   revalidatePath("/admin/clanky");
   revalidatePath("/blog");
   revalidatePath("/");
+  if (!data.draft) {
+    await submitIndexNow(["/", "/blog", `/blog/${data.slug}`]);
+  }
   redirect("/admin/clanky");
 }
 
@@ -81,16 +85,27 @@ export async function updateArticle(id: string, formData: FormData) {
   revalidatePath("/blog");
   revalidatePath(`/blog/${data.slug}`);
   revalidatePath("/");
+  if (!data.draft || existing?.publishedAt) {
+    await submitIndexNow(["/", "/blog", `/blog/${data.slug}`]);
+  }
   redirect("/admin/clanky");
 }
 
 export async function deleteArticle(id: string) {
   await requireAdminAuth();
 
+  const existing = await prisma.article.findUnique({
+    where: { id },
+    select: { slug: true, draft: true },
+  });
+
   await prisma.article.delete({ where: { id } });
   revalidatePath("/admin/clanky");
   revalidatePath("/blog");
   revalidatePath("/");
+  if (existing && !existing.draft) {
+    await submitIndexNow(["/", "/blog", `/blog/${existing.slug}`]);
+  }
   redirect("/admin/clanky");
 }
 

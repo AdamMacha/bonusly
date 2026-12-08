@@ -6,6 +6,7 @@ import { offerSchema } from "@/lib/validations";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { requireAdminAuth } from "@/lib/auth";
+import { submitIndexNow } from "@/lib/indexnow";
 import { z } from "zod";
 
 export async function createOffer(formData: FormData) {
@@ -38,6 +39,9 @@ export async function createOffer(formData: FormData) {
   revalidatePath("/sitemap.xml");
   revalidatePath("/sitemap_index.xml");
   revalidatePath("/nabidky-sitemap.xml");
+  if (data.active) {
+    await submitIndexNow(["/", "/nabidky", "/akce-a-kupony", `/nabidky/${data.slug}`]);
+  }
   redirect("/admin/nabidky");
 }
 
@@ -70,11 +74,17 @@ export async function updateOffer(id: string, formData: FormData) {
   revalidatePath("/akce-a-kupony");
   revalidatePath(`/nabidky/${data.slug}`);
   revalidatePath("/sitemap.xml");
+  await submitIndexNow(["/", "/nabidky", "/akce-a-kupony", `/nabidky/${data.slug}`]);
   redirect("/admin/nabidky");
 }
 
 export async function deleteOffer(id: string) {
   await requireAdminAuth();
+
+  const existing = await prisma.offer.findUnique({
+    where: { id },
+    select: { slug: true },
+  });
 
   await prisma.offer.delete({ where: { id } });
   revalidatePath("/");
@@ -85,6 +95,9 @@ export async function deleteOffer(id: string) {
   revalidatePath("/sitemap.xml");
   revalidatePath("/sitemap_index.xml");
   revalidatePath("/nabidky-sitemap.xml");
+  if (existing?.slug) {
+    await submitIndexNow(["/", "/nabidky", "/akce-a-kupony", `/nabidky/${existing.slug}`]);
+  }
   redirect("/admin/nabidky");
 }
 
