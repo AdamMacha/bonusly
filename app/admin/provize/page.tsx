@@ -32,7 +32,6 @@ export default async function AdminProvizePage() {
         offer: { select: { name: true, slug: true } },
       },
       orderBy: { createdAt: "desc" },
-      take: 100,
     }),
     prisma.ehubSyncLog.findMany({
       orderBy: { createdAt: "desc" },
@@ -269,7 +268,7 @@ export default async function AdminProvizePage() {
                 </tr>
               </thead>
               <tbody className="divide-y divide-slate-100">
-                {transactions.map((t) => {
+                {transactions.slice(0, 100).map((t) => {
                   const gross = t.grossCommission ?? t.amount;
                   const profit = t.platformProfit ?? Math.max(0, gross - t.amount);
                   return (
@@ -277,7 +276,11 @@ export default async function AdminProvizePage() {
                       <td className="px-4 py-3 whitespace-nowrap text-slate-500">
                         {new Date(t.createdAt).toLocaleDateString("cs-CZ")}
                       </td>
-                      <td className="px-4 py-3 font-medium text-navy">{t.user.email}</td>
+                      <td className="px-4 py-3 font-medium text-navy">
+                        {t.user?.email || (
+                          <span className="text-slate-400 italic">Anonymní proklik</span>
+                        )}
+                      </td>
                       <td className="px-4 py-3">
                         <div className="font-semibold text-navy">
                           {t.offer?.name || t.description || "Transakce"}

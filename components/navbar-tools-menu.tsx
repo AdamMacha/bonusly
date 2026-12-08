@@ -81,7 +81,7 @@ export function NavbarToolsMenu() {
             setPinned((v) => !v);
           }
         }}
-        className="inline-flex items-center gap-1 px-2.5 xl:px-3 py-2 text-sm text-slate-300 hover:text-white transition-colors rounded-lg hover:bg-white/5 whitespace-nowrap cursor-pointer"
+        className="inline-flex items-center gap-1 px-2 py-2 text-[13px] xl:text-sm text-slate-300 hover:text-white transition-colors rounded-lg hover:bg-white/5 whitespace-nowrap cursor-pointer"
       >
         <span>Nástroje</span>
         <svg

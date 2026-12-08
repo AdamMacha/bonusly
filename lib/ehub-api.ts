@@ -253,21 +253,12 @@ export async function syncEhubTransactions(options?: {
       : null;
 
     const userLookup = clickData1 || matchedClick?.userId || null;
-    if (!userLookup) {
-      // Transakce bez přiřazeného registrovaného uživatele (anonymní proklik)
-      skippedCount++;
-      continue;
-    }
-
-    const user = await prisma.user.findFirst({
-      where: { OR: [{ id: userLookup }, { email: userLookup }] },
-      select: { id: true, email: true },
-    });
-
-    if (!user) {
-      skippedCount++;
-      continue;
-    }
+    const user = userLookup
+      ? await prisma.user.findFirst({
+          where: { OR: [{ id: userLookup }, { email: userLookup }] },
+          select: { id: true, email: true },
+        })
+      : null;
 
     // 2. Spárování nabídky (z Clicku nebo podle ehubCampaignId)
     const offer = matchedClick?.offerId
@@ -292,13 +283,12 @@ export async function syncEhubTransactions(options?: {
           })
         : null;
 
-    // 3. Tvrdý zámek: pokud nabídka zakazuje cashback, uživateli se cashback nepřipisuje
-    if (offer && !offer.cashbackAllowed) {
-      skippedCount++;
-      continue;
-    }
-
-    const split = calculateCashbackSplit(grossCommission, offer?.cashbackSharePct);
+    // Anonymní proklik nebo nabídka bez cashbacku: transakci evidujeme se 100% marží ZISKLY (0 Kč pro uživatele)
+    const cashbackEnabledForTx = Boolean(user) && !(offer && !offer.cashbackAllowed);
+    const split = calculateCashbackSplit(
+      grossCommission,
+      cashbackEnabledForTx ? offer?.cashbackSharePct : 0
+    );
     const description =
       campaignName || offer?.name || `eHUB konverze #${affiliateId}`;
 
@@ -310,35 +300,39 @@ export async function syncEhubTransactions(options?: {
       if (existing) {
         const oldStatus = existing.status;
         const oldAmount = existing.amount;
+        const targetUserId = user?.id ?? existing.userId;
         let newlyApproved = false;
 
         if (
+          targetUserId &&
           oldStatus !== TransactionStatus.APPROVED &&
           status === TransactionStatus.APPROVED &&
           split.userCashback > 0
         ) {
           await tx.user.update({
-            where: { id: user.id },
+            where: { id: targetUserId },
             data: { balance: { increment: split.userCashback } },
           });
           newlyApproved = true;
         } else if (
+          targetUserId &&
           oldStatus === TransactionStatus.APPROVED &&
           status === TransactionStatus.REJECTED &&
           oldAmount > 0
         ) {
           await tx.user.update({
-            where: { id: user.id },
+            where: { id: targetUserId },
             data: { balance: { decrement: oldAmount } },
           });
         } else if (
+          targetUserId &&
           oldStatus === TransactionStatus.APPROVED &&
           status === TransactionStatus.APPROVED &&
           Math.abs(split.userCashback - oldAmount) >= 0.01
         ) {
           const delta = Math.round((split.userCashback - oldAmount) * 100) / 100;
           await tx.user.update({
-            where: { id: user.id },
+            where: { id: targetUserId },
             data: { balance: { increment: delta } },
           });
         }
@@ -346,6 +340,7 @@ export async function syncEhubTransactions(options?: {
         await tx.transaction.update({
           where: { id: existing.id },
           data: {
+            userId: targetUserId,
             offerId: offer?.id ?? existing.offerId,
             clickId: matchedClick?.id ?? existing.clickId,
             orderId: orderId ?? existing.orderId,
@@ -365,7 +360,7 @@ export async function syncEhubTransactions(options?: {
 
       await tx.transaction.create({
         data: {
-          userId: user.id,
+          userId: user?.id ?? null,
           offerId: offer?.id ?? null,
           clickId: matchedClick?.id ?? null,
           orderId,
@@ -383,7 +378,7 @@ export async function syncEhubTransactions(options?: {
       });
 
       let newlyApproved = false;
-      if (status === TransactionStatus.APPROVED && split.userCashback > 0) {
+      if (user && status === TransactionStatus.APPROVED && split.userCashback > 0) {
         await tx.user.update({
           where: { id: user.id },
           data: { balance: { increment: split.userCashback } },
@@ -397,7 +392,7 @@ export async function syncEhubTransactions(options?: {
     if (actionResult.action === "created") createdCount++;
     else updatedCount++;
 
-    if (actionResult.newlyApproved) {
+    if (user && actionResult.newlyApproved) {
       try {
         await evaluateUserBonusUnlocks(user.id);
       } catch (unlockErr) {
@@ -405,16 +400,18 @@ export async function syncEhubTransactions(options?: {
       }
     }
 
-    if (actionResult.newlyApproved && user.email && split.userCashback > 0) {
+    if (user && actionResult.newlyApproved && user.email && split.userCashback > 0) {
       approvedEmailsToSend.push({
         email: user.email,
         amount: split.userCashback,
         offerName: offer?.name || description,
       });
     } else if (
+      user &&
       actionResult.action === "created" &&
       status === TransactionStatus.PENDING &&
-      user.email
+      user.email &&
+      split.userCashback > 0
     ) {
       pendingEmailsToSend.push({
         email: user.email,

@@ -53,20 +53,14 @@ export async function upsertEspolupraceConversion(input: EspolupraceConversionIn
     : null;
 
   const subId = matchedClick?.userId || input.userIdOrEmail?.trim() || null;
-  if (!subId) {
-    return { skipped: true as const, reason: "Chybí aff_sub / clickId s uživatelem" };
-  }
-
-  const user = await prisma.user.findFirst({
-    where: {
-      OR: [{ id: subId }, { email: subId }],
-    },
-    select: { id: true, email: true },
-  });
-
-  if (!user) {
-    return { skipped: true as const, reason: `Uživatel ${subId} nenalezen` };
-  }
+  const user = subId
+    ? await prisma.user.findFirst({
+        where: {
+          OR: [{ id: subId }, { email: subId }],
+        },
+        select: { id: true, email: true },
+      })
+    : null;
 
   // 2. Dohledat nabídku podle clickId nebo podle offer_id=<ID> v affiliateUrl
   const offer = matchedClick?.offerId
@@ -84,15 +78,12 @@ export async function upsertEspolupraceConversion(input: EspolupraceConversionIn
         })
       : null;
 
-  if (offer && !offer.cashbackAllowed) {
-    return {
-      skipped: true as const,
-      reason: `Nabídka ${offer.name} zakazuje cashback`,
-    };
-  }
-
+  const cashbackEnabledForTx = Boolean(user) && !(offer && !offer.cashbackAllowed);
   const status = normalizeEspolupraceStatus(input.rawStatus);
-  const split = calculateCashbackSplit(Math.max(0, input.grossCommission), offer?.cashbackSharePct);
+  const split = calculateCashbackSplit(
+    Math.max(0, input.grossCommission),
+    cashbackEnabledForTx ? offer?.cashbackSharePct : 0
+  );
   const description = input.offerName
     ? `Cashback ${input.offerName} (eSpolupráce #${input.affiliateId})`
     : offer?.name
@@ -106,18 +97,30 @@ export async function upsertEspolupraceConversion(input: EspolupraceConversionIn
 
     if (existingTx) {
       const oldStatus = existingTx.status;
-      const nextAmount = split.userCashback > 0 ? split.userCashback : existingTx.amount;
+      const targetUserId = user?.id ?? existingTx.userId;
+      const nextAmount =
+        cashbackEnabledForTx && split.userCashback > 0 ? split.userCashback : existingTx.amount;
       let newlyApproved = false;
 
-      if (oldStatus !== TransactionStatus.APPROVED && status === TransactionStatus.APPROVED) {
+      if (
+        targetUserId &&
+        oldStatus !== TransactionStatus.APPROVED &&
+        status === TransactionStatus.APPROVED &&
+        nextAmount > 0
+      ) {
         await tx.user.update({
-          where: { id: user.id },
+          where: { id: targetUserId },
           data: { balance: { increment: nextAmount } },
         });
         newlyApproved = true;
-      } else if (oldStatus === TransactionStatus.APPROVED && status === TransactionStatus.REJECTED) {
+      } else if (
+        targetUserId &&
+        oldStatus === TransactionStatus.APPROVED &&
+        status === TransactionStatus.REJECTED &&
+        existingTx.amount > 0
+      ) {
         await tx.user.update({
-          where: { id: user.id },
+          where: { id: targetUserId },
           data: { balance: { decrement: existingTx.amount } },
         });
       }
@@ -125,6 +128,7 @@ export async function upsertEspolupraceConversion(input: EspolupraceConversionIn
       const updated = await tx.transaction.update({
         where: { id: existingTx.id },
         data: {
+          userId: targetUserId,
           offerId: offer?.id ?? existingTx.offerId,
           clickId: matchedClick?.id ?? existingTx.clickId,
           orderAmount:
@@ -145,7 +149,7 @@ export async function upsertEspolupraceConversion(input: EspolupraceConversionIn
 
     const created = await tx.transaction.create({
       data: {
-        userId: user.id,
+        userId: user?.id ?? null,
         offerId: offer?.id ?? null,
         clickId: matchedClick?.id ?? null,
         orderAmount: input.saleAmount && input.saleAmount > 0 ? input.saleAmount : null,
@@ -162,7 +166,7 @@ export async function upsertEspolupraceConversion(input: EspolupraceConversionIn
     });
 
     let newlyApproved = false;
-    if (status === TransactionStatus.APPROVED && split.userCashback > 0) {
+    if (user && status === TransactionStatus.APPROVED && split.userCashback > 0) {
       await tx.user.update({
         where: { id: user.id },
         data: { balance: { increment: split.userCashback } },
@@ -173,7 +177,7 @@ export async function upsertEspolupraceConversion(input: EspolupraceConversionIn
     return { action: "created" as const, transaction: created, newlyApproved };
   });
 
-  if (txResult.newlyApproved && txResult.transaction.amount > 0) {
+  if (user && txResult.newlyApproved && txResult.transaction.amount > 0) {
     try {
       await evaluateUserBonusUnlocks(user.id);
     } catch (unlockErr) {
@@ -202,9 +206,11 @@ export async function upsertEspolupraceConversion(input: EspolupraceConversionIn
       }
     }
   } else if (
+    user &&
     txResult.action === "created" &&
     status === TransactionStatus.PENDING &&
-    user.email
+    user.email &&
+    txResult.transaction.amount > 0
   ) {
     await sendPendingCashbackEmail({
       email: user.email,
@@ -217,7 +223,7 @@ export async function upsertEspolupraceConversion(input: EspolupraceConversionIn
     skipped: false as const,
     action: txResult.action,
     transaction: txResult.transaction,
-    userId: user.id,
+    userId: txResult.transaction.userId,
   };
 }
 

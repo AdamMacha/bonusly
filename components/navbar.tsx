@@ -27,9 +27,9 @@ const mobileLinks = [
 export function Navbar() {
   return (
     <header className="sticky top-0 z-50 bg-navy/95 backdrop-blur-md border-b border-white/5">
-      <nav aria-label="Hlavní navigace" className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="flex h-16 items-center justify-between gap-2">
-          <div className="flex items-center gap-4 xl:gap-8">
+      <nav aria-label="Hlavní navigace" className="mx-auto max-w-7xl px-4 sm:px-6">
+        <div className="flex h-16 items-center justify-between gap-3">
+          <div className="flex min-w-0 items-center gap-3 xl:gap-5">
             <Link
               href="/"
               className="flex shrink-0 items-center transition-opacity hover:opacity-90"
@@ -43,13 +43,13 @@ export function Navbar() {
                 preload
               />
             </Link>
-            <div className="hidden lg:flex items-center gap-0.5 xl:gap-1">
+            <div className="hidden lg:flex items-center gap-0.5">
               <NavbarCategoriesMenu />
               {navLinksBeforeTools.map((link) => (
                 <Link
                   key={link.href}
                   href={link.href}
-                  className="px-2.5 xl:px-3 py-2 text-sm text-slate-300 hover:text-white transition-colors rounded-lg hover:bg-white/5 whitespace-nowrap"
+                  className="px-2 py-2 text-[13px] xl:text-sm text-slate-300 hover:text-white transition-colors rounded-lg hover:bg-white/5 whitespace-nowrap"
                 >
                   {link.label}
                 </Link>
@@ -59,7 +59,7 @@ export function Navbar() {
                 <Link
                   key={link.href}
                   href={link.href}
-                  className="px-2.5 xl:px-3 py-2 text-sm text-slate-300 hover:text-white transition-colors rounded-lg hover:bg-white/5 whitespace-nowrap"
+                  className="px-2 py-2 text-[13px] xl:text-sm text-slate-300 hover:text-white transition-colors rounded-lg hover:bg-white/5 whitespace-nowrap"
                 >
                   {link.label}
                 </Link>
@@ -71,7 +71,7 @@ export function Navbar() {
             <UserNav />
             <Link
               href="/nabidky"
-              className="hidden sm:inline-flex items-center gap-2 rounded-lg bg-green px-4 py-2 text-sm font-semibold text-navy hover:bg-green-light transition-colors whitespace-nowrap"
+              className="hidden sm:inline-flex items-center gap-2 rounded-lg bg-green px-3.5 py-2 text-sm font-semibold text-navy hover:bg-green-light transition-colors whitespace-nowrap"
             >
               Prozkoumat nabídky
             </Link>

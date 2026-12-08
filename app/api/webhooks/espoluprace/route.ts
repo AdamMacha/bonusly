@@ -89,13 +89,6 @@ async function handlePostback(request: NextRequest) {
       rawStatus,
     });
 
-    if (result.skipped) {
-      return NextResponse.json(
-        { success: false, skipped: true, reason: result.reason },
-        { status: 200 }
-      );
-    }
-
     revalidatePath("/dashboard");
     revalidatePath("/admin");
     revalidatePath("/admin/provize");

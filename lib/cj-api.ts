@@ -323,20 +323,12 @@ export async function syncCjTransactions(options?: {
       : null;
 
     const resolvedUserId = matchedClick?.userId || userIdCandidate;
-    if (!resolvedUserId) {
-      skippedCount++;
-      continue;
-    }
-
-    const user = await prisma.user.findUnique({
-      where: { id: resolvedUserId },
-      select: { id: true, email: true },
-    });
-
-    if (!user) {
-      skippedCount++;
-      continue;
-    }
+    const user = resolvedUserId
+      ? await prisma.user.findUnique({
+          where: { id: resolvedUserId },
+          select: { id: true, email: true },
+        })
+      : null;
 
     // 2. Dohledat nabídku (přes Click nebo název inzerenta)
     const offer = matchedClick?.offerId
@@ -354,11 +346,6 @@ export async function syncCjTransactions(options?: {
           })
         : null;
 
-    if (offer && !offer.cashbackAllowed) {
-      skippedCount++;
-      continue;
-    }
-
     const rawPubComm = parseNumber(row.pubCommissionAmountPubCurrency);
     const rawUsdComm = parseNumber(row.pubCommissionAmountUsd);
     const grossRaw = rawPubComm !== 0 ? rawPubComm * safeMultiplier : rawUsdComm * 23.5;
@@ -372,7 +359,11 @@ export async function syncCjTransactions(options?: {
       rawPubSale !== 0 ? rawPubSale * safeMultiplier : rawUsdSale * 23.5
     );
 
-    const split = calculateCashbackSplit(grossCommission, offer?.cashbackSharePct);
+    const cashbackEnabledForTx = Boolean(user) && !(offer && !offer.cashbackAllowed);
+    const split = calculateCashbackSplit(
+      grossCommission,
+      cashbackEnabledForTx ? offer?.cashbackSharePct : 0
+    );
     const description = row.advertiserName
       ? `Cashback ${row.advertiserName} (CJ #${affiliateId})`
       : `CJ.com konverze #${affiliateId}`;
@@ -385,18 +376,32 @@ export async function syncCjTransactions(options?: {
 
         if (existingTx) {
           const oldStatus = existingTx.status;
-          const nextAmount = split.userCashback > 0 ? split.userCashback : existingTx.amount;
+          const targetUserId = user?.id ?? existingTx.userId;
+          const nextAmount =
+            cashbackEnabledForTx && split.userCashback > 0
+              ? split.userCashback
+              : existingTx.amount;
           let newlyApproved = false;
 
-          if (oldStatus !== TransactionStatus.APPROVED && status === TransactionStatus.APPROVED) {
+          if (
+            targetUserId &&
+            oldStatus !== TransactionStatus.APPROVED &&
+            status === TransactionStatus.APPROVED &&
+            nextAmount > 0
+          ) {
             await tx.user.update({
-              where: { id: user.id },
+              where: { id: targetUserId },
               data: { balance: { increment: nextAmount } },
             });
             newlyApproved = true;
-          } else if (oldStatus === TransactionStatus.APPROVED && status === TransactionStatus.REJECTED) {
+          } else if (
+            targetUserId &&
+            oldStatus === TransactionStatus.APPROVED &&
+            status === TransactionStatus.REJECTED &&
+            existingTx.amount > 0
+          ) {
             await tx.user.update({
-              where: { id: user.id },
+              where: { id: targetUserId },
               data: { balance: { decrement: existingTx.amount } },
             });
           }
@@ -404,6 +409,7 @@ export async function syncCjTransactions(options?: {
           const updated = await tx.transaction.update({
             where: { id: existingTx.id },
             data: {
+              userId: targetUserId,
               offerId: offer?.id ?? existingTx.offerId,
               clickId: matchedClick?.id ?? existingTx.clickId,
               orderId: row.orderId || existingTx.orderId,
@@ -424,7 +430,7 @@ export async function syncCjTransactions(options?: {
 
         const created = await tx.transaction.create({
           data: {
-            userId: user.id,
+            userId: user?.id ?? null,
             offerId: offer?.id ?? null,
             clickId: matchedClick?.id ?? null,
             orderId: row.orderId || null,
@@ -442,7 +448,7 @@ export async function syncCjTransactions(options?: {
         });
 
         let newlyApproved = false;
-        if (status === TransactionStatus.APPROVED && split.userCashback > 0) {
+        if (user && status === TransactionStatus.APPROVED && split.userCashback > 0) {
           await tx.user.update({
             where: { id: user.id },
             data: { balance: { increment: split.userCashback } },
@@ -456,7 +462,7 @@ export async function syncCjTransactions(options?: {
       if (txResult.action === "created") createdCount++;
       else updatedCount++;
 
-      if (txResult.newlyApproved && txResult.amount > 0) {
+      if (user && txResult.newlyApproved && txResult.amount > 0) {
         try {
           await evaluateUserBonusUnlocks(user.id);
         } catch (unlockErr) {
@@ -483,9 +489,11 @@ export async function syncCjTransactions(options?: {
           }
         }
       } else if (
+        user &&
         txResult.action === "created" &&
         status === TransactionStatus.PENDING &&
-        user.email
+        user.email &&
+        txResult.amount > 0
       ) {
         await sendPendingCashbackEmail({
           email: user.email,
