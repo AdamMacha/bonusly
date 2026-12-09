@@ -2,7 +2,7 @@ import { prisma } from "@/lib/db";
 import { CURATED_COMPARISONS, getBaseUrl } from "@/lib/seo";
 import { buildUrlsetXml, maxDate, STATIC_CONTENT_LASTMOD, xmlResponse } from "@/lib/sitemap-xml";
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 export async function GET() {
   const baseUrl = getBaseUrl();

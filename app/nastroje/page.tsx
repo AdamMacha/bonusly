@@ -7,7 +7,7 @@ import { JsonLd } from "@/components/json-ld";
 import { ZISKLY_TOOLS } from "@/lib/tools-data";
 import { buildCanonical, getBaseUrl } from "@/lib/seo";
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 const canonical = buildCanonical("/nastroje");
 

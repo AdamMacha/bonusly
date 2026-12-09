@@ -9,7 +9,7 @@ import { AffiliateDisclosure } from "@/components/affiliate-disclosure";
 import { JsonLd } from "@/components/json-ld";
 import { buildCanonical, getBaseUrl } from "@/lib/seo";
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 const canonical = buildCanonical("/srovnani-rychlych-pujcek-2026");
 

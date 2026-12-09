@@ -20,7 +20,7 @@ import {
   resolveHomepageSections,
 } from "@/lib/homepage-sections";
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 const canonical = buildCanonical("/");
 

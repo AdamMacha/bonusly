@@ -13,7 +13,7 @@ import { getCzechMonthYear, isFreeShippingPromo } from "@/lib/offer-seo";
 import { formatPromoValidUntil } from "@/lib/date";
 import { getSafePromoBadge, sanitizeCodeFromCopy } from "@/lib/promo-display";
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 const canonical = buildCanonical("/doprava-zdarma");
 

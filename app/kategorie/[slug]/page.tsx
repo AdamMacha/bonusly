@@ -12,7 +12,7 @@ import { DealRevealButton } from "@/components/deal-reveal-button";
 import { buildCanonical, cleanSeoTitle, getBaseUrl } from "@/lib/seo";
 import { getSafePromoBadge, sanitizeCodeFromCopy } from "@/lib/promo-display";
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 interface Props {
   params: Promise<{ slug: string }>;

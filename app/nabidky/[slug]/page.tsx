@@ -41,7 +41,7 @@ import {
 } from "@/lib/offer-seo";
 import { formatCzDate } from "@/lib/date";
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 function parseCashbackPercent(label?: string | null): number {
   if (!label) return 0;

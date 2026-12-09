@@ -4,7 +4,7 @@ import { CURATED_COMPARISONS, getBaseUrl } from "@/lib/seo";
 import { maxDate, STATIC_CONTENT_LASTMOD } from "@/lib/sitemap-xml";
 import { TOOL_URLS_FOR_SITEMAP } from "@/lib/tools-data";
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = getBaseUrl();

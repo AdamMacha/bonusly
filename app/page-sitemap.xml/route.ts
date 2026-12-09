@@ -8,7 +8,7 @@ import {
 } from "@/lib/sitemap-xml";
 import { TOOL_URLS_FOR_SITEMAP } from "@/lib/tools-data";
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 export async function GET() {
   const baseUrl = getBaseUrl();

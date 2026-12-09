@@ -7,7 +7,7 @@ import { BlogHubClient } from "@/components/blog-hub-client";
 import { calculateReadingTime } from "@/lib/reading-time";
 import { buildCanonical, getBaseUrl } from "@/lib/seo";
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 const canonical = buildCanonical("/blog");
 

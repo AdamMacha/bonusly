@@ -22,7 +22,7 @@ import {
 } from "@/lib/seo";
 import { formatCzDate } from "@/lib/date";
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 interface Props {
   params: Promise<{ slug: string }>;

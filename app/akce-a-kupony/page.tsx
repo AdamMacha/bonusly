@@ -8,7 +8,7 @@ import { PromosHubClient } from "@/components/promos-hub-client";
 import { buildCanonical, getBaseUrl } from "@/lib/seo";
 import { getCzechMonthYear } from "@/lib/offer-seo";
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 const canonical = buildCanonical("/akce-a-kupony");
 

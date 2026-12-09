@@ -7,7 +7,7 @@ import {
   xmlResponse,
 } from "@/lib/sitemap-xml";
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 export async function GET() {
   const baseUrl = getBaseUrl();
