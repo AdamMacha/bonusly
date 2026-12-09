@@ -2119,4 +2119,163 @@ Při vrácení celé objednávky e-shop provizi neschválí a cashback se stornu
 ### Kdy si mohu nasbíraný vánoční cashback vyplatit na bankovní účet?
 Objednávka se v peněžence ZISKLY zobrazí jako čekající za **30 minut až 48 hodin**. Po uplynutí lhůty pro vrácení zboží a schválení e-shopem (obvykle 30–60 dnů) se odměna uvolní k bezplatné výplatě na účet.`,
   },
+  {
+    slug: "jedle-vanocni-darky-delikatesy-kava-vino-2026-cashback",
+    title:
+      "Jedlé vánoční dárky, delikatesy, káva a víno 2026: Tipy na sváteční stůl i pod stromeček s cashbackem až 10 %",
+    seoTitle: "Jedlé vánoční dárky 2026: Káva, víno i slevy 10 %",
+    seoDescription:
+      "Nakupujete jedlé vánoční dárky, kávu, čokoládu nebo víno na sváteční stůl? Přehled 20+ e-shopů s cashbackem až 10 % a prosincovými kódy pro rok 2026.",
+    excerpt:
+      "Jedlé vánoční dárky nikdy nezůstanou ležet na dně skříně. Ukážeme vám, kde v prosinci 2026 pořídíte výběrovou kávu, švýcarskou i bean-to-bar čokoládu, moravské víno, prémiové destiláty i suroviny na sváteční pečení s 50/50 cashbackem až 10 % a ověřenými kódy.",
+    featuredImage:
+      "/blog/jedle-vanocni-darky-delikatesy-kava-vino-2026-cashback.jpg",
+    categorySlug: "krasa-a-zdravi",
+    authorSlug: "adam-macha",
+    offerSlug: "bamchocolate",
+    featured: true,
+    draft: false,
+    publishedAt: "2026-12-09",
+    keywords: [
+      "jedlé vánoční dárky 2026",
+      "gurmánské vánoční dárky cashback",
+      "vánoční dárkové koše káva víno",
+      "čokoláda a cukroví vánoce cashback",
+      "výběrová káva a čaj jako dárek",
+      "slevové kódy delikatesy prosinec 2026",
+      "vánoční pohoštění a víno levněji",
+    ],
+    content: `Každý rok v polovině prosince řeší stejnou otázku tisíce domácností: co koupit lidem, kteří už „všechno mají“, nebo kolegům, sousedům, paní učitelce či prarodičům? Odpovědí, která neurazí a nikdy nezůstane zapomenutá v šuplíku, jsou **jedlé vánoční dárky a poctivé delikatesy**. Navíc se v prosinci stejně nakupuje na štědrovečerní stůl, sváteční návštěvy i silvestrovský přípitek — a právě v této kategorii e-shopy na ZISKLY vrací **2 až 10 % cashback** bez složitých podmínek.
+
+V tomto průvodci najdete prověřené české pražírny, rodinné čokoládovny, vinotéky i obchody se světovými delikatesami. Všechny sazby jsou poctivý [50/50 cashback](/jak-funguje-cashback), který se sčítá s oficiálními prosincovými kupóny ze sekce [Akce a slevové kódy](/akce-a-kupony).
+
+---
+
+## Rozpočet na jedlé dárky a sváteční stůl (modelový nákup za 10 000 Kč)
+
+Běžná česká domácnost, která pořizuje jedlé dárky pro širší rodinu (6–8 balíčků) a zároveň nakupuje kávu, čokoládu, víno a suroviny na pečení cukroví, utratí v prosinci okolo **10 000 Kč**. Rozdělíte-li nákup mezi specializované partnery ZISKLY, vrátí se vám zpět několik stokorun až přes tisícovku.
+
+| Kategorie nákupu | Doporučení partneři na ZISKLY | Útrata v košíku | Sleva z kódu / akce | Cashback zpět |
+| :--- | :--- | :--- | :--- | :--- |
+| **Čokoláda & pečení** | [BAMchocolate](/nabidky/bamchocolate) + [Moonchocolate.eu](/nabidky/moonchocolate) + [Lindt.cz](/nabidky/lindt) | 2 500 Kč | ~150 Kč (\`Sleva5\` / \`Sleva10\`) | **125–210 Kč** (2,5–10 %) |
+| **Výběrová káva & čaj** | [Lipoo.cz](/nabidky/lipoo) + [GourmetKáva.cz](/nabidky/gourmetkava) + [Káva-Kroměříž.cz](/nabidky/kava-kromeriz) | 2 000 Kč | ~140 Kč (\`KAVAQ4\`, \`BRUM3\`) | **70–120 Kč** (3,5–6 %) |
+| **Víno & destiláty** | [1er.cz](/nabidky/1er-cz) + [vinisto.cz](/nabidky/vinisto) + [DramRoom.cz](/nabidky/dramroom) | 3 500 Kč | ~350 Kč (\`20-necas\`, \`alkohol\`, \`vzorek5\`) | **105–175 Kč** (2,25–5 %) |
+| **Slané & zdravé delikatesy** | [Hot-chip.cz](/nabidky/hot-chip) + [NATU.cz](/nabidky/natu) + [ItalyShop.cz](/nabidky/italyshop) | 2 000 Kč | ~100 Kč (množstevní sety) | **80–200 Kč** (3–10 %) |
+| **Celkem** | **12 ověřených e-shopů** | **10 000 Kč** | **~740 Kč** | **380–705 Kč** |
+
+> **Celková úspora:** Kombinací prosincových kódů a cashbacku ušetříte na stejném nákupu **1 120 až 1 445 Kč** — tedy láhev kvalitního šampaňského nebo dvě bonboniéry zdarma. Vlastní seznam si můžete spočítat v [Kalkulačce bonusů a cashbacku](/kalkulacka-bonusu).
+
+---
+
+## 1. Čokoláda a suroviny na pečení cukroví (cashback až 10 %)
+
+Čokoláda plní v prosinci dvojí roli — potřebujete kvalitní surovinu na polevy, krémy a vosí hnízda a zároveň reprezentativní sladkost pod stromeček.
+
+- **[BAMchocolate](/nabidky/bamchocolate) (cashback až 10 %):** Jednička pro domácí cukráře. Nabízí pravou belgickou čokoládu v peckách (hořkou, mléčnou, ruby i karamelovou), pistáciové a lískooříškové pasty či zdobení. Z objednávky za 1 500 Kč získáte až **150 Kč zpět**.
+- **[Moonchocolate.eu](/nabidky/moonchocolate) (cashback 6 % + kódy \`Sleva5\` / \`Sleva10\`):** Rodinná bean-to-bar čokoládovna z moravské Hrabyně, která si sama praží a mele kakaové boby. Tabulky s lyofilizovanými jahodami nebo slaným karamelem jsou skvělý [vánoční dárek do 500 Kč](/blog/vanocni-darky-do-500-a-1000-kc-2026-cashback). Do **17. 12. 2026** platí kód **\`Sleva5\`** (od 500 Kč) nebo **\`Sleva10\`** (od 1 000 Kč) spolu s **6 % cashbackem**.
+- **[Lindt.cz](/nabidky/lindt) (cashback 2,5 %):** Oficiální e-shop švýcarské čokolády s kompletní vánoční kolekcí LINDOR, plechovými dózami a limitovanými pralinkami pro prarodiče nebo obchodní partnery.
+
+---
+
+## 2. Výběrová káva a sypané čaje pod stromeček (cashback až 6 %)
+
+Balíček čerstvě pražené zrnkové kávy nebo sypaného zimního čaje spotřebuje obdarovaný během zimy do posledního zrnka. České pražírny navíc expedují kávu jen pár dní po pražení.
+
+- **[Lipoo.cz](/nabidky/lipoo) (cashback 6 % + kód \`BRUM3\`):** Kromě výběrové kávy nabízí populární **čajové medvídky**, ze kterých zalitím horkou vodou vykouzlíte ovocný čaj za pár vteřin — hit pro děti, kolegyně i učitelky. Kód **\`BRUM3\`** platí do **30. 5. 2027** a sčítá se s **6 % cashbackem**.
+- **[Káva-Kroměříž.cz](/nabidky/kava-kromeriz) (cashback 5 %):** Rodinná pražírna s tradicí od roku 2013 praží jednodruhové 100% arabiky i vyvážené espresso směsi s **5 % cashbackem**.
+- **[Čajová-zahrada.cz](/nabidky/cajova-zahrada) (cashback 4,8 %):** Dárkové kazety sypaných čajů, japonská matcha, bylinkové směsi i čajové konvičky na zimní večery.
+- **[Cool-coffee.cz](/nabidky/cool-coffee) (cashback 4 %):** Čerstvě pražená single-origin arabika, BIO káva i vlastní blendy v zrnkové nebo mleté variantě.
+- **[GourmetKáva.cz](/nabidky/gourmetkava) (cashback až 3,5 % + kód \`KAVAQ4\`):** Specialista na čerstvou kávu, ruční mlýnky, moka konvičky a baristické doplňky. Do **31. 12. 2026** uplatníte kód **\`KAVAQ4\`** (**7 % sleva** na řadu Naše GourmetKáva).
+
+---
+
+## 3. Víno, champagne a destiláty na vánoční stůl i Silvestra
+
+Kvalitní láhev vína, sektu nebo řemeslného rumu patří k nejvděčnějším dárkům i na slavnostní tabuli. Specializované vinotéky v prosinci nasazují výrazné slevy na dárková balení i šumivá vína.
+
+- **[1er.cz](/nabidky/1er-cz) (cashback 5 %):** E-shop Premier Wines & Spirits se zaměřuje na prémiová vína z Francie, Itálie i Moravy, pravé champagne na silvestrovský přípitek a dárkové kazety s **5 % cashbackem**.
+- **[vinisto.cz](/nabidky/vinisto) (cashback 3 % + kódy \`20-necas\` a \`alkohol\`):** Online tržiště s vínem a destiláty, které doručuje produkty od různých vinařů v jedné pojištěné zásilce už do druhého dne. Do **31. 1. 2027** platí kód **\`20-necas\`** (**-20 %** na Moravské vinařství Nečas) a kód **\`alkohol\`** (**-5 %** na všechny destiláty).
+- **[Barman.cz](/nabidky/barman-cz) (cashback až 5 %):** Ideální dárek pro nadšence do koktejlů — prémiový gin či rum doplněný o barmanské sklo, shaker nebo sirupy.
+- **[Bottlesandstories.cz](/nabidky/bottlesandstories) (cashback 2,5 %):** Kurátorský výběr originálních destilátů a likérů s pravidelnými akcemi **1+1 na vybrané prémiové nápoje**.
+- **[DramRoom.cz](/nabidky/dramroom) (cashback 2,25 % + kódy \`vzorek5\` a \`vzoreknavic\`):** Degustační sady miniatur špičkové whisky, rumu a ginu, když nechcete riskovat koupi celé láhve naslepo. Do **31. 12. 2026** platí **\`vzorek5\`** (-5 % na vzorky) a **\`vzoreknavic\`** (vzorek zdarma k objednávce).
+
+---
+
+## 4. Pikantní, zdravé a světové delikatesy (cashback až 10 %)
+
+Křupavé ořechové krémy, pikantní chilli omáčky, italské olivové oleje nebo fermentované saláty posunou každý dárkový koš na úroveň delikates z farmářského trhu:
+
+- **[Hot-chip.cz](/nabidky/hot-chip) (cashback 10 %):** Pro milovníky pálivého jasná volba — dárkové sady chilli omáček, sušeného masa i populárních výzev s vratkou **10 %**.
+- **[Nakupzdrave.cz](/nabidky/nakupzdrave) (cashback 10 %):** Značkové potraviny, ořechy a delikatesy za výhodné ceny s **10 % cashbackem**.
+- **[Czech-kimchi.cz](/nabidky/czech-kimchi) (cashback 5 %) & [Asiafood.cz](/nabidky/asiafood) (cashback 5 %):** Tradiční české fermentované kimchi pro příznivce zdravého trávení a suroviny na domácí ramen či sushi (s výprodeji až -60 %).
+- **[NATU.cz](/nabidky/natu) (cashback 4 %):** 100% čisté ořechové krémy (pistáciový, kešu s kokosem), paleo granoly a lyofilizované ovoce bez přidaného cukru — skvělé na zdravé cukroví i do balíčků.
+- **[ItalyShop.cz](/nabidky/italyshop) (cashback 3 %):** Pravé italské panettone, extra panenské olivové oleje, lanýžové delikatesy a prosecco od rodinných výrobců.
+
+---
+
+## 5. Vybavení na vánoční pečení a stolování (cashback až 3,4 %)
+
+Chybí vám pořádný nůž na přípravu štědrovečerní večeře, pečicí forma nebo nový kuchyňský robot? I na kuchyňském vybavení ušetříte:
+
+- **[KitchenShop.eu](/nabidky/kitchenshop) (cashback 3 %) & [Damano.cz](/nabidky/damano) (cashback 3,2 %):** Kvalitní pečicí formy, litinové hrnce a precizní kuchyňské nože pro každého domácího kuchaře.
+- **[Potten & Pannen – Staněk](/nabidky/pottenpannen) (cashback 2 %):** Sváteční porcelán Villeroy & Boch, nože Zwilling a designové spotřebiče SMEG.
+- **[Gorenje.cz](/nabidky/gorenje) (cashback 1,5 % + kód \`MALESPOTREBICE30-AFF\`):** S kódem **\`MALESPOTREBICE30-AFF\`** ušetříte **30 %** na malé kuchyňské spotřebiče až do **31. 12. 2026**.
+
+---
+
+## Přehled platných prosincových kódů na jedlé dárky (prosinec 2026)
+
+Všechny kódy jsou ověřené k **9. 12. 2026** a v kombinaci se ZISKLY cashbackem se neruší:
+
+| E-shop | Aktivní slevový kód | Výše slevy / výhoda | Platnost kódu | Cashback přes ZISKLY |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Gorenje.cz](/nabidky/gorenje)** | \`MALESPOTREBICE30-AFF\` | **30 % sleva** na malé kuchyňské spotřebiče | do 31. 12. 2026 | **+ 1,5 %** |
+| **[vinisto.cz](/nabidky/vinisto)** | \`20-necas\` | **20 % sleva** na Moravské vinařství Nečas | do 31. 1. 2027 | **+ 3 %** |
+| **[GourmetKáva.cz](/nabidky/gourmetkava)** | \`KAVAQ4\` | **7 % sleva** na řadu Naše GourmetKáva | do 31. 12. 2026 | **+ až 3,5 %** |
+| **[Moonchocolate.eu](/nabidky/moonchocolate)** | \`Sleva5\` / \`Sleva10\` | Kód od 500 Kč / od 1 000 Kč na celý sortiment | do 17. 12. 2026 | **+ 6 %** |
+| **[DramRoom.cz](/nabidky/dramroom)** | \`vzorek5\` / \`vzoreknavic\` | **5 % sleva** na vzorky / vzorek zdarma k objednávce | do 31. 12. 2026 | **+ 2,25 %** |
+| **[vinisto.cz](/nabidky/vinisto)** | \`alkohol\` | **5 % sleva** na všechny destiláty | do 31. 1. 2027 | **+ 3 %** |
+| **[Lipoo.cz](/nabidky/lipoo)** | \`BRUM3\` | Ověřený kód na čajové medvídky a kávu | do 30. 5. 2027 | **+ 6 %** |
+
+---
+
+## Jak sestavit domácí dárkový koš do 800 Kč (lépe než ze supermarketu)
+
+Hotové dárkové koše v obchodech mívají vysokou přirážku za obal a uvnitř průměrné suroviny. Když položky nakoupíte napřímo přes ZISKLY, pořídíte za stejné peníze řemeslnou kvalitu:
+
+1. **Set pro milovníka kávy (~650 Kč):** Bean-to-bar tabulka z [Moonchocolate.eu](/nabidky/moonchocolate) (6 % CB + \`Sleva5\`), 250g zrnková arabika z [Káva-Kroměříž.cz](/nabidky/kava-kromeriz) (5 % CB) a ořechový krém z [NATU.cz](/nabidky/natu) (4 % CB).
+2. **Degustační balíček pro muže (~850 Kč):** Miniatury rumu či whisky z [DramRoom.cz](/nabidky/dramroom) (2,25 % CB + \`vzoreknavic\`) a chilli snacky z [Hot-chip.cz](/nabidky/hot-chip) (10 % CB). Další tipy najdete v článku [Vánoční dárky pro muže 2026](/blog/vanocni-darky-pro-muze-2026-cashback).
+3. **Zimní pohoda pro rodiče (~780 Kč):** Sypaný čaj z [Čajová-zahrada.cz](/nabidky/cajova-zahrada) (4,8 % CB), pralinky LINDOR z [Lindt.cz](/nabidky/lindt) (2,5 % CB) a víno z [vinisto.cz](/nabidky/vinisto) (3 % CB + \`20-necas\`). Inspiraci doplňuje průvodce [Vánoční dárky pro rodiče a prarodiče 2026](/blog/vanocni-darky-pro-rodice-a-prarodice-2026-cashback).
+
+---
+
+## 4 pravidla pro včasné doručení a připsání cashbacku
+
+1. **Objednejte nejpozději do 16.–17. prosince 2026:** U čerstvé kávy a čokoládoven (kódy na [Moonchocolate.eu](/nabidky/moonchocolate) platí do 17. 12.) počítejte s časem na kompletaci a přetížením dopravců.
+2. **Nakupujte v prohlížeči po prokliku ze ZISKLY.cz:** Přihlaste se, vypněte AdBlock a přejděte do obchodu zeleným tlačítkem.
+3. **Používejte jen ověřené kódy ze ZISKLY:** Kupóny z cizích webů mohou partnerskou provizi zrušit. Další akce sledujte v článku [Vánoční slevové kódy prosinec 2026](/blog/vanocni-slevove-kody-prosinec-2026-cashback).
+4. **Spojte dárky se zásobami na stůl:** Snadno tak překročíte limit pro dopravu zdarma (obvykle 1 000–1 500 Kč).
+
+---
+
+## Často kladené otázky
+
+### Které e-shopy s jedlými vánočními dárky mají na ZISKLY nejvyšší cashback?
+Nejvyšší vratku rovných **10 %** nabízejí [Hot-chip.cz](/nabidky/hot-chip) a [Nakupzdrave.cz](/nabidky/nakupzdrave), až **10 %** pak [BAMchocolate](/nabidky/bamchocolate). Následují [Moonchocolate.eu](/nabidky/moonchocolate) a [Lipoo.cz](/nabidky/lipoo) se **6 % cashbackem**, případně [1er.cz](/nabidky/1er-cz) a [Káva-Kroměříž.cz](/nabidky/kava-kromeriz) s **5 % cashbackem**.
+
+### Lze zkombinovat prosincové slevové kódy na kávu a víno s cashbackem?
+Ano. Všechny kódy v tomto článku (\`KAVAQ4\` na GourmetKáva.cz, \`BRUM3\` na Lipoo.cz, \`Sleva5\`/\`Sleva10\` na Moonchocolate.eu či \`20-necas\` a \`alkohol\` na vinisto.cz) pocházejí přímo z partnerských programů na ZISKLY.cz a s 50/50 cashbackem se sčítají.
+
+### Kdy nejpozději objednat jedlé dárky, aby dorazily do Vánoc 2026?
+Kávu, čokoládu i víno objednejte nejpozději mezi **15. a 17. prosincem 2026**. I když například [vinisto.cz](/nabidky/vinisto) expeduje do druhého dne, výdejní boxy v posledním předvánočním týdnu mívají zpoždění.
+
+### Platí cashback i na nákup vína, rumu a champagne na Silvestra?
+Ano. Partneři jako [1er.cz](/nabidky/1er-cz) (5 %), [Barman.cz](/nabidky/barman-cz) (až 5 %), [vinisto.cz](/nabidky/vinisto) (3 %), [Bottlesandstories.cz](/nabidky/bottlesandstories) (2,5 %) i [DramRoom.cz](/nabidky/dramroom) (2,25 %) mají cashback plně povolený na celý sortiment pro osoby starší 18 let.
+
+### Započítává se do cashbacku i cena dopravy a dobírky?
+Ne. Cashback se počítá z čisté hodnoty nakoupeného zboží po odečtení slevových kódů a bez DPH a poplatků za dopravu.
+
+### Jak dlouho trvá připsání cashbacku za nákup vánočních delikates?
+Objednávka se v peněžence ZISKLY objeví jako čekající za **30 minut až 48 hodin**. Po uplynutí lhůty pro vrácení a potvrzení e-shopem (obvykle 30–60 dnů) si odměnu zdarma vyplatíte na účet.`,
+  },
 ];
