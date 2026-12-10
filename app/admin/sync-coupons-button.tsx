@@ -21,7 +21,7 @@ export function SyncCouponsButton({ disabled = false }: { disabled?: boolean }) 
         type="button"
         onClick={handleClick}
         disabled={isPending || disabled}
-        title="Stáhnout nové slevové kupóny a akce z eHUB API a CJ.com API"
+        title="Stáhnout nové slevové kupóny a akce z eHUB API, CJ.com API a Dognet API"
         className="inline-flex items-center gap-1.5 rounded-xl bg-amber-400 px-3 py-1.5 text-xs font-bold text-navy hover:bg-amber-300 transition-colors disabled:opacity-50 cursor-pointer shadow-xs"
       >
         <span>{isPending ? "⏳" : "🏷️"}</span>

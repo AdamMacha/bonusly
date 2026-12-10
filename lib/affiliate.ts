@@ -156,6 +156,54 @@ export function appendEspolupraceTracking(
 }
 
 /**
+ * Detekuje, zda URL patří do affiliate sítě Dognet 2.0.
+ */
+export function isDognetUrl(
+  url: string,
+  partnerNetwork?: string | null
+): boolean {
+  if (partnerNetwork?.toLowerCase() === "dognet") return true;
+  try {
+    const parsed = new URL(url);
+    const host = parsed.hostname.toLowerCase();
+    return (
+      host === "go.dognet.com" ||
+      host.endsWith(".dognet.com") ||
+      host === "dognet.cz" ||
+      host.endsWith(".dognet.cz")
+    );
+  } catch {
+    return false;
+  }
+}
+
+/**
+ * Připojí oficiální Dognet 2.0 SubID parametry `d1` (uživatel pro cashback)
+ * a `d2` (clickId pro analytiku a reklamace) k odkazu go.dognet.com.
+ */
+export function appendDognetTracking(
+  url: string,
+  params: { userId?: string | null; clickId?: string | null }
+): string {
+  const d1 = params.userId?.trim();
+  const d2 = params.clickId?.trim();
+  if (!d1 && !d2) return url;
+
+  try {
+    const parsed = new URL(url);
+    if (d1) parsed.searchParams.set("d1", d1);
+    if (d2) parsed.searchParams.set("d2", d2);
+    return parsed.toString();
+  } catch {
+    const parts: string[] = [];
+    if (d1) parts.push(`d1=${encodeURIComponent(d1)}`);
+    if (d2) parts.push(`d2=${encodeURIComponent(d2)}`);
+    const separator = url.includes("?") ? "&" : "?";
+    return `${url}${separator}${parts.join("&")}`;
+  }
+}
+
+/**
  * Sestaví interní přesměrovací odkaz /go/[trackingSlug].
  */
 export function getOutboundLink(trackingSlug: string): string {

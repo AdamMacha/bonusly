@@ -8,6 +8,7 @@ import { calculateCashbackSplit } from "@/lib/cashback";
 import { normalizeEhubStatus, syncEhubTransactions } from "@/lib/ehub-api";
 import { syncCjTransactions } from "@/lib/cj-api";
 import { syncEspolupraceTransactions } from "@/lib/espoluprace-api";
+import { syncDognetTransactions } from "@/lib/dognet-api";
 import { syncAllCoupons } from "@/lib/coupon-sync";
 import { TransactionStatus, CashoutStatus } from "@prisma/client";
 
@@ -73,7 +74,26 @@ export async function triggerEspolupraceSync(lookbackDays = 90) {
 }
 
 /**
- * Ruční spuštění synchronizace slevových kódů a promo akcí z eHUB Vouchers API + CJ Link Search API.
+ * Ruční spuštění synchronizace konverzí z Dognet 2.0 Publisher REST API.
+ */
+export async function triggerDognetSync(lookbackDays = 90) {
+  await requireAdminAuth();
+
+  const result = await syncDognetTransactions({
+    trigger: "manual",
+    lookbackDays,
+  });
+
+  revalidatePath("/admin");
+  revalidatePath("/admin/provize");
+  revalidatePath("/admin/uzivatele");
+  revalidatePath("/dashboard");
+
+  return result;
+}
+
+/**
+ * Ruční spuštění synchronizace slevových kódů a promo akcí z eHUB, CJ i Dognet API.
  */
 export async function triggerCouponSync() {
   await requireAdminAuth();

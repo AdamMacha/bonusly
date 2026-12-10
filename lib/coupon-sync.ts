@@ -1,5 +1,9 @@
 import { prisma } from "@/lib/db";
 import { sanitizeCodeFromCopy } from "@/lib/promo-display";
+import {
+  fetchDognetAdChannels,
+  fetchActiveDognetCoupons,
+} from "@/lib/dognet-api";
 
 const EHUB_API_BASE = "https://api.ehub.cz/v3";
 const DEFAULT_EHUB_PUBLISHER_ID = "2eb84bd5";
@@ -20,6 +24,7 @@ export interface CouponSyncResult {
   success: boolean;
   ehub: NetworkCouponSyncStats;
   cj: NetworkCouponSyncStats;
+  dognet: NetworkCouponSyncStats;
   totalActiveCodes: number;
   totalActivePromos: number;
   message: string;
@@ -786,9 +791,218 @@ export async function syncCjCoupons(
   };
 }
 
+function mapDognetCouponBadge(type: number, code: string | null): string {
+  if (code) return "Slevový kód";
+  switch (type) {
+    case 1:
+      return "Sleva";
+    case 2:
+      return "Dárek";
+    case 3:
+      return "Výprodej";
+    case 5:
+      return "Doprava zdarma";
+    default:
+      return "Akce";
+  }
+}
+
+function extractDognetTargetHost(dognetUrl?: string | null): string | null {
+  if (!dognetUrl) return null;
+  try {
+    const parsed = new URL(dognetUrl);
+    const inner = parsed.searchParams.get("url");
+    if (inner) return extractRootDomain(inner);
+    return extractRootDomain(dognetUrl);
+  } catch {
+    return null;
+  }
+}
+
+async function syncDognetCoupons(
+  activeOffers: OfferCandidate[]
+): Promise<NetworkCouponSyncStats> {
+  if (!process.env.DOGNET_EMAIL?.trim() || !process.env.DOGNET_PASSWORD?.trim()) {
+    return {
+      configured: false,
+      success: true,
+      fetchedCount: 0,
+      matchedCount: 0,
+      createdCount: 0,
+      updatedCount: 0,
+      skippedCount: 0,
+    };
+  }
+
+  try {
+    const channels = await fetchDognetAdChannels();
+    const channel = channels.find((c) => c.status === 1) || channels[0];
+    if (!channel) {
+      return {
+        configured: true,
+        success: false,
+        fetchedCount: 0,
+        matchedCount: 0,
+        createdCount: 0,
+        updatedCount: 0,
+        skippedCount: 0,
+        error: "Nenalezen aktivní Dognet ad channel",
+      };
+    }
+
+    const coupons = await fetchActiveDognetCoupons(channel.id);
+
+    // Preferujeme Dognet nabídky při párování podle domény nebo normalizovaného názvu
+    const sortedOffers = [...activeOffers].sort((a, b) =>
+      a.partnerNetwork === "dognet" && b.partnerNetwork !== "dognet"
+        ? -1
+        : b.partnerNetwork === "dognet" && a.partnerNetwork !== "dognet"
+          ? 1
+          : 0
+    );
+
+    const byHost = new Map<string, OfferCandidate>();
+    const byBrandKey = new Map<string, OfferCandidate>();
+    for (const o of sortedOffers) {
+      const h = extractRootDomain(o.referralUrl) || extractRootDomain(o.affiliateUrl);
+      if (h && !byHost.has(h)) byHost.set(h, o);
+      const bk = normalizeBrandKey(o.name);
+      if (bk && !byBrandKey.has(bk)) byBrandKey.set(bk, o);
+      const sk = normalizeBrandKey(o.slug);
+      if (sk && !byBrandKey.has(sk)) byBrandKey.set(sk, o);
+    }
+
+    const existingDognetPromos = await prisma.offerPromo.findMany({
+      where: { trackingSlug: { startsWith: "dognet-" } },
+      select: { id: true, trackingSlug: true, title: true, code: true, validUntil: true, active: true },
+    });
+    const existingBySlug = new Map(existingDognetPromos.map((p) => [p.trackingSlug, p]));
+    const activeSlugsSeen = new Set<string>();
+
+    let matchedCount = 0;
+    let createdCount = 0;
+    let updatedCount = 0;
+    let skippedCount = 0;
+
+    for (const cp of coupons) {
+      const targetHost = extractDognetTargetHost(cp.url);
+      const cleanCampName = (cp.campaign?.name || "")
+        .replace(/\s*\([^)]*\)\s*/g, " ")
+        .replace(/\/(cs-cz|cs-CZ|cz\/cs|cs\/cze|cz|cs)\/?$/i, "")
+        .trim();
+      const campBrandKey = normalizeBrandKey(cleanCampName);
+
+      const offer =
+        (targetHost ? byHost.get(targetHost) : undefined) ||
+        (campBrandKey ? byBrandKey.get(campBrandKey) : undefined);
+
+      if (!offer) {
+        skippedCount++;
+        continue;
+      }
+
+      matchedCount++;
+      const trackingSlug = `dognet-${offer.slug}-${cp.id}`;
+      activeSlugsSeen.add(trackingSlug);
+
+      const code = cp.code?.trim() || null;
+      const rawTitle = (cp.description || "").trim();
+      const title =
+        rawTitle.length > 0
+          ? sanitizeCodeFromCopy(rawTitle, code).slice(0, 140) || rawTitle.slice(0, 140)
+          : code
+            ? `Slevový kód ${code} na ${offer.name}`
+            : `Akční nabídka ${offer.name}`;
+      const description =
+        cp.detailed_description?.trim() ||
+        (rawTitle.length > 140 ? rawTitle : null);
+      const badge = mapDognetCouponBadge(cp.type, code);
+      const validRaw = cp.valid_to ? new Date(`${cp.valid_to}T23:59:59Z`) : null;
+      const validUntil = validRaw && !Number.isNaN(validRaw.getTime()) ? validRaw : null;
+      const affiliateUrl = cp.url?.trim() || offer.affiliateUrl || offer.referralUrl;
+
+      const existing = existingBySlug.get(trackingSlug);
+      if (existing) {
+        const sameValid =
+          (existing.validUntil?.getTime() ?? null) === (validUntil?.getTime() ?? null);
+        if (
+          existing.active &&
+          existing.title === title &&
+          existing.code === code &&
+          sameValid
+        ) {
+          skippedCount++;
+          continue;
+        }
+        await prisma.offerPromo.update({
+          where: { id: existing.id },
+          data: {
+            title,
+            description,
+            badge,
+            code,
+            validUntil,
+            affiliateUrl,
+            active: true,
+          },
+        });
+        updatedCount++;
+      } else {
+        await prisma.offerPromo.create({
+          data: {
+            offerId: offer.id,
+            trackingSlug,
+            title,
+            description,
+            badge,
+            code,
+            validUntil,
+            affiliateUrl,
+            active: true,
+            order: code ? 10 : 30,
+          },
+        });
+        createdCount++;
+      }
+    }
+
+    // Deaktivujeme vypršelé / stažené Dognet kupóny, které už API nevrací jako platné
+    const staleIds = existingDognetPromos
+      .filter((p) => p.active && !activeSlugsSeen.has(p.trackingSlug))
+      .map((p) => p.id);
+    if (staleIds.length > 0) {
+      await prisma.offerPromo.updateMany({
+        where: { id: { in: staleIds } },
+        data: { active: false },
+      });
+    }
+
+    return {
+      configured: true,
+      success: true,
+      fetchedCount: coupons.length,
+      matchedCount,
+      createdCount,
+      updatedCount,
+      skippedCount,
+    };
+  } catch (err) {
+    return {
+      configured: true,
+      success: false,
+      fetchedCount: 0,
+      matchedCount: 0,
+      createdCount: 0,
+      updatedCount: 0,
+      skippedCount: 0,
+      error: err instanceof Error ? err.message : "Neznámá chyba Dognet API",
+    };
+  }
+}
+
 /**
  * Spustí kompletní synchronizaci slevových kupónů a promo akcí ze všech
- * nakonfigurovaných affiliate sítí (eHUB Vouchers API v3 + CJ.com Link Search API v2).
+ * nakonfigurovaných affiliate sítí (eHUB Vouchers API v3 + CJ.com Link Search API v2 + Dognet API).
  */
 export async function syncAllCoupons(options?: {
   trigger?: "cron" | "manual";
@@ -808,9 +1022,10 @@ export async function syncAllCoupons(options?: {
     },
   });
 
-  const [ehub, cj] = await Promise.all([
+  const [ehub, cj, dognet] = await Promise.all([
     syncEhubCoupons(activeOffers),
     syncCjCoupons(activeOffers),
+    syncDognetCoupons(activeOffers),
   ]);
 
   const now = new Date();
@@ -832,13 +1047,15 @@ export async function syncAllCoupons(options?: {
     }),
   ]);
 
-  const totalCreated = ehub.createdCount + cj.createdCount;
-  const totalUpdated = ehub.updatedCount + cj.updatedCount;
-  const totalFetched = ehub.fetchedCount + cj.fetchedCount;
-  const totalSkipped = ehub.skippedCount + cj.skippedCount;
+  const totalCreated = ehub.createdCount + cj.createdCount + dognet.createdCount;
+  const totalUpdated = ehub.updatedCount + cj.updatedCount + dognet.updatedCount;
+  const totalFetched = ehub.fetchedCount + cj.fetchedCount + dognet.fetchedCount;
+  const totalSkipped = ehub.skippedCount + cj.skippedCount + dognet.skippedCount;
 
   const success =
-    (ehub.configured ? ehub.success : true) && (cj.configured ? cj.success : true);
+    (ehub.configured ? ehub.success : true) &&
+    (cj.configured ? cj.success : true) &&
+    (dognet.configured ? dognet.success : true);
 
   const parts: string[] = [];
   if (ehub.configured) {
@@ -853,6 +1070,13 @@ export async function syncAllCoupons(options?: {
       cj.success
         ? `CJ: +${cj.createdCount} nových / ${cj.updatedCount} akt. (z ${cj.matchedCount} spárovaných)`
         : `CJ chyba: ${cj.error}`
+    );
+  }
+  if (dognet.configured) {
+    parts.push(
+      dognet.success
+        ? `Dognet: +${dognet.createdCount} nových / ${dognet.updatedCount} akt. (z ${dognet.matchedCount} spárovaných)`
+        : `Dognet chyba: ${dognet.error}`
     );
   }
 
@@ -876,6 +1100,7 @@ export async function syncAllCoupons(options?: {
     success,
     ehub,
     cj,
+    dognet,
     totalActiveCodes,
     totalActivePromos,
     message,
