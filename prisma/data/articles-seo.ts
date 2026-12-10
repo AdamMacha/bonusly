@@ -2278,4 +2278,153 @@ Ne. Cashback se počítá z čisté hodnoty nakoupeného zboží po odečtení s
 ### Jak dlouho trvá připsání cashbacku za nákup vánočních delikates?
 Objednávka se v peněžence ZISKLY objeví jako čekající za **30 minut až 48 hodin**. Po uplynutí lhůty pro vrácení a potvrzení e-shopem (obvykle 30–60 dnů) si odměnu zdarma vyplatíte na účet.`,
   },
+  {
+    slug: "vanocni-darky-do-bytu-kuchyne-a-dilny-2026-cashback",
+    title:
+      "Vánoční dárky do bytu, kuchyně a dílny 2026: 22 praktických tipů s cashbackem až 7 %",
+    seoTitle: "Vánoční dárky do bytu a dílny 2026: Cashback až 7 %",
+    seoDescription:
+      "Praktické vánoční dárky do bytu, kuchyně a dílny (prosinec 2026). Slevové kódy až -40 % na spotřebiče a nářadí + 50/50 cashback až 7 % na ZISKLY.cz.",
+    excerpt:
+      "Praktické dárky do domácnosti, kuchyně, ložnice a dílny nikdy nezůstanou ležet ladem. Přinášíme 22 ověřených tipů na spotřebiče, chytrý úklid, kvalitní spánek i dílenské nářadí v prosinci 2026 — včetně slevových kódů až -40 % a 50/50 cashbacku až 7 %.",
+    featuredImage: "/blog/vanocni-darky-do-bytu-kuchyne-a-dilny-2026-cashback.jpg",
+    categorySlug: "dum-a-zahrada",
+    authorSlug: "adam-macha",
+    offerSlug: "concept",
+    featured: true,
+    draft: false,
+    publishedAt: "2026-12-10",
+    keywords: [
+      "vánoční dárky do bytu 2026",
+      "vánoční dárky do kuchyně cashback",
+      "vánoční dárky pro kutily a do dílny",
+      "spotřebiče pod stromeček sleva kód",
+      "vánoční povlečení a matrace cashback",
+      "dárky do domácnosti prosinec 2026",
+      "ziskly cashback 50/50",
+    ],
+    content: `Mezi dárky, které dělají radost dlouho po Štědrém dnu, patří **praktické věci do bytu, kuchyně a dílny**. Ať už vybíráte dárek pro mladý pár, usnadňujete úklid rodičům, nebo hledáte nářadí pro kutila, jde o kategorii s vyšší hodnotou košíku — a tedy i s největší úsporou při kombinaci slevových kódů a cashbacku.
+
+Právě kolem **10. prosince 2026** běží u předních českých e-shopů pro dům a dílnu nejsilnější akce roku: od **-20 % na nářadí Parkside**, přes **-30 až -40 % na robotické vysavače a spotřebiče**, až po **7 % cashback** na ZISKLY.cz. Všechny sazby fungují na principu férového dělení [50/50 cashbacku](/jak-funguje-cashback) a sčítají se s kódy ze sekce [Akce a slevové kódy](/akce-a-kupony).
+
+---
+
+## Kolik ušetříte na dárcích do domácnosti a dílny? (Rozpočet 16 000 Kč)
+
+Při nákupu hodnotnějších dárků pro celou rodinu se rozpočet snadno vyšplhá k šestnácti tisícům korun. Podívejte se na reálný modelový nákup pro čtyři různé obdarované:
+
+| Oblast dárku | Doporučené e-shopy na ZISKLY | Hodnota nákupu | Sleva díky prosincovému kódu | Cashback zpět |
+| :--- | :--- | :--- | :--- | :--- |
+| **Kuchyně & spotřebiče** | [Concept.cz](/nabidky/concept) + [Gorenje.cz](/nabidky/gorenje) + [SodaStream.cz](/nabidky/sodastream) | 6 500 Kč | ~1 500 Kč (\`VANOCE20\`, \`MALESPOTREBICE30-AFF\`) | **120–200 Kč** |
+| **Chytrý úklid bytu** | Concept.cz + [KÄRCHER.cz](/nabidky/karcher) + [Leifheit-online.cz](/nabidky/leifheit-online) | 4 000 Kč | až 40 % na VR4130 (\`VANOCE40\`) | **90–140 Kč** |
+| **Ložnice & bytový textil** | [Dormeo.cz](/nabidky/dormeo) + [TopProstěradla.cz](/nabidky/topprosteradla) + [Tradetex.cz](/nabidky/tradetex) | 3 000 Kč | 150 Kč (\`150VANOCE\`) | **120–185 Kč** |
+| **Dílna & kutilství** | [Lidl-shop.cz](/nabidky/lidl) + [uni-max.cz](/nabidky/uni-max) + [AHProfi.cz](/nabidky/ahprofi) | 2 500 Kč | ~350 Kč (\`Dilna20\`, \`T9K3WX\`) | **65–105 Kč** |
+| **Celkem** | **11 ověřených e-shopů** | **16 000 Kč** | **~2 000+ Kč okamžitě** | **395–630 Kč** |
+
+> **Výsledek v praxi:** Místo 16 000 Kč zaplatíte v košíku po zadání kódů zhruba **14 000 Kč** a dalších **400 až 630 Kč** dostanete zpět na účet ze ZISKLY peněženky. Vlastní úsporu si snadno spočítáte v [Kalkulačce bonusů a cashbacku](/kalkulacka-bonusu).
+
+---
+
+## 1. Kuchyně a domácí spotřebiče: Dárky, které slouží každý den
+
+Kuchyňští pomocníci patří k nejvděčnějším dárkům pod stromeček — zvlášť pokud šetří čas u plotny nebo zlepší každodenní rituály.
+
+- **Concept.cz (cashback 4 % + kódy až -40 %):** Do **21. 12. 2026** běží silná vánoční akce. Kód **\`VANOCE20\`** srazí cenu malých kuchyňských spotřebičů (horkovzdušné fritézy, topinkovače, konvice) o **20 %**, kód **\`VANOCE30\`** odečte **30 %** u vybraných odšťavňovačů a **\`VANOCE15\`** platí na velké spotřebiče. K tomu získáte **4 % cashback**.
+- **Gorenje.cz (cashback 1,5 % + kód \`MALESPOTREBICE30-AFF\`):** Až do **31. 12. 2026** platí přímý **30% slevový kód** \`MALESPOTREBICE30-AFF\` na malé kuchyňské spotřebiče. Při modernizaci kuchyně fungují také kódy \`LEDNICE20-AFF\` (-20 % na lednice), \`MYCKY20-AFF\` (-20 % na myčky) a \`TROUBY30-AFF\` (-30 % na trouby).
+- **SodaStream.cz (cashback 3,4 %):** Výrobník perlivé vody s náhradními bombičkami a skleněnými karafami Duo řeší pitný režim bez tahání plastových lahví.
+- **Sencor.cz (cashback 3,4 %):** Kuchyňské roboty, automatické kávovary, domácí pekárny i tyčové vysavače přímo z oficiálního e-shopu výrobce.
+- **KitchenShop.eu (cashback 3 %) & Potten & Pannen – Staněk (cashback 2 %):** Litinové hrnce, pečicí formy, sváteční porcelán nebo nože Zwilling. Nádobí navíc skvěle doplní gurmánské balíčky z průvodce [Jedlé vánoční dárky 2026](/blog/jedle-vanocni-darky-delikatesy-kava-vino-2026-cashback).
+
+---
+
+## 2. Chytrý úklid a technologie do domácnosti (úspora až 40 %)
+
+Moderní pomocníci na úklid a chytrou domácnost jsou dárkem, který obdarovaný ocení každý týden.
+
+- **Robotický vysavač Concept VR4130 (kód \`VANOCE40\` + 4 % cashback):** S kódem **\`VANOCE40\`** získáte do **21. 12. 2026** na model VR4130 **40 % dolů** a další 4 % zpět na ZISKLY.cz.
+- **KÄRCHER.cz (cashback 2,5 %) & Leifheit-online.cz (cashback až 4 %):** Aku stěrka na okna Kärcher WV, parní čističe, vysokotlaké myčky či sady rotačních mopů pro rychlý úklid bytu.
+- **[Smartydum.cz](/nabidky/smartydum) (cashback 5 %):** Chytré zásuvky, IP kamery, osvětlení a senzory úniku vody bez sekání do zdí.
+- **[LG.cz](/nabidky/lg-cz) (cashback 1,65 % + Vánoční slevy až -40 %):** Na chytré televize, čističky vzduchu či pračky se sušičkou běží do **31. 12. 2026** slevy až 40 % a množstevní akce 15–20 %. Další elektroniku shrnuje článek [Apple a elektronika pod stromeček 2026](/blog/apple-a-elektronika-pod-stromecek-2026-cashback).
+
+---
+
+## 3. Ložnice, zdravý spánek a bytové dekorace (cashback až 7 %)
+
+Bytový textil a vybavení do ložnice mají v prosinci dvě výhody: **nejvyšší cashback sazby (až 7 %)** a nulové riziko, že netrefíte velikost jako u oblečení.
+
+- **TopProstěradla.cz (cashback 7 %):** Nejvyšší cashback v této kategorii! Napínací jersey či froté prostěradla vyšší gramáže, nepropustné chrániče matrací i povlečení do každé domácnosti.
+- **Dormeo.cz (cashback 6 %):** Anatomické polštáře z paměťové pěny, hřejivé zimní přikrývky, přistýlky i matrace — univerzální praktický dárek pro rodiče i partnery (další tipy najdete v článku [Vánoční dárky pro rodiče a prarodiče 2026](/blog/vanocni-darky-pro-rodice-a-prarodice-2026-cashback)).
+- **Tradetex.cz (cashback 3 % + kód \`150VANOCE\`):** Bavlněné povlečení, hebké deky i sady ručníků. Do **18. 12. 2026** uplatníte kód **\`150VANOCE\`** na slevu **150 Kč** nad 1 699 Kč.
+- **Fajnspánek.cz (cashback 3 % + kódy až -8 %):** U matrací a postelí platí kódy \`AF4587\` (-4 % nad 5 000 Kč), \`AF8542\` (-6 % nad 10 000 Kč) či \`AF7854\` (-8 % nad 20 000 Kč).
+- **Sablio.cz (cashback 5 %) & Keramikaeshop.cz (cashback 4,5 % + kód \`AFVOUCHER6\`):** Obrazy na plátně, hodiny a bytové doplňky, případně koupelnová keramika s trvalým 6% kódem \`AFVOUCHER6\`.
+
+---
+
+## 4. Dílna, kutilství a domácí pracovna: Trefa pro kutily
+
+Poctivý kufr s nářadím nebo ergonomická židle k pracovnímu stolu slouží dlouhé roky.
+
+- **Lidl-shop.cz (cashback 1,5 % + bleskový kód \`Dilna20\`):** Ve dnech **10. a 11. prosince 2026** platí kód **\`Dilna20\`**, který sráží cenu v kategorii dílna a zahrada (včetně aku nářadí **Parkside**) o **20 %**! Nad 1 300 Kč máte navíc dopravu zdarma (do 31. 12. 2026) a 1,5 % cashback.
+- **uni-max.cz (cashback 4 % + kódy \`T9K3WX\` / \`P4T7DX\`):** Dílenské stoly, svěráky, kompresory a nářadí. Do **31. 12. 2026** ušetříte **5 % na libovolnou objednávku** s kódem **\`T9K3WX\`** nebo **125 Kč nad 2 000 Kč** s kódem **\`P4T7DX\`**.
+- **AHProfi.cz (cashback 4,5 %) & Fieldmann.cz (cashback 3,4 %):** Gola sady, momentové klíče, dílenské vozíky, aku vrtačky i zahradní technika do každé garáže.
+- **[Mikov.cz](/nabidky/mikov) (cashback 3 % + kódy až -20 %):** Tradiční český výrobce nožů. Do **24. 12. 2026** platí kódy **\`VANOCE07N\`** (-18 % na stojan s 5 noži KDS Sedlčany) či **\`VANOCE03N\`** (-16 % na nůž RUBY). Další nápady shrnuje článek [Vánoční dárky pro muže 2026](/blog/vanocni-darky-pro-muze-2026-cashback).
+- **Ergonomická pracovna — DXRacer.cz (cashback až 4 %) & [Diablo Chairs](/nabidky/diablochairs) (cashback 2,25 %):** Pohodlné židle na home office i hraní. Na Diablo Chairs běží do **20. 12. 2026** slevy až 30 %.
+
+---
+
+## 5. Balení dárků a výbava na terasu
+
+- **Grilování.cz (cashback 4 %):** Teploměry do masa, litinové pánve a grilovací nářadí s vratkou 4 %.
+- **[Rajapack.cz](/nabidky/rajapack) (cashback 5 % + -15 % na dárkové obaly):** Dárkové krabice, tašky, stuhy i výplň na křehké dárky se slevou 15 % do **31. 12. 2026** (nad 7 000 Kč navíc kód \`KREHKE26\` do 13. 12. 2026 pro sušenky zdarma).
+
+---
+
+## Přehled platných prosincových kódů pro dům, kuchyni a dílnu (prosinec 2026)
+
+Všechny níže uvedené kupóny jsou ověřené k **10. 12. 2026** a při prokliku přes ZISKLY se kombinují s 50/50 cashbackem (další prosincové akce sledujte v článku [Vánoční slevové kódy prosinec 2026](/blog/vanocni-slevove-kody-prosinec-2026-cashback)):
+
+| E-shop | Aktivní kód | Sleva / výhoda | Platnost do | Cashback přes ZISKLY |
+| :--- | :--- | :--- | :--- | :--- |
+| **Concept.cz** | \`VANOCE40\` | **40 % sleva** na robotický vysavač VR4130 | 21. 12. 2026 | **+ 4 %** |
+| **Concept.cz** | \`VANOCE30\` | **30 % sleva** na vybrané vysavače a odšťavňovače | 21. 12. 2026 | **+ 4 %** |
+| **Concept.cz** | \`VANOCE20\` | **20 % sleva** na malé kuchyňské spotřebiče | 21. 12. 2026 | **+ 4 %** |
+| **Gorenje.cz** | \`MALESPOTREBICE30-AFF\` | **30 % sleva** na malé kuchyňské spotřebiče | 31. 12. 2026 | **+ 1,5 %** |
+| **Lidl-shop.cz** | \`Dilna20\` | **20 % sleva** na dílnu a zahradu (Parkside aj.) | 11. 12. 2026 | **+ 1,5 %** |
+| **Mikov.cz** | \`VANOCE07N\` | **18 % sleva** na stojan s 5 noži KDS Sedlčany | 24. 12. 2026 | **+ 3 %** |
+| **Tradetex.cz** | \`150VANOCE\` | **150 Kč sleva** při nákupu nad 1 699 Kč | 18. 12. 2026 | **+ 3 %** |
+| **Keramikaeshop.cz** | \`AFVOUCHER6\` | **6 % sleva** na celý sortiment | dlouhodobě | **+ 4,5 %** |
+| **uni-max.cz** | \`T9K3WX\` | **5 % sleva** na libovolnou objednávku | 31. 12. 2026 | **+ 4 %** |
+| **Fajnspánek.cz** | \`AF4587\` / \`AF8542\` | **4 % / 6 % sleva** nad 5 000 / 10 000 Kč | dlouhodobě | **+ 3 %** |
+
+---
+
+## 4 praktické tipy, aby dárky dorazily včas a cashback se připsal
+
+1. **Hlídejte uzávěrky:** Kód \`Dilna20\` na Lidl-shop.cz platí pouze **10.–11. prosince 2026**, \`150VANOCE\` na Tradetex.cz do **18. 12. 2026** a \`VANOCE*\` na Concept.cz do **21. 12. 2026**. Větší spotřebiče objednejte do **15. 12. 2026**.
+2. **Nakupujte v čistém prohlížeči:** Přihlaste se na ZISKLY.cz, vypněte AdBlock, proklikněte se zeleným tlačítkem, povolte cookies a objednávku dokončete hned.
+3. **Nepřidávejte cizí kupóny:** Kód z náhodného webu může cashback zrušit. Používejte jen kódy z nabídky na ZISKLY.cz.
+4. **Hlídejte dopravu zdarma:** Řada partnerů (LG.cz u setů nebo Lidl-shop.cz nad 1 300 Kč) nabízí dopravu zdarma i pro těžší zásilky.
+
+---
+
+## Často kladené otázky
+
+### Které e-shopy pro byt, kuchyni a dílnu mají na ZISKLY nejvyšší cashback?
+Nejvyšší cashback mají TopProstěradla.cz (**7 %**), Dormeo.cz (**6 %**), Smartydum.cz, Sablio.cz a Rajapack.cz (**5 %**), dále AHProfi.cz a Keramikaeshop.cz (**4,5 %**) a obchody Concept.cz, uni-max.cz či Grilování.cz (**4 %**).
+
+### Platí slevový kód Dilna20 na Lidl-shop.cz i s cashbackem?
+Ano. Kód \`Dilna20\` (20 % na dílnu a zahradu včetně nářadí Parkside, platný **10. 12. – 11. 12. 2026**) pochází přímo z programu Lidl-shop.cz na ZISKLY.cz a kombinuje se s **1,5 % cashbackem** z ceny bez DPH a dopravy.
+
+### Lze zkombinovat prosincové kódy Concept a Gorenje s cashbackem?
+Ano. Vánoční kódy Concept.cz (\`VANOCE40\`, \`VANOCE30\`, \`VANOCE20\`, \`VANOCE15\` do 21. 12. 2026) i kódy Gorenje.cz (\`MALESPOTREBICE30-AFF\`, \`LEDNICE20-AFF\`, \`TROUBY30-AFF\` do 31. 12. 2026) jsou oficiální partnerské kupóny na ZISKLY a s cashbackem se sčítají.
+
+### Do kdy nejpozději objednat spotřebiče a nářadí, aby přišly do Vánoc 2026?
+Menší balíky (nářadí, textil, nože, drobné spotřebiče) objednejte nejpozději mezi **15. a 18. prosincem 2026**. U velkých spotřebičů, matrací nebo židlí počítejte s rezervou pro nadrozměrnou dopravu a objednejte co nejdříve.
+
+### Započítává se do cashbacku i doprava, instalace nebo DPH?
+Ne. Cashback se počítá z čisté hodnoty zboží bez DPH, po odečtení slevových kódů a bez poplatků za dopravu či dobírku.
+
+### Kdy se mi peníze za nákup objeví v ZISKLY peněžence?
+Nákup se zobrazí jako čekající za **30 minut až 48 hodin** po objednávce. Po uplynutí lhůty pro vrácení zboží a potvrzení e-shopem (obvykle 30–60 dnů) si odměnu zdarma vyplatíte na bankovní účet.`,
+  },
 ];
