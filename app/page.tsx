@@ -222,10 +222,18 @@ export default async function Home() {
           "vodafone",
           "knihydobrovsky",
         ];
+        const HERO_LOGO_OVERRIDES: Record<string, string> = {
+          "wolt-com-cs-cze": "/logos/wolt-wordmark.svg",
+          baumax: "/logos/baumax-wordmark.png",
+        };
         const offerBySlug = new Map(allOffers.map((o) => [o.slug, o]));
         const curatedMarquee = HERO_MARQUEE_SLUGS.map((s) => offerBySlug.get(s))
           .filter((o): o is NonNullable<typeof o> & { logo: string } => Boolean(o?.logo))
-          .map((o) => ({ slug: o.slug, name: o.name, logo: o.logo }));
+          .map((o) => ({
+            slug: o.slug,
+            name: o.name,
+            logo: HERO_LOGO_OVERRIDES[o.slug] ?? o.logo,
+          }));
         const heroMarqueePartners =
           curatedMarquee.length >= 10
             ? curatedMarquee
