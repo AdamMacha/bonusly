@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     absolute: "ZISKLY — Ověřené bonusy, slevové kódy a cashback 2026",
   },
   description:
-    "Porovnáváme přes 670 ověřených nabídek a stovky akcí a kupónů v ČR: Allegro.cz, Dyson, Electrolux, Wolt, Baumax, Answear, Lidl, Zalando, Čedok, Raiffeisenbank až 3 000 Kč i cashback z nákupů.",
+    "Porovnáváme přes 710 ověřených nabídek a stovky akcí a kupónů v ČR: Allegro.cz, Dyson, Electrolux, Wolt, Baumax, Answear, Lidl, Zalando, Čedok, Raiffeisenbank až 3 000 Kč i cashback z nákupů.",
   alternates: { canonical },
   openGraph: {
     type: "website",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     url: canonical,
     title: "ZISKLY — Ověřené bonusy, slevové kódy a cashback 2026",
     description:
-      "Porovnáváme přes 670 ověřených nabídek a stovky akcí a kupónů v ČR: Allegro.cz, Dyson, Electrolux, Wolt, Baumax, Answear, Lidl, Zalando, Čedok, Raiffeisenbank až 3 000 Kč a cashback z nákupů.",
+      "Porovnáváme přes 710 ověřených nabídek a stovky akcí a kupónů v ČR: Allegro.cz, Dyson, Electrolux, Wolt, Baumax, Answear, Lidl, Zalando, Čedok, Raiffeisenbank až 3 000 Kč a cashback z nákupů.",
     images: [{ url: `${canonical}opengraph-image`, width: 1200, height: 630, alt: "ZISKLY" }],
   },
 };
