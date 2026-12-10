@@ -1,5 +1,15 @@
 // Automaticky generovaný přehled horizontálních (wide) a tmavých (dark) log partnerů.
 export const WIDE_LOGOS = new Set<string>([
+  "/logos/4fstore.png",
+  "/logos/bonprix.jpg",
+  "/logos/delonghi-com-cs-cz.png",
+  "/logos/dyson.png",
+  "/logos/electrolux.png",
+  "/logos/humanic.png",
+  "/logos/kiehls.png",
+  "/logos/mango-outlet.png",
+  "/logos/sonnentor.png",
+  "/logos/tamaris-com-cs-cz.png",
   "/logos/001shop.png",
   "/logos/100percentpure.png",
   "/logos/4kids.png",

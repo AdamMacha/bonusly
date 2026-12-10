@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     absolute: "ZISKLY — Ověřené bonusy, slevové kódy a cashback 2026",
   },
   description:
-    "Porovnáváme přes 495 ověřených nabídek a stovky akcí a kupónů v ČR: Allegro.cz, Answear, Lelosi (-15 %), Lidl, Zalando, Čedok, Raiffeisenbank až 3 000 Kč i cashback z nákupů.",
+    "Porovnáváme přes 670 ověřených nabídek a stovky akcí a kupónů v ČR: Allegro.cz, Dyson, Electrolux, Wolt, Baumax, Answear, Lidl, Zalando, Čedok, Raiffeisenbank až 3 000 Kč i cashback z nákupů.",
   alternates: { canonical },
   openGraph: {
     type: "website",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     url: canonical,
     title: "ZISKLY — Ověřené bonusy, slevové kódy a cashback 2026",
     description:
-      "Porovnáváme přes 495 ověřených nabídek a stovky akcí a kupónů v ČR: Allegro.cz, Answear, Lelosi (-15 %), Lidl, Zalando, Čedok, Raiffeisenbank až 3 000 Kč a cashback z nákupů.",
+      "Porovnáváme přes 670 ověřených nabídek a stovky akcí a kupónů v ČR: Allegro.cz, Dyson, Electrolux, Wolt, Baumax, Answear, Lidl, Zalando, Čedok, Raiffeisenbank až 3 000 Kč a cashback z nákupů.",
     images: [{ url: `${canonical}opengraph-image`, width: 1200, height: 630, alt: "ZISKLY" }],
   },
 };
@@ -198,37 +198,76 @@ export default async function Home() {
       />
 
       {/* Mobilní zobrazení inspirované přehlednými cashback aplikacemi */}
-      <MobileHomeView
-        offers={allOffers.slice(0, 80).map((o) => ({
-          slug: o.slug,
-          name: o.name,
-          logo: o.logo,
-          cashbackLabel: o.cashbackAllowed ? o.userCashbackLabel : null,
-          bonus: o.bonus,
-          promoCode: o.promoCode,
-          categorySlug: o.category.slug,
-        }))}
-        categories={categories
-          .filter((c) => c._count.offers > 0)
-          .map((c) => ({
-            slug: c.slug,
-            name: c.name,
-            count: c._count.offers,
-          }))}
-        totalOfferCount={totalOfferCount}
-      />
+      {(() => {
+        // Kurátorovaný výběr vlajkových značek pro černobílý Hero carousel (včetně nových velkých značek z Dognetu)
+        const HERO_MARQUEE_SLUGS = [
+          "allegro",
+          "dyson",
+          "answear",
+          "electrolux",
+          "lounge-by-zalando",
+          "wolt-com-cs-cze",
+          "lidl",
+          "baumax",
+          "cedok",
+          "bonprix",
+          "raiffeisenbank",
+          "mango-outlet",
+          "eobuv",
+          "tamaris-com-cs-cz",
+          "lg-cz",
+          "humanic",
+          "douglas",
+          "revolut",
+          "vodafone",
+          "knihydobrovsky",
+        ];
+        const offerBySlug = new Map(allOffers.map((o) => [o.slug, o]));
+        const curatedMarquee = HERO_MARQUEE_SLUGS.map((s) => offerBySlug.get(s))
+          .filter((o): o is NonNullable<typeof o> & { logo: string } => Boolean(o?.logo))
+          .map((o) => ({ slug: o.slug, name: o.name, logo: o.logo }));
+        const heroMarqueePartners =
+          curatedMarquee.length >= 10
+            ? curatedMarquee
+            : allOffers
+                .filter((o): o is typeof o & { logo: string } => Boolean(o.logo))
+                .slice(0, 18)
+                .map((o) => ({ slug: o.slug, name: o.name, logo: o.logo }));
 
-      {/* Desktop Hero + Monochrome Partner Marquee */}
-      <div className="hidden md:block">
-        <Hero
-          articles={carouselArticles}
-          totalOfferCount={totalOfferCount}
-          partners={allOffers
-            .filter((o): o is typeof o & { logo: string } => Boolean(o.logo))
-            .slice(0, 18)
-            .map((o) => ({ slug: o.slug, name: o.name, logo: o.logo }))}
-        />
-      </div>
+        return (
+          <>
+            <MobileHomeView
+              offers={allOffers.slice(0, 80).map((o) => ({
+                slug: o.slug,
+                name: o.name,
+                logo: o.logo,
+                cashbackLabel: o.cashbackAllowed ? o.userCashbackLabel : null,
+                bonus: o.bonus,
+                promoCode: o.promoCode,
+                categorySlug: o.category.slug,
+              }))}
+              categories={categories
+                .filter((c) => c._count.offers > 0)
+                .map((c) => ({
+                  slug: c.slug,
+                  name: c.name,
+                  count: c._count.offers,
+                }))}
+              totalOfferCount={totalOfferCount}
+              marqueePartners={heroMarqueePartners}
+            />
+
+            {/* Desktop Hero + Monochrome Partner Marquee */}
+            <div className="hidden md:block">
+              <Hero
+                articles={carouselArticles}
+                totalOfferCount={totalOfferCount}
+                partners={heroMarqueePartners}
+              />
+            </div>
+          </>
+        );
+      })()}
 
       {/* Dynamické editovatelné sekce homepage (/admin/homepage) s deduplikací značek */}
       {resolvedSections.map((resolved, idx) => (

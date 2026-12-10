@@ -3,7 +3,7 @@
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import { MobileShopCard, type MobileShopCardItem } from "./mobile-shop-card";
-import { HeroPartnerMarquee } from "./hero-partner-marquee";
+import { HeroPartnerMarquee, type HeroPartnerLogo } from "./hero-partner-marquee";
 
 interface MobileCategoryPill {
   slug: string;
@@ -15,12 +15,14 @@ interface MobileHomeViewProps {
   offers: MobileShopCardItem[];
   categories: MobileCategoryPill[];
   totalOfferCount: number;
+  marqueePartners?: HeroPartnerLogo[];
 }
 
 export function MobileHomeView({
   offers,
   categories,
   totalOfferCount,
+  marqueePartners: marqueePartnersProp,
 }: MobileHomeViewProps) {
   const [selectedCategory, setSelectedCategory] = useState<string>("all");
   const [mode, setMode] = useState<"popular" | "cashback">("popular");
@@ -46,11 +48,13 @@ export function MobileHomeView({
   const roundedOfferCount = Math.floor(totalOfferCount / 10) * 10;
   const marqueePartners = useMemo(
     () =>
-      offers
-        .filter((o): o is MobileShopCardItem & { logo: string } => Boolean(o.logo))
-        .slice(0, 18)
-        .map((o) => ({ slug: o.slug, name: o.name, logo: o.logo })),
-    [offers]
+      marqueePartnersProp && marqueePartnersProp.length > 0
+        ? marqueePartnersProp
+        : offers
+            .filter((o): o is MobileShopCardItem & { logo: string } => Boolean(o.logo))
+            .slice(0, 18)
+            .map((o) => ({ slug: o.slug, name: o.name, logo: o.logo })),
+    [marqueePartnersProp, offers]
   );
 
   return (
