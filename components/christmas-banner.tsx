@@ -59,7 +59,7 @@ export function ChristmasBanner() {
             <strong className="font-semibold text-white">
               Vivantis, BAMBULE, AliExpress, Douglas
             </strong>{" "}
-            a dalších 450 obchodů
+            a dalších 700+ obchodů
           </span>
 
           <span className="hidden md:inline text-slate-500">·</span>

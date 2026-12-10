@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     url: canonical,
     title: "Jak funguje cashback 50/50 na ZISKLY | ZISKLY",
     description:
-      "Transparentní model 50/50: polovinu provize z každého vašeho nákupu u 400+ e-shopů vracíme přímo do vaší ZISKLY peněženky.",
+      "Transparentní model 50/50: polovinu provize z každého vašeho nákupu u 700+ e-shopů vracíme přímo do vaší ZISKLY peněženky.",
     images: [{ url: `${getBaseUrl()}/opengraph-image`, width: 1200, height: 630 }],
   },
 };
@@ -133,7 +133,7 @@ export default function JakFungujeCashbackPage() {
             {
               step: "2",
               title: "Prokliknete se k e-shopu s cashbackem",
-              text: "Vyberte si v katalogu některý z 400+ obchodů označených zlatým štítkem 💰 Cashback (např. Vivantis, Lékárna.cz, eObuv, Douglas) a klikněte na zelené tlačítko.",
+              text: "Vyberte si v katalogu některý ze 700+ obchodů označených zlatým štítkem 💰 Cashback (např. Allegro, Dyson, Vivantis, Lékárna.cz, eObuv, Douglas) a klikněte na zelené tlačítko.",
             },
             {
               step: "3",
@@ -212,7 +212,7 @@ export default function JakFungujeCashbackPage() {
             Připraveni dostávat peníze zpět z každého nákupu?
           </h2>
           <p className="mt-1.5 text-sm text-slate-300">
-            Přihlášení trvá 15 sekund a je navždy zdarma. Vyberte si z více než 400 ověřených e-shopů.
+            Přihlášení trvá 15 sekund a je navždy zdarma. Vyberte si z více než 700 ověřených e-shopů.
           </p>
         </div>
         <div className="flex flex-wrap gap-3 shrink-0">

@@ -5,6 +5,7 @@ import {
   triggerEhubSync,
   triggerCjSync,
   triggerEspolupraceSync,
+  triggerDognetSync,
   triggerCouponSync,
 } from "@/lib/actions/admin-wallet";
 
@@ -12,19 +13,21 @@ interface SyncButtonsProps {
   configured: boolean;
   cjConfigured?: boolean;
   espolupraceConfigured?: boolean;
+  dognetConfigured?: boolean;
 }
 
 export function SyncEhubButton({
   configured,
   cjConfigured = false,
   espolupraceConfigured = false,
+  dognetConfigured = false,
 }: SyncButtonsProps) {
   const [isPending, startTransition] = useTransition();
   const [activeNetwork, setActiveNetwork] = useState<string | null>(null);
   const [feedback, setFeedback] = useState<{ ok: boolean; text: string } | null>(null);
 
   const runSync = (
-    network: "ehub" | "cj" | "espoluprace" | "coupons",
+    network: "ehub" | "cj" | "espoluprace" | "dognet" | "coupons",
     fn: () => Promise<{ success: boolean; message: string }>
   ) => {
     setFeedback(null);
@@ -81,9 +84,28 @@ export function SyncEhubButton({
 
         <button
           type="button"
+          onClick={() => runSync("dognet", () => triggerDognetSync(90))}
+          disabled={isPending || !dognetConfigured}
+          title={
+            dognetConfigured
+              ? "Stáhnout konverze z Dognet 2.0 API"
+              : "Přidejte DOGNET_EMAIL a DOGNET_PASSWORD do Vercel env"
+          }
+          className="inline-flex items-center gap-1.5 rounded-xl border border-emerald-300 bg-emerald-50 px-3.5 py-2 text-xs font-bold text-emerald-900 hover:bg-emerald-100 transition-colors disabled:opacity-45 cursor-pointer shadow-xs"
+        >
+          <span>{isPending && activeNetwork === "dognet" ? "⏳" : "🔄"}</span>
+          <span>
+            {isPending && activeNetwork === "dognet"
+              ? "Sync Dognet..."
+              : "Sync Dognet"}
+          </span>
+        </button>
+
+        <button
+          type="button"
           onClick={() => runSync("coupons", () => triggerCouponSync())}
-          disabled={isPending || (!configured && !cjConfigured)}
-          title="Stáhnout aktuální slevové kódy a promo akce z eHUB Vouchers API a CJ Link Search API"
+          disabled={isPending || (!configured && !cjConfigured && !dognetConfigured)}
+          title="Stáhnout aktuální slevové kódy a promo akce z eHUB, CJ.com a Dognet API"
           className="inline-flex items-center gap-1.5 rounded-xl bg-amber-400 px-3.5 py-2 text-xs font-bold text-navy hover:bg-amber-300 transition-colors disabled:opacity-45 cursor-pointer shadow-xs"
         >
           <span>{isPending && activeNetwork === "coupons" ? "⏳" : "🏷️"}</span>
@@ -95,13 +117,14 @@ export function SyncEhubButton({
         </button>
       </div>
 
-      {(!configured || !cjConfigured || !espolupraceConfigured) && (
+      {(!configured || !cjConfigured || !espolupraceConfigured || !dognetConfigured) && (
         <p className="text-[11px] text-slate-500 text-right">
           Chybějící env klíče:{" "}
           {[
             !configured && "EHUB_API_KEY",
             !cjConfigured && "CJ_PERSONAL_ACCESS_TOKEN",
             !espolupraceConfigured && "ESPOLUPRACE_API_KEY",
+            !dognetConfigured && "DOGNET_EMAIL/PASSWORD",
           ]
             .filter(Boolean)
             .join(", ")}

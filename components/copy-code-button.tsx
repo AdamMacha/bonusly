@@ -318,7 +318,7 @@ export function CopyCodeButton({
                     <p className="mt-0.5 text-[11px] text-slate-300 leading-snug">
                       {cashbackLabel
                         ? "Přihlaste se do ZISKLY před nákupem a získejte i +50 Kč za registraci."
-                        : "Založte si zdarma peněženku ZISKLY a sbírejte cashback ze 440+ obchodů."}
+                        : "Založte si zdarma peněženku ZISKLY a sbírejte cashback ze 700+ obchodů."}
                     </p>
                   </div>
                   <Link

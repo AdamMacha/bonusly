@@ -144,7 +144,7 @@ export default async function DopravaZdarmaPage() {
             href="/nabidky"
             className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-4 py-2 font-semibold text-navy hover:border-green/50 transition-colors"
           >
-            Všech 480+ partnerů
+            Všech 710+ partnerů
           </Link>
         </div>
       </header>

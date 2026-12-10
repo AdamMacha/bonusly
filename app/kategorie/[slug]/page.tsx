@@ -20,7 +20,7 @@ interface Props {
 
 const getCategoryBySlug = cache(async (slug: string) => {
   const now = new Date();
-  return prisma.category.findUnique({
+  const category = await prisma.category.findUnique({
     where: { slug },
     include: {
       offers: {
@@ -39,6 +39,37 @@ const getCategoryBySlug = cache(async (slug: string) => {
       },
     },
   });
+
+  // Hub kategorie "Bonusy & Slevové kódy": aby stránka nebyla thin content (1 nabídka),
+  // agregujeme do ní všechny aktivní registrační/uvítací bonusy a nabídky se slevovým kódem.
+  if (category && slug === "bonusy") {
+    const bonusHubOffers = await prisma.offer.findMany({
+      where: {
+        active: true,
+        OR: [
+          { categoryId: category.id },
+          { promoCode: { not: null } },
+          { rewardAmount: { gt: 0 } },
+          { category: { slug: { in: ["banky", "extra-prijem"] } } },
+        ],
+      },
+      include: {
+        category: true,
+        promos: {
+          where: {
+            active: true,
+            OR: [{ validUntil: null }, { validUntil: { gte: now } }],
+          },
+          orderBy: { order: "asc" },
+        },
+      },
+      orderBy: [{ priority: "desc" }, { featured: "desc" }, { rating: "desc" }, { createdAt: "desc" }],
+      take: 60,
+    });
+    return { ...category, offers: bonusHubOffers };
+  }
+
+  return category;
 });
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

@@ -12,14 +12,14 @@ const canonical = buildCanonical("/nabidky");
 export const metadata: Metadata = {
   title: "Všechny ověřené nabídky, bonusy a cashback 2026",
   description:
-    "Kompletní katalog více než 420 ověřených bankovních bonusů, investičních platforem, pojištění, energií, slevových kódů a e-shopů s cashbackem v ČR.",
+    "Kompletní katalog více než 710 ověřených bankovních bonusů, investičních platforem, pojištění, energií, slevových kódů a e-shopů s cashbackem v ČR.",
   alternates: { canonical },
   openGraph: {
     type: "website",
     url: canonical,
     title: "Všechny ověřené nabídky, bonusy a cashback 2026 | ZISKLY",
     description:
-      "Porovnejte přes 420 ověřených nabídek, finančních produktů, slevových kódů a e-shopů s cashbackem na jednom místě.",
+      "Porovnejte přes 710 ověřených nabídek, finančních produktů, slevových kódů a e-shopů s cashbackem na jednom místě.",
     images: [{ url: `${getBaseUrl()}/opengraph-image`, width: 1200, height: 630 }],
   },
 };
