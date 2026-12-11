@@ -2427,4 +2427,163 @@ Ne. Cashback se počítá z čisté hodnoty zboží bez DPH, po odečtení slevo
 ### Kdy se mi peníze za nákup objeví v ZISKLY peněžence?
 Nákup se zobrazí jako čekající za **30 minut až 48 hodin** po objednávce. Po uplynutí lhůty pro vrácení zboží a potvrzení e-shopem (obvykle 30–60 dnů) si odměnu zdarma vyplatíte na bankovní účet.`,
   },
+  {
+    slug: "vanocni-moda-obleceni-obuv-kabelky-2026-cashback",
+    title:
+      "Vánoční móda, oblečení, obuv a kabelky 2026: Kde nakoupit dárky s cashbackem až 10 %",
+    seoTitle: "Vánoční móda, obuv a kabelky 2026: Cashback až 10 %",
+    seoDescription:
+      "Móda, obuv, kabelky a šperky pod stromeček (prosinec 2026). Platné kódy až -40 % (SNEHULAK26, XMAS15, AFFCJ15) + 50/50 cashback až 10 % na ZISKLY.cz.",
+    excerpt:
+      "Móda, kvalitní zimní obuv, kožená kabelka, merino vrstva nebo pohodlné spodní prádlo patří každoročně k nejžádanějším dárkům pod stromeček. Přinášíme přehled nejlepších módních e-shopů na ZISKLY.cz v prosinci 2026, platné slevové kódy až -40 %, 50/50 cashback až 10 % i praktické tipy, jak vybrat velikost a nepřijít o odměnu při povánoční výměně.",
+    featuredImage: "/blog/vanocni-moda-obleceni-obuv-kabelky-2026-cashback.jpg",
+    categorySlug: "moda-a-doplnky",
+    authorSlug: "adam-macha",
+    offerSlug: "answear",
+    publishedAt: "2026-12-11",
+    featured: true,
+    draft: false,
+    keywords: [
+      "vánoční dárky oblečení a móda 2026",
+      "vánoční obuv a kabelky cashback",
+      "slevové kódy móda prosinec 2026",
+      "zimní bundy a merino pod stromeček",
+      "spodní prádlo a ponožky vánoční dárky",
+      "šperky a hodinky k vánocům sleva",
+      "ziskly cashback 50/50",
+    ],
+    content: `Oblečení, obuv, kabelky, šperky a zimní doplňky tvoří v Česku dlouhodobě **jednu ze tří největších kategorií vánočních nákupů**. Důvod je prostý: kvalitní zimní bunda, kožená peněženka, merino vrstva nebo pohodlné pyžamo udělají radost a obdarovaný je využije celý rok. Zároveň jde o kategorii s vyšší hodnotou košíku (běžně 1 500 až 8 000 Kč), kde se kombinace slev a cashbacku nejvíc projeví v reálných korunách.
+
+V polovině prosince (**11. prosince 2026**) v kategorii [Móda & Doplňky](/kategorie/moda-a-doplnky) běží souběžně předvánoční slevy až **-50 %**, exkluzivní partnerské kódy až **-40 %** a náš transparentní [50/50 cashback](/jak-funguje-cashback) až **10 %**. U nákupů módy navíc platí specifické pravidlo kolem **povánoční výměny velikostí**, které se vyplatí znát předem, abyste o odměnu nepřišli.
+
+Níže najdete přehled ověřených módních e-shopů na ZISKLY.cz podle typu dárku, modelový rozpočet v Kč i tabulku platných kódů ze sekce [Akce a slevové kódy](/akce-a-kupony).
+
+---
+
+## Modelový vánoční nákup módy a doplňků: Kolik ušetříte v Kč?
+
+Představme si běžný prosincový nákup oblečení, obuvi a doplňků pro rodinu v hodnotě **18 000 Kč**. Při prokliku přes ZISKLY.cz a zadání platných prosincových kódů vypadá úspora takto:
+
+| Typ vánočního dárku | Doporučené e-shopy na ZISKLY | Hodnota košíku | Sleva kódem / akcí | 50/50 cashback zpět |
+| :--- | :--- | :--- | :--- | :--- |
+| **Zimní bunda, svetr & městská móda** | [Answear.cz](/nabidky/answear) + [Bushman.cz](/nabidky/bushman) | 6 500 Kč | XMAS SALE až -50 % (do 22. 12.) | **260–450 Kč** (4–10 %) |
+| **Kozačky, tenisky & barefoot obuv** | [eObuv.cz](/nabidky/eobuv) + [Skinners.cz](/nabidky/skinners) | 4 500 Kč | ~300 Kč (kód \`cj15\` -15 %) | **140–210 Kč** (až 6,5 %) |
+| **Kabelka, kožená peněženka & kufr** | [Kabea.cz](/nabidky/kabea) + [Valmio.cz](/nabidky/valmio) | 3 000 Kč | Skladové předvánoční akce | **150 Kč** (5 %) |
+| **Spodní prádlo, legíny & ponožky** | [Trenýrkárna.cz](/nabidky/trenyrkarna) + [Lelosi.cz](/nabidky/lelosi) | 2 500 Kč | ~550 Kč (\`SNEHULAK26\`, \`AFFCJ15\`) | **80–150 Kč** (2,5–7,5 %) |
+| **Šperk nebo ocelové doplňky** | [Eppi.cz](/nabidky/eppi) / [francobene.cz](/nabidky/francobene) | 1 500 Kč | 225–600 Kč (\`XMAS15\` / \`DAREK40\`) | **75–112 Kč** (5–7,5 %) |
+| **Celkem pro celou rodinu** | **10 ověřených módních e-shopů** | **18 000 Kč** | **přes 1 100+ Kč v košíku** | **705–1 072 Kč zpět** |
+
+> **Výsledek v praxi:** Celková úspora snadno přesáhne **1 800 až 2 200 Kč**. Vlastní nákupní seznam si během 30 sekund spočítáte v [Kalkulačce bonusů a cashbacku](/kalkulacka-bonusu).
+
+---
+
+## 1. Značková móda, svetry a zimní bundy (cashback až 10 %)
+
+U zimních bund, kabátů a svetrů stojí jeden dárek běžně 2 000 až 5 000 Kč, takže i několik procent cashbacku vrátí příjemnou částku.
+
+- **Answear.cz (cashback 4 % + XMAS SALE až -50 %):** Multi-brand e-shop se značkami Tommy Hilfiger, Calvin Klein, Guess, Columbia či Nike. Do **22. prosince 2026** běží **XMAS SALE** až -50 % + dodatečná sleva od 1 990 Kč, doprava i vrácení jsou zdarma a za newsletter dostanete 15 % na první objednávku.
+- **Bushman.cz (cashback až 10 %):** Česká expediční a volnočasová móda z přírodních materiálů. Vlněné svetry, flanelové košile, bundy i kožené opasky zde přinesou **cashback až 10 %** (u bundy za 4 500 Kč tedy až 450 Kč zpět).
+- **[Kilpi.cz](/nabidky/kilpi) (cashback 4 %):** Lyžařské bundy, softshellové kalhoty a funkční zimní vrstvy na hory (další tipy najdete v článku [Jak ušetřit na vánoční dovolené a horách 2026](/blog/jak-usetrit-na-vanocni-dovolene-a-horach-2026-cashback)).
+- **[Merinoobchod.cz](/nabidky/merinoobchod) (cashback 2,5 %):** Specialista na novozélandskou merino vlnu Icebreaker — termoprádlo, mikiny a ponožky, které nekoušou a hřejí i ve vlhku.
+- **[Doke.cz](/nabidky/doke) (cashback 4 %):** Ručně šité a pletené čepice a čelenky z Jeseníků kolem 500–900 Kč, kde nemusíte řešit velikost.
+- **[Budchlap.cz](/nabidky/budchlap) (cashback 7 %) & [CisteObleceni.cz](/nabidky/cisteobleceni) (cashback 5 %):** Pánské košile, saka a kabáty skladem (doprava zdarma nad 2 750 Kč), případně kvalitní základní trička a mikiny bez potisku v akci **4 + 1 zdarma** s automatickou 5% slevou.
+- **[Coat-master.cz](/nabidky/coat-master) (cashback 6 %) & [Lounge by Zalando](/nabidky/lounge-by-zalando) (cashback 0,4 %):** Výběrové kožené bundy a kabáty za zlomek ceny, nebo časově omezené značkové kampaně se slevami až 75 % z doporučených cen.
+
+---
+
+## 2. Zimní obuv, tenisky, barefoot i zdravotní pantofle
+
+Boty jsou skvělým dárkem pro partnery, děti i prarodiče, když znáte velikost nebo délku stélky. Velkou výhodou v prosinci je prodloužená lhůta na povánoční výměnu.
+
+- **eObuv.cz (cashback až 3,5 %):** Stovky světových značek obuvi a doplňků (Timberland, Rieker, Vagabond, Adidas, New Balance) s bezplatným doručením a snadným vrácením.
+- **[Tamaris.cz](/nabidky/tamaris-com-cs-cz) (cashback 3 %) & [Humanic.cz](/nabidky/humanic) (cashback 2,5 %):** Dámské kozačky, kotníkové boty i pánská a dětská obuv předních evropských značek.
+- **Skinners.cz (cashback 6,5 % + kód \`cj15\` -15 %):** Český hit v oblasti ponožkobot a barefoot obuvi. S kódem **\`cj15\`** ušetříte **15 %** nad 1 000 Kč a **6,5 %** se vrátí do peněženky.
+- **[Barefootboty.cz](/nabidky/barefootboty) (cashback 3,2 %) & [Aylla.cz](/nabidky/aylla) (cashback 4 %):** Zimní zateplené barefoot modely a česká udržitelná výroba pro milovníky přirozené chůze.
+- **[Zdravá obuv](/nabidky/zdrava-obuv) (cashback až 3 % + kód \`dárky\` -6 %):** Certifikovaná ortopedická obuv a hřejivé pantofle pro rodiče a prarodiče. Do **16. prosince 2026** platí vánoční kód **\`dárky\`** na 6% slevu na vše (jinak celoročně \`viva4\` na -4 %).
+
+---
+
+## 3. Kabelky, kožené peněženky a cestovní kufry (bez rizika velikosti)
+
+Pokud si nejste jistí konfekční velikostí, **kabelka, kožená peněženka, městský batoh nebo kufr** jsou naprostou sázkou na jistotu.
+
+- **Kabea.cz (cashback 5 %):** Dámské kabelky, crossbody tašky, batohy a peněženky skladem s rychlou předvánoční expedicí.
+- **Valmio.cz (cashback 5 %):** Ručně vyráběné doplňky z pravé kůže — pánské aktovky, peněženky, etue i tašky přes rameno.
+- **[DOMIbags.cz](/nabidky/domibags) (cashback 4 %):** Česká kožená galanterie s dopravou zdarma nad 2 000 Kč a 10% slevou k newsletteru na první objednávku.
+- **[Nejkufry.cz](/nabidky/nejkufry) (cashback 4 %):** Skořepinová a textilní cestovní zavazadla jako praktický dárek před jarními cestami.
+
+---
+
+## 4. Spodní prádlo, legíny, pyžama a ponožky (kódy až -26 %)
+
+Měkké balíčky jsou česká vánoční klasika — zvlášť když místo běžného zboží ze supermarketu sáhnete po značkových dárkových sadách se slevovým kódem.
+
+- **Trenýrkárna.cz (cashback až 7,5 % + kód \`SNEHULAK26\` -26 %):** Dárkové multipacky Styx, Calvin Klein a Tommy Hilfiger, hřejivá pyžama i dámské sety. Do **31. prosince 2026** platí kód **\`SNEHULAK26\`** na **26 % slevu na vše**, k tomu získáte až 7,5 % cashback.
+- **Lelosi.cz (cashback 2,5 % + kód \`AFFCJ15\` -15 %):** Oblíbené hebké legíny, teplákové soupravy a pyžama z unikátních vláken se slevou **15 %** do 31. 12. 2026.
+- **[Moje-prádlo.cz](/nabidky/moje-pradlo) (cashback 4 %) & [Triola.cz](/nabidky/triola) (cashback 4 %):** Značkové dámské spodní prádlo, košilky a župany — česká Triola navíc vyniká střihem podprsenek i pro větší velikosti (až do M).
+- **[Fusakle.cz](/nabidky/fusakle) (cashback 6 %) & Ponožkožrout.cz (cashback 4 %):** Designové ponožky v dárkových krabičkách nebo bambusové a funkční ponožky VoXX a Lonka (skvělé i do výběru [Vánoční dárky do 500 Kč a do 1 000 Kč](/blog/vanocni-darky-do-500-a-1000-kc-2026-cashback)).
+
+---
+
+## 5. Šperky a hodinky jako elegantní tečka pod stromeček
+
+I menší šperk nebo hodinky dokážou vánoční večer proměnit v silnou vzpomínku — a právě v prosinci na ně platí jedny z nejvyšších slev roku.
+
+- **francobene.cz (cashback až 7,5 % + kód \`DAREK40\` -40 %):** Časově omezený víkendový hit! Do **13. prosince 2026** sráží kód **\`DAREK40\`** cenu všech šperků o **40 %** (od 14. do 31. 12. pak platí kód \`SLEVA100\` na 100 Kč nad 500 Kč).
+- **Eppi.cz (cashback 5 % + kód \`XMAS15\` -15 %):** České klenotnictví se šperky ze zlata, stříbra, perel a etických diamantů. Na zboží skladem platí do 31. 12. 2026 sleva 15 % s kódem **\`XMAS15\`**.
+- **[Ocelovesperky1.cz](/nabidky/ocelovesperky1) (cashback 5 % + kód \`DAREK26\` -10 %):** Šperky z chirurgické oceli šetrné k pokožce se slevou 10 % do konce roku.
+- **[Elenys / RoyalFashion](/nabidky/royalfashion) (cashback 7,5 %) & [Sapelo.cz](/nabidky/sapelo) (cashback 10 %):** Dámské šperky v dárkovém balení a módní doplňky s mimořádně štědrým cashbackem.
+- **[Vivantis.cz](/nabidky/vivantis) (cashback až 5,5 % + kód \`10VIVA\`):** Značkové hodinky, šperky i kabelky světových značek s extra 10% slevou na vybraný luxusní sortiment.
+
+---
+
+## Přehled ověřených prosincových kódů na módu a šperky (2026)
+
+Všechny níže uvedené kupóny jsou ověřené k **11. 12. 2026** přímo v programech na ZISKLY.cz, takže se **sčítají s 50/50 cashbackem** (další kategorie sledujte v přehledu [Vánoční slevové kódy prosinec 2026](/blog/vanocni-slevove-kody-prosinec-2026-cashback)):
+
+| E-shop | Kód / akce | Výše slevy | Platnost do | Cashback na ZISKLY |
+| :--- | :--- | :--- | :--- | :--- |
+| **francobene.cz** | \`DAREK40\` | **40 % sleva** na vše | 13. 12. 2026 | **+ až 7,5 %** |
+| **Trenýrkárna.cz** | \`SNEHULAK26\` | **26 % sleva** na celý sortiment | 31. 12. 2026 | **+ až 7,5 %** |
+| **Eppi.cz** | \`XMAS15\` | **15 % sleva** na šperky skladem | 31. 12. 2026 | **+ 5 %** |
+| **Skinners.cz** | \`cj15\` | **15 % sleva** nad 1 000 Kč | dlouhodobě | **+ 6,5 %** |
+| **Lelosi.cz** | \`AFFCJ15\` | **15 % sleva** na vše | 31. 12. 2026 | **+ 2,5 %** |
+| **Ocelovesperky1.cz** | \`DAREK26\` | **10 % sleva** na všechny šperky | 31. 12. 2026 | **+ 5 %** |
+| **Zdravá obuv** | \`dárky\` | **6 % sleva** na vše | 16. 12. 2026 | **+ až 3 %** |
+| **Answear.cz** | *XMAS SALE* (bez kódu) | **až 50 % sleva** + extra od 1 990 Kč | 22. 12. 2026 | **+ 4 %** |
+
+---
+
+## 5 zásadních tipů pro nákup módy s cashbackem před Vánoci
+
+1. **Rozdělte objednávku u nejistých velikostí:** Pokud kupujete dvě velikosti bundy nebo bot s tím, že jednu po Vánocích vrátíte, rozdělte je do samostatných objednávek. Vrácení části košíku může u některých e-shopů vést k přepočtu nebo stornu provize celé objednávky.
+2. **Vyměňujte, nestornujte:** Potřebujete po Štědrém dnu jinou velikost? Využijte v e-shopu výměnu v rámci původní objednávky, nikoliv úplné odstoupení od smlouvy a nový nákup bez prokliku.
+3. **Nakupujte v čistém prohlížeči:** Přihlaste se na ZISKLY.cz, vypněte AdBlock, přejděte z [katalogu nabídek](/nabidky), povolte cookies a objednávku dokončete v tom samém okně.
+4. **Nepoužívejte cizí kupóny:** Kód z náhodného kupónového webu může cashback zrušit. Používejte jen kódy z nabídky na ZISKLY.cz.
+5. **Hlídejte uzávěrky doručení:** Dnes je **11. prosince 2026** — u zboží skladem v českých e-shopech máte bezpečné okno do **16.–18. prosince 2026**, zahraniční zásilky a zakázkové šperky objednejte ihned.
+
+Další nápady pro rodinu najdete v článcích [Vánoční dárky pro ženy 2026](/blog/vanocni-darky-pro-zeny-2026-cashback), [Vánoční dárky pro muže 2026](/blog/vanocni-darky-pro-muze-2026-cashback) a [Srovnání nejlepších cashback e-shopů na vánoční dárky 2026](/blog/srovnani-nejlepsich-cashback-eshopu-na-vanocni-darky-2026).
+
+---
+
+## Často kladené otázky
+
+### Který módní e-shop na ZISKLY.cz má před Vánoci nejvyšší cashback?
+Nejvyšší procentní sazbu v kategorii Móda & Doplňky nabízejí **Bushman.cz (až 10 %)** a **Sapelo.cz (10 %)**, dále **Trenýrkárna.cz**, **francobene.cz** a **Elenys / RoyalFashion (až 7,5 %)**, **Budchlap.cz (7 %)** a **Skinners.cz (6,5 %)**.
+
+### Co se stane s cashbackem, když oblečení nebo boty po Vánocích vrátím?
+Pokud zboží kompletně vrátíte v zákonné nebo prodloužené povánoční lhůtě, e-shop provizi nevyplatí a čekající cashback se stornuje. Při vrácení jedné položky z větší objednávky většina e-shopů odměnu poměrně upraví, u některých programů ale může dojít ke stornu celé transakce — proto je u nejistých velikostí lepší nákup rozdělit.
+
+### Platí kód SNEHULAK26 na Trenýrkárně i kód XMAS15 na Eppi současně s cashbackem?
+Ano. Oba kódy jsou oficiální partnerské kupóny uvedené přímo v programu na ZISKLY.cz. Při prokliku z přihlášeného účtu získáte okamžitou slevu v košíku (26 % na Trenýrkárně, 15 % na skladové šperky Eppi) a z výsledné ceny bez DPH a dopravy se vám připíše i 50/50 cashback.
+
+### Které módní dárky koupím i bez znalosti přesné velikosti?
+Nejspolehlivější jsou kožené kabelky a peněženky (Kabea.cz, Valmio.cz, DOMIbags.cz), cestovní kufry (Nejkufry.cz), pletené čepice a šály (Doke.cz), designové ponožky (Fusakle.cz) a náhrdelníky či náramky (Eppi.cz, Ocelovesperky1.cz).
+
+### Do kdy nejpozději objednat oblečení a obuv do Vánoc 2026?
+U zboží skladem v českých e-shopech doporučujeme objednat nejpozději mezi **16. a 18. prosincem 2026**. U zahraničních skladů (např. Lounge by Zalando) nebo gravírovaných šperků objednávejte co nejdříve.
+
+### Kdy si budu moct vyplatit cashback z vánočního nákupu na účet?
+Transakce se v peněžence zobrazí jako čekající za **30 minut až 48 hodin**. Po uplynutí povánoční lhůty pro vrácení zboží a potvrzení e-shopem (obvykle 30–60 dnů) si odměnu zdarma vyplatíte na bankovní účet.`,
+  },
 ];
