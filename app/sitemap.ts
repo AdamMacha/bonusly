@@ -44,6 +44,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${baseUrl}/jak-funguje-cashback`, lastModified: staticDate },
     { url: `${baseUrl}/reklamace`, lastModified: staticDate },
     { url: `${baseUrl}/nejlepsi-bankovni-bonusy-2026`, lastModified: maxDate(staticDate, latestOfferDate) },
+    { url: `${baseUrl}/nejlepsi-sporici-ucty-2026`, lastModified: maxDate(staticDate, latestOfferDate) },
     { url: `${baseUrl}/investicni-bonusy-2026`, lastModified: maxDate(staticDate, latestOfferDate) },
     { url: `${baseUrl}/kalkulacka-bonusu`, lastModified: maxDate(staticDate, latestOfferDate) },
     ...TOOL_URLS_FOR_SITEMAP.map((path) => ({

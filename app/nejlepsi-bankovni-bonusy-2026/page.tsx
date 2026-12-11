@@ -225,6 +225,11 @@ export default async function NejlepsiBankovniBonusyPage() {
             </p>
             <ul className="space-y-2 text-sm font-semibold text-navy">
               <li>
+                <Link href="/nejlepsi-sporici-ucty-2026" className="hover:text-green-dark">
+                  Nejlepší spořicí účty 2026 →
+                </Link>
+              </li>
+              <li>
                 <Link href="/porovnani/raiffeisenbank-vs-mbank" className="hover:text-green-dark">
                   Raiffeisenbank vs. mBank →
                 </Link>

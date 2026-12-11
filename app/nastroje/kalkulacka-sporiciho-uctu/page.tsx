@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { SavingsCalculator } from "@/components/tools/savings-calculator";
 import { ToolPartnerCards } from "@/components/tools/tool-partner-cards";
@@ -106,6 +107,26 @@ export default function KalkulackaSporicihoUctuPage() {
       </header>
 
       <SavingsCalculator />
+
+      <div className="mt-8 rounded-2xl border border-green/30 bg-green/5 p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <p className="text-xs font-bold uppercase tracking-wider text-green-dark">
+            Aktuální žebříček úroků 2026
+          </p>
+          <p className="mt-1 text-base font-bold text-navy">
+            Hledáte, která banka má dnes nejvyšší úrok na spořicím účtu?
+          </p>
+          <p className="text-sm text-slate-600 mt-0.5">
+            Prohlédněte si aktuální srovnání spořicích účtů v ČR včetně podmínek a vstupních bonusů.
+          </p>
+        </div>
+        <Link
+          href="/nejlepsi-sporici-ucty-2026"
+          className="inline-flex shrink-0 items-center justify-center rounded-xl bg-navy px-5 py-2.5 text-sm font-bold text-white hover:bg-navy/90 transition-colors"
+        >
+          Srovnání spořicích účtů 2026 →
+        </Link>
+      </div>
 
       <ToolPartnerCards
         slugs={["mbank-sporici-ucet", "raiffeisenbank", "rondainvest"]}
