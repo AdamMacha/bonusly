@@ -13,9 +13,9 @@ export const revalidate = 86400;
 const canonical = buildCanonical("/nastroje/kalkulacka-sporiciho-uctu");
 
 export const metadata: Metadata = {
-  title: "Kalkulačka spořicího účtu 2026: výpočet čistého úroku po 15% dani",
+  title: "Kalkulačka spořicího účtu 2026 – čistý úrok po 15% dani",
   description:
-    "Spočítejte si přesný čistý výnos na spořicím účtu nebo termínovaném vkladu v ČR pro rok 2026 včetně automatického odečtu 15% srážkové daně a měsíčního připisování úroků.",
+    "Spočítejte si přesný čistý výnos spořicího účtu 2026 po 15% srážkové dani za pár sekund. Včetně složeného úročení a srovnání nejlepších úroků v ČR.",
   alternates: { canonical },
   openGraph: {
     type: "website",

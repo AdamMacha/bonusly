@@ -224,9 +224,9 @@ Investown podléhá licenci ČNB a prostředky investorů i pohledávky jsou ú�
       "revolut poplatky víkend",
       "karta na dovolenou do zahraničí",
     ],
-    seoTitle: "Revolut výhody 2026: Kurzy, RevPoints a 500 Kč bonus",
+    seoTitle: "Revolut recenze a zkušenosti 2026: poplatky, kurzy a 500 Kč bonus",
     seoDescription:
-      "Jaké má Revolut výhody v roce 2026? Úspora až 3 200 Kč ročně na kurzech, jednorázové karty, RevPoints i návod na 500 Kč odměnu zdarma.",
+      "Reálná Revolut recenze a zkušenosti 2026: skryté víkendové poplatky, úspora až 3 200 Kč na kurzech, RevPoints i návod, jak získat 500 Kč bonus zdarma.",
     content: `
 Pokud na dovolené v Chorvatsku, Itálii nebo při nákupech na zahraničních e-shopech (Amazon, AliExpress, Booking) stále platíte běžnou kartou od tradiční české banky, přicházíte u každé platby zbytečně o **2,5 % až 4 %** na nevýhodném směnném kurzu. Právě tento problém elegantně vyřešil **Revolut**, který dnes v Evropě využívají desítky milionů klientů.
 

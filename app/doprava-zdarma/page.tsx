@@ -19,8 +19,8 @@ const canonical = buildCanonical("/doprava-zdarma");
 
 export async function generateMetadata(): Promise<Metadata> {
   const { capitalized: monthYear, lower: monthYearLower } = getCzechMonthYear();
-  const title = `Doprava zdarma v českých e-shopech (${monthYear}) | Akce & slevové kódy`;
-  const description = `Aktuální přehled e-shopů s dopravou zdarma (${monthYearLower}) včetně Lidl-shop.cz a dalších partnerů. Ušetřete na poštovném a získejte cashback zpět přes ZISKLY.`;
+  const title = `Doprava zdarma (${monthYear}) – kódy a poštovné zdarma`;
+  const description = `Aktuální kódy na dopravu a poštovné zdarma (${monthYearLower}) pro Lidl-shop.cz, Allegro, eObuv a další české e-shopy. Zkombinujte s cashbackem na ZISKLY.`;
 
   return {
     title,
