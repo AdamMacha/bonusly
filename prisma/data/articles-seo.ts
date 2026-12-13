@@ -2586,4 +2586,149 @@ U zboží skladem v českých e-shopech doporučujeme objednat nejpozději mezi 
 ### Kdy si budu moct vyplatit cashback z vánočního nákupu na účet?
 Transakce se v peněžence zobrazí jako čekající za **30 minut až 48 hodin**. Po uplynutí povánoční lhůty pro vrácení zboží a potvrzení e-shopem (obvykle 30–60 dnů) si odměnu zdarma vyplatíte na bankovní účet.`,
   },
+  {
+    slug: "knihy-deskovky-puzzle-kreativni-darky-2026-cashback",
+    title:
+      "Knihy, deskové hry, puzzle a kreativní dárky 2026: Kde nakoupit s cashbackem až 12 %",
+    seoTitle: "Knihy, deskovky a tvoření 2026: Cashback až 12 %",
+    seoDescription:
+      "Knihy, deskovky, puzzle, fotoknihy a zážitky pod stromeček (prosinec 2026). Platné kódy až -30 % (PARTNER30, KOMBUCHA17) + 50/50 cashback až 12 %.",
+    excerpt:
+      "Knihy, deskové hry, dřevěné puzzle, fotoknihy a kreativní sady patří k nejjistějším vánočním dárkům — nemusíte u nich řešit konfekční velikost a české e-shopy je v prosinci stíhají doručit včas. Přinášíme přehled přes 20 ověřených obchodů na ZISKLY.cz s 50/50 cashbackem až 12 %, platnými kódy do Vánoc 2026 i modelovým rodinným rozpočtem.",
+    featuredImage: "/blog/knihy-deskovky-puzzle-kreativni-darky-2026-cashback.jpg",
+    categorySlug: "zvirata-a-darky",
+    authorSlug: "adam-macha",
+    offerSlug: "knihydobrovsky",
+    publishedAt: "2026-12-13",
+    featured: true,
+    draft: false,
+    keywords: [
+      "knihy pod stromeček cashback 2026",
+      "deskové hry vánoční dárky sleva",
+      "dřevěné puzzle a stavebnice dárek",
+      "fotoknihy a kreativní dárky vánoce",
+      "audioknihy a zážitky pod stromeček",
+      "vánoční slevové kódy prosinec 2026",
+      "ziskly cashback 50/50",
+    ],
+    content: `Do Štědrého dne zbývá v polovině prosince (**13. prosince 2026**) už jen jedenáct dní a právě teď vrcholí nákupy dárků, u kterých **neriskujete špatnou velikost ani povánoční výměny**. Knihy, audioknihy, moderní deskové hry, stavebnice, dřevěné puzzle, fotoknihy a kreativní sady bývají skladem k expedici do 24–48 hodin a obdarovaný z nich má radost hned o svátcích.
+
+V kategoriích [Dárky, Zvířata & Ostatní](/kategorie/zvirata-a-darky) a [Šperky, Sport & Děti](/kategorie/nakupy-a-volny-cas) navíc přes **ZISKLY.cz** získáte jedny z nejvyšších předvánočních odměn. Náš férový [50/50 cashback](/jak-funguje-cashback) (přesná polovina partnerské provize vrácená v korunách do vaší peněženky) zde dosahuje **1 % až 12 %**, a u řady obchodů ho zkombinujete s kódy ze sekce [Akce a slevové kódy](/akce-a-kupony).
+
+---
+
+## Modelový rodinný nákup knih, her a tvoření: Kolik ušetříte?
+
+Představme si běžný prosincový nákup dárků pro děti, partnera, rodiče i přátele v hodnotě **12 500 Kč**. Při nákupu přes ZISKLY.cz a využití platných prosincových akcí vypadá bilance takto:
+
+| Kategorie dárku | Doporučené e-shopy na ZISKLY | Hodnota košíku | Sleva kódem / prosincovou akcí | 50/50 cashback zpět |
+| :--- | :--- | :--- | :--- | :--- |
+| **Knihy & antikvariát** | KnihyDobrovsky.cz + Restorio.cz + Grada.cz | 3 500 Kč | Výprodej *Dobro.blešák* / knihy z 2. ruky | **160–220 Kč** (až 7,5 %) |
+| **Deskové hry & karty** | TLAMA games + Najáda.games CZ | 2 500 Kč | Vánoční herní slevy až -20 % (do 24. 12.) | **60–100 Kč** (až 4 %) |
+| **Dřevěné puzzle & stavebnice** | Lubiwood + StavebniceProVsechny.cz | 2 000 Kč | Výprodej dřevěných puzzle | **135 Kč** (6–7,5 %) |
+| **Fotokniha, DIY & tvoření** | Colorland.cz + Craftiry.cz + Aladine.cz | 2 500 Kč | \`KOMBUCHA17\` (-17 %) / výprodej až -50 % | **175–250 Kč** (5–10 %) |
+| **Audioknihy & zážitky** | Audioteka.cz + SkveleCesko.cz + Museum of Bricks | 2 000 Kč | \`AFFSLEVA5\`, \`CESKO100\`, \`PARTNER30\` (-30 %) | **100–240 Kč** (4–12 %) |
+| **Celkem pro celou rodinu** | **13 ověřených partnerů** | **12 500 Kč** | **stovky až přes 1 000 Kč v akcích** | **630–945 Kč zpět** |
+
+> **Výsledek v praxi:** Kombinace kupónů a cashbacku ušetří **1 300 až 2 000 Kč**. Vlastní nákupní seznam si během půl minuty propočítáte v [Kalkulačce bonusů a cashbacku](/kalkulacka-bonusu).
+
+---
+
+## 1. Knihy, odborná literatura, cizojazyčné tituly a audioknihy
+
+Kniha pod stromečkem je klasika — rozdíly v cashbacku mezi knihkupectvími jsou ale výrazné a vybrané e-shopy vracejí až **7,5 %** z ceny.
+
+- **[KnihyDobrovsky.cz](/nabidky/knihydobrovsky) (cashback až 5 % + *Dobro.blešák*):** Desetitisíce tištěných knih, e-knih, audioknih i společenských her s cashbackem **1,5 % až 5 %**. Výrazně levnější bestsellery pak najdete ve výprodejové sekci *Dobro.blešák*.
+- **[Restorio.cz](/nabidky/restorio) (cashback 7,5 %):** Hledáte vyprodaný titul nebo chcete pořídit dětské knihy ekologicky a za polovinu ceny? Online antikvariát Restorio vrací plných **7,5 %**.
+- **[Grada.cz](/nabidky/grada) (cashback 4,5 %):** Odborná literatura, byznysové knihy, kuchařky a dětské knížky přímo od největšího českého nakladatele.
+- **[Martinus.cz](/nabidky/martinus) (cashback 3,5 %) & [Kosmas.cz](/nabidky/kosmas) (cashback 2 %):** Krásná beletrie, komiksy i menší nakladatelství. Kosmas navíc prodává tisíce českých e-knih bez technického omezení (DRM).
+- **[Portál.cz](/nabidky/portal) (cashback 2 %) & [Bookshop.cz](/nabidky/bookshop) (cashback 1,25 %):** Portál vyniká v knihách o psychologii a výchově dětí; Bookshop je sázka na jistotu pro anglickou a cizojazyčnou literaturu skladem v ČR.
+- **[Knihy.cz](/nabidky/knihy-cz) (cashback 1 %) & [Dobré-knihy.cz](/nabidky/dobre-knihy) (cashback 1 %):** Tradiční knihkupectví s širokou sítí výdejních míst po celé republice.
+- **[Audioteka.cz](/nabidky/audioteka) (cashback až 5 % + kód \`AFFSLEVA5\` -5 %) & [Supraphonline.cz](/nabidky/supraphonline) (cashback až 6 %):** Ideální pro řidiče, běžce i prarodiče s horším zrakem. Na Audiotece platí do **31. prosince 2026** kód **\`AFFSLEVA5\`** na **5 % slevu na nezlevněné audioknihy** (elektronický poukaz dorazí do e-mailu ihned — další nápady najdete v článku [Digitální vánoční dárky a dárky na poslední chvíli 2026](/blog/digitalni-vanocni-darky-a-darky-na-posledni-chvili-2026)). Supraphonline potěší milovníky hudby ve FLAC kvalitě i mluvených pohádek.
+
+---
+
+## 2. Deskové hry, stavebnice a dřevěné puzzle pro zimní večery
+
+Společenská hra nebo stavebnice spojí u stromečku celou rodinu. Tady jsou nejlepší herní partneři s aktivním cashbackem:
+
+- **[TLAMA games](/nabidky/tlama-games) (cashback až 4 %):** Největší česká deskoherní speciálka s více než **5 000 položkami skladem** — od párty her na Silvestra po náročné strategie a obaly na karty.
+- **[Najáda.games CZ](/nabidky/najada-games-cz) (cashback až 0,5 % + vánoční slevy až -20 %):** Sběratelské karetní hry (*Magic: The Gathering*, *Pokémon*, *Lorcana*), miniatury i deskovky. Do **24. prosince 2026** běží akce *Nejlepší herní dárky na Vánoce* se slevami **až 20 %**.
+- **[Gamesporium.com](/nabidky/gamesporium) (cashback 2,45 % + kód \`WINTERSALE\` -15 %):** Digitální klíče pro PC a konzole, předplatné a dárkové karty s okamžitým doručením. Do **24. prosince 2026** uplatníte kód **\`WINTERSALE\`** na **15 % slevu**.
+- **[Lubiwood](/nabidky/lubiwood) (cashback 7,5 %):** Prémiová dřevěná umělecká puzzle se zvířecími a mandalovými motivy, kde má každý dílek unikátní tvar — skvělý relax bez obrazovek.
+- **[eshop.MuseumofBricks.cz](/nabidky/museumofbricks) (cashback 2,5 %) & [StavebniceProVsechny.cz](/nabidky/stavebniceprovsechny) (cashback 6 %):** Oficiální stavebnice LEGO® v Museum of Bricks nebo tematické kompatibilní stavebnice se skvělým **6 % cashbackem** (další inspirace pro děti je v článku [Hračky a vánoční dárky pro děti 2026](/blog/hracky-a-vanocni-darky-pro-deti-2026-cashback)).
+
+---
+
+## 3. Fotoknihy, kreativní tvoření, DIY sady a luxusní pera
+
+Personalizované a tvořivé dárky nesou osobní příběh — a v prosinci 2026 právě v této sekci najdete mimořádně štědré odměny.
+
+- **[Colorland.cz](/nabidky/colorland) (cashback 10 %):** Fotokniha z rodinných výletů, fotokalendář na rok 2027 nebo fotoobraz na plátně jsou nejvděčnějším dárkem pro rodiče i prarodiče (viz i přehled [Vánoční dárky pro rodiče a prarodiče 2026](/blog/vanocni-darky-pro-rodice-a-prarodice-2026-cashback)). Z objednávky za 2 000 Kč se vám vrátí rovnou **200 Kč**.
+- **[Craftiry.cz](/nabidky/craftiry) (cashback 5,5 % + kód \`KOMBUCHA17\` -17 %):** Kompletní DIY dárkové sady pro dospělé a teenagery — domácí výroba kombuchy, pěstování hub či řemeslné sety. Do **20. prosince 2026** platí kód **\`KOMBUCHA17\`** (-17 % na výrobní sadu).
+- **[Aladine.cz](/nabidky/aladine) (cashback 5 % + výprodej až -50 %):** Razítka, barvy na textil a výtvarné sady. Do **31. prosince 2026** probíhá *Totální výprodej skladu až -50 %*, na který se sčítá **5 % cashback**.
+- **[Davona.cz](/nabidky/davona) (cashback 4 %), [Artmie.cz](/nabidky/artmie) (cashback 4 %) & [Manumi.cz](/nabidky/manumi) (cashback 2,5 %):** Přes 20 000 malířských potřeb a *malování podle čísel* na Artmie, papírové tvoření na Davoně, nebo korálkování, pryskyřice a svíčky na Manumi.
+- **[Luxusni-pera.cz](/nabidky/luxusni-pera) (cashback 6,5 % + kód \`TNX50TYB5\` -2 %):** Značková pera Parker, Waterman či Lamy a diáře na rok 2027 s dopravou zdarma nad 1 500 Kč a **6,5 % cashbackem**.
+- **[SEVT.cz](/nabidky/sevt) (cashback 2 %):** Diáře, plánovače, výtvarné kufříky i učební hry s dopravou zdarma nad 1 500 Kč (do 31. 12. 2026).
+
+---
+
+## 4. Zážitky, vstupenky a kultura pod stromeček (cashback až 12 %)
+
+Nechcete dávat další předměty do přeplněných skříní? Zážitkový poukaz nebo vstupenka na společný výlet šetří místo a má jistou radost.
+
+- **[vstupenky.MuseumofBricks.cz](/nabidky/vstupenky-museumofbricks) (cashback 12 % + kód \`PARTNER30\` -30 %):** Největší soukromá sbírka LEGO® na světě zapsaná v Guinnessově knize rekordů (Praha, Poděbrady, Špindlerův Mlýn, Kutná Hora, Hatě u Znojma). S kódem **\`PARTNER30\`** (do 31. 1. 2027) ušetříte **30 % na vstupném** a ZISKLY vám navíc vrátí **12 % cashback**.
+- **[SkveleCesko.cz](/nabidky/skvelecesko) (cashback 4 % + kód \`CESKO100\` -100 Kč):** Přes 4 000 aktivit po celé ČR — únikové hry, wellness, bowling i rodinná centra. Do **31. prosince 2026** získáte s kódem **\`CESKO100\`** slevu **100 Kč nad 500 Kč**.
+- **[FirmaNaZážitky.cz](/nabidky/firmanazazitky) (cashback 2,5 %):** Zážitky Allegria od večeří pro dva po jízdu v rallye speciálu či let balónem. V prosinci běží akce *Vzpoura cen* (do 20. 12.) a *Adventní kalendář* (do 24. 12.).
+- **[DVD-premiery.cz](/nabidky/dvd-premiery) (cashback 2,5 %):** Sběratelské Blu-ray edice, filmové dárky a klasické vinylové desky.
+
+---
+
+## Přehled platných prosincových kódů a akcí (k 13. 12. 2026)
+
+Všechny kódy v tabulce jsou oficiální partnerské akce ze ZISKLY.cz, takže se **sčítají s 50/50 cashbackem** (další obchody najdete v přehledu [Vánoční slevové kódy prosinec 2026](/blog/vanocni-slevove-kody-prosinec-2026-cashback)):
+
+| E-shop | Kód / prosincová akce | Výše slevy | Platnost do | Cashback na ZISKLY |
+| :--- | :--- | :--- | :--- | :--- |
+| **Museum of Bricks – vstupenky** | \`PARTNER30\` | **30 % sleva** na vstupenky | 31. 1. 2027 | **+ 12 %** |
+| **Craftiry.cz** | \`KOMBUCHA17\` | **17 % sleva** na výrobní sadu | 20. 12. 2026 | **+ 5,5 %** |
+| **Gamesporium.com** | \`WINTERSALE\` | **15 % sleva** na hry a karty | 24. 12. 2026 | **+ 2,45 %** |
+| **SkveleCesko.cz** | \`CESKO100\` | **100 Kč sleva** nad 500 Kč | 31. 12. 2026 | **+ 4 %** |
+| **Audioteka.cz** | \`AFFSLEVA5\` | **5 % sleva** na nezlevněné | 31. 12. 2026 | **+ až 5 %** |
+| **Luxusni-pera.cz** | \`TNX50TYB5\` | **2 % sleva** na vše | dlouhodobě | **+ 6,5 %** |
+| **Aladine.cz** | *Totální výprodej* (bez kódu) | **až 50 % sleva** na tvoření | 31. 12. 2026 | **+ 5 %** |
+| **Najáda.games CZ** | *Herní dárky na Vánoce* | **až 20 % sleva** | 24. 12. 2026 | **+ až 0,5 %** |
+
+---
+
+## 5 pravidel pro včasné doručení a připsání cashbacku
+
+1. **Skladové tituly objednejte do 17.–18. prosince:** Dnes je **13. prosince 2026** — u zboží skladem v českých e-shopech máte bezpečné okno do středy či čtvrtka, ideálně s doručením do výdejního boxu.
+2. **Fotoknihy neodkládejte:** Personalizované fotoknihy na Colorland.cz potřebují čas na výrobu a vazbu, proto objednávku odešlete nejlépe do 14.–15. prosince.
+3. **Dodržte čistý proklik:** Přihlaste se na ZISKLY.cz, vypněte AdBlock, klikněte do e-shopu ze seznamu [ověřených nabídek](/nabidky), povolte cookies a nákup dokončete ve stejném okně.
+4. **Nepoužívejte cizí kupóny:** Neoficiální kód z náhodného kupónového webu může cashback zrušit.
+5. **Hledáte drobnosti pod 500 Kč?** Mrkněte na výběr [Vánoční dárky do 500 Kč a do 1 000 Kč](/blog/vanocni-darky-do-500-a-1000-kc-2026-cashback) nebo na [Srovnání nejlepších cashback e-shopů na vánoční dárky 2026](/blog/srovnani-nejlepsich-cashback-eshopu-na-vanocni-darky-2026).
+
+---
+
+## Často kladené otázky
+
+### Kde získám nejvyšší cashback na knihy pod stromeček v roce 2026?
+Nejvyšší sazbu mezi knižními obchody nabízí online antikvariát **Restorio.cz (7,5 %)**, mezi klasickými knihkupectvími vedou **KnihyDobrovsky.cz (až 5 %)**, nakladatelství **Grada.cz (4,5 %)** a **Martinus.cz (3,5 %)**. U audioknih pak vede **Audioteka.cz (až 5 %)** s kódem **\`AFFSLEVA5\`**.
+
+### Lze u knihkupectví a herních obchodů kombinovat slevový kód a cashback?
+Ano, u všech oficiálních partnerských kódů z karty nabídky na ZISKLY.cz — například \`AFFSLEVA5\` (Audioteka.cz), \`WINTERSALE\` (Gamesporium.com), \`KOMBUCHA17\` (Craftiry.cz), \`CESKO100\` (SkveleCesko.cz) nebo \`PARTNER30\` (Museum of Bricks). Cashback se následně počítá z ceny bez DPH a dopravy po slevě.
+
+### Do kdy objednat tištěné knihy, deskovky a fotoknihy do Vánoc 2026?
+Knihy, deskové hry a stavebnice skladem objednejte nejpozději **16.–18. prosince 2026**. Fotoknihy a fotokalendáře s vlastními snímky odešlete do **14.–15. prosince**. Digitální audioknihy, herní klíče a e-poukazy na zážitky stihnete klidně až **24. prosince**.
+
+### Platí cashback i na použité knihy nebo digitální audioknihy?
+Ano. Na **Restorio.cz** dostanete **7,5 % cashback** na prověřené knihy z druhé ruky a na **Audioteka.cz** či **Supraphonline.cz** získáte odměnu i za digitální nákup ke stažení (pokud neplatíte dárkovým poukazem třetí strany).
+
+### Co se stane s cashbackem při povánoční výměně knihy nebo deskové hry?
+Pokud neporušenou knihu nebo zafóliovanou hru vyměníte v obchodě v rámci původní objednávky, většina partnerů provizi pouze upraví. Při úplném vrácení zboží se čekající cashback za vrácenou položku stornuje.
+
+### Kdy si budu moct cashback z vánočních nákupů vyplatit?
+Nákup se v peněžence ZISKLY zobrazí jako čekající za **30 minut až 48 hodin**. Po uplynutí lhůty pro vrácení zboží a schválení e-shopem (obvykle 30–60 dnů) si odměnu zdarma vyplatíte na bankovní účet.`,
+  },
 ];
