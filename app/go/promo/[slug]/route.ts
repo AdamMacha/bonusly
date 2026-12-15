@@ -16,6 +16,8 @@ import {
   appendEspolupraceTracking,
   isDognetUrl,
   appendDognetTracking,
+  isAffiliatePortUrl,
+  appendAffiliatePortTracking,
 } from "@/lib/affiliate";
 
 export async function GET(
@@ -104,6 +106,11 @@ export async function GET(
     });
   } else if (isDognetUrl(targetUrl, promo.offer.partnerNetwork)) {
     targetUrl = appendDognetTracking(targetUrl, {
+      userId: promo.offer.cashbackAllowed ? userId : null,
+      clickId,
+    });
+  } else if (isAffiliatePortUrl(targetUrl, promo.offer.partnerNetwork)) {
+    targetUrl = appendAffiliatePortTracking(targetUrl, {
       userId: promo.offer.cashbackAllowed ? userId : null,
       clickId,
     });

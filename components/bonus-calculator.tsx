@@ -310,12 +310,12 @@ export function BonusCalculator() {
             </div>
           </div>
 
-          {/* 50/50 Cashback Yearly Slider */}
+          {/* Cashback Yearly Slider */}
           <div className="rounded-2xl border-2 border-amber-200/90 bg-amber-50/40 p-5">
             <div className="flex flex-wrap items-start justify-between gap-2 mb-3">
               <div>
                 <span className="inline-flex items-center gap-1 rounded-full bg-amber-100 px-2.5 py-0.5 text-[11px] font-bold text-amber-900 mb-1.5">
-                  <span aria-hidden="true">💰</span> Novinka · Cashback 50/50 z 330+ e-shopů
+                  <span aria-hidden="true">💰</span> Novinka · Cashback ze stovek e-shopů
                 </span>
                 <label htmlFor="cashback-spend-slider" className="font-bold text-navy text-sm sm:text-base block">
                   Roční cashback z vašich běžných online nákupů
@@ -375,7 +375,7 @@ export function BonusCalculator() {
                 href="/jak-funguje-cashback"
                 className="text-xs font-semibold text-amber-900 hover:underline underline-offset-2"
               >
-                Jak cashback 50/50 funguje →
+                Jak cashback funguje →
               </Link>
             </div>
           </div>
@@ -492,7 +492,7 @@ export function BonusCalculator() {
                         </span>
                       </div>
                       <p className="text-[11px] text-slate-300 leading-snug">
-                        Přihlaste se před nákupem v 200+ e-shopech a získejte 50 % z naší provize zpět na účet.
+                        Přihlaste se před nákupem v partnerských e-shopech a získejte peníze z každého nákupu zpět na účet.
                       </p>
                       <div className="flex flex-wrap items-center gap-2 pt-0.5">
                         <Link

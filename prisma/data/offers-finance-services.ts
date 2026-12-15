@@ -512,22 +512,43 @@ E-shopy, restaurace, kavárny, služby a rostoucí OSVČ s prokazatelnou histori
     name: "Raiffeisenbank Kreditní karta STYLE",
     categorySlug: "banky",
     shortDescription:
-      "Nákupní kreditní karta STYLE na první rok zcela zdarma s cashbackem, slevami za nákupy a bezúročným obdobím až 55 dní.",
+      "Nákupní kreditní karta STYLE na první rok zdarma s automatickým 1 % cashbackem z každé platby (až 1 800 Kč/rok), pojištěním KOMFORT a až 55 dny bez úroků.",
     description: `
-**Kreditní karta STYLE od Raiffeisenbank** promění vaše každodenní nákupy v pravidelné úspory. V rámci aktuální akce platné **do 31. 12. 2026** získáte vedení karty **na celý první rok zdarma** a zároveň můžete čerpat cashback, věrnostní slevy u partnerů a bezpečné placení na internetu či v zahraničí.
+**Kreditní karta STYLE od Raiffeisenbank** promění vaše každodenní placení v obchodě i na internetu v pravidelnou finanční odměnu. Za každou provedenou bezhotovostní platbu totiž získáte **1 % cashback zpět** (až **150 Kč měsíčně**, tedy až **1 800 Kč ročně**) přímo na svůj účet — a při sjednání v aktuální akci **do 31. 12. 2026** máte navíc vedení karty **na celý první rok zdarma**.
 
-### Proč se kreditní karta STYLE vyplatí?
-- **První rok vedení zdarma (akce do 31. 12. 2026):** Vyzkoušejte všechny výhody bez měsíčního poplatku.
-- **Cashback a odměny z nákupů:** Peníze zpět a slevy v programu RB Club u desítek obchodníků.
-- **Bezúročné období až 55 dní:** Pokud vyčerpanou částku splatíte včas (ideálně automatickým 100% inkasem), neplatíte ani korunu na úrocích.
-- **Ideální na cestování:** Skvělá pro rezervace hotelů a půjčoven aut v zahraničí, kde debetní karty často nefungují.
+### 1 % cashback z každé platby: Kolik vám karta vydělá?
+Na rozdíl od jednorázových slevových kupónů funguje cashback u karty STYLE **automaticky při každém nákupu** kartou (v kamenných obchodech, supermarketech, na čerpacích stanicích i v e-shopech doma i v zahraničí):
+- **Výše odměny:** **1 % zpět** z každé bezhotovostní transakce.
+- **Měsíční a roční limit:** Až **150 Kč za zúčtovací období** (odpovídá měsíční útratě 15 000 Kč), což dělá až **1 800 Kč ročně**.
+- **Výplata nebo karta zdarma i v dalších letech:** Nasbírané odměny si můžete převést jako reálné peníze na běžný či spořicí účet u Raiffeisenbank (v násobcích 250 Kč), nebo za **500 Kč v odměnách** předplatit vedení karty na celý další rok (standardní poplatek je 50 Kč měsíčně / 600 Kč ročně). Díky tomu můžete kartu držet fakticky zadarmo a ještě vydělat až 1 300 Kč ročně navíc.
 
-*Upozornění: Kreditní karta je úvěrový produkt — pro maximální výhodnost doporučujeme nastavit automatické 100% splácení v bezúročném období.*
+### Přehled všech výhod kreditní karty STYLE
+| Parametr / Benefit | Kreditní karta STYLE (Raiffeisenbank) |
+| :--- | :--- |
+| **Cashback z každé platby** | **1 % zpět** (max. 150 Kč/měsíc, až **1 800 Kč/rok**) |
+| **Vedení karty** | **1. rok zdarma** (akce do 31. 12. 2026), poté 50 Kč/měs. (lze uhradit z odměn) |
+| **Bezúročné období** | **Až 55 dní** na veškeré bezhotovostní nákupy |
+| **Úvěrový limit** | **10 000 až 500 000 Kč** dle bonity |
+| **Pojištění KOMFORT v ceně** | Prodloužená záruka na spotřebiče a elektroniku **+1 rok**, ochrana věcí a nákupů |
+| **Zdraví & Asistence** | Online lékař **uLékaře.cz 24/7** zdarma + **Mastercard Asistent 24/7** |
+| **Další benefity** | Slevy **RB Club**, zážitky **Priceless**, zvýhodněné letištní salonky, **Apple Pay & Google Pay** |
+
+### Extra výhody navíc v ceně karty
+- **Balíček pojištění KOMFORT zdarma:** Chrání vaše osobní věci i zakoupené zboží a automaticky **prodlužuje záruku spotřebičů a elektroniky o 1 rok** nad zákonnou lhůtu.
+- **Slevový program RB Club a Priceless:** Okamžité slevy u stovek českých obchodníků a přístup k exkluzivním zážitkům Mastercard Priceless.
+- **Online lékařská poradna uLékaře.cz a Mastercard Asistent 24/7:** Nonstop konzultace s lékařem i telefonická pomoc se zajištěním řemeslníka či služeb.
+- **Bezúročné období až 55 dní:** Při nastavení **100% automatického inkasa** se vyčerpaná částka vždy splatí včas a vy neplatíte ani korunu na úrocích.
+- **Chytrý cestovní parťák:** Bezproblémová blokace depozitů v autopůjčovnách a hotelech po celém světě + splátkové programy pro větší výdaje.
+
+### Kombinace s Chytrým účtem až za 4 800 Kč
+Pokud ještě nejste klientem Raiffeisenbank, můžete kartu STYLE skvěle zkombinovat se založením [Raiffeisenbank Chytrého účtu](/nabidky/raiffeisenbank) s odměnou až **3 000 Kč**. Podrobný rozbor všech výhod i výpočtů najdete v našem článku [Cashback 1 % s kreditní kartou Raiffeisenbank STYLE: Jak získat až 1 800 Kč ročně](/blog/raiffeisenbank-kreditni-karta-style-cashback-1-procento).
+
+*Upozornění: Kreditní karta je úvěrový produkt — pro zachování 0% úroku vždy využívejte pouze bezhotovostní platby a nastavte si automatické 100% splácení v bezúročném období.*
     `.trim(),
     logo: "/logos/raiffeisenbank.png",
-    bonus: "Kreditní karta STYLE na 1 rok zdarma (do 31. 12. 2026)",
+    bonus: "1 % cashback z každé platby (až 1 800 Kč/rok) + 1. rok zdarma",
     bonusDescription:
-      "Vedení nákupní kreditní karty STYLE na první rok za 0 Kč + cashback a slevy v programu RB Club.",
+      "Získáte 1 % zpět z každé bezhotovostní platby (až 150 Kč/měs., tj. až 1 800 Kč ročně), vedení karty na 1. rok zdarma (do 31. 12. 2026) a balíček pojištění KOMFORT.",
     ctaLabel: "Požádat o kreditku STYLE na rok zdarma",
     requirements: [
       "Věk minimálně 18 let a pravidelný doložitelný příjem",
@@ -535,51 +556,62 @@ E-shopy, restaurace, kavárny, služby a rostoucí OSVČ s prokazatelnou histori
       "Schválení a aktivace kreditní karty Raiffeisenbank",
     ],
     pros: [
-      "První rok vedení kreditní karty STYLE zcela zdarma (do 31. 12. 2026)",
-      "Cashback a atraktivní slevy u partnerů v programu RB Club",
-      "Bezúročné období až 55 dní pro nákupy bez úroků",
-      "Bezproblémové blokace depozitů v autopůjčovnách a hotelech po celém světě",
+      "1 % cashback z každé provedené platby kartou (až 150 Kč měsíčně / 1 800 Kč ročně)",
+      "První rok vedení kreditní karty STYLE zcela zdarma (akce do 31. 12. 2026); od 2. roku lze poplatek pokrýt z odměn",
+      "Bezúročné období až 55 dní a úvěrový limit od 10 000 Kč až do 500 000 Kč",
+      "Balíček pojištění KOMFORT v ceně (prodloužená záruka +1 rok, ochrana osobních věcí a nákupů)",
+      "Slevy RB Club, bezplatná poradna uLékaře.cz 24/7, Mastercard Asistent 24/7 a program Priceless",
     ],
     cons: [
-      "Při nesplacení v bezúročném období naskakují vysoké kreditní úroky",
-      "Výběry hotovosti z bankomatu kreditní kartou se úročí ihned",
+      "Při nesplacení celé částky v bezúročném období naskakují kreditní úroky (cca 23,99 % p.a.)",
+      "Výběry hotovosti z bankomatu a převody z karty se úročí ihned bez bezúročného období",
     ],
     referralUrl: "https://ehub.cz/system/scripts/click.php?a_aid=2eb84bd5&a_bid=86a048b9",
     affiliateUrl: "https://ehub.cz/system/scripts/click.php?a_aid=2eb84bd5&a_bid=86a048b9",
     trackingSlug: "raiffeisenbank-kreditni-karta",
     partnerNetwork: "ehub",
     rewardAmount: null, // Zákaz cashbacku dle podmínek programu!
-    rating: 4.7,
+    rating: 4.8,
     featured: false,
     active: true,
     verified: true,
-    seoTitle: "RB kreditní karta STYLE: 1 rok zdarma (2026)",
+    seoTitle: "RB kreditní karta STYLE: 1 % cashback + 1 rok zdarma",
     seoDescription:
-      "Získejte kreditní kartu STYLE od Raiffeisenbank na první rok zdarma (do 31. 12. 2026). Cashback, slevy RB Club a až 55 dní bez úroků.",
+      "Kreditní karta Raiffeisenbank STYLE vrací 1 % cashback z každé platby (až 1 800 Kč ročně) a 1. rok je zdarma (do 31. 12. 2026). Pojištění KOMFORT a 55 dní bez úroků.",
     faq: [
       {
-        question: "Jak dlouho platí akce na kreditní kartu STYLE na rok zdarma?",
+        question: "Jak funguje 1 % cashback u kreditní karty Raiffeisenbank STYLE?",
         answer:
-          "Akční nabídka vedení kreditní karty STYLE na první rok zdarma platí při sjednání do 31. 12. 2026.",
+          "Z každé bezhotovostní platby kartou v obchodě i na internetu získáte automaticky 1 % zpět, maximálně 150 Kč za zúčtovací období (tj. až 1 800 Kč ročně). Odměny si můžete nechat vyplatit na účet u Raiffeisenbank (od 250 Kč), nebo za 500 Kč v odměnách uhradit vedení karty na celý další rok.",
       },
       {
-        question: "Jak s kreditní kartou nezaplatit ani korunu na úrocích?",
+        question: "Jak dlouho platí akce na kreditní kartu STYLE na rok zdarma a kolik stojí poté?",
         answer:
-          "Stačí využívat kartu jen na bezhotovostní platby a nastavit si 100% automatické splacení vyčerpané částky v rámci bezúročného období (až 55 dní).",
+          "Akční nabídka vedení kreditní karty STYLE na první rok zdarma platí při sjednání do 31. 12. 2026. Od druhého roku činí standardní měsíční poplatek 50 Kč (600 Kč ročně), ale z nasbíraného 1% cashbacku si můžete předplatit celý rok vedení karty jen za 500 Kč v odměnách.",
       },
       {
-        question: "Mohu kartu přidat do Apple Pay a Google Pay?",
+        question: "Jak s kreditní kartou STYLE nezaplatit ani korunu na úrocích?",
         answer:
-          "Ano, kreditní karta STYLE plně podporuje bezkontaktní placení mobilem přes Apple Pay i Google Pay.",
+          "Stačí kartu používat výhradně na bezhotovostní platby (ne na výběry hotovosti z bankomatu) a v internetovém bankovnictví si zapnout 100% automatické inkaso v rámci bezúročného období (až 55 dní).",
+      },
+      {
+        question: "Jaké další výhody a pojištění jsou v ceně karty STYLE?",
+        answer:
+          "Karta zahrnuje balíček pojištění KOMFORT (prodloužení záruky na spotřebiče a elektroniku o 1 rok, ochrana osobních věcí a nákupu), bezplatnou lékařskou poradnu uLékaře.cz 24/7, službu Mastercard Asistent 24/7, slevy RB Club, program Priceless a podporu Apple Pay i Google Pay.",
+      },
+      {
+        question: "Mohu kartu STYLE kombinovat s Chytrým účtem Raiffeisenbank?",
+        answer:
+          "Ano. Pokud ještě nejste klientem Raiffeisenbank, můžete si nejprve založit Chytrý účet s bonusem až 3 000 Kč za aktivní placení a kartu STYLE využívat k maximalizaci každodenního cashbacku 1 % z nákupů.",
       },
     ],
     promos: [
       {
         trackingSlug: "rb-kreditka-style-zdarma",
-        title: "Kreditní karta STYLE na první rok zdarma",
+        title: "Kreditní karta STYLE na 1. rok zdarma + 1 % cashback",
         description:
-          "Sjednejte si nákupní kreditní kartu STYLE od Raiffeisenbank online s vedením na 12 měsíců zdarma a získejte slevy za nákupy.",
-        badge: "1 rok zdarma",
+          "Sjednejte si nákupní kreditní kartu STYLE od Raiffeisenbank online s vedením na 12 měsíců zdarma a získejte 1 % cashback z každé platby (až 1 800 Kč ročně).",
+        badge: "1 % cashback + 1 rok zdarma",
         validUntil: "2026-12-31",
         affiliateUrl: "https://ehub.cz/system/scripts/click.php?a_aid=2eb84bd5&a_bid=86a048b9",
         order: 1,

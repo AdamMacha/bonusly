@@ -10,16 +10,16 @@ export const revalidate = 86400;
 const canonical = buildCanonical("/jak-funguje-cashback");
 
 export const metadata: Metadata = {
-  title: "Jak funguje cashback 50/50 na ZISKLY (návod 2026)",
+  title: "Jak funguje cashback na ZISKLY (návod 2026)",
   description:
-    "Získejte zpět 50 % z naší partnerské provize u více než 400 českých e-shopů. Přehledný návod, jak cashback aktivovat, jak nepřijít o odměnu a jak probíhá výplata.",
+    "Získejte peníze zpět z každého nákupu u více než 880 českých i zahraničních e-shopů. Přehledný návod, jak cashback aktivovat, jak nepřijít o odměnu a jak probíhá výplata.",
   alternates: { canonical },
   openGraph: {
     type: "website",
     url: canonical,
-    title: "Jak funguje cashback 50/50 na ZISKLY | ZISKLY",
+    title: "Jak funguje cashback na ZISKLY | ZISKLY",
     description:
-      "Transparentní model 50/50: polovinu provize z každého vašeho nákupu u 700+ e-shopů vracíme přímo do vaší ZISKLY peněženky.",
+      "Získejte peníze zpět z online nákupů u více než 880 ověřených e-shopů přímo do vaší ZISKLY peněženky.",
     images: [{ url: `${getBaseUrl()}/opengraph-image`, width: 1200, height: 630 }],
   },
 };
@@ -28,7 +28,7 @@ const cashbackFaqs = [
   {
     question: "Kolik přesně dostanu z nákupu zpět?",
     answer:
-      "Na ZISKLY používáme férový model 50/50 — přesně 50 % z čisté partnerské provize, kterou nám e-shop za váš nákup vyplatí, připisujeme rovnou do vaší ZISKLY peněženky. Orientační procento nebo částku v Kč vidíte vždy přímo u nabídky (např. Cashback 4 % nebo Cashback až 500 Kč).",
+      "Výši cashbacku (v procentech z hodnoty objednávky bez DPH a dopravy nebo jako pevnou částku v Kč) vidíte vždy přehledně přímo u každého obchodu — například Cashback 4 %, Cashback až 10 % nebo Cashback až 500 Kč. Celou uvedenou odměnu po schválení nákupu partnerem připíšeme do vaší ZISKLY peněženky.",
   },
   {
     question: "Za jak dlouho uvidím transakci v peněžence?",
@@ -48,7 +48,7 @@ const cashbackFaqs = [
   {
     question: "Můžu kombinovat cashback se slevovým kódem?",
     answer:
-      "Slevové kódy uvedené přímo na ZISKLY můžete u většiny e-shopů bez problémů použít. Použití cizího (nepartnerského) kódu z jiného portálu, newsletteru nebo influencer kampaně ale může způsobit, že e-shop provizi nepřipíše, případně sníží cashback sazbu podle podmínek programu.",
+      "Slevové kódy uvedené přímo na ZISKLY můžete u většiny e-shopů bez problémů použít. Použití cizího (nepartnerského) kódu z jiného portálu, newsletteru nebo influencer kampaně ale může způsobit, že e-shop cashback nepřipíše, případně sníží jeho sazbu podle podmínek programu.",
   },
   {
     question: "Jak funguje vstupní bonus +50 Kč a odměna +100 Kč za doporučení kamaráda?",
@@ -71,7 +71,7 @@ export default function JakFungujeCashbackPage() {
         data={{
           "@context": "https://schema.org",
           "@type": "WebPage",
-          name: "Jak funguje cashback 50/50 na ZISKLY",
+          name: "Jak funguje cashback na ZISKLY",
           url: canonical,
           inLanguage: "cs-CZ",
           publisher: {
@@ -103,18 +103,18 @@ export default function JakFungujeCashbackPage() {
         }}
       />
 
-      <Breadcrumbs items={[{ label: "Jak funguje cashback 50/50" }]} />
+      <Breadcrumbs items={[{ label: "Jak funguje cashback" }]} />
 
       <header className="mb-10">
         <span className="inline-flex items-center gap-1.5 rounded-full bg-navy px-3.5 py-1 text-xs font-bold text-amber-300 mb-3 shadow-xs">
-          <span aria-hidden="true">💰</span> Férový model 50/50 · +50 Kč vstupní bonus · výplata od 250 Kč
+          <span aria-hidden="true">💰</span> Cashback u 880+ e-shopů · +50 Kč vstupní bonus · výplata od 250 Kč
         </span>
         <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-navy tracking-tight">
           Jak funguje cashback na ZISKLY
         </h1>
         <p className="mt-3 text-base sm:text-lg text-slate-600 leading-relaxed max-w-3xl">
-          Když nakoupíte v partnerském e-shopu přes náš odkaz, získá ZISKLY od obchodu provizi za doporučení.{" "}
-          <strong className="text-navy">Přesně 50 % z této provize vracíme zpět vám</strong> do vaší ZISKLY peněženky — bez skrytých poplatků a bez navýšení ceny nákupu.
+          Stačí před nákupem přejít do partnerského e-shopu přes náš odkaz a{" "}
+          <strong className="text-navy">z každého nákupu vám vrátíme peníze zpět</strong> přímo do vaší ZISKLY peněženky — zcela zdarma, bez skrytých poplatků a bez navýšení ceny zboží.
         </p>
       </header>
 
@@ -133,7 +133,7 @@ export default function JakFungujeCashbackPage() {
             {
               step: "2",
               title: "Prokliknete se k e-shopu s cashbackem",
-              text: "Vyberte si v katalogu některý ze 700+ obchodů označených zlatým štítkem 💰 Cashback (např. Allegro, Dyson, Vivantis, Lékárna.cz, eObuv, Douglas) a klikněte na zelené tlačítko.",
+              text: "Vyberte si v katalogu některý z 880+ obchodů označených zlatým štítkem 💰 Cashback (např. Samsung, Adidas, LEGO, Allegro, Dyson, Vivantis, Lékárna.cz, eObuv) a klikněte na zelené tlačítko.",
             },
             {
               step: "3",
@@ -142,7 +142,7 @@ export default function JakFungujeCashbackPage() {
             },
             {
               step: "4",
-              title: "Připíšeme 50 % provize a vyplatíme na účet",
+              title: "Připíšeme cashback a vyplatíme na účet",
               text: "Po schválení objednávky e-shopem se odměna uvolní ve vaší ZISKLY peněžence a můžete si ji zdarma poslat na svůj bankovní účet.",
             },
           ].map((item) => (
@@ -193,7 +193,7 @@ export default function JakFungujeCashbackPage() {
           <li className="flex items-start gap-2.5">
             <span className="font-bold text-amber-700 shrink-0">✓</span>
             <span>
-              <strong>Nepoužívejte cizí slevové kódy mimo ZISKLY</strong> — u řady obchodů může externí kupón zrušit nárok na cashback provizi.
+              <strong>Nepoužívejte cizí slevové kódy mimo ZISKLY</strong> — u řady obchodů může externí kupón zrušit nárok na cashback.
             </span>
           </li>
           <li className="flex items-start gap-2.5">
@@ -212,7 +212,7 @@ export default function JakFungujeCashbackPage() {
             Připraveni dostávat peníze zpět z každého nákupu?
           </h2>
           <p className="mt-1.5 text-sm text-slate-300">
-            Přihlášení trvá 15 sekund a je navždy zdarma. Vyberte si z více než 700 ověřených e-shopů.
+            Přihlášení trvá 15 sekund a je navždy zdarma. Vyberte si z více než 880 ověřených e-shopů.
           </p>
         </div>
         <div className="flex flex-wrap gap-3 shrink-0">

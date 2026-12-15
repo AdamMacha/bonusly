@@ -114,7 +114,7 @@ export async function sendWelcomeActionPlanEmail({
                 <tr>
                   <td style="padding:18px 20px;">
                     <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.6px;color:#15803d;">
-                      Krok 3 · Vánoční nákupy s cashbackem (50/50)
+                      Krok 3 · Vánoční nákupy s cashbackem
                     </div>
                     <div style="margin-top:4px;font-size:17px;font-weight:800;color:#0b1220;">
                       AliExpress (až 3,5 %), BAMBULE (5 %) &amp; Vivantis (až 5,5 %)

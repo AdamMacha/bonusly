@@ -5,7 +5,7 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   experimental: {
     staticGenerationRetryCount: 3,
-    staticGenerationMaxConcurrency: 2,
+    staticGenerationMaxConcurrency: 4,
     staticGenerationMinPagesPerWorker: 50,
   },
   images: {

@@ -513,7 +513,7 @@ export default async function DashboardPage() {
             <span className="text-xl font-bold text-slate-500">Kč</span>
           </p>
           <p className="mt-2 text-xs text-slate-500">
-            Provize čekající na potvrzení partnerem (obvykle 14–30 dní) + čekající bonusy.
+            Cashback čekající na potvrzení partnerem (obvykle 14–30 dní) + čekající bonusy.
           </p>
         </div>
 

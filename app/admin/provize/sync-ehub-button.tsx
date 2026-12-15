@@ -6,6 +6,7 @@ import {
   triggerCjSync,
   triggerEspolupraceSync,
   triggerDognetSync,
+  triggerAffiliatePortSync,
   triggerCouponSync,
 } from "@/lib/actions/admin-wallet";
 
@@ -14,6 +15,7 @@ interface SyncButtonsProps {
   cjConfigured?: boolean;
   espolupraceConfigured?: boolean;
   dognetConfigured?: boolean;
+  affiliatePortConfigured?: boolean;
 }
 
 export function SyncEhubButton({
@@ -21,13 +23,14 @@ export function SyncEhubButton({
   cjConfigured = false,
   espolupraceConfigured = false,
   dognetConfigured = false,
+  affiliatePortConfigured = false,
 }: SyncButtonsProps) {
   const [isPending, startTransition] = useTransition();
   const [activeNetwork, setActiveNetwork] = useState<string | null>(null);
   const [feedback, setFeedback] = useState<{ ok: boolean; text: string } | null>(null);
 
   const runSync = (
-    network: "ehub" | "cj" | "espoluprace" | "dognet" | "coupons",
+    network: "ehub" | "cj" | "espoluprace" | "dognet" | "affiliateport" | "coupons",
     fn: () => Promise<{ success: boolean; message: string }>
   ) => {
     setFeedback(null);
@@ -103,6 +106,25 @@ export function SyncEhubButton({
 
         <button
           type="button"
+          onClick={() => runSync("affiliateport", () => triggerAffiliatePortSync(90))}
+          disabled={isPending || !affiliatePortConfigured}
+          title={
+            affiliatePortConfigured
+              ? "Stáhnout konverze z AffiliatePort.eu (Scaleo API)"
+              : "Přidejte AFFILIATEPORT_API_KEY do Vercel env"
+          }
+          className="inline-flex items-center gap-1.5 rounded-xl border border-indigo-300 bg-indigo-50 px-3.5 py-2 text-xs font-bold text-indigo-900 hover:bg-indigo-100 transition-colors disabled:opacity-45 cursor-pointer shadow-xs"
+        >
+          <span>{isPending && activeNetwork === "affiliateport" ? "⏳" : "🔄"}</span>
+          <span>
+            {isPending && activeNetwork === "affiliateport"
+              ? "Sync AffiliatePort..."
+              : "Sync AffiliatePort"}
+          </span>
+        </button>
+
+        <button
+          type="button"
           onClick={() => runSync("coupons", () => triggerCouponSync())}
           disabled={isPending || (!configured && !cjConfigured && !dognetConfigured)}
           title="Stáhnout aktuální slevové kódy a promo akce z eHUB, CJ.com a Dognet API"
@@ -117,7 +139,11 @@ export function SyncEhubButton({
         </button>
       </div>
 
-      {(!configured || !cjConfigured || !espolupraceConfigured || !dognetConfigured) && (
+      {(!configured ||
+        !cjConfigured ||
+        !espolupraceConfigured ||
+        !dognetConfigured ||
+        !affiliatePortConfigured) && (
         <p className="text-[11px] text-slate-500 text-right">
           Chybějící env klíče:{" "}
           {[
@@ -125,6 +151,7 @@ export function SyncEhubButton({
             !cjConfigured && "CJ_PERSONAL_ACCESS_TOKEN",
             !espolupraceConfigured && "ESPOLUPRACE_API_KEY",
             !dognetConfigured && "DOGNET_EMAIL/PASSWORD",
+            !affiliatePortConfigured && "AFFILIATEPORT_API_KEY",
           ]
             .filter(Boolean)
             .join(", ")}

@@ -4,6 +4,7 @@ import { syncEhubTransactions } from "@/lib/ehub-api";
 import { syncCjTransactions } from "@/lib/cj-api";
 import { syncEspolupraceTransactions } from "@/lib/espoluprace-api";
 import { syncDognetTransactions } from "@/lib/dognet-api";
+import { syncAffiliatePortTransactions } from "@/lib/affiliateport-api";
 import { syncAllCoupons } from "@/lib/coupon-sync";
 
 export const dynamic = "force-dynamic";
@@ -37,6 +38,10 @@ export async function GET(request: NextRequest) {
       ? await syncDognetTransactions({ trigger: "cron", lookbackDays: 90 })
       : { skipped: true, reason: "DOGNET_EMAIL/DOGNET_PASSWORD not configured" };
 
+  const affiliateport = process.env.AFFILIATEPORT_API_KEY?.trim()
+    ? await syncAffiliatePortTransactions({ trigger: "cron", lookbackDays: 90 })
+    : { skipped: true, reason: "AFFILIATEPORT_API_KEY not configured" };
+
   const coupons = await syncAllCoupons({ trigger: "cron" });
 
   const changed =
@@ -46,7 +51,9 @@ export async function GET(request: NextRequest) {
     ("createdCount" in espoluprace &&
       (espoluprace.createdCount > 0 || espoluprace.updatedCount > 0)) ||
     ("createdCount" in dognet &&
-      (dognet.createdCount > 0 || dognet.updatedCount > 0));
+      (dognet.createdCount > 0 || dognet.updatedCount > 0)) ||
+    ("createdCount" in affiliateport &&
+      (affiliateport.createdCount > 0 || affiliateport.updatedCount > 0));
 
   const couponsChanged =
     coupons.ehub.createdCount > 0 ||
@@ -79,6 +86,7 @@ export async function GET(request: NextRequest) {
       cj,
       espoluprace,
       dognet,
+      affiliateport,
       coupons,
     },
     { status: ehub.success ? 200 : 500 }

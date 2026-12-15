@@ -25,7 +25,7 @@ export const CJ_BATCH3_OFFERS = [
       "Nepoužívat neaffiliate slevové kódy (u cizích kódů partner provizi nepřiznává).",
     ],
     pros: [
-      "Cashback 1,5 % na veškeré knihy a až 5 % na vlastní nakladatelské tituly (50/50 z provize).",
+      "Cashback 1,5 % na veškeré knihy a až 5 % na vlastní nakladatelské tituly.",
       "Osobní odběr na desítkách prodejen po celé ČR i pravidelný Dobro.blešák.",
     ],
     cons: [
@@ -708,7 +708,7 @@ export const CJ_BATCH3_OFFERS = [
       "Povolit cookies (31 dní) a vypnout AdBlock.",
     ],
     pros: [
-      "Mimořádně vysoký cashback 7,5 % (50/50 z 15% provize).",
+      "Mimořádně vysoký cashback 7,5 %.",
       "Kombinovatelné s oficiálními slevovými kódy XMAS20 (-20 %) a VIP15 (-15 %).",
     ],
     cons: [

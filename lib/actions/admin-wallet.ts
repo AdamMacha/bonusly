@@ -9,6 +9,7 @@ import { normalizeEhubStatus, syncEhubTransactions } from "@/lib/ehub-api";
 import { syncCjTransactions } from "@/lib/cj-api";
 import { syncEspolupraceTransactions } from "@/lib/espoluprace-api";
 import { syncDognetTransactions } from "@/lib/dognet-api";
+import { syncAffiliatePortTransactions } from "@/lib/affiliateport-api";
 import { syncAllCoupons } from "@/lib/coupon-sync";
 import { TransactionStatus, CashoutStatus } from "@prisma/client";
 
@@ -80,6 +81,25 @@ export async function triggerDognetSync(lookbackDays = 90) {
   await requireAdminAuth();
 
   const result = await syncDognetTransactions({
+    trigger: "manual",
+    lookbackDays,
+  });
+
+  revalidatePath("/admin");
+  revalidatePath("/admin/provize");
+  revalidatePath("/admin/uzivatele");
+  revalidatePath("/dashboard");
+
+  return result;
+}
+
+/**
+ * Ruční spuštění synchronizace konverzí z AffiliatePort.eu (Scaleo API v2).
+ */
+export async function triggerAffiliatePortSync(lookbackDays = 90) {
+  await requireAdminAuth();
+
+  const result = await syncAffiliatePortTransactions({
     trigger: "manual",
     lookbackDays,
   });

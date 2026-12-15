@@ -204,6 +204,59 @@ export function appendDognetTracking(
 }
 
 /**
+ * Detekuje, zda URL patří do affiliate sítě AffiliatePort.eu (Scaleo).
+ */
+export function isAffiliatePortUrl(
+  url: string,
+  partnerNetwork?: string | null
+): boolean {
+  if (partnerNetwork?.toLowerCase() === "affiliateport") return true;
+  try {
+    const parsed = new URL(url);
+    const host = parsed.hostname.toLowerCase();
+    return (
+      host === "tracking.affiliateport.eu" ||
+      host.endsWith(".affiliateport.eu") ||
+      host === "affiliateport.eu"
+    );
+  } catch {
+    return false;
+  }
+}
+
+/**
+ * Připojí oficiální Scaleo / AffiliatePort.eu SubID parametry:
+ * `sub_id1` (uživatel pro cashback), `sub_id2` a `aff_click_id` (clickId pro analytiku, S2S postbacky a reklamace).
+ */
+export function appendAffiliatePortTracking(
+  url: string,
+  params: { userId?: string | null; clickId?: string | null }
+): string {
+  const sub1 = params.userId?.trim();
+  const cid = params.clickId?.trim();
+  if (!sub1 && !cid) return url;
+
+  try {
+    const parsed = new URL(url);
+    if (sub1) parsed.searchParams.set("sub_id1", sub1);
+    if (cid) {
+      parsed.searchParams.set("sub_id2", cid);
+      parsed.searchParams.set("aff_click_id", cid);
+    }
+    return parsed.toString();
+  } catch {
+    const parts: string[] = [];
+    if (sub1) parts.push(`sub_id1=${encodeURIComponent(sub1)}`);
+    if (cid) {
+      parts.push(`sub_id2=${encodeURIComponent(cid)}`);
+      parts.push(`aff_click_id=${encodeURIComponent(cid)}`);
+    }
+    const separator = url.includes("?") ? "&" : "?";
+    return `${url}${separator}${parts.join("&")}`;
+  }
+}
+
+/**
  * Sestaví interní přesměrovací odkaz /go/[trackingSlug].
  */
 export function getOutboundLink(trackingSlug: string): string {

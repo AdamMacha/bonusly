@@ -199,16 +199,28 @@ export default async function Home() {
 
       {/* Mobilní zobrazení inspirované přehlednými cashback aplikacemi */}
       {(() => {
-        // Kurátorovaný výběr vlajkových značek pro černobílý Hero carousel (včetně nových velkých značek z Dognetu)
+        // Kurátorovaný výběr vlajkových značek pro černobílý Hero carousel (včetně nových velkých značek z Dognetu a AffiliatePortu)
         const HERO_MARQUEE_SLUGS = [
           "allegro",
+          "samsung",
+          "adidas",
+          "lego",
           "dyson",
+          "pandora",
           "answear",
+          "teta-drogerie",
           "electrolux",
+          "sinsay",
           "lounge-by-zalando",
+          "modivo",
           "wolt-com-cs-cze",
+          "ccc",
           "lidl",
+          "lacoste",
+          "new-balance",
           "baumax",
+          "huawei",
+          "kiwi",
           "cedok",
           "bonprix",
           "raiffeisenbank",
@@ -225,6 +237,21 @@ export default async function Home() {
         const HERO_LOGO_OVERRIDES: Record<string, string> = {
           "wolt-com-cs-cze": "/logos/wolt-wordmark.svg",
           baumax: "/logos/baumax-wordmark.png",
+          samsung: "/logos/hero/samsung.png",
+          adidas: "/logos/hero/adidas.png",
+          lego: "/logos/hero/lego.png",
+          pandora: "/logos/hero/pandora.png",
+          "teta-drogerie": "/logos/hero/teta-drogerie.png",
+          sinsay: "/logos/hero/sinsay.png",
+          modivo: "/logos/hero/modivo.png",
+          ccc: "/logos/hero/ccc.png",
+          lidl: "/logos/hero/lidl.png",
+          lacoste: "/logos/hero/lacoste.png",
+          "new-balance": "/logos/hero/new-balance.png",
+          huawei: "/logos/hero/huawei.png",
+          kiwi: "/logos/hero/kiwi.png",
+          raiffeisenbank: "/logos/hero/raiffeisenbank.png",
+          revolut: "/logos/hero/revolut.svg",
         };
         const offerBySlug = new Map(allOffers.map((o) => [o.slug, o]));
         const curatedMarquee = HERO_MARQUEE_SLUGS.map((s) => offerBySlug.get(s))

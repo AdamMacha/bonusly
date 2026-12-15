@@ -161,7 +161,7 @@ export function NavbarCategoriesMenu() {
                 className="inline-flex items-center gap-1.5 rounded-full bg-navy px-3 py-1.5 text-xs font-bold text-amber-300 hover:bg-navy-light transition-colors shadow-xs"
               >
                 <span aria-hidden="true">💰</span>
-                Jak funguje cashback 50/50
+                Jak funguje cashback
               </Link>
               <Link
                 href="/nastroje"

@@ -84,7 +84,7 @@ export default async function AdminProvizePage() {
         <div>
           <h2 className="text-xl font-bold text-navy">Provize partnerů &amp; Cashback marže</h2>
           <p className="text-sm text-slate-500 mt-0.5">
-            Evidence provizí ze všech sítí (eHUB, CJ.com, eSpolupráce.cz, Dognet), automatického rozdělení ({defaultSharePct} % uživatel / {100 - defaultSharePct} % ZISKLY) a SubID trackingu (<code className="font-mono text-xs bg-slate-100 px-1 py-0.5 rounded">data1/data2</code>, <code className="font-mono text-xs bg-slate-100 px-1 py-0.5 rounded">sid</code>, <code className="font-mono text-xs bg-slate-100 px-1 py-0.5 rounded">aff_sub/aff_click_id</code>, <code className="font-mono text-xs bg-slate-100 px-1 py-0.5 rounded">d1/d2</code>).
+            Evidence provizí ze všech sítí (eHUB, CJ.com, eSpolupráce.cz, Dognet, AffiliatePort.eu), automatického rozdělení ({defaultSharePct} % uživatel / {100 - defaultSharePct} % ZISKLY) a SubID trackingu (<code className="font-mono text-xs bg-slate-100 px-1 py-0.5 rounded">data1/data2</code>, <code className="font-mono text-xs bg-slate-100 px-1 py-0.5 rounded">sid</code>, <code className="font-mono text-xs bg-slate-100 px-1 py-0.5 rounded">aff_sub/aff_click_id</code>, <code className="font-mono text-xs bg-slate-100 px-1 py-0.5 rounded">d1/d2</code>, <code className="font-mono text-xs bg-slate-100 px-1 py-0.5 rounded">sub_id1/sub_id2</code>).
           </p>
         </div>
         <SyncEhubButton
@@ -94,6 +94,7 @@ export default async function AdminProvizePage() {
           dognetConfigured={Boolean(
             process.env.DOGNET_EMAIL?.trim() && process.env.DOGNET_PASSWORD?.trim()
           )}
+          affiliatePortConfigured={Boolean(process.env.AFFILIATEPORT_API_KEY?.trim())}
         />
       </div>
 

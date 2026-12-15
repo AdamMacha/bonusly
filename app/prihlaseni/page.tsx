@@ -16,7 +16,7 @@ import {
 export const metadata: Metadata = {
   title: "Přihlášení a registrace (+50 Kč vstupní bonus)",
   description:
-    "Přihlaste se do ZISKLY, získejte vstupní bonus +50 Kč do peněženky a 50 % z naší provize zpět u více než 330 českých e-shopů.",
+    "Přihlaste se do ZISKLY, získejte vstupní bonus +50 Kč do peněženky a peníze zpět z nákupů u více než 700 ověřených e-shopů.",
   robots: { index: false, follow: false },
 };
 
@@ -72,8 +72,8 @@ export default async function PrihlaseniPage({ searchParams }: Props) {
           <h1 className="text-3xl font-extrabold text-navy tracking-tight">Vítej v ZISKLY</h1>
           <p className="mt-2 text-sm text-slate-600 leading-relaxed">
             Založ si zdarma ZISKLY peněženku během 20 sekund, získej{" "}
-            <strong className="text-navy">+{WELCOME_BONUS_AMOUNT} Kč vstupní bonus</strong> a vracej si
-            50 % provize z nákupů u více než 330 e-shopů.
+            <strong className="text-navy">+{WELCOME_BONUS_AMOUNT} Kč vstupní bonus</strong> a čerpej
+            cashback z nákupů u stovek ověřených e-shopů.
           </p>
         </div>
 

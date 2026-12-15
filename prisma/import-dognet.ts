@@ -515,7 +515,7 @@ async function run() {
 
     const extraParagraph = cleanParagraphs.length > 1 ? `\n\n${cleanParagraphs[1]}` : "";
     const cashbackSection = cashbackAllowed
-      ? `\n\n### Jak získat ${comm.userCashbackLabel || "Cashback"} na ${displayName}\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na ${displayName} přes tlačítko na této stránce a dokončete nákup v jednom okně prohlížeče.\n3. Po schválení objednávky vám připíšeme **${comm.userCashbackLabel || "cashback"}** (férový podíl 50/50 z provize) do vaší ZISKLY peněženky (výplata od 250 Kč).`
+      ? `\n\n### Jak získat ${comm.userCashbackLabel || "Cashback"} na ${displayName}\n1. Přihlaste se ke svému účtu na **ZISKLY.cz** (registrace je zdarma se vstupním bonusem +50 Kč).\n2. Proklikněte se na ${displayName} přes tlačítko na této stránce a dokončete nákup v jednom okně prohlížeče.\n3. Po schválení objednávky vám připíšeme **${comm.userCashbackLabel || "cashback"}** do vaší ZISKLY peněženky (výplata od 250 Kč).`
       : `\n\n### Jak nakoupit výhodně na ${displayName}\n1. Proklikněte se na ${displayName} přes ověřené tlačítko na této stránce.\n2. Využijte aktuální akce, slevy nebo ověřené slevové kódy uvedené níže.`;
 
     const description = `**${displayName}** — ${introText}${extraParagraph}${cashbackSection}`;
@@ -546,7 +546,7 @@ async function run() {
 
     const pros = [
       cashbackAllowed
-        ? `${comm.userCashbackLabel || "Cashback z nákupu"} (férové dělení provize 50/50 na ZISKLY.cz).`
+        ? `${comm.userCashbackLabel || "Cashback z nákupu"} zpět do ZISKLY peněženky.`
         : `Ověřený partner s aktuálními akcemi a nabídkami.`,
       `Délka měřicího cookie okna ${cookieDays} dní.`,
     ];
@@ -588,7 +588,7 @@ async function run() {
           ? `Jak vysoký je cashback na ${displayName}?`
           : `Nabízí ${displayName} cashback na ZISKLY.cz?`,
         answer: cashbackAllowed
-          ? `Při nákupu přes ZISKLY.cz získáte ${comm.userCashbackLabel?.toLowerCase() || "cashback"} z hodnoty vaší objednávky (50 % z naší partnerské provize ${comm.partnerCommissionRate || ""}).`.replace(/\s+\)/, ")")
+          ? `Při nákupu přes ZISKLY.cz získáte ${comm.userCashbackLabel?.toLowerCase() || "cashback"} z hodnoty vaší objednávky.`
           : `E-shop ${displayName} aktuálně cashback neumožňuje, ale přes ZISKLY.cz můžete využívat jeho ověřené akce a slevové kupóny.`,
         order: 1,
       },

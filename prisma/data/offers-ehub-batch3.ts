@@ -58,7 +58,7 @@ export const EHUB_BATCH3_OFFERS: OfferSeed[] = [
       {
         question: "Dostanu k slevovému kódu i cashback?",
         answer:
-          "Ano! Kód VITEJ je oficiální affiliate kupón, takže kromě 20 % slevy získáte i 6 % cashback z výsledné zaplacené částky (50 % naší partnerské provize).",
+          "Ano! Kód VITEJ je oficiální affiliate kupón, takže kromě 20 % slevy získáte i 6 % cashback z výsledné zaplacené částky.",
       },
       {
         question: "Jak dlouho trvá schválení cashbacku z Pomelobox.cz?",
@@ -130,7 +130,7 @@ export const EHUB_BATCH3_OFFERS: OfferSeed[] = [
       {
         question: "Kolik cashbacku získám na TENTino.cz?",
         answer:
-          "Získáte 3,2 % z běžného sortimentu a 2 % z kategorie Velké párty stany a haly (50 % naší partnerské provize).",
+          "Získáte 3,2 % z běžného sortimentu a 2 % z kategorie Velké párty stany a haly.",
       },
       {
         question: "Jaká je délka cookies u TENTino.cz?",
@@ -478,7 +478,7 @@ export const EHUB_BATCH3_OFFERS: OfferSeed[] = [
     faq: [
       {
         question: "Kolik cashbacku získám na Svetfyzioterapie.cz?",
-        answer: "Z každé schválené objednávky získáte 4 % zpět na svůj ZISKLY účet (50 % naší provize).",
+        answer: "Z každé schválené objednávky získáte 4 % zpět na svůj ZISKLY účet.",
       },
     ],
   },

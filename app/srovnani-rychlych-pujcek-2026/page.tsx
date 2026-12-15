@@ -101,7 +101,7 @@ const loanFaqs = [
   {
     question: "Jak funguje ZISKLY cashback u vybraných půjček?",
     answer:
-      "U partnerů s povoleným cashbackem (Zonky až 1,25 %, Home Credit 950 Kč, Flexifin 870 Kč, Provident až 700 Kč, Razdvapujcka 2,1 %) se stačí před proklikem přihlásit do svého účtu ZISKLY.cz. Po schválení a reálném načerpání půjčky vám připíšeme férovou polovinu provize přímo do peněženky (výplata na bankovní účet od 250 Kč).",
+      "U partnerů s povoleným cashbackem (Zonky až 1,25 %, Home Credit 950 Kč, Flexifin 870 Kč, Provident až 700 Kč, Razdvapujcka 2,1 %) se stačí před proklikem přihlásit do svého účtu ZISKLY.cz. Po schválení a reálném načerpání půjčky vám připíšeme uvedenou cashback odměnu přímo do peněženky (výplata na bankovní účet od 250 Kč).",
   },
   {
     question: "Co musím před sjednáním půjčky vždy zkontrolovat?",

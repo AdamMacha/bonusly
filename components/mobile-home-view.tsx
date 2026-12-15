@@ -94,7 +94,7 @@ export function MobileHomeView({
           </h1>
 
           <p className="mt-3.5 text-[15px] text-slate-300 leading-relaxed">
-            Porovnáváme přes {roundedOfferCount} ověřených nabídek v ČR — bankovní bonusy až 3 000 Kč, slevové kódy i férový cashback 50/50.
+            Porovnáváme přes {roundedOfferCount} ověřených nabídek v ČR — bankovní bonusy až 3 000 Kč, slevové kódy i cashback z nákupů.
           </p>
 
           {/* 3 přehledné důvěryhodnostní metriky */}
@@ -109,10 +109,10 @@ export function MobileHomeView({
             </div>
             <div className="rounded-xl border border-white/10 bg-white/[0.04] px-2.5 py-2.5 text-center backdrop-blur-xs">
               <div className="text-base font-extrabold text-green leading-none">
-                50 / 50
+                až 20 %
               </div>
               <div className="mt-1 text-[10px] font-medium text-slate-400">
-                férový cashback
+                cashback zpět
               </div>
             </div>
             <div className="rounded-xl border border-white/10 bg-white/[0.04] px-2.5 py-2.5 text-center backdrop-blur-xs">

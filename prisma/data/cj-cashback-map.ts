@@ -1,6 +1,6 @@
 import type { OfferCashbackMeta } from "./ehub-cashback-map";
 
-// Metadata pro cashback 50/50 u schválených partnerů ze sítě CJ.com
+// Metadata pro cashback u schválených partnerů ze sítě CJ.com
 export const CJ_CASHBACK_MAP: Record<string, OfferCashbackMeta> = {
   "4kids": {
     "ehubCampaignId": null,
@@ -162,7 +162,7 @@ export const CJ_CASHBACK_MAP: Record<string, OfferCashbackMeta> = {
     "ehubCampaignId": null,
     "cashbackAllowed": true,
     "partnerCommissionRate": "Dle produktu v CJ.com",
-    "userCashbackLabel": "Cashback 50 % z provize"
+    "userCashbackLabel": "Cashback dle produktu"
   },
   "klubzdravi": {
     "ehubCampaignId": null,

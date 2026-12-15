@@ -18,7 +18,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 5 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 5 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -70,7 +70,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 1 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 1 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -123,7 +123,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 3 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 3 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -176,7 +176,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 2,5 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 2,5 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -228,7 +228,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 5 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 5 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní.",
       "Aktuální akční nabídka přímo v detailu partnera."
     ],
@@ -291,7 +291,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 4 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 4 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -343,7 +343,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 5 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 5 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní.",
       "Platný slevový kód DAREK26 přímo u partnera."
     ],
@@ -407,7 +407,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 7,5 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 7,5 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -459,7 +459,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 3,2 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 3,2 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -563,7 +563,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 6 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 6 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -615,7 +615,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 6 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 6 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní.",
       "Aktuální akční nabídka přímo v detailu partnera."
     ],
@@ -714,7 +714,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 2,5 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 2,5 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -766,7 +766,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 4 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 4 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní.",
       "Platný slevový kód MIKULAS12 přímo u partnera."
     ],
@@ -830,7 +830,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 2 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 2 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -882,7 +882,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 5 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 5 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -934,7 +934,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 4 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 4 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -986,7 +986,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback až 4 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback až 4 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -1038,7 +1038,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 3 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 3 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -1091,7 +1091,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 2,5 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 2,5 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -1143,7 +1143,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 1,2 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 1,2 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -1195,7 +1195,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 2,5 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 2,5 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -1247,7 +1247,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback až 7,5 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback až 7,5 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní.",
       "Platný slevový kód AFFIL20 přímo u partnera."
     ],
@@ -1310,7 +1310,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback až 2 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback až 2 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -1362,7 +1362,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback až 4 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback až 4 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní.",
       "Aktuální akční nabídka přímo v detailu partnera."
     ],
@@ -1426,7 +1426,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 0,5 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 0,5 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -1478,7 +1478,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 2,5 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 2,5 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -1530,7 +1530,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 1,6 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 1,6 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -1582,7 +1582,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 4 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 4 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -1634,7 +1634,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 2,6 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 2,6 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 14 dní."
     ],
     "cons": [
@@ -1686,7 +1686,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 2,4 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 2,4 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -1738,7 +1738,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 6 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 6 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -1790,7 +1790,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 2 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 2 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -1842,7 +1842,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback až 6,5 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback až 6,5 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -1894,7 +1894,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 1,25 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 1,25 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní.",
       "Platný slevový kód zlava4eur přímo u partnera."
     ],
@@ -1968,7 +1968,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 0,5 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 0,5 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -2020,7 +2020,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 2 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 2 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -2072,7 +2072,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 2 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 2 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -2124,7 +2124,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 4 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 4 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní.",
       "Aktuální akční nabídka přímo v detailu partnera."
     ],
@@ -2187,7 +2187,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 2,5 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 2,5 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -2239,7 +2239,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 8 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 8 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -2291,7 +2291,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 4 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 4 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -2343,7 +2343,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 3,5 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 3,5 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -2395,7 +2395,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 4 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 4 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -2447,7 +2447,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 1,5 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 1,5 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 14 dní."
     ],
     "cons": [
@@ -2499,7 +2499,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 3 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 3 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní.",
       "Platný slevový kód KSROTT10 přímo u partnera."
     ],
@@ -2563,7 +2563,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 3 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 3 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní.",
       "Platný slevový kód TVORIM5 přímo u partnera."
     ],
@@ -2626,7 +2626,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 5 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 5 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -2678,7 +2678,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback až 2,4 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback až 2,4 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -2730,7 +2730,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 3,5 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 3,5 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -2782,7 +2782,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback až 1 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback až 1 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní.",
       "Platný slevový kód VYPRODEJ přímo u partnera."
     ],
@@ -2856,7 +2856,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 1,25 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 1,25 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 7 dní."
     ],
     "cons": [
@@ -2908,7 +2908,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback až 5 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback až 5 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 15 dní."
     ],
     "cons": [
@@ -2961,7 +2961,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback až 600 Kč zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback až 600 Kč zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -3013,7 +3013,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 2,5 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 2,5 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -3065,7 +3065,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 1,4 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 1,4 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -3117,7 +3117,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 2,5 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 2,5 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -3169,7 +3169,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback až 3,5 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback až 3,5 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -3221,7 +3221,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback až 10 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback až 10 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 14 dní."
     ],
     "cons": [
@@ -3273,7 +3273,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback až 5 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback až 5 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -3325,7 +3325,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback až 1 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback až 1 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 14 dní."
     ],
     "cons": [
@@ -3377,7 +3377,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 12 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 12 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní.",
       "Platný slevový kód PARTNER30 přímo u partnera."
     ],
@@ -3441,7 +3441,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 6 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 6 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -3493,7 +3493,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback až 1,5 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback až 1,5 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -3545,7 +3545,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 4 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 4 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -3597,7 +3597,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback až 6 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback až 6 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -3649,7 +3649,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback až 1,5 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback až 1,5 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 14 dní."
     ],
     "cons": [
@@ -3701,7 +3701,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 2,5 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 2,5 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -3753,7 +3753,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback až 0,5 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback až 0,5 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 3 dní."
     ],
     "cons": [
@@ -3806,7 +3806,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 6 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 6 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -3858,7 +3858,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback až 7,5 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback až 7,5 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -3910,7 +3910,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 1 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 1 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 7 dní."
     ],
     "cons": [
@@ -3962,7 +3962,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 350 Kč zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 350 Kč zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [
@@ -4015,7 +4015,7 @@ export const EHUB_BATCH4_OFFERS = [
       "Dokončit objednávku online v jednom okně prohlížeče."
     ],
     "pros": [
-      "Cashback 1,5 % zpět do ZISKLY peněženky (férový podíl 50/50 z provize).",
+      "Cashback 1,5 % zpět do ZISKLY peněženky.",
       "Délka měřicího cookie okna 30 dní."
     ],
     "cons": [

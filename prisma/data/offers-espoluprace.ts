@@ -1,5 +1,5 @@
 // Kurátorovaný výběr 11 ověřených partnerů ze sítě eSpolupráce.cz (1. 12. 2026)
-// 7 partnerů s povoleným cashbackem (férové rozdělení 50/50) + 4 partneři bez cashbacku dle podmínek programu
+// 7 partnerů s povoleným cashbackem + 4 partneři bez cashbacku dle podmínek programu
 export const ESPOLUPRACE_OFFERS = [
   {
     slug: "zonky-pujcka",
@@ -23,7 +23,7 @@ export const ESPOLUPRACE_OFFERS = [
       "Dokončit a načerpat schválenou půjčku online přes proklik z ZISKLY.cz.",
     ],
     pros: [
-      "Cashback 1 % až 1,25 % z výše načerpané půjčky (férový podíl 50/50 z provize).",
+      "Cashback 1 % až 1,25 % z výše načerpané půjčky.",
       "Dlouhé měřicí cookie okno 45 dní a 100% online vyřízení.",
       "Transparentní podmínky a předčasné splacení zdarma kdykoliv.",
     ],
@@ -209,7 +209,7 @@ export const ESPOLUPRACE_OFFERS = [
       "Podat online žádost a načerpat schválenou půjčku či konsolidaci.",
     ],
     pros: [
-      "Vysoký jednorázový cashback 950 Kč (férový podíl 50/50 z provize 1 900 Kč).",
+      "Vysoký jednorázový cashback 950 Kč.",
       "Možnost flexibilně upravovat měsíční splátky podle vaší situace.",
       "K dispozici jak klasická půjčka, tak konsolidace stávajících úvěrů.",
     ],
@@ -282,7 +282,7 @@ export const ESPOLUPRACE_OFFERS = [
       "Být novým klientem a načerpat schválenou první půjčku u Flexifin.cz.",
     ],
     pros: [
-      "Vysoký cashback 870 Kč (férový podíl 50/50 z provize 1 740 Kč).",
+      "Vysoký cashback 870 Kč.",
       "100% online žádost a rychlé posouzení během několika minut.",
     ],
     cons: [
@@ -404,7 +404,7 @@ export const ESPOLUPRACE_OFFERS = [
       "Dokončit a načerpat schválenou půjčku online (jedna žádost z jedné IP adresy).",
     ],
     pros: [
-      "Atraktivní procentuální cashback 2,1 % z výše půjčky (férový podíl 50/50 z provize 4,2 %).",
+      "Atraktivní procentuální cashback 2,1 % z výše půjčky.",
       "Vyřízení kompletně online s možností půjčit si až 250 000 Kč.",
     ],
     cons: [

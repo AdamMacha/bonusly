@@ -57,9 +57,9 @@ export function ChristmasBanner() {
           <span className="text-[11px] sm:text-[13px] text-slate-300 group-hover:text-white leading-snug">
             <span className="hidden sm:inline">na </span>
             <strong className="font-semibold text-white">
-              Vivantis, BAMBULE, AliExpress, Douglas
+              Samsung, Adidas, LEGO, Pandora, Vivantis
             </strong>{" "}
-            a dalších 700+ obchodů
+            a dalších 880+ obchodů
           </span>
 
           <span className="hidden md:inline text-slate-500">·</span>

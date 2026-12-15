@@ -202,7 +202,7 @@ export function CashbackBanner({
         <div className="space-y-2.5">
           <div className="flex flex-wrap items-center gap-2">
             <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-400/15 border border-amber-400/35 px-3 py-0.5 text-[11px] font-bold uppercase tracking-wider text-amber-300">
-              <span aria-hidden="true">💰</span> ZISKLY Cashback 50/50 · Odměna navíc
+              <span aria-hidden="true">💰</span> ZISKLY Cashback · Odměna navíc
             </span>
           </div>
 
@@ -239,7 +239,7 @@ export function CashbackBanner({
             href="/jak-funguje-cashback"
             className="text-center sm:text-right text-xs font-semibold text-slate-300 hover:text-white underline underline-offset-2 transition-colors"
           >
-            Jak funguje cashback 50/50?
+            Jak funguje cashback?
           </Link>
         </div>
       </div>
@@ -264,7 +264,7 @@ export function CashbackBanner({
           </li>
           <li className="flex items-start gap-1.5">
             <span aria-hidden="true" className="text-amber-300 font-bold">✓</span>
-            <span>Nepoužívejte slevové kódy z jiných webů — mohou přepsat provizi cizímu portálu.</span>
+            <span>Nepoužívejte slevové kódy z jiných webů — mohou zrušit připsání cashbacku.</span>
           </li>
           <li className="flex items-start gap-1.5">
             <span aria-hidden="true" className="text-amber-300 font-bold">✓</span>

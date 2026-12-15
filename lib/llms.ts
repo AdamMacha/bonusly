@@ -17,8 +17,9 @@ function cleanLlmLine(text?: string | null): string {
   return text
     .replace(/\r?\n+/g, " ")
     .replace(/\s*\(?\b50\s*\/\s*50\b\)?\s*/gi, " ")
-    .replace(/\bvždy\s+50\s*%\s+z\s+(?:naší\s+|partnerské\s+)?provize[^.)]*[.)]?/gi, "")
-    .replace(/\b50\s*%\s+z\s+(?:naší\s+|partnerské\s+)?provize[^.,)]*/gi, "")
+    .replace(/\bvždy\s+50\s*%\s+z\s+(?:naší\s+|partnerské\s+|čisté\s+)*provize[^.)]*[.)]?/gi, "")
+    .replace(/\b50\s*%\s*(?:z\s+)?(?:naší\s+|partnerské\s+|čisté\s+)*provize[^.,)]*/gi, "")
+    .replace(/\b(?:férov[ýéáou]+\s+)?(?:polovin[auy]?|podíl|dělení)\s+(?:naší\s+|partnerské\s+)*provize[^.,)]*/gi, "")
     .replace(/\s{2,}/g, " ")
     .replace(/\s+([.,;:])/g, "$1")
     .trim();
@@ -107,7 +108,7 @@ function formatCzechOfferCount(count: number): string {
 function formatSafeCashbackLabel(offer: LlmsOffer): string | null {
   const raw = getOfferCashbackLabel(offer);
   if (!raw) return null;
-  if (/50\s*\/\s*50|50\s*%\s*z\s*(?:naší\s+|partnerské\s+)?provize/i.test(raw)) {
+  if (/50\s*\/\s*50|50\s*%\s*(?:z\s+)?(?:naší\s+|partnerské\s+|čisté\s+)*provize|(?:férov[ýéáou]+\s+)?(?:polovin[auy]?|podíl|dělení)\s+(?:naší\s+|partnerské\s+)*provize/i.test(raw)) {
     return "Cashback přes ZISKLY";
   }
   return cleanLlmLine(raw);

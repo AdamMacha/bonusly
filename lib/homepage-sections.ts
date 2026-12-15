@@ -139,8 +139,8 @@ export const DEFAULT_HOMEPAGE_SECTIONS: DefaultHomepageSectionInput[] = [
     key: "more-stores",
     title: "Další obchody s cashbackem a nabídkami",
     subtitle:
-      "Desítky dalších ověřených partnerů, u kterých vracíme 50 % z naší provize přímo do vaší peněženky.",
-    badge: "💰 Cashback 50/50",
+      "Desítky dalších ověřených partnerů, u kterých získáte cashback přímo do vaší ZISKLY peněženky.",
+    badge: "💰 Cashback zpět",
     ctaLabel: "Prozkoumat katalog →",
     ctaHref: "/nabidky",
     sectionType: "store_grid",

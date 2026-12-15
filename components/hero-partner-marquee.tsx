@@ -3,22 +3,11 @@
 import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { WIDE_LOGOS } from "@/lib/logo-meta";
 
 export interface HeroPartnerLogo {
   slug: string;
   name: string;
   logo: string;
-}
-
-// Krátký zobrazovaný název pro případ čtvercového loga bez textu (např. Raiffeisenbank)
-function getCompactPartnerLabel(name: string): string {
-  return name
-    .replace(/\s+Chytrý účet$/i, "")
-    .replace(/\s+běžný účet$/i, "")
-    .replace(/\s+půjčka$/i, "")
-    .replace(/-shop\.cz$/i, "")
-    .trim();
 }
 
 function PartnerLogoItem({
@@ -30,7 +19,6 @@ function PartnerLogoItem({
   duplicate?: boolean;
   compact?: boolean;
 }) {
-  const isWide = WIDE_LOGOS.has(partner.logo);
   const isSvg = partner.logo.endsWith(".svg");
 
   return (
@@ -38,50 +26,25 @@ function PartnerLogoItem({
       href={`/nabidky/${partner.slug}`}
       tabIndex={duplicate ? -1 : undefined}
       title={partner.name}
-      className={`group/logo relative flex items-center justify-center gap-2 shrink-0 rounded-lg ${
+      aria-label={duplicate ? undefined : partner.name}
+      className={`group/logo relative flex items-center justify-center shrink-0 rounded-lg ${
         compact ? "px-4 py-1.5" : "px-6 sm:px-8 py-2"
       }`}
     >
-      {isWide ? (
-        <div
-          className={`relative flex items-center justify-center ${
-            compact ? "h-5 w-24" : "h-6 sm:h-7 w-28 sm:w-32"
-          }`}
-        >
-          <Image
-            src={partner.logo}
-            alt={duplicate ? "" : partner.name}
-            fill
-            sizes={compact ? "96px" : "128px"}
-            unoptimized={isSvg}
-            className="object-contain object-center select-none pointer-events-none grayscale invert contrast-125 brightness-115 mix-blend-screen opacity-65 group-hover/logo:opacity-100 group-focus-visible/logo:opacity-100 transition-opacity duration-200"
-          />
-        </div>
-      ) : (
-        <div className="flex items-center gap-2 opacity-65 group-hover/logo:opacity-100 group-focus-visible/logo:opacity-100 transition-opacity duration-200">
-          <div
-            className={`relative shrink-0 rounded-md overflow-hidden bg-white/10 ring-1 ring-white/15 flex items-center justify-center ${
-              compact ? "h-6 w-6" : "h-7 w-7"
-            }`}
-          >
-            <Image
-              src={partner.logo}
-              alt={duplicate ? "" : partner.name}
-              fill
-              sizes={compact ? "24px" : "28px"}
-              unoptimized={isSvg}
-              className="object-contain p-0.5 select-none pointer-events-none grayscale contrast-125 brightness-110"
-            />
-          </div>
-          <span
-            className={`font-semibold tracking-tight text-white/90 whitespace-nowrap ${
-              compact ? "text-xs" : "text-sm"
-            }`}
-          >
-            {getCompactPartnerLabel(partner.name)}
-          </span>
-        </div>
-      )}
+      <div
+        className={`relative flex items-center justify-center ${
+          compact ? "h-6 w-24" : "h-7 sm:h-8 w-28 sm:w-32"
+        }`}
+      >
+        <Image
+          src={partner.logo}
+          alt={duplicate ? "" : partner.name}
+          fill
+          sizes={compact ? "96px" : "128px"}
+          unoptimized={isSvg}
+          className="object-contain object-center select-none pointer-events-none grayscale invert contrast-125 brightness-115 mix-blend-screen opacity-65 group-hover/logo:opacity-100 group-focus-visible/logo:opacity-100 transition-opacity duration-200"
+        />
+      </div>
     </Link>
   );
 }

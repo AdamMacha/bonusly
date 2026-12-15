@@ -27,7 +27,16 @@ const NON_ESHOP_CATEGORY_SLUGS = new Set([
  * Partneři, u kterých affiliate podmínky zakazují propagaci slevových kódů / kupónů.
  * U těchto značek nikdy nepíšeme „slevový kód“ v titulku, H1 ani v řádcích akcí.
  */
-const NO_COUPON_OFFER_SLUGS = new Set(["eximtours", "axa-assistance"]);
+const NO_COUPON_OFFER_SLUGS = new Set([
+  "eximtours",
+  "axa-assistance",
+  "ooni",
+  "appsumo",
+  "ticombo",
+  "adidas",
+  "stradivarius",
+  "dreamlux",
+]);
 
 const TRAVEL_OFFER_SLUGS = new Set([
   "cedok",

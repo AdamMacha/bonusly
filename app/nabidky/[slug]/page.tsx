@@ -42,6 +42,7 @@ import {
 import { formatCzDate } from "@/lib/date";
 
 export const revalidate = 86400;
+export const dynamicParams = true;
 
 function parseCashbackPercent(label?: string | null): number {
   if (!label) return 0;
@@ -108,11 +109,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
+// Při buildu předgenerujeme jen TOP 25 prioritních nabídek (šetří ~90 % Vercel Build CPU
+// včetně vykreslování 700+ PNG opengraph obrázků). Zbylé nabídky se vygenerují on-demand
+// přes ISR při prvním načtení a okamžitě se zakešují na 24 hodin (bez dopadu na SEO).
 export async function generateStaticParams() {
   try {
     const offers = await prisma.offer.findMany({
       where: { active: true },
       select: { slug: true },
+      orderBy: [{ priority: "desc" }, { featured: "desc" }, { rating: "desc" }],
+      take: 25,
     });
     return offers.map((o) => ({ slug: o.slug }));
   } catch {
