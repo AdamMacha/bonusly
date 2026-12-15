@@ -121,6 +121,18 @@ export default function HypotecniKalkulackaPage() {
 
       <div className="mt-14 max-w-3xl">
         <Faq items={mortgageFaqs} title="Často kladené otázky k hypotéce v roce 2026" />
+        <p className="mt-6 text-sm text-slate-600 leading-relaxed">
+          Končí vám fixace a zvažujete přechod k jiné bance? Úsporu na úroku i poplatcích si můžete porovnat také v{" "}
+          <a
+            href="https://praktikator.cz/nemovitosti/kalkulacky/kalkulacka-refinancovani-hypoteky/"
+            target="_blank"
+            rel="noopener"
+            className="font-semibold text-green-dark hover:text-green underline underline-offset-2"
+          >
+            kalkulačce refinancování hypotéky na Praktikátor.cz
+          </a>
+          .
+        </p>
       </div>
 
       <ToolCrossLinks currentToolId="hypotecni-kalkulacka" />

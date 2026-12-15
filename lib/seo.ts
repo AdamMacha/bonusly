@@ -31,6 +31,25 @@ export const SOCIAL_LINKS = [
   "https://www.tiktok.com/@ziskly.cz",
 ];
 
+export const PRAKTIKATOR_URL = "https://praktikator.cz/";
+export const PRAKTIKATOR_ABOUT_URL = "https://praktikator.cz/o-projektu/";
+
+export function getFounderPersonSchema(baseUrl: string, jobTitle = "Zakladatel a finanční analytik ZISKLY") {
+  return {
+    "@type": "Person",
+    "@id": `${baseUrl}/#founder`,
+    name: "Adam Mácha",
+    jobTitle,
+    url: `${baseUrl}/o-nas`,
+    sameAs: [PRAKTIKATOR_ABOUT_URL],
+    affiliation: {
+      "@type": "Organization",
+      name: "Praktikátor.cz",
+      url: PRAKTIKATOR_URL,
+    },
+  };
+}
+
 export interface CuratedComparison {
   slug: string;
   slugA: string;

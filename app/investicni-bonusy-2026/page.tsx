@@ -196,6 +196,17 @@ export default async function InvesticniBonusyPage() {
               <strong>Diverzifikace (5–10 %) — Alternativní aktiva:</strong> Pro milovníky sběratelských předmětů a nízké korelace s burzou je tu <Link href="/nabidky/portu-gallery">Portu Gallery</Link> již od 1 Kč.
             </li>
           </ul>
+          <p className="text-sm text-slate-600 leading-relaxed">
+            Chcete si nasimulovat dlouhodobý vývoj portfolia při pravidelném měsíčním investování s započtením vstupních či správcovských poplatků a inflace? Vyzkoušejte{" "}
+            <a
+              href="https://praktikator.cz/finance/kalkulacky/kalkulacka-investic/"
+              target="_blank"
+              rel="noopener"
+            >
+              investiční kalkulačku na Praktikátor.cz
+            </a>{" "}
+            a porovnejte scénáře před výběrem brokera.
+          </p>
           <p className="text-xs text-slate-500">
             *Upozornění: Investování je spojeno s rizikem kolísání hodnoty a ztráty části investované částky. Minulé výnosy nejsou zárukou výnosů budoucích.*
           </p>

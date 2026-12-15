@@ -234,7 +234,15 @@ export default async function NejlepsiSporiciUctyPage() {
               <Link href="/nastroje/kalkulacka-sporiciho-uctu">
                 kalkulačce spořicího účtu 2026
               </Link>
-              .
+              , případně si v{" "}
+              <a
+                href="https://praktikator.cz/finance/kalkulacky/kalkulacka-sporeni/"
+                target="_blank"
+                rel="noopener"
+              >
+                rozšířené kalkulačce spoření na Praktikátor.cz
+              </a>{" "}
+              nasimulovat i reálné znehodnocení úspor inflací v čase.
             </li>
             <li>
               <strong>Kombinace se vstupním bonusem:</strong> U vybraných účtů získáte navíc

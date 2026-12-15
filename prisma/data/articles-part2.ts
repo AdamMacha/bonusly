@@ -52,7 +52,7 @@ Odměna u mBank patří k **nejrychleji splnitelným bankovním bonusům v ČR**
 
 ## Alternativa pro střadatele: mKonto + mSpořicí účet Plus 4,41 % p.a.
 
-Pokud máte volnou finanční rezervu (např. 100 000 až 500 000 Kč), kterou chcete zhodnocovat bez rizika se zákonným pojištěním vkladů, mrkněte na akci **[mBank mKonto + mSpořicí účet Plus 4,41 % p.a.](/nabidky/mbank-sporici-ucet)** platnou do **31. 1. 2027**. Při vkladu 200 000 Kč vám sazba 4,41 % p.a. vynese přibližně **7 500 Kč čistého ročně** (po 15% srážkové dani) s penězi kdykoliv k dispozici.
+Pokud máte volnou finanční rezervu (např. 100 000 až 500 000 Kč), kterou chcete zhodnocovat bez rizika se zákonným pojištěním vkladů, mrkněte na akci **[mBank mKonto + mSpořicí účet Plus 4,41 % p.a.](/nabidky/mbank-sporici-ucet)** platnou do **31. 1. 2027**. Při vkladu 200 000 Kč vám sazba 4,41 % p.a. vynese přibližně **7 500 Kč čistého ročně** (po 15% srážkové dani) s penězi kdykoliv k dispozici — přesný čistý výnos i vliv inflace pro vaši částku si snadno ověříte v [kalkulačce spoření na Praktikátor.cz](https://praktikator.cz/finance/kalkulacky/kalkulacka-sporeni/).
 
 ## Modelový výpočet: Kolik s mBank ušetříte a vyděláte za 1. rok?
 
@@ -195,7 +195,7 @@ Pokud chcete využívat státem daňově podporovaný **Dlouhodobý investiční
 1. **Zvolte účet Invest (nikoliv CFD):** Při registraci vyberte účet *Trading 212 Invest* s hlavní měnou v CZK nebo EUR.
 2. **Využijte bezplatný bankovní převod:** Pokud chcete ušetřit 0,15% konverzní poplatek u evropských ETF (VWCE, VUAA, SXR8), směňte si koruny na eura ve všední den zdarma na [Revolutu](/nabidky/revolut) a pošlete je na svůj EUR podúčet v Trading 212 přes SEPA převod.
 3. **Vyberte akumulační UCITS ETF (označení Acc):** Vyhnete se ročnímu danění drobných dividend v daňovém přiznání a po 3 letech držení jsou vaše kapitálové zisky v ČR ze zákona osvobozeny od daně.
-4. **Nastavte trvalý příkaz a nechte pracovat čas:** U pasivního investování rozhoduje pravidelnost, nikoliv časování trhu.
+4. **Nastavte trvalý příkaz a nechte pracovat čas:** U pasivního investování rozhoduje pravidelnost, nikoliv časování trhu — jak moc rozdíl dělají složené úroky za 10–20 let, si můžete nasimulovat v [kalkulačce složeného úročení na Praktikátor.cz](https://praktikator.cz/finance/kalkulacky/kalkulacka-slozeneho-uroceni/).
 
 ## Často kladené otázky
 

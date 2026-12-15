@@ -116,6 +116,27 @@ export default function KalkulackaCisteMzdyPage() {
 
       <div className="mt-14 max-w-3xl">
         <Faq items={salaryFaqs} title="Často kladené otázky k výpočtu čisté mzdy 2026" />
+        <p className="mt-6 text-sm text-slate-600 leading-relaxed">
+          Porovnáváte zaměstnanecký poměr s podnikáním na živnostenský list? Přesný výpočet záloh, výdajových paušálů i paušální daně najdete v{" "}
+          <a
+            href="https://praktikator.cz/finance/kalkulacky/kalkulacka-osvc/"
+            target="_blank"
+            rel="noopener"
+            className="font-semibold text-green-dark hover:text-green underline underline-offset-2"
+          >
+            kalkulačce pro OSVČ na Praktikátor.cz
+          </a>{" "}
+          a v návodu{" "}
+          <a
+            href="https://praktikator.cz/finance/navody/jak-se-pocita-cista-mzda/"
+            target="_blank"
+            rel="noopener"
+            className="font-semibold text-green-dark hover:text-green underline underline-offset-2"
+          >
+            jak se počítá čistá mzda
+          </a>
+          .
+        </p>
       </div>
 
       <ToolCrossLinks currentToolId="kalkulacka-ciste-mzdy" />

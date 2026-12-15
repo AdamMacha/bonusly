@@ -14,6 +14,65 @@ import { buildCanonical, CURATED_COMPARISONS, getBaseUrl } from "@/lib/seo";
 
 export const revalidate = 86400;
 
+interface ComparisonExternalGuide {
+  badge: string;
+  title: string;
+  description: string;
+  href: string;
+  linkLabel: string;
+}
+
+const COMPARISON_PRAKTIKATOR_GUIDES: Record<string, ComparisonExternalGuide> = {
+  "airbnb-vs-booking": {
+    badge: "Realitní kalkulace",
+    title: "Vyplatí se krátkodobý pronájem přes Airbnb/Booking, nebo dlouhodobý nájem?",
+    description:
+      "Krátkodobý pronájem mívá vyšší hrubý příjem za noc, ale zároveň vyžaduje vyšší náklady na úklid, správu, energie a poplatky platformám. Porovnejte si čistý roční výnos pro vaši nemovitost v ",
+    href: "https://praktikator.cz/nemovitosti/kalkulacky/kalkulacka-dlouhodobeho-vs-kratkodobeho-pronajmu/",
+    linkLabel: "kalkulačce dlouhodobého vs. krátkodobého pronájmu na Praktikátor.cz",
+  },
+  "investown-vs-roier": {
+    badge: "Srovnání s přímou koupí bytu",
+    title: "Crowdfunding (8–10 % p.a.) vs. koupě vlastního investičního bytu",
+    description:
+      "Zvažujete, zda investovat menší částky do úvěrů zajištěných nemovitostmi, nebo koupit vlastní byt na pronájem? Čistý výnos po započtení daní, oprav a neobsazenosti si můžete ověřit v ",
+    href: "https://praktikator.cz/nemovitosti/kalkulacky/vynosnost-investicniho-bytu/",
+    linkLabel: "kalkulačce výnosnosti investičního bytu na Praktikátor.cz",
+  },
+  "investown-vs-rondainvest": {
+    badge: "Srovnání s přímou koupí bytu",
+    title: "Porovnejte výnos nemovitostního crowdfundingu s vlastním pronájmem",
+    description:
+      "Před rozložením kapitálu mezi Investown a Ronda Invest si můžete spočítat, jakého reálného ročního zhodnocení dosahuje klasický investiční byt po odečtení všech nákladů v ",
+    href: "https://praktikator.cz/nemovitosti/kalkulacky/cisty-vynos-z-pronajmu/",
+    linkLabel: "kalkulačce čistého výnosu z pronájmu na Praktikátor.cz",
+  },
+  "roier-vs-rondainvest": {
+    badge: "Srovnání s vlastním bytem",
+    title: "Chcete vědět, jak vychází čistý výnos z pronájmu nemovitosti?",
+    description:
+      "Výnosy zajištěných úvěrů kolem 8–10 % p.a. vyniknou při srovnání s čistou nájemní výnosností v krajských městech — přesné cash flow si nasimulujete v ",
+    href: "https://praktikator.cz/nemovitosti/kalkulacky/kalkulacka-cash-flow-nemovitosti/",
+    linkLabel: "kalkulačce cash flow nemovitosti na Praktikátor.cz",
+  },
+  "portu-vs-patria-finance": {
+    badge: "Metodika ETF & inflace",
+    title: "Kolik vám dlouhodobě ukrojí poplatky ETF a inflace?",
+    description:
+      "U desetiletého investičního horizontu dělá rozdíl 0,5 % na ročním poplatku desítky tisíc korun. Podrobný rozbor najdete v návodu ",
+    href: "https://praktikator.cz/finance/navody/jak-ochranit-uspory-pred-inflaci-a-poplatky-etf/",
+    linkLabel: "Jak ochránit úspory před inflací a poplatky ETF na Praktikátor.cz",
+  },
+  "wolt-kuryr-vs-foodora-kuryr": {
+    badge: "Daně & náklady kurýra",
+    title: "Jízda na IČO vs. flotila: kolik reálně odvedete jako OSVČ?",
+    description:
+      "Pokud uvažujete o rozvozu na vlastní živnostenský list (60% výdajový paušál), čistý příjem po odečtení zdravotního, sociálního pojištění a daně si spočítáte v ",
+    href: "https://praktikator.cz/finance/kalkulacky/kalkulacka-osvc/",
+    linkLabel: "OSVČ kalkulačce daní a odvodů na Praktikátor.cz",
+  },
+};
+
 interface Props {
   params: Promise<{ slug: string }>;
 }
@@ -96,6 +155,7 @@ export default async function PorovnaniSlugPage({ params }: Props) {
   ];
 
   const otherComparisons = CURATED_COMPARISONS.filter((c) => c.slug !== slug).slice(0, 4);
+  const externalGuide = COMPARISON_PRAKTIKATOR_GUIDES[slug];
 
   return (
     <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10 lg:py-14">
@@ -380,6 +440,27 @@ export default async function PorovnaniSlugPage({ params }: Props) {
           </table>
         </div>
       </section>
+
+      {externalGuide && (
+        <section className="rounded-2xl border border-slate-200 bg-slate-50/70 p-6 mb-14 max-w-4xl">
+          <span className="inline-flex items-center rounded-full bg-green/15 px-2.5 py-0.5 text-[11px] font-bold text-green-dark mb-2">
+            🧮 {externalGuide.badge}
+          </span>
+          <h2 className="text-lg font-extrabold text-navy mb-1.5">{externalGuide.title}</h2>
+          <p className="text-sm text-slate-600 leading-relaxed">
+            {externalGuide.description}
+            <a
+              href={externalGuide.href}
+              target="_blank"
+              rel="noopener"
+              className="font-semibold text-green-dark hover:text-green underline underline-offset-2"
+            >
+              {externalGuide.linkLabel}
+            </a>
+            .
+          </p>
+        </section>
+      )}
 
       <div className="max-w-3xl mb-14">
         <Faq items={faqItems} title="Často kladené otázky k tomuto srovnání" />

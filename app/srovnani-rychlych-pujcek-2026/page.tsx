@@ -448,7 +448,16 @@ export default async function SrovnaniRychlychPujcekPage() {
           ⚠️ Půjčujte si zodpovědně
         </h2>
         <p className="text-xs sm:text-sm text-amber-900/85 leading-relaxed">
-          Půjčku sjednávejte pouze tehdy, pokud máte jistotu, že ji zvládnete bez potíží splácet. Vždy porovnávejte především <strong>RPSN</strong> (roční procentní sazbu nákladů) a celkovou částku k zaplacení. ZISKLY.cz je nezávislý srovnávač, nikoli poskytovatel ani zprostředkovatel spotřebitelských úvěrů.
+          Půjčku sjednávejte pouze tehdy, pokud máte jistotu, že ji zvládnete bez potíží splácet. Vždy porovnávejte především <strong>RPSN</strong> (roční procentní sazbu nákladů), efektivní úrok (ověřit si ho můžete také v{" "}
+          <a
+            href="https://praktikator.cz/finance/kalkulacky/kalkulacka-uroku/"
+            target="_blank"
+            rel="noopener"
+            className="font-semibold underline underline-offset-2 hover:text-amber-950"
+          >
+            kalkulačce úroku na Praktikátor.cz
+          </a>
+          ) a celkovou částku k zaplacení. ZISKLY.cz je nezávislý srovnávač, nikoli poskytovatel ani zprostředkovatel spotřebitelských úvěrů.
         </p>
       </section>
 

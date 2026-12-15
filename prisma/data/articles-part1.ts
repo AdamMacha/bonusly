@@ -67,7 +67,7 @@ Hrubý výdělek se skládá ze čtyř složek: **základní sazby za vyzvednut�
 - **Student / zaměstnanec (12 hodin týdně ve špičkách — pátek až neděle večer na kole):** 12 hod × 330 Kč = **3 960 Kč týdně**, tedy zhruba **16 000 Kč měsíčně** navíc bez narušení hlavního programu.
 - **Aktivní kurýr na plný úvazek (40 hodin týdně na skútru v Praze/Brně):** 40 hod × 310 Kč = **12 400 Kč týdně**, tedy **49 000 až 58 000 Kč hrubého měsíčně** plus dýška.
 
-*Praktický tip:* Pokud si nejste jistí, zda je pro vaše město lepší Wolt nebo konkurenční foodora, podívejte se na naše detailní [srovnání Wolt kurýr vs. foodora kurýr](/porovnani/wolt-kuryr-vs-foodora-kuryr).
+*Praktický tip:* Pokud rozvážíte vlastním autem, nezapomeňte kromě benzínu započítat i amortizaci, pojištění a servis — přesný přehled na kilometr vám dá [kalkulačka nákladů na provoz automobilu na Praktikátor.cz](https://praktikator.cz/automobily/kalkulacky/naklady-na-provoz-automobilu/). A pokud si nejste jistí, zda je pro vaše město lepší Wolt nebo konkurenční foodora, podívejte se na naše detailní [srovnání Wolt kurýr vs. foodora kurýr](/porovnani/wolt-kuryr-vs-foodora-kuryr).
 
 ## Vlastní IČO vs. partnerská flotila: Co se vyplatí víc?
 
@@ -138,7 +138,7 @@ Ano, 100 % spropitného v hotovosti i dýšek zaslaných zákazníkem v mobilní
     seoDescription:
       "Podrobná recenze Investown s licencí ČNB: jak fungují úvěry zajištěné nemovitostí, reálné měsíční výnosy, sekundární trh, daně a bonus 500 Kč (0G1ADBC5).",
     content: `
-Vlastnit investiční byt v Praze nebo Brně dnes vyžaduje minimálně 5 až 8 milionů korun a časově náročnou správu nájemníků. Česká platforma **Investown** tuto bariéru zásadně snížila: umožňuje drobným investorům podílet se na financování developerských a nemovitostních projektů **už od 500 Kč** s pravidelným měsíčním výnosem okolo **8 až 10,5 % ročně**.
+Vlastnit investiční byt v Praze nebo Brně dnes vyžaduje minimálně 5 až 8 milionů korun a časově náročnou správu nájemníků (před nákupem si vždy ověřte reálné zhodnocení v [kalkulačce čistého výnosu z pronájmu na Praktikátor.cz](https://praktikator.cz/nemovitosti/kalkulacky/cisty-vynos-z-pronajmu/)). Česká platforma **Investown** tuto bariéru zásadně snížila: umožňuje drobným investorům podílet se na financování developerských a nemovitostních projektů **už od 500 Kč** s pravidelným měsíčním výnosem okolo **8 až 10,5 % ročně**.
 
 V této hloubkové recenzi se podíváme pod pokličku fungování Investownu, ověříme regulaci ČNB, porovnáme reálné výnosy i rizika opožděných projektů, ukážeme si daňové souvislosti a přesný postup pro **získání vstupního bonusu 500 Kč s kódem 0G1ADBC5**.
 

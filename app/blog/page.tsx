@@ -5,7 +5,7 @@ import { NewsletterForm } from "@/components/newsletter-form";
 import { JsonLd } from "@/components/json-ld";
 import { BlogHubClient } from "@/components/blog-hub-client";
 import { calculateReadingTime } from "@/lib/reading-time";
-import { buildCanonical, getBaseUrl } from "@/lib/seo";
+import { buildCanonical, getBaseUrl, getFounderPersonSchema } from "@/lib/seo";
 
 export const revalidate = 86400;
 
@@ -98,7 +98,9 @@ export default async function BlogPage() {
             url: `${baseUrl}/blog/${a.slug}`,
             datePublished: a.publishedAt?.toISOString(),
             dateModified: a.updatedAt.toISOString(),
-            author: { "@type": "Person", name: a.author.name },
+            author: /redakce|ziskly/i.test(a.author.name)
+              ? { "@type": "Organization", name: a.author.name, url: `${baseUrl}/o-nas` }
+              : getFounderPersonSchema(baseUrl, "Zakladatel a finanční analytik ZISKLY"),
           })),
         }}
       />

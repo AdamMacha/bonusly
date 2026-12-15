@@ -23,6 +23,7 @@ import {
   buildCanonical,
   getBaseUrl,
   getComparisonsForOffer,
+  getFounderPersonSchema,
 } from "@/lib/seo";
 import {
   areCouponsAllowedForOffer,
@@ -438,12 +439,7 @@ export default async function OfferPage({ params }: Props) {
     ...(offer.rating && {
       review: {
         "@type": "Review",
-        author: {
-          "@type": "Person",
-          name: "Adam Mácha",
-          jobTitle: "Finanční analytik a zakladatel ZISKLY",
-          url: `${baseUrl}/o-nas`,
-        },
+        author: getFounderPersonSchema(baseUrl, "Finanční analytik a zakladatel ZISKLY"),
         publisher: {
           "@type": "Organization",
           name: "ZISKLY",

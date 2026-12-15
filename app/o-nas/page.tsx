@@ -2,7 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { JsonLd } from "@/components/json-ld";
-import { buildCanonical, getBaseUrl, SOCIAL_LINKS } from "@/lib/seo";
+import {
+  buildCanonical,
+  getBaseUrl,
+  getFounderPersonSchema,
+  PRAKTIKATOR_URL,
+  SOCIAL_LINKS,
+} from "@/lib/seo";
 
 export const revalidate = 86400;
 
@@ -48,13 +54,8 @@ export default function ONasPage() {
               postalCode: "170 00",
               addressCountry: "CZ",
             },
-            sameAs: SOCIAL_LINKS,
-            founder: {
-              "@type": "Person",
-              name: "Adam Mácha",
-              jobTitle: "Zakladatel a finanční analytik",
-              url: canonical,
-            },
+            sameAs: [...SOCIAL_LINKS, PRAKTIKATOR_URL],
+            founder: getFounderPersonSchema(baseUrl, "Zakladatel a finanční analytik"),
           },
         }}
       />
@@ -95,7 +96,16 @@ export default function ONasPage() {
                 Zakladatel, provozovatel a hlavní analytik ZISKLY.cz
               </p>
               <p className="mt-2 text-sm text-slate-600 leading-relaxed">
-                Dlouhodobě se věnuje osobním financím, online investování (ETF, nemovitostní crowdfunding), srovnávání bankovních produktů a digitálnímu marketingu v České republice. Většinu nabídek publikovaných na ZISKLY osobně zakládá, testuje a pravidelně ověřuje funkčnost odměn i slevových kódů.
+                Dlouhodobě se věnuje osobním financím, online investování (ETF, nemovitostní crowdfunding), srovnávání bankovních produktů a digitálnímu marketingu v České republice. Většinu nabídek publikovaných na ZISKLY osobně zakládá, testuje a pravidelně ověřuje funkčnost odměn i slevových kódů. Kromě srovnávače ZISKLY provozuje také sesterský portál{" "}
+                <a
+                  href={PRAKTIKATOR_URL}
+                  target="_blank"
+                  rel="noopener"
+                  className="font-semibold text-green-dark hover:text-green underline underline-offset-2"
+                >
+                  Praktikátor.cz
+                </a>{" "}
+                zaměřený na nezávislé finanční, realitní a technické kalkulačky.
               </p>
             </div>
           </div>

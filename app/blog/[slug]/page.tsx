@@ -19,6 +19,7 @@ import {
   cleanSeoTitle,
   getBaseUrl,
   getComparisonsForOffer,
+  getFounderPersonSchema,
 } from "@/lib/seo";
 import { formatCzDate } from "@/lib/date";
 
@@ -147,12 +148,7 @@ export default async function ArticlePage({ params }: Props) {
           image: [schemaImage],
           author: isOrgAuthor
             ? { "@type": "Organization", name: article.author.name, url: `${baseUrl}/o-nas` }
-            : {
-                "@type": "Person",
-                name: article.author.name,
-                jobTitle: "Zakladatel a finanční analytik ZISKLY",
-                url: `${baseUrl}/o-nas`,
-              },
+            : getFounderPersonSchema(baseUrl, "Zakladatel a finanční analytik ZISKLY"),
           datePublished: article.publishedAt?.toISOString(),
           dateModified: article.updatedAt.toISOString(),
           wordCount,
