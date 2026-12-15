@@ -228,7 +228,14 @@ export function normalizeAffiliatePortStatus(raw?: unknown): TransactionStatus {
         )
       : String(raw);
   const s = val.toLowerCase().trim();
-  if (s === "approved" || s === "2" || s === "a" || s === "confirmed") {
+  if (
+    s === "approved" ||
+    s === "2" ||
+    s === "a" ||
+    s === "confirmed" ||
+    s.startsWith("schvál") ||
+    s.startsWith("schval")
+  ) {
     return TransactionStatus.APPROVED;
   }
   if (
@@ -237,11 +244,130 @@ export function normalizeAffiliatePortStatus(raw?: unknown): TransactionStatus {
     s === "declined" ||
     s === "4" ||
     s === "5" ||
-    s === "6"
+    s === "6" ||
+    s.startsWith("zamítn") ||
+    s.startsWith("zamitn") ||
+    s.startsWith("zahoz")
   ) {
     return TransactionStatus.REJECTED;
   }
   return TransactionStatus.PENDING;
+}
+
+export interface AffiliatePortCoupon {
+  shopName: string;
+  title: string;
+  description: string | null;
+  code: string | null;
+  validFrom: string | null;
+  validTo: string | null;
+  lang: string;
+  type: string; // "Kupón" | "Akce"
+  addedDate: string | null;
+}
+
+function decodeHtmlEntities(input: string): string {
+  return input
+    .replace(/&nbsp;/g, " ")
+    .replace(/&amp;/g, "&")
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;|&apos;/g, "'")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+/**
+ * Stáhne aktuálně platné české kupóny a promo akce ze záložky Coupons v AffiliatePortu
+ * (`https://board.affiliateclub.cz/plugin/coupons/dashboard`).
+ */
+export async function fetchActiveAffiliatePortCoupons(options?: {
+  lang?: string;
+}): Promise<AffiliatePortCoupon[]> {
+  const affiliateId = process.env.AFFILIATEPORT_AFFILIATE_ID?.trim() || "8637";
+  const affiliateRef = process.env.AFFILIATEPORT_COUPONS_REF?.trim();
+  if (!affiliateRef) {
+    throw new Error("Chybí AFFILIATEPORT_COUPONS_REF v prostředí.");
+  }
+
+  const targetLang = (options?.lang || "cs").toLowerCase();
+  const url = `https://board.affiliateclub.cz/plugin/coupons/dashboard?affiliate_id=${encodeURIComponent(affiliateId)}&affiliate_ref=${encodeURIComponent(affiliateRef)}&lang=${encodeURIComponent(targetLang)}`;
+
+  const res = await fetch(url, {
+    method: "GET",
+    headers: {
+      Referer: "https://admin.affiliateport.eu/",
+      "User-Agent": "Mozilla/5.0 (compatible; ZisklyBot/1.0)",
+      Accept: "text/html",
+    },
+    cache: "no-store",
+  });
+
+  if (!res.ok) {
+    throw new Error(`AffiliatePort Coupons dashboard selhal (${res.status})`);
+  }
+
+  const html = await res.text();
+  const rows = [...html.matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/gi)];
+  const now = Date.now();
+  const results: AffiliatePortCoupon[] = [];
+
+  for (const rowMatch of rows) {
+    const tds = [...rowMatch[1].matchAll(/<td[^>]*>([\s\S]*?)<\/td>/gi)].map((x) =>
+      x[1].trim()
+    );
+    if (tds.length < 8) continue;
+
+    const lang = decodeHtmlEntities(tds[6].replace(/<[^>]+>/g, "")).toLowerCase();
+    if (targetLang && lang !== targetLang) continue;
+
+    const addedDate = decodeHtmlEntities(tds[1].replace(/<[^>]+>/g, "")) || null;
+    const shopName = decodeHtmlEntities(tds[2].replace(/<[^>]+>/g, ""));
+    const akceHtml = tds[3];
+    const validFromRaw = decodeHtmlEntities(tds[4].replace(/<[^>]+>/g, "")) || null;
+    const validToRaw = decodeHtmlEntities(tds[5].replace(/<[^>]+>/g, "")) || null;
+    const type = decodeHtmlEntities(tds[7].replace(/<[^>]+>/g, "")) || "Akce";
+
+    if (!shopName) continue;
+
+    // Filtrování platnosti (ignoruj již expirované akce)
+    if (validToRaw) {
+      const endTs = Date.parse(validToRaw.replace(" ", "T") + "Z");
+      if (!Number.isNaN(endTs) && endTs < now) continue;
+    }
+
+    // Název je text před prvním <br>
+    const rawTitlePart = akceHtml.split(/<br\s*\/?>/i)[0] || "";
+    const title = decodeHtmlEntities(rawTitlePart.replace(/<[^>]+>/g, ""));
+    if (!title) continue;
+
+    // Popis je uvnitř prvního <div style="font-size: 0.8em;">...</div> (pokud nejde o "(aktualizováno: ...)")
+    const divs = [...akceHtml.matchAll(/<div[^>]*>([\s\S]*?)<\/div>/gi)].map((m) =>
+      decodeHtmlEntities(m[1].replace(/<[^>]+>/g, ""))
+    );
+    const rawDesc = divs.find((d) => d && !/^\(aktualizováno:/i.test(d)) || null;
+    const description =
+      rawDesc && rawDesc.toLowerCase() !== title.toLowerCase() ? rawDesc : null;
+
+    // Kód kupónu v <i>Kód kupónu: XYZ</i>
+    const codeMatch = akceHtml.match(/Kód kupónu:\s*([^<]+)/i);
+    const code = codeMatch?.[1] ? decodeHtmlEntities(codeMatch[1]) : null;
+
+    results.push({
+      shopName,
+      title,
+      description,
+      code: code && code.length > 0 ? code : null,
+      validFrom: validFromRaw,
+      validTo: validToRaw,
+      lang,
+      type,
+      addedDate,
+    });
+  }
+
+  return results;
 }
 
 function parseNum(val: unknown): number {

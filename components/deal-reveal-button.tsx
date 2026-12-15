@@ -275,7 +275,7 @@ export function DealRevealButton({
                   <p className="mt-0.5 text-[11px] text-slate-300 leading-snug">
                     {cashbackLabel
                       ? "Přihlaste se do ZISKLY před nákupem a získejte i +50 Kč za registraci."
-                      : "Založte si zdarma peněženku ZISKLY a sbírejte cashback z 880+ obchodů."}
+                      : "Založte si zdarma peněženku ZISKLY a sbírejte cashback z 930+ obchodů."}
                   </p>
                 </div>
                 <Link

@@ -10,6 +10,7 @@ import { syncCjTransactions } from "@/lib/cj-api";
 import { syncEspolupraceTransactions } from "@/lib/espoluprace-api";
 import { syncDognetTransactions } from "@/lib/dognet-api";
 import { syncAffiliatePortTransactions } from "@/lib/affiliateport-api";
+import { syncAffialTransactions } from "@/lib/affial-api";
 import { syncAllCoupons } from "@/lib/coupon-sync";
 import { TransactionStatus, CashoutStatus } from "@prisma/client";
 
@@ -113,7 +114,26 @@ export async function triggerAffiliatePortSync(lookbackDays = 90) {
 }
 
 /**
- * Ruční spuštění synchronizace slevových kódů a promo akcí z eHUB, CJ i Dognet API.
+ * Ruční spuštění synchronizace konverzí z Affial.com (Post Affiliate Pro API).
+ */
+export async function triggerAffialSync(lookbackDays = 90) {
+  await requireAdminAuth();
+
+  const result = await syncAffialTransactions({
+    trigger: "manual",
+    lookbackDays,
+  });
+
+  revalidatePath("/admin");
+  revalidatePath("/admin/provize");
+  revalidatePath("/admin/uzivatele");
+  revalidatePath("/dashboard");
+
+  return result;
+}
+
+/**
+ * Ruční spuštění synchronizace slevových kódů a promo akcí z eHUB, CJ, Dognet i AffiliatePort.
  */
 export async function triggerCouponSync() {
   await requireAdminAuth();

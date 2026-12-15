@@ -257,6 +257,49 @@ export function appendAffiliatePortTracking(
 }
 
 /**
+ * Detekuje, zda URL patří do affiliate sítě Affial.com (Post Affiliate Pro).
+ */
+export function isAffialUrl(
+  url: string,
+  partnerNetwork?: string | null
+): boolean {
+  if (partnerNetwork?.toLowerCase() === "affial") return true;
+  try {
+    const parsed = new URL(url);
+    const host = parsed.hostname.toLowerCase();
+    return host === "login.affial.com" || host.endsWith(".affial.com") || host === "affial.com";
+  } catch {
+    return false;
+  }
+}
+
+/**
+ * Připojí oficiální Affial.com (Post Affiliate Pro) SubID parametry
+ * `data1` (uživatel pro cashback) a `data2` (clickId pro analytiku a reklamace).
+ */
+export function appendAffialTracking(
+  url: string,
+  params: { userId?: string | null; clickId?: string | null }
+): string {
+  const data1 = params.userId?.trim();
+  const data2 = params.clickId?.trim();
+  if (!data1 && !data2) return url;
+
+  try {
+    const parsed = new URL(url);
+    if (data1) parsed.searchParams.set("data1", data1);
+    if (data2) parsed.searchParams.set("data2", data2);
+    return parsed.toString();
+  } catch {
+    const parts: string[] = [];
+    if (data1) parts.push(`data1=${encodeURIComponent(data1)}`);
+    if (data2) parts.push(`data2=${encodeURIComponent(data2)}`);
+    const separator = url.includes("?") ? "&" : "?";
+    return `${url}${separator}${parts.join("&")}`;
+  }
+}
+
+/**
  * Sestaví interní přesměrovací odkaz /go/[trackingSlug].
  */
 export function getOutboundLink(trackingSlug: string): string {

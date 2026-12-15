@@ -59,7 +59,7 @@ export function ChristmasBanner() {
             <strong className="font-semibold text-white">
               Samsung, Adidas, LEGO, Pandora, Vivantis
             </strong>{" "}
-            a dalších 880+ obchodů
+            a dalších 930+ obchodů
           </span>
 
           <span className="hidden md:inline text-slate-500">·</span>

@@ -14,7 +14,7 @@ function parseAmount(raw: unknown): number {
  * S2S Global Postback webhook endpoint (GET i POST) pro AffiliatePort.eu (Scaleo).
  *
  * Doporučená Global Postback URL pro nastavení v AffiliatePort.eu (/affiliate/tools/global-postbacks):
- * https://ziskly.cz/api/webhooks/affiliateport?secret=VAS_TAJNY_KLIC&transaction_id={transaction_id}&offer_id={offer_id}&offer_name={offer_name}&payout={payout}&sale_amount={amount}&currency={currency}&sub_id1={sub_id1}&sub_id2={sub_id2}&aff_click_id={aff_click_id}&status={status}&order_id={adv_order_id}
+ * https://ziskly.cz/api/webhooks/affiliateport?secret=VAS_TAJNY_KLIC&transaction_id={transaction_id}&offer_id={offer_id}&offer_name={offer_name}&payout={payout}&sale_amount={amount}&currency={offer_currency}&sub_id1={sub_id1}&sub_id2={sub_id2}&aff_click_id={aff_click_id}&status={conv_status}&order_id={adv_order_id}
  */
 async function handlePostback(request: NextRequest) {
   const url = new URL(request.url);
@@ -71,8 +71,8 @@ async function handlePostback(request: NextRequest) {
   const offerName = getParam("offer_name") || null;
   const grossCommission = parseAmount(getParam("payout") || getParam("commission") || 0);
   const saleAmount = parseAmount(getParam("sale_amount") || getParam("amount") || 0);
-  const currency = getParam("currency") || "CZK";
-  const rawStatus = getParam("status") || "pending";
+  const currency = getParam("currency") || getParam("offer_currency") || "CZK";
+  const rawStatus = getParam("status") || getParam("conv_status") || "pending";
   const orderId = getParam("order_id") || getParam("adv_order_id") || null;
 
   try {

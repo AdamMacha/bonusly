@@ -36,6 +36,26 @@ const NO_COUPON_OFFER_SLUGS = new Set([
   "adidas",
   "stradivarius",
   "dreamlux",
+  // Affial — inzerenti se zákazem kupónových webů
+  "remoska",
+  "primulus",
+  "feminus",
+  "namaximum",
+  "navlasil",
+  "veganus",
+  "noxilus",
+  "kralux",
+  "bentech",
+  "jshop",
+  "mixslim",
+  "chiashake",
+  "boruvkovykopecek",
+  "tokrahome",
+  "decohouse",
+  "skinny",
+  "wetyzo",
+  "drinkcentrum",
+  "designpropaganda",
 ]);
 
 const TRAVEL_OFFER_SLUGS = new Set([

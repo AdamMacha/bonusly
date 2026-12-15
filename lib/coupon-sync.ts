@@ -1,9 +1,12 @@
+import crypto from "node:crypto";
 import { prisma } from "@/lib/db";
 import { sanitizeCodeFromCopy } from "@/lib/promo-display";
+import { areCouponsAllowedForOffer } from "@/lib/offer-seo";
 import {
   fetchDognetAdChannels,
   fetchActiveDognetCoupons,
 } from "@/lib/dognet-api";
+import { fetchActiveAffiliatePortCoupons } from "@/lib/affiliateport-api";
 
 const EHUB_API_BASE = "https://api.ehub.cz/v3";
 const DEFAULT_EHUB_PUBLISHER_ID = "2eb84bd5";
@@ -25,6 +28,7 @@ export interface CouponSyncResult {
   ehub: NetworkCouponSyncStats;
   cj: NetworkCouponSyncStats;
   dognet: NetworkCouponSyncStats;
+  affiliateport: NetworkCouponSyncStats;
   totalActiveCodes: number;
   totalActivePromos: number;
   message: string;
@@ -1001,8 +1005,209 @@ async function syncDognetCoupons(
 }
 
 /**
+ * Synchronizuje aktivní české slevové kódy a promo akce ze záložky Coupons na AffiliatePort.eu
+ * (`board.affiliateclub.cz/plugin/coupons/dashboard`).
+ */
+async function syncAffiliatePortCoupons(
+  activeOffers: OfferCandidate[]
+): Promise<NetworkCouponSyncStats> {
+  if (!process.env.AFFILIATEPORT_COUPONS_REF?.trim()) {
+    return {
+      configured: false,
+      success: true,
+      fetchedCount: 0,
+      matchedCount: 0,
+      createdCount: 0,
+      updatedCount: 0,
+      skippedCount: 0,
+    };
+  }
+
+  try {
+    const coupons = await fetchActiveAffiliatePortCoupons({ lang: "cs" });
+
+    // Preferujeme AffiliatePort nabídky při párování podle normalizovaného názvu/domény
+    const sortedOffers = [...activeOffers].sort((a, b) =>
+      a.partnerNetwork === "affiliateport" && b.partnerNetwork !== "affiliateport"
+        ? -1
+        : b.partnerNetwork === "affiliateport" && a.partnerNetwork !== "affiliateport"
+          ? 1
+          : 0
+    );
+
+    const byBrandKey = new Map<string, OfferCandidate>();
+    for (const o of sortedOffers) {
+      const bk = normalizeBrandKey(o.name);
+      if (bk && !byBrandKey.has(bk)) byBrandKey.set(bk, o);
+      const sk = normalizeBrandKey(o.slug);
+      if (sk && !byBrandKey.has(sk)) byBrandKey.set(sk, o);
+    }
+
+    const existingAfpPromos = await prisma.offerPromo.findMany({
+      where: { trackingSlug: { startsWith: "afp-" } },
+      select: {
+        id: true,
+        trackingSlug: true,
+        title: true,
+        description: true,
+        code: true,
+        validUntil: true,
+        active: true,
+      },
+    });
+    const existingOtherNetworkCodes = await prisma.offerPromo.findMany({
+      where: {
+        active: true,
+        code: { not: null },
+        NOT: { trackingSlug: { startsWith: "afp-" } },
+      },
+      select: { offerId: true, code: true },
+    });
+    const otherCodeKeys = new Set(
+      existingOtherNetworkCodes.map(
+        (p) => `${p.offerId}::${(p.code || "").trim().toUpperCase()}`
+      )
+    );
+    const existingBySlug = new Map(existingAfpPromos.map((p) => [p.trackingSlug, p]));
+    const activeSlugsSeen = new Set<string>();
+
+    let matchedCount = 0;
+    let createdCount = 0;
+    let updatedCount = 0;
+    let skippedCount = 0;
+
+    for (const cp of coupons) {
+      const cleanShop = cp.shopName
+        .replace(/\s*\([^)]*\)\s*/g, " ")
+        .replace(/\s+(CZ|EU|CEE|Global|SK)\b/gi, "")
+        .trim();
+      const brandKey = normalizeBrandKey(cleanShop);
+      const offer = brandKey ? byBrandKey.get(brandKey) : undefined;
+
+      if (!offer) {
+        skippedCount++;
+        continue;
+      }
+
+      // Respektujeme zákaz kupónů u vybraných značek a vyhneme se duplicitě kódu z jiné sítě
+      if (cp.code && !areCouponsAllowedForOffer(offer.slug)) {
+        skippedCount++;
+        continue;
+      }
+      if (cp.code && otherCodeKeys.has(`${offer.id}::${cp.code.trim().toUpperCase()}`)) {
+        skippedCount++;
+        continue;
+      }
+
+      matchedCount++;
+
+      const hash = crypto
+        .createHash("sha1")
+        .update(`${offer.slug}|${cp.title}|${cp.code || ""}|${cp.validTo || ""}`)
+        .digest("hex")
+        .slice(0, 10);
+      const trackingSlug = `afp-${offer.slug}-${hash}`;
+      if (activeSlugsSeen.has(trackingSlug)) {
+        skippedCount++;
+        continue;
+      }
+      activeSlugsSeen.add(trackingSlug);
+
+      const code = cp.code?.trim() || null;
+      const title =
+        sanitizeCodeFromCopy(cp.title, code).slice(0, 140) || cp.title.slice(0, 140);
+      const description = cp.description
+        ? sanitizeCodeFromCopy(cp.description, code).slice(0, 320)
+        : cp.title.length > 140
+          ? cp.title
+          : null;
+      const badge = extractBadge(`${cp.title} ${cp.description || ""}`, Boolean(code));
+      const validUntil = parseEndDate(cp.validTo);
+      const affiliateUrl = offer.affiliateUrl || offer.referralUrl;
+
+      const existing = existingBySlug.get(trackingSlug);
+      if (existing) {
+        const sameValid =
+          (existing.validUntil?.getTime() ?? null) === (validUntil?.getTime() ?? null);
+        if (
+          existing.active &&
+          existing.title === title &&
+          existing.description === description &&
+          existing.code === code &&
+          sameValid
+        ) {
+          skippedCount++;
+          continue;
+        }
+        await prisma.offerPromo.update({
+          where: { id: existing.id },
+          data: {
+            title,
+            description,
+            badge,
+            code,
+            validUntil,
+            affiliateUrl,
+            active: true,
+          },
+        });
+        updatedCount++;
+      } else {
+        await prisma.offerPromo.create({
+          data: {
+            offerId: offer.id,
+            trackingSlug,
+            title,
+            description,
+            badge,
+            code,
+            validUntil,
+            affiliateUrl,
+            active: true,
+            order: code ? 10 : 30,
+          },
+        });
+        createdCount++;
+      }
+    }
+
+    // Deaktivujeme vypršelé / stažené AffiliatePort kupóny
+    const staleIds = existingAfpPromos
+      .filter((p) => p.active && !activeSlugsSeen.has(p.trackingSlug))
+      .map((p) => p.id);
+    if (staleIds.length > 0) {
+      await prisma.offerPromo.updateMany({
+        where: { id: { in: staleIds } },
+        data: { active: false },
+      });
+    }
+
+    return {
+      configured: true,
+      success: true,
+      fetchedCount: coupons.length,
+      matchedCount,
+      createdCount,
+      updatedCount,
+      skippedCount,
+    };
+  } catch (err) {
+    return {
+      configured: true,
+      success: false,
+      fetchedCount: 0,
+      matchedCount: 0,
+      createdCount: 0,
+      updatedCount: 0,
+      skippedCount: 0,
+      error: err instanceof Error ? err.message : "Neznámá chyba AffiliatePort Coupons",
+    };
+  }
+}
+
+/**
  * Spustí kompletní synchronizaci slevových kupónů a promo akcí ze všech
- * nakonfigurovaných affiliate sítí (eHUB Vouchers API v3 + CJ.com Link Search API v2 + Dognet API).
+ * nakonfigurovaných affiliate sítí (eHUB + CJ.com + Dognet + AffiliatePort).
  */
 export async function syncAllCoupons(options?: {
   trigger?: "cron" | "manual";
@@ -1022,10 +1227,11 @@ export async function syncAllCoupons(options?: {
     },
   });
 
-  const [ehub, cj, dognet] = await Promise.all([
+  const [ehub, cj, dognet, affiliateport] = await Promise.all([
     syncEhubCoupons(activeOffers),
     syncCjCoupons(activeOffers),
     syncDognetCoupons(activeOffers),
+    syncAffiliatePortCoupons(activeOffers),
   ]);
 
   const now = new Date();
@@ -1047,15 +1253,20 @@ export async function syncAllCoupons(options?: {
     }),
   ]);
 
-  const totalCreated = ehub.createdCount + cj.createdCount + dognet.createdCount;
-  const totalUpdated = ehub.updatedCount + cj.updatedCount + dognet.updatedCount;
-  const totalFetched = ehub.fetchedCount + cj.fetchedCount + dognet.fetchedCount;
-  const totalSkipped = ehub.skippedCount + cj.skippedCount + dognet.skippedCount;
+  const totalCreated =
+    ehub.createdCount + cj.createdCount + dognet.createdCount + affiliateport.createdCount;
+  const totalUpdated =
+    ehub.updatedCount + cj.updatedCount + dognet.updatedCount + affiliateport.updatedCount;
+  const totalFetched =
+    ehub.fetchedCount + cj.fetchedCount + dognet.fetchedCount + affiliateport.fetchedCount;
+  const totalSkipped =
+    ehub.skippedCount + cj.skippedCount + dognet.skippedCount + affiliateport.skippedCount;
 
   const success =
     (ehub.configured ? ehub.success : true) &&
     (cj.configured ? cj.success : true) &&
-    (dognet.configured ? dognet.success : true);
+    (dognet.configured ? dognet.success : true) &&
+    (affiliateport.configured ? affiliateport.success : true);
 
   const parts: string[] = [];
   if (ehub.configured) {
@@ -1077,6 +1288,13 @@ export async function syncAllCoupons(options?: {
       dognet.success
         ? `Dognet: +${dognet.createdCount} nových / ${dognet.updatedCount} akt. (z ${dognet.matchedCount} spárovaných)`
         : `Dognet chyba: ${dognet.error}`
+    );
+  }
+  if (affiliateport.configured) {
+    parts.push(
+      affiliateport.success
+        ? `AffiliatePort: +${affiliateport.createdCount} nových / ${affiliateport.updatedCount} akt. (z ${affiliateport.matchedCount} spárovaných)`
+        : `AffiliatePort chyba: ${affiliateport.error}`
     );
   }
 
@@ -1101,6 +1319,7 @@ export async function syncAllCoupons(options?: {
     ehub,
     cj,
     dognet,
+    affiliateport,
     totalActiveCodes,
     totalActivePromos,
     message,

@@ -12,14 +12,14 @@ const canonical = buildCanonical("/jak-funguje-cashback");
 export const metadata: Metadata = {
   title: "Jak funguje cashback na ZISKLY (návod 2026)",
   description:
-    "Získejte peníze zpět z každého nákupu u více než 880 českých i zahraničních e-shopů. Přehledný návod, jak cashback aktivovat, jak nepřijít o odměnu a jak probíhá výplata.",
+    "Získejte peníze zpět z každého nákupu u více než 930 českých i zahraničních e-shopů. Přehledný návod, jak cashback aktivovat, jak nepřijít o odměnu a jak probíhá výplata.",
   alternates: { canonical },
   openGraph: {
     type: "website",
     url: canonical,
     title: "Jak funguje cashback na ZISKLY | ZISKLY",
     description:
-      "Získejte peníze zpět z online nákupů u více než 880 ověřených e-shopů přímo do vaší ZISKLY peněženky.",
+      "Získejte peníze zpět z online nákupů u více než 930 ověřených e-shopů přímo do vaší ZISKLY peněženky.",
     images: [{ url: `${getBaseUrl()}/opengraph-image`, width: 1200, height: 630 }],
   },
 };
@@ -107,7 +107,7 @@ export default function JakFungujeCashbackPage() {
 
       <header className="mb-10">
         <span className="inline-flex items-center gap-1.5 rounded-full bg-navy px-3.5 py-1 text-xs font-bold text-amber-300 mb-3 shadow-xs">
-          <span aria-hidden="true">💰</span> Cashback u 880+ e-shopů · +50 Kč vstupní bonus · výplata od 250 Kč
+          <span aria-hidden="true">💰</span> Cashback u 930+ e-shopů · +50 Kč vstupní bonus · výplata od 250 Kč
         </span>
         <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-navy tracking-tight">
           Jak funguje cashback na ZISKLY
@@ -133,7 +133,7 @@ export default function JakFungujeCashbackPage() {
             {
               step: "2",
               title: "Prokliknete se k e-shopu s cashbackem",
-              text: "Vyberte si v katalogu některý z 880+ obchodů označených zlatým štítkem 💰 Cashback (např. Samsung, Adidas, LEGO, Allegro, Dyson, Vivantis, Lékárna.cz, eObuv) a klikněte na zelené tlačítko.",
+              text: "Vyberte si v katalogu některý z 930+ obchodů označených zlatým štítkem 💰 Cashback (např. Samsung, Adidas, LEGO, Allegro, Dyson, Vivantis, Lékárna.cz, eObuv) a klikněte na zelené tlačítko.",
             },
             {
               step: "3",
@@ -212,7 +212,7 @@ export default function JakFungujeCashbackPage() {
             Připraveni dostávat peníze zpět z každého nákupu?
           </h2>
           <p className="mt-1.5 text-sm text-slate-300">
-            Přihlášení trvá 15 sekund a je navždy zdarma. Vyberte si z více než 880 ověřených e-shopů.
+            Přihlášení trvá 15 sekund a je navždy zdarma. Vyberte si z více než 930 ověřených e-shopů.
           </p>
         </div>
         <div className="flex flex-wrap gap-3 shrink-0">

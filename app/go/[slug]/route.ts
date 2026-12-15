@@ -18,6 +18,8 @@ import {
   appendDognetTracking,
   isAffiliatePortUrl,
   appendAffiliatePortTracking,
+  isAffialUrl,
+  appendAffialTracking,
 } from "@/lib/affiliate";
 
 export async function GET(
@@ -112,6 +114,11 @@ export async function GET(
     });
   } else if (isAffiliatePortUrl(targetUrl, offer.partnerNetwork)) {
     targetUrl = appendAffiliatePortTracking(targetUrl, {
+      userId: offer.cashbackAllowed ? userId : null,
+      clickId,
+    });
+  } else if (isAffialUrl(targetUrl, offer.partnerNetwork)) {
+    targetUrl = appendAffialTracking(targetUrl, {
       userId: offer.cashbackAllowed ? userId : null,
       clickId,
     });

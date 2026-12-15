@@ -5,6 +5,7 @@ import { syncCjTransactions } from "@/lib/cj-api";
 import { syncEspolupraceTransactions } from "@/lib/espoluprace-api";
 import { syncDognetTransactions } from "@/lib/dognet-api";
 import { syncAffiliatePortTransactions } from "@/lib/affiliateport-api";
+import { syncAffialTransactions } from "@/lib/affial-api";
 import { syncAllCoupons } from "@/lib/coupon-sync";
 
 export const dynamic = "force-dynamic";
@@ -42,6 +43,11 @@ export async function GET(request: NextRequest) {
     ? await syncAffiliatePortTransactions({ trigger: "cron", lookbackDays: 90 })
     : { skipped: true, reason: "AFFILIATEPORT_API_KEY not configured" };
 
+  const affial =
+    process.env.AFFIAL_EMAIL?.trim() && process.env.AFFIAL_PASSWORD?.trim()
+      ? await syncAffialTransactions({ trigger: "cron", lookbackDays: 90 })
+      : { skipped: true, reason: "AFFIAL_EMAIL/AFFIAL_PASSWORD not configured" };
+
   const coupons = await syncAllCoupons({ trigger: "cron" });
 
   const changed =
@@ -53,7 +59,9 @@ export async function GET(request: NextRequest) {
     ("createdCount" in dognet &&
       (dognet.createdCount > 0 || dognet.updatedCount > 0)) ||
     ("createdCount" in affiliateport &&
-      (affiliateport.createdCount > 0 || affiliateport.updatedCount > 0));
+      (affiliateport.createdCount > 0 || affiliateport.updatedCount > 0)) ||
+    ("createdCount" in affial &&
+      (affial.createdCount > 0 || affial.updatedCount > 0));
 
   const couponsChanged =
     coupons.ehub.createdCount > 0 ||
@@ -61,7 +69,9 @@ export async function GET(request: NextRequest) {
     coupons.cj.createdCount > 0 ||
     coupons.cj.updatedCount > 0 ||
     coupons.dognet.createdCount > 0 ||
-    coupons.dognet.updatedCount > 0;
+    coupons.dognet.updatedCount > 0 ||
+    coupons.affiliateport.createdCount > 0 ||
+    coupons.affiliateport.updatedCount > 0;
 
   if (changed) {
     revalidatePath("/dashboard");
@@ -87,6 +97,7 @@ export async function GET(request: NextRequest) {
       espoluprace,
       dognet,
       affiliateport,
+      affial,
       coupons,
     },
     { status: ehub.success ? 200 : 500 }
