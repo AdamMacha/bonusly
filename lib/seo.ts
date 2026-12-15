@@ -115,6 +115,42 @@ export const CURATED_COMPARISONS: CuratedComparison[] = [
       "Automatizovaná ETF portfolia na Portu nebo klasický český broker Patria Finance s pravidelnými ETF bez nákupních poplatků?",
   },
   {
+    slug: "portu-vs-trading-212",
+    slugA: "portu",
+    slugB: "trading-212",
+    title: "Portu.cz vs. Trading 212",
+    category: "Investice & Finance",
+    description:
+      "Český daňový DIP a automatizovaná ETF na Portu (kód VYZKOUSEJPORTU) vs. Trading 212 s 0% komisí a akcií zdarma 8–100 EUR (kód 11PpKcAETf).",
+  },
+  {
+    slug: "portu-vs-direct-fondee-cz",
+    slugA: "portu",
+    slugB: "direct-fondee-cz",
+    title: "Portu.cz vs. Direct Fondee",
+    category: "Investice & Finance",
+    description:
+      "Srovnání dvou nejpopulárnějších českých robo-advisorů pro ETF a DIP v roce 2026: poplatky, minimální vklad, výběr portfolií a bonusy.",
+  },
+  {
+    slug: "patria-finance-vs-trading-212",
+    slugA: "patria-finance",
+    slugB: "trading-212",
+    title: "Patria Finance vs. Trading 212",
+    category: "Investice & Finance",
+    description:
+      "Tradiční český broker skupiny ČSOB s podporou DIP a pravidelných ETF bez poplatku vs. moderní mobilní aplikace Trading 212 s akcií zdarma až 100 EUR.",
+  },
+  {
+    slug: "investown-vs-portu",
+    slugA: "investown",
+    slugB: "portu",
+    title: "Investown vs. Portu.cz",
+    category: "Investice & Finance",
+    description:
+      "Měsíční výnosy 8–10,5 % p.a. z nemovitostních úvěrů na Investown (+1 500 Kč bonus) vs. dlouhodobé globální akciové ETF a DIP na Portu.cz.",
+  },
+  {
     slug: "investown-vs-roier",
     slugA: "investown",
     slugB: "roier",

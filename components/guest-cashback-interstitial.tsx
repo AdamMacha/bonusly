@@ -4,6 +4,7 @@ import { useEffect, useId, useRef, useState, useSyncExternalStore } from "react"
 import Link from "next/link";
 import { fetchClientAuthState, getCachedAuthState } from "@/lib/client-session";
 import { trackEvent } from "@/lib/analytics";
+import { detectAiSourceFromBrowser, getStoredAiSource } from "@/lib/ai-attribution";
 
 interface GatePayload {
   offerName: string;
@@ -73,11 +74,17 @@ export function GuestCashbackInterstitial() {
   const [fallbackPayload, setFallbackPayload] = useState<GatePayload | null>(null);
   const [dismissedUrlGate, setDismissedUrlGate] = useState(false);
   const isAuthRef = useRef<boolean | null>(getCachedAuthState());
+  const actionTakenRef = useRef(false);
+  const activePayloadRef = useRef<GatePayload | null>(null);
   const dialogRef = useRef<HTMLDialogElement>(null);
   const titleId = useId();
 
   const activePayload = fallbackPayload || (dismissedUrlGate ? null : urlPayload);
   const modalOpen = Boolean(activePayload);
+
+  useEffect(() => {
+    activePayloadRef.current = activePayload;
+  }, [activePayload]);
 
   // Jednorázové zjištění přihlášení na pozadí (zero SSR cost)
   useEffect(() => {
@@ -110,14 +117,24 @@ export function GuestCashbackInterstitial() {
       const cashbackLabel = anchor.dataset.cashbackLabel || "cashback";
       const offerSlug = anchor.dataset.gaOffer;
 
+      // Návštěvníky z ChatGPT a dalších AI vyhledávačů nezdržujeme modálem před odchodem do obchodu —
+      // chtějí uplatnit kód/nabídku ihned, čímž zachytíme affiliate cookie na 1 klik (100 % provize).
+      const aiSource =
+        detectAiSourceFromBrowser(window.location.search, document.referrer) ||
+        getStoredAiSource();
+      if (aiSource) {
+        trackEvent("guest_cashback_gate_bypassed", {
+          offer_slug: offerSlug,
+          ai_source: aiSource,
+          cta_location: anchor.dataset.gaLocation,
+        });
+        return;
+      }
+
       e.preventDefault();
+      actionTakenRef.current = false;
 
-      trackEvent("guest_cashback_gate_shown", {
-        offer_slug: offerSlug,
-        cashback_label: cashbackLabel,
-        cta_location: anchor.dataset.gaLocation,
-      });
-
+      let openedTab: Window | null = null;
       try {
         const nextUrl = new URL(window.location.href);
         nextUrl.searchParams.set("odmena", "1");
@@ -125,14 +142,22 @@ export function GuestCashbackInterstitial() {
         nextUrl.searchParams.set("cb", cashbackLabel);
         nextUrl.searchParams.set("go", href);
 
-        const openedTab = window.open(nextUrl.toString(), "_blank");
-        if (openedTab) {
-          // Původní tab na pozadí okamžitě zapíše affiliate cookie a otevře e-shop
-          window.location.href = href;
-          return;
-        }
+        openedTab = window.open(nextUrl.toString(), "_blank");
       } catch {
-        // Fallback níže
+        openedTab = null;
+      }
+
+      trackEvent("guest_cashback_gate_shown", {
+        offer_slug: offerSlug,
+        cashback_label: cashbackLabel,
+        cta_location: anchor.dataset.gaLocation,
+        dual_tab: Boolean(openedTab),
+      });
+
+      if (openedTab) {
+        // Původní tab na pozadí okamžitě zapíše affiliate cookie a otevře e-shop
+        window.location.href = href;
+        return;
       }
 
       // Fallback při zablokovaném popupu: otevřít modál přímo v aktuální kartě
@@ -170,6 +195,14 @@ export function GuestCashbackInterstitial() {
     if (!dialog || !modalOpen) return;
 
     const handleClose = () => {
+      const latestPayload = activePayloadRef.current;
+      if (!actionTakenRef.current && latestPayload) {
+        trackEvent("guest_cashback_gate_dismiss", {
+          offer_name: latestPayload.offerName,
+          from_dual_tab: latestPayload.fromDualTab,
+        });
+      }
+      actionTakenRef.current = false;
       dialog.returnValue = "";
       setFallbackPayload(null);
       setDismissedUrlGate(true);
@@ -202,9 +235,11 @@ export function GuestCashbackInterstitial() {
   const loginHref = `/prihlaseni?callbackUrl=${encodeURIComponent(activePayload.goUrl)}`;
 
   const handleContinueWithoutReward = () => {
+    actionTakenRef.current = true;
     trackEvent("guest_cashback_gate_skip", {
       offer_name: activePayload.offerName,
       go_url: activePayload.goUrl,
+      from_dual_tab: activePayload.fromDualTab,
     });
 
     if (activePayload.fromDualTab) {
@@ -222,7 +257,12 @@ export function GuestCashbackInterstitial() {
     }
 
     dialogRef.current?.close();
-    window.open(activePayload.goUrl, "_blank", "noopener");
+    // V in-app prohlížečích (např. ChatGPT / Safari) může být window.open zablokované;
+    // v takovém případě musíme přesměrovat přímo v aktuální kartě, jinak uživatel nikam neodejde.
+    const opened = window.open(activePayload.goUrl, "_blank", "noopener");
+    if (!opened) {
+      window.location.href = activePayload.goUrl;
+    }
   };
 
   return (
@@ -299,9 +339,11 @@ export function GuestCashbackInterstitial() {
             href={loginHref}
             autoFocus
             onClick={() => {
+              actionTakenRef.current = true;
               trackEvent("guest_cashback_gate_signup_click", {
                 offer_name: activePayload.offerName,
                 cashback_label: activePayload.cashbackLabel,
+                from_dual_tab: activePayload.fromDualTab,
               });
               dialogRef.current?.close();
             }}

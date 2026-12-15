@@ -27,7 +27,7 @@ const NON_ESHOP_CATEGORY_SLUGS = new Set([
  * Partneři, u kterých affiliate podmínky zakazují propagaci slevových kódů / kupónů.
  * U těchto značek nikdy nepíšeme „slevový kód“ v titulku, H1 ani v řádcích akcí.
  */
-const NO_COUPON_OFFER_SLUGS = new Set([
+export const NO_COUPON_OFFER_SLUGS = new Set([
   "eximtours",
   "axa-assistance",
   "ooni",
@@ -249,7 +249,9 @@ export function getOfferCashbackShortValue(offer: OfferSeoInput): string | null 
  * Vrátí plný štítek cashbacku/odměny pro badge (např. "Cashback 4 %", "Cashback 1,5 %", "ZISKLY odměna 2 000 Kč").
  * Nikdy nevytvoří zdvojené "Cashback Cashback ...".
  */
-export function getOfferCashbackLabel(offer: OfferSeoInput): string | null {
+export function getOfferCashbackLabel(
+  offer: Pick<OfferSeoInput, "cashbackAllowed" | "userCashbackLabel" | "rewardAmount">
+): string | null {
   if (!offer.cashbackAllowed) return null;
   const trimmed = offer.userCashbackLabel?.trim();
   if (trimmed) {
@@ -1111,13 +1113,28 @@ export function buildIntentFaqs(
   existingFaqs: IntentFaqItem[],
   date: Date = new Date()
 ): IntentFaqItem[] {
-  if (!isEshopCategory(offer.category.slug)) {
-    return existingFaqs;
-  }
-
   const { lower: monthYearLower } = getCzechMonthYear(date);
   const cashbackPhrase = getOfferCashbackSentencePhrase(offer);
   const cashbackShort = getOfferCashbackShortValue(offer);
+  const combinedQuestions = existingFaqs.map((f) => f.question.toLowerCase()).join(" | ");
+  const extras: IntentFaqItem[] = [];
+
+  if (!isEshopCategory(offer.category.slug)) {
+    if (existingFaqs.length < 3 && offer.bonus && !/jak získat|podmínk|bonus/.test(combinedQuestions)) {
+      extras.push({
+        question: `Jak získat výhodu nebo bonus u ${offer.name} (${monthYearLower})?`,
+        answer: `Pro získání aktuální nabídky (${offer.bonus}) přejděte na ${offer.name} přes tlačítko na této stránce a splňte uvedené podmínky registrace či první transakce${offer.promoCode ? ` (využijte uvedený kód)` : ""}.`,
+      });
+    }
+    if (existingFaqs.length + extras.length < 3 && cashbackShort && cashbackPhrase && !/cashback|odměn|přips/.test(combinedQuestions)) {
+      extras.push({
+        question: `Kdy se na ZISKLY.cz připíše odměna za ${offer.name}?`,
+        answer: `Po prokliku přihlášeného uživatele na ${offer.name} a splnění podmínek partnera se ${cashbackPhrase} připíše do vaší ZISKLY peněženky po schválení partnerem; výplata na bankovní účet je zdarma od 250 Kč.`,
+      });
+    }
+    return [...existingFaqs, ...extras];
+  }
+
   const activeCodeCount =
     promos.filter((p) => Boolean(p.code?.trim())).length +
     (offer.promoCode &&
@@ -1126,9 +1143,6 @@ export function buildIntentFaqs(
       : 0);
   const freeShippingPromo = findFreeShippingPromo(promos);
   const couponsAllowed = areCouponsAllowedForOffer(offer.slug);
-
-  const combinedQuestions = existingFaqs.map((f) => f.question.toLowerCase()).join(" | ");
-  const extras: IntentFaqItem[] = [];
 
   if (couponsAllowed && !/slevov[ýy]\s*k[óo]d|kup[óo]n/.test(combinedQuestions)) {
     extras.push({
@@ -1156,6 +1170,31 @@ export function buildIntentFaqs(
         cashbackShort && cashbackPhrase
           ? `Při nákupu na ${offer.name} po prokliku z ZISKLY.cz vám vrátíme ${cashbackShort} z ceny zboží (bez DPH a dopravy) zpět do vaší ZISKLY peněženky. Stačí být přihlášený, mít povolené cookies a dokončit objednávku v témže okně prohlížeče.`
           : `Partner ${offer.name} v rámci svých podmínek aktuálně neumožňuje poskytování cashbacku. Přes ZISKLY.cz však můžete zdarma využívat všechny ověřené slevy a aktuální akce.`,
+    });
+  }
+
+  if (cashbackShort && cashbackPhrase && !/kdy\s+(?:se|mi)\s+(?:připíše|schvál)|výplat/.test(combinedQuestions)) {
+    extras.push({
+      question: `Kdy se na ${offer.name} připíše a schválí cashback?`,
+      answer: `Nákup na ${offer.name} se v ZISKLY peněžence obvykle zobrazí do 48 hodin jako čekající. Ke schválení k výplatě (od 250 Kč zdarma na bankovní účet) dochází po uplynutí zákonné lhůty pro vrácení zboží a potvrzení objednávky obchodem, standardně do 30 až 60 dnů.`,
+    });
+  }
+
+  if ((couponsAllowed || Boolean(cashbackShort)) && !/vrácen|storn/.test(combinedQuestions)) {
+    extras.push({
+      question: `Co se stane při vrácení zboží nebo stornu objednávky na ${offer.name}?`,
+      answer: `Při stornu nebo úplném vrácení zboží ve 14denní lhůtě se nárok na cashback ruší a případný jednorázový kupón nelze použít opakovaně. Pokud vrátíte jen část objednávky, většina partnerů schválí poměrný cashback za ponechané položky.`,
+    });
+  }
+
+  if (cashbackShort && cashbackPhrase && !/výluk|neplatí|dárkov|adblock/.test(combinedQuestions)) {
+    extras.push({
+      question: `Jaké jsou hlavní výluky z cashbacku u ${offer.name}?`,
+      answer: `Cashback u ${offer.name} se standardně nevztahuje na nákup dárkových poukazů, cenu dopravy a DPH, stornované objednávky ani na nákupy dokončené v mobilní aplikaci nebo se zapnutým AdBlockem.${
+        couponsAllowed
+          ? " Vyvarujte se také cizích slevových kódů mimo ZISKLY.cz, které mohou měření přepsat."
+          : " Partner navíc nepovoluje kombinaci s veřejnými kupónovými weby."
+      }`,
     });
   }
 

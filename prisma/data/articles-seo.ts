@@ -3189,4 +3189,158 @@ Při vrácení celého zboží se čekající cashback stornuje. Pokud e-shop vy
 ### Kdy si mohu vyplatit nasbíraný cashback z vánočních nákupů?
 Transakce se v peněžence ZISKLY zobrazí obvykle do **30 minut až 48 hodin**. Po uplynutí lhůty pro vrácení zboží a schválení partnerem (30–60 dnů) si peníze zdarma vyplatíte na bankovní účet.`,
   },
+  {
+    slug: "petexpert-pojisteni-psa-a-kocky-recenze-2026",
+    title: "PetExpert recenze 2026: Vyplatí se pojištění psa a kočky? Ceny, výluky a cashback až 200 Kč",
+    seoTitle: "PetExpert recenze 2026: pojištění psa & 200 Kč",
+    seoDescription:
+      "Recenze veterinárního pojištění PetExpert.cz v roce 2026: přímá platba u veterináře, kdy se vyplatí pro psa a kočku a jak získat cashback až 200 Kč.",
+    excerpt:
+      "Veterinární ošetření úrazů a nemocí psů či koček dnes běžně stojí desítky tisíc korun. Podívejte se na detailní recenzi pojištění PetExpert.cz v roce 2026, jak funguje přímá platba klinice bez papírování, na co si dát pozor a jak při sjednání získat cashback až 200 Kč zpět.",
+    featuredImage: "/blog/petexpert-pojisteni-psa-a-kocky-2026.jpg",
+    categorySlug: "pojisteni-a-sluzby",
+    authorSlug: "adam-macha",
+    offerSlug: "petexpert",
+    featured: false,
+    draft: false,
+    publishedAt: "2026-12-15T18:30:00Z",
+    keywords: [
+      "petexpert recenze 2026",
+      "pojištění psa petexpert zkušenosti",
+      "pojištění kočky petexpert",
+      "veterinární pojištění cashback",
+      "petexpert sleva",
+      "nejlepší pojištění pro psa čr",
+    ],
+    content: `Veterinární zákroky — od operace zkříženého vazu přes akutní otravy až po diagnostiku magnetickou rezonancí — se v roce 2026 v České republice běžně pohybují mezi **15 000 a 65 000 Kč**. Majitelé psů a koček tak stále častěji řeší, jak se před nečekaným výdajem chránit a nezaplatit majlant.
+
+Na českém trhu v této kategorii dlouhodobě vyčnívá **[PetExpert.cz](/nabidky/petexpert)**, jehož hlavní výhodou oproti klasickým pojišťovnám je **přímé proplácení účtů přímo smluvní veterinární klinice**. V tomto průvodci z praxe shrnujeme reálné fungování PetExpertu, na co si dát před podpisem pozor a jak ke sjednání získat **cashback až 200 Kč** do peněženky ZISKLY.
+
+## Parametry PetExpert.cz v kostce (prosinec 2026)
+
+| Parametr | Jak to funguje u PetExpert.cz | Praktický dopad |
+| :--- | :--- | :--- |
+| **Koho lze pojistit** | Psi a kočky s mikročipem (dle věkových limitů plemene) | Kryje úrazy i nečekané nemoci |
+| **Způsob výplaty plnění** | **Přímá platba smluvnímu veterináři** | Na místě platíte jen spoluúčast, nemusíte mít v zásobě desítky tisíc Kč |
+| **Odměna přes ZISKLY** | **200 Kč cashback** (hlavní pojištění) / **20 Kč** (cestovní) | Připíše se po uhrazení a schválení smlouvy |
+| **Platnost sledovací cookie** | **7 dní** | Pojistku doporučujeme dokončit v témže okně po prokliku |
+| **Schválení cashbacku** | Nejdříve po **2 měsících** od aktivace pojistky | Nutné setrvat ve smlouvě bez odstoupení |
+
+## Proč majitelé volí přímou platbu veterináři místo klasické pojistky?
+
+U mnoha běžných pojišťoven funguje pojištění mazlíčka tak, že celý účet (například 28 000 Kč za operaci) nejprve **zaplatíte z vlastní kapsy**, nasbíráte všechny lékařské zprávy, odešlete je likvidátorovi a čekáte 2 až 4 týdny na zpětnou refundaci.
+
+U **[PetExpert.cz](/nabidky/petexpert)** je proces obrácený: u zapojených veterinárních klinik v celé ČR ordinace zadá pojistnou událost přímo do systému a PetExpert uhradí krytou částku rovnou veterináři. Vy hradíte pouze sjednanou spoluúčast.
+
+## Na co si dát pozor před sjednáním pojištění psa nebo kočky
+
+1. **Čekací lhůty (karenční doba):** Stejně jako u jiných zdravotních pojistek se nevztahuje na již existující (chronické) nemoci diagnostikované před počátkem smlouvy a u nemocí běží po startu pojistky smluvní čekací lhůta. Proto dává největší smysl pojistit štěně nebo kotě včas, dokud je zdravé.
+2. **Preventivní péče vs. léčba:** Základní pojištění kryje léčbu nečekaných úrazů a nemocí; běžné roční očkování, odčervení nebo stříhání drápků kryje případně až vyšší balíček či připojištění v rámci limitu.
+3. **Smluvní veterinární síť:** Před sjednáním si v mapě na webu PetExpert ověřte, zda je váš oblíbený veterinář nebo nejbližší pohotovost ve smluvní síti.
+4. **Cestujete se psem do zahraničí?** Kromě domácí veterinární pojistky nabízí PetExpert také krátkodobé cestovní pojištění mazlíčka (přes ZISKLY s cashbackem 20 Kč) a vyplatí se zkombinovat jej i s vaším vlastním cestovním pojištěním — například u **[AXA Assistance](/nabidky/axa-assistance)** (online sleva 50 % + **9 % cashback**) nebo **[ČSOB Pojišťovny](/nabidky/csob-pojistovna)**.
+
+## Jak aktivovat cashback až 200 Kč krok za krokem
+
+Aby se odměna spolehlivě spárovala s vaší peněženkou, dodržte přesně tento postup:
+
+1. Nejprve se přihlaste ke svému účtu na **ZISKLY.cz** (pokud ho ještě nemáte, registrace zabere 20 sekund a přinese vám navíc **+50 Kč vstupní bonus**).
+2. Na stránce **[PetExpert.cz](/nabidky/petexpert)** klikněte na tlačítko **Aktivovat cashback** (vypněte prosím předem AdBlock a povolte soubory cookies).
+3. Během jedné relace v témže okně prohlížeče (nejpozději do 7 dnů) dokončete kalkulaci ceny a pojistku online uhraďte.
+4. Po aktivaci a uplynutí 2měsíční ověřovací lhůty se **200 Kč** schválí k výplatě na váš bankovní účet (výplata je zdarma od 250 Kč — se vstupním bonusem +50 Kč tak máte rovnou celých **250 Kč** na výplatu!).
+
+*Tip pro nákup krmiva a výbavy:* Při pravidelných nákupech granulí a pamlsků můžete navíc průběžně sbírat cashback přes e-shopy v kategorii [Zvířata a dárky](/kategorie/zvirata-a-darky) nebo si porovnat další služby v přehledu [Energie, Pojištění & Tarify](/kategorie/pojisteni-a-sluzby).
+
+## Často kladené otázky
+
+### Kolik činí cashback na PetExpert.cz přes ZISKLY?
+Za sjednání a uhrazení hlavního zdravotního pojištění psa nebo kočky získáte **200 Kč cashback**, za cestovní pojištění mazlíčka **20 Kč cashback**.
+
+### Kdy se mi peníze z PetExpertu uvolní k výplatě?
+Po založení objednávky se transakce zaeviduje jako čekající; po zaplacení smlouvy a uplynutí minimálně **2 měsíců** od aktivace pojistky bez odstoupení dojde ke schválení odměny.
+
+### Platí PetExpert účty přímo veterináři?
+Ano, u smluvních veterinárních klinik po celé ČR probíhá úhrada schváleného plnění přímo mezi PetExpertem a veterinární ordinací, takže na místě doplácíte jen sjednanou spoluúčast.
+
+### Jak dlouho platí sledovací cookie pro připsání cashbacku?
+U PetExpert.cz je platnost sledovací cookie **7 dní**, proto doporučujeme smlouvu kalkulovat a sjednat ihned po prokliku ze ZISKLY.cz ve stejném okně prohlížeče.`,
+  },
+  {
+    slug: "investown-vs-ronda-vs-roier-srovnani-nemovitosti-2026",
+    title: "Investown, Ronda Invest nebo Roier 2026: Kde vyděláte víc na nemovitostech (+ bonus až 1 500 Kč)",
+    seoTitle: "Investown, Ronda vs. Roier 2026: Výnosy & bonus",
+    seoDescription:
+      "Velké srovnání Investown (1 500 Kč bonus), Ronda Invest (+1 %) a Roier (LTV 70 %) v roce 2026: reálné výnosy, rizika, sekundární trh i daně v ČR.",
+    excerpt:
+      "Nemusíte mít 7 milionů na investiční byt, abyste vydělávali na českých nemovitostech 8 až 10,5 % ročně. Porovnali jsme 3 nejznámější české platformy zajištěných úvěrů — Investown, Ronda Invest a Roier — i to, jak je v roce 2026 chytře nakombinovat s akciovými ETF.",
+    featuredImage: "/blog/investown-ronda-roier-srovnani-2026.jpg",
+    categorySlug: "finance",
+    authorSlug: "adam-macha",
+    offerSlug: "investown",
+    featured: true,
+    draft: false,
+    publishedAt: "2026-12-15T19:00:00Z",
+    keywords: [
+      "investown vs ronda invest",
+      "investown vs roier 2026",
+      "investování do nemovitostí od 500 kč",
+      "investown bonus 0G1ADBC5",
+      "ronda invest zkušenosti",
+      "nejlepší nemovitostní crowdfunding čr 2026",
+    ],
+    content: `Investování do úvěrů zajištěných nemovitostmi (realitního crowdfundingu) se v roce 2026 zařadilo mezi nejoblíbenější způsoby, jak v Česku dosáhnout na **pravidelné měsíční výnosy okolo 8 až 10,5 % p.a.** bez nutnosti kupovat celý investiční byt za miliony korun a řešit nájemníky.
+
+Která z trojice hlavních českých platforem — **[Investown](/nabidky/investown)**, **[Ronda Invest](/nabidky/rondainvest)** nebo **[Roier](/nabidky/roier)** — dává pro vaše peníze nejlepší smysl? Níže najdete tvrdé srovnání parametrů, zástavního zajištění (LTV), likvidity i **přehled vstupních bonusů až 1 500 Kč**.
+
+## Velké srovnání: Investown vs. Ronda Invest vs. Roier (prosinec 2026)
+
+| Parametr | Investown | Ronda Invest | Roier |
+| :--- | :--- | :--- | :--- |
+| **Typický roční výnos** | **8 – 10,5 % p.a.** (měsíčně) | **až 9 % p.a.** (měsíčně) | **7 – 9,5 % p.a.** (měsíčně) |
+| **Minimální investice** | **500 Kč** | od 1 000 Kč | od 5 000 Kč |
+| **Zajištění / LTV** | 1. zástavní právo, dohled ČNB | Zástavní právo ČR/SR + předfinancování Rondou | Přísný limit **LTV max. 70 %** |
+| **Sekundární trh (předčasný výběr)** | **Ano** (aktivní tržiště za drobný poplatek) | Ne (držení do splatnosti) | Omezené možnosti |
+| **Vstupní bonus přes ZISKLY** | **1 500 Kč** (1 000 Kč + 500 Kč ZISKLY, kód \`0G1ADBC5\`) | **1 % bonus** z investic za 30 dnů + **250 Kč cashback** | **Cashback až 450 Kč** |
+| **Poplatky za správu při držení** | **0 Kč** | **0 Kč** | **0 Kč** |
+
+## 1. Investown: Nejlepší poměr bonusu, nízkého vstupu a likvidity
+
+**[Investown](/nabidky/investown)** vlastní evropskou licenci poskytovatele skupinového financování pod dohledem **ČNB** a majetkově je propojen s prostředím České spořitelny (Seed Starter). Díky startu už od **500 Kč** a aktivnímu sekundárnímu tržišti vyhovuje jak začátečníkům, tak zkušeným investorům.
+
+- **Proč vede pro start od 7 500 Kč:** Při registraci s kódem **\`0G1ADBC5\`** a jednorázové nebo cílené investici alespoň **7 500 Kč do 7 dnů od registrace** získáte **1 000 Kč bonus od Investownu + 500 Kč odměnu od ZISKLY** (celkem **1 500 Kč**, tedy okamžité zhodnocení **+20 %** nad rámec měsíčních úroků!). Podrobný rozbor najdete i v naší [recenzi Investown 2026](/blog/investown-investovani-do-nemovitosti-zkusenosti) nebo v přímém duelu [Investown vs. Roier](/porovnani/investown-vs-roier).
+
+## 2. Ronda Invest: Silná volba pro částky nad 50 000 Kč
+
+**[Ronda Invest](/nabidky/rondainvest)** má odlišný model bezpečnosti: každý podnikatelský úvěr nejprve zafinancuje **z vlastních zdrojů** a teprve pak ho otevírá drobným investorům. Navíc nese s klientem riziko spoluúčastí a všechny úvěry zajišťuje notářským zápisem a zástavním právem k nemovitosti v ČR nebo SR.
+
+- **Proč se vyplatí u vyšších vkladů:** Noví investoři získávají **1 % vstupní bonus ze všech investic v prvních 30 dnech** + **250 Kč ZISKLY cashback**. Při investici 150 000 Kč tak získáte 1 500 Kč od Rondy + 250 Kč do ZISKLY peněženky (viz srovnání [Investown vs. Ronda Invest](/porovnani/investown-vs-rondainvest)).
+
+## 3. Roier: Konzervativní limit LTV do 70 %
+
+**[Roier](/nabidky/roier)** cílí na konzervativnější investory, kteří chtějí mít u každé půjčky výrazný bezpečnostní polštář. Drží přísný horní strop **LTV max. 70 %** (úvěr tedy nesmí přesáhnout 70 % odhadní ceny zastavené nemovitosti) a nulové vstupní či správcovské poplatky (přes ZISKLY navíc získáte **cashback až 450 Kč** — viz [Roier vs. Ronda Invest](/porovnani/roier-vs-rondainvest)).
+
+## Nemovitostní úvěry vs. vlastní investiční byt vs. ETF a DIP
+
+Před výběrem strategie si položte dvě základní otázky:
+
+1. **Chcete pevné měsíční cashflow nebo dlouhodobý růst s daňovým odpočtem?** Úvěry zajištěné nemovitostmi vyplácejí pravidelný úrok každý měsíc (podléhá zdanění v daňovém přiznání), zatímco globální akciová ETF (přes **[Portu.cz](/nabidky/portu)**, **[Direct Fondee](/nabidky/direct-fondee-cz)**, **[Patria Finance](/nabidky/patria-finance)** nebo **[Trading 212](/nabidky/trading-212)** s aktuální akcí na [akcii zdarma 8–100 EUR](/blog/trading-212-akcie-zdarma-navod)) po 3 letech držení dani v ČR nepodléhají a u českých platforem je lze využít v daňovém režimu **DIP**. Podívejte se také na nové srovnání [Investown vs. Portu.cz](/porovnani/investown-vs-portu).
+2. **Jak vychází crowdfunding proti koupi celého bytu?** Pokud zvažujete koupi fyzického bytu na pronájem, porovnejte si očekávané zhodnocení předem v [kalkulačce výnosnosti investičního bytu na Praktikátor.cz](https://praktikator.cz/nemovitosti/kalkulacky/vynosnost-investicniho-bytu/) — po započtení úroků z hypotéky, fondu oprav a daní dnes nájemní byty ve velkých městech často vynášejí jen 3,5–5 % p.a. před růstem ceny nemovitosti.
+
+Všechny aktuální investiční odměny najdete pohromadě v přehledu **[Nejlepší investiční bonusy 2026](/investicni-bonusy-2026)**.
+
+*Upozornění (YMYL): Investování je vždy spojeno s rizikem. Participace nejsou pojištěny u Garančního systému finančního trhu jako bankovní vklady a při prodlení dlužníka se návratnost jistiny může protáhnout. Rozkládejte kapitál vždy mezi více projektů a platforem.*
+
+## Často kladené otázky
+
+### Která nemovitostní platforma má v roce 2026 nejvyšší bonus pro menší vklad?
+Pro startovací vklad od **7 500 Kč** jasně vede **Investown** — s kódem \`0G1ADBC5\` přes ZISKLY.cz získáte celkem **1 500 Kč bonus** (1 000 Kč přímo na Investown + 500 Kč do ZISKLY peněženky).
+
+### Co znamená ukazatel LTV u Investownu, Rondy a Roieru?
+**LTV (Loan-to-Value)** udává poměr výše půjčky k odhadní hodnotě zastavené nemovitosti. Například LTV 65 % znamená, že úvěr kryje jen 65 % hodnoty nemovitosti a zbylých 35 % tvoří bezpečnostní rezerva pro případ poklesu cen realit.
+
+### Mohu peníze z Investownu nebo Rondy vybrat před splatností?
+Na **Investownu** ano — participaci lze prodat ostatním investorům na aktivním sekundárním tržišti. **Ronda Invest** okamžitý sekundární trh nenabízí a počítá s držením investice až do splacení úvěru.
+
+### Jak se výnosy z crowdfundingu daní v Česku?
+Výnosy z nemovitostních participací v ČR podléhají dani z příjmů fyzických osob (standardně sazbou **15 %** v daňovém přiznání; česká platforma vám po konci roku vygeneruje hotový daňový podklad).`,
+  },
 ];

@@ -10,7 +10,14 @@ import { CopyCodeButton } from "@/components/copy-code-button";
 import { AffiliateDisclosure } from "@/components/affiliate-disclosure";
 import { Faq } from "@/components/faq";
 import { JsonLd } from "@/components/json-ld";
-import { buildCanonical, CURATED_COMPARISONS, getBaseUrl } from "@/lib/seo";
+import {
+  buildCanonical,
+  CURATED_COMPARISONS,
+  getBaseUrl,
+  getFounderPersonSchema,
+} from "@/lib/seo";
+import { getCzechMonthYear } from "@/lib/offer-seo";
+import { sanitizeCodeFromCopy } from "@/lib/promo-display";
 
 export const revalidate = 86400;
 
@@ -62,6 +69,38 @@ const COMPARISON_PRAKTIKATOR_GUIDES: Record<string, ComparisonExternalGuide> = {
       "U desetiletého investičního horizontu dělá rozdíl 0,5 % na ročním poplatku desítky tisíc korun. Podrobný rozbor najdete v návodu ",
     href: "https://praktikator.cz/finance/navody/jak-ochranit-uspory-pred-inflaci-a-poplatky-etf/",
     linkLabel: "Jak ochránit úspory před inflací a poplatky ETF na Praktikátor.cz",
+  },
+  "portu-vs-trading-212": {
+    badge: "Metodika ETF & DIP",
+    title: "Složené úročení a vliv 0% komisí vs. daňový odpočet DIP",
+    description:
+      "Podívejte se na rozdíl ve složeném úročení při 0% poplatku a s daňovým zvýhodněním DIP v ",
+    href: "https://praktikator.cz/finance/kalkulacky/kalkulacka-investic/",
+    linkLabel: "investiční kalkulačce na Praktikátor.cz",
+  },
+  "portu-vs-direct-fondee-cz": {
+    badge: "Metodika ETF & inflace",
+    title: "Dlouhodobé ETF investování a ochrana úspor před inflací",
+    description:
+      "Spočítejte si dopad průběžných poplatků a inflace na horizontu 10–30 let v průvodci ",
+    href: "https://praktikator.cz/finance/navody/jak-ochranit-uspory-pred-inflaci-a-poplatky-etf/",
+    linkLabel: "Jak ochránit úspory před inflací a poplatky ETF na Praktikátor.cz",
+  },
+  "patria-finance-vs-trading-212": {
+    badge: "Složené úročení ETF",
+    title: "Modelový výpočet dlouhodobého portfolia v ETF",
+    description:
+      "Porovnejte si dopad pravidelného měsíčního investování a poplatků za nákup v ",
+    href: "https://praktikator.cz/finance/kalkulacky/kalkulacka-slozeneho-uroceni/",
+    linkLabel: "kalkulačce složeného úročení na Praktikátor.cz",
+  },
+  "investown-vs-portu": {
+    badge: "Nemovitosti vs. akcie",
+    title: "Porovnání měsíčního cash flow z nemovitostí s dlouhodobými ETF",
+    description:
+      "Pokud zvažujete i přímou koupi bytu místo crowdfundingu nebo ETF, čistý výnos z pronájmu si ověříte v ",
+    href: "https://praktikator.cz/nemovitosti/kalkulacky/vynosnost-investicniho-bytu/",
+    linkLabel: "kalkulačce výnosnosti investičního bytu na Praktikátor.cz",
   },
   "wolt-kuryr-vs-foodora-kuryr": {
     badge: "Daně & náklady kurýra",
@@ -156,29 +195,61 @@ export default async function PorovnaniSlugPage({ params }: Props) {
 
   const otherComparisons = CURATED_COMPARISONS.filter((c) => c.slug !== slug).slice(0, 4);
   const externalGuide = COMPARISON_PRAKTIKATOR_GUIDES[slug];
+  const curatedMeta = CURATED_COMPARISONS.find((c) => c.slug === slug);
+  const { lower: monthYearLower } = getCzechMonthYear();
+  const latestUpdatedIso = new Date(
+    Math.max(offerA.updatedAt.getTime(), offerB.updatedAt.getTime())
+  ).toISOString();
+  const safeDesc = curatedMeta
+    ? sanitizeCodeFromCopy(
+        sanitizeCodeFromCopy(curatedMeta.description, offerA.partnerNetwork === "direct" ? null : offerA.promoCode),
+        offerB.partnerNetwork === "direct" ? null : offerB.promoCode
+      )
+    : `Srovnání ${offerA.name} a ${offerB.name} pro ${monthYearLower}.`;
 
   return (
     <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10 lg:py-14">
       <JsonLd
         data={{
           "@context": "https://schema.org",
-          "@type": "BreadcrumbList",
-          itemListElement: [
-            { "@type": "ListItem", position: 1, name: "ZISKLY", item: baseUrl },
-            { "@type": "ListItem", position: 2, name: "Srovnání", item: `${baseUrl}/porovnani` },
-            { "@type": "ListItem", position: 3, name: `${offerA.name} vs. ${offerB.name}`, item: pageUrl },
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": `${pageUrl}#webpage`,
+              url: pageUrl,
+              name: `${offerA.name} vs. ${offerB.name}: Srovnání 2026`,
+              description: safeDesc,
+              inLanguage: "cs-CZ",
+              dateModified: latestUpdatedIso,
+              author: getFounderPersonSchema(baseUrl),
+              isPartOf: { "@id": `${baseUrl}/#website` },
+              breadcrumb: { "@id": `${pageUrl}#breadcrumb` },
+              hasPart: { "@id": `${pageUrl}#faq` },
+              speakable: {
+                "@type": "SpeakableSpecification",
+                cssSelector: [".geo-answer-capsule"],
+              },
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": `${pageUrl}#breadcrumb`,
+              itemListElement: [
+                { "@type": "ListItem", position: 1, name: "ZISKLY", item: `${baseUrl}/` },
+                { "@type": "ListItem", position: 2, name: "Srovnání", item: `${baseUrl}/porovnani` },
+                { "@type": "ListItem", position: 3, name: `${offerA.name} vs. ${offerB.name}`, item: pageUrl },
+              ],
+            },
+            {
+              "@type": "FAQPage",
+              "@id": `${pageUrl}#faq`,
+              inLanguage: "cs-CZ",
+              mainEntity: faqItems.map((f) => ({
+                "@type": "Question",
+                name: f.question,
+                acceptedAnswer: { "@type": "Answer", text: f.answer },
+              })),
+            },
           ],
-        }}
-      />
-      <JsonLd
-        data={{
-          "@context": "https://schema.org",
-          "@type": "FAQPage",
-          mainEntity: faqItems.map((f) => ({
-            "@type": "Question",
-            name: f.question,
-            acceptedAnswer: { "@type": "Answer", text: f.answer },
-          })),
         }}
       />
 
@@ -189,15 +260,15 @@ export default async function PorovnaniSlugPage({ params }: Props) {
         ]}
       />
 
-      <header className="max-w-3xl mb-12">
+      <header className="max-w-3xl mb-10">
         <span className="inline-block rounded-md bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-600 mb-3">
           {offerA.category.name}
         </span>
         <h1 className="text-3xl sm:text-4xl font-extrabold text-navy tracking-tight">
           {offerA.name} vs. {offerB.name}
         </h1>
-        <p className="mt-3 text-lg text-slate-600">
-          Objektivní srovnání parametrů, bonusů, slevových kódů a podmínek pro obě služby. Zjistěte, která lépe odpovídá vašim potřebám.
+        <p className="geo-answer-capsule mt-3 text-base sm:text-lg text-slate-600 leading-relaxed">
+          {`V přímém srovnání (${monthYearLower}) nabízí ${offerA.name} benefit „${sanitizeCodeFromCopy(offerA.bonus || offerA.shortDescription, offerA.partnerNetwork === "direct" ? null : offerA.promoCode)}“${offerA.rating ? ` (hodnocení ${offerA.rating.toFixed(1)}/5)` : ""}, zatímco ${offerB.name} přináší „${sanitizeCodeFromCopy(offerB.bonus || offerB.shortDescription, offerB.partnerNetwork === "direct" ? null : offerB.promoCode)}“${offerB.rating ? ` (${offerB.rating.toFixed(1)}/5)` : ""}. Obě ověřené nabídky lze sjednat online přes ZISKLY.cz.`}
         </p>
       </header>
 

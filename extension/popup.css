@@ -1,0 +1,257 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  width: 360px;
+  min-height: 440px;
+  max-height: 580px;
+  display: flex;
+  flex-direction: column;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #0F172A;
+  background: #F8FAFC;
+  font-size: 13px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
+
+.hidden {
+  display: none !important;
+}
+
+.header {
+  background: #0F172A;
+  color: #FFFFFF;
+  padding: 12px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.badge-z {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: #10B981;
+  color: #0F172A;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+  font-size: 16px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.sub {
+  margin: 1px 0 0;
+  font-size: 11px;
+  color: #94A3B8;
+}
+
+.icon-btn {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #FFFFFF;
+  border-radius: 8px;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.icon-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.main {
+  padding: 12px;
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.store-box {
+  background: #FFFFFF;
+  border: 1.5px solid #10B981;
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 4px 16px rgba(16, 185, 129, 0.1);
+}
+
+.store-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.store-title {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.store-cat {
+  margin: 2px 0 0;
+  font-size: 11px;
+  color: #64748B;
+}
+
+.reward-chip {
+  background: #ECFDF5;
+  color: #047857;
+  border: 1px solid #A7F3D0;
+  border-radius: 999px;
+  padding: 3px 9px;
+  font-size: 11px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.btn-activate {
+  margin-top: 10px;
+  width: 100%;
+  border: none;
+  border-radius: 9px;
+  background: #10B981;
+  color: #0F172A;
+  font-weight: 800;
+  font-size: 13px;
+  padding: 10px 12px;
+  cursor: pointer;
+}
+
+.btn-activate:hover {
+  background: #34D399;
+}
+
+.store-links {
+  margin-top: 8px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+}
+
+.store-links a {
+  color: #0F172A;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.store-links a:hover {
+  text-decoration: underline;
+}
+
+.search-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#merchant-search {
+  width: 100%;
+  padding: 9px 11px;
+  border-radius: 9px;
+  border: 1px solid #CBD5E1;
+  background: #FFFFFF;
+  font-size: 13px;
+  color: #0F172A;
+}
+
+#merchant-search:focus {
+  outline: none;
+  border-color: #10B981;
+}
+
+.merchant-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.merchant-item {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 10px;
+  padding: 9px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  cursor: pointer;
+  text-align: left;
+  width: 100%;
+}
+
+.merchant-item:hover {
+  border-color: #10B981;
+  background: #F0FDF4;
+}
+
+.m-name {
+  font-weight: 700;
+  color: #0F172A;
+  font-size: 12.5px;
+}
+
+.m-sub {
+  font-size: 11px;
+  color: #64748B;
+}
+
+.m-rate {
+  font-size: 11px;
+  font-weight: 800;
+  color: #047857;
+  background: #ECFDF5;
+  padding: 3px 7px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 18px 8px;
+  color: #64748B;
+  font-size: 12px;
+}
+
+.footer {
+  background: #FFFFFF;
+  border-top: 1px solid #E2E8F0;
+  padding: 9px 14px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 11.5px;
+}
+
+.footer a {
+  color: #475569;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  color: #0F172A;
+}

@@ -59,6 +59,7 @@ export interface AffiliateClickPayload {
   offerCategory?: string;
   hasCashback?: boolean;
   ctaLocation?: string;
+  aiSource?: string;
 }
 
 export function trackAffiliateClick(payload: AffiliateClickPayload): void {
@@ -79,6 +80,7 @@ export function trackAffiliateClick(payload: AffiliateClickPayload): void {
           : "false"
         : undefined,
     cta_location: payload.ctaLocation,
+    ai_source: payload.aiSource,
   });
 }
 

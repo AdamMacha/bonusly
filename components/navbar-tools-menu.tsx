@@ -151,6 +151,25 @@ export function NavbarToolsMenu() {
                 </li>
               ))}
             </ul>
+
+            <div className="mt-3 pt-2.5 border-t border-slate-100 grid grid-cols-2 gap-2">
+              <Link
+                href="/rozsireni"
+                onClick={closeMenu}
+                className="flex items-center gap-1.5 rounded-xl bg-slate-50 border border-slate-200/80 px-2.5 py-2 text-xs font-bold text-navy hover:border-green hover:bg-emerald-50/40 transition-colors"
+              >
+                <span aria-hidden="true">🧩</span>
+                <span className="truncate">Chrome rozšíření</span>
+              </Link>
+              <Link
+                href="/vyzkum/index-bonusu-2026"
+                onClick={closeMenu}
+                className="flex items-center gap-1.5 rounded-xl bg-slate-50 border border-slate-200/80 px-2.5 py-2 text-xs font-bold text-navy hover:border-green hover:bg-emerald-50/40 transition-colors"
+              >
+                <span aria-hidden="true">📊</span>
+                <span className="truncate">Index bonusů 2026</span>
+              </Link>
+            </div>
           </div>
         </div>
       )}

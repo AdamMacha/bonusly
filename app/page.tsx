@@ -13,6 +13,8 @@ import {
   buildCanonical,
   CURATED_COMPARISONS,
   getBaseUrl,
+  getFounderPersonSchema,
+  PRAKTIKATOR_URL,
   SOCIAL_LINKS,
 } from "@/lib/seo";
 import {
@@ -29,7 +31,7 @@ export const metadata: Metadata = {
     absolute: "ZISKLY — Ověřené bonusy, slevové kódy a cashback 2026",
   },
   description:
-    "Porovnáváme přes 710 ověřených nabídek a stovky akcí a kupónů v ČR: Allegro.cz, Dyson, Electrolux, Wolt, Baumax, Answear, Lidl, Zalando, Čedok, Raiffeisenbank až 3 000 Kč i cashback z nákupů.",
+    "Porovnáváme přes 930 ověřených nabídek a stovky akcí a kupónů v ČR: Allegro.cz, Dyson, Electrolux, Wolt, Baumax, Answear, Lidl, Zalando, Čedok, Raiffeisenbank až 3 000 Kč i cashback z nákupů.",
   alternates: { canonical },
   openGraph: {
     type: "website",
@@ -38,7 +40,7 @@ export const metadata: Metadata = {
     url: canonical,
     title: "ZISKLY — Ověřené bonusy, slevové kódy a cashback 2026",
     description:
-      "Porovnáváme přes 710 ověřených nabídek a stovky akcí a kupónů v ČR: Allegro.cz, Dyson, Electrolux, Wolt, Baumax, Answear, Lidl, Zalando, Čedok, Raiffeisenbank až 3 000 Kč a cashback z nákupů.",
+      "Porovnáváme přes 930 ověřených nabídek a stovky akcí a kupónů v ČR: Allegro.cz, Dyson, Electrolux, Wolt, Baumax, Answear, Lidl, Zalando, Čedok, Raiffeisenbank až 3 000 Kč a cashback z nákupů.",
     images: [{ url: `${canonical}opengraph-image`, width: 1200, height: 630, alt: "ZISKLY" }],
   },
 };
@@ -154,46 +156,59 @@ export default async function Home() {
       <JsonLd
         data={{
           "@context": "https://schema.org",
-          "@type": "WebSite",
-          name: "ZISKLY",
-          url: baseUrl,
-          description:
-            "Porovnáváme ověřené bankovní bonusy, investice, pojištění, slevové kódy a cashback u stovek partnerů v ČR.",
-          creator: {
-            "@type": "Organization",
-            name: "Technologio",
-            url: "https://www.technologio.eu/",
-          },
-          potentialAction: {
-            "@type": "SearchAction",
-            target: `${baseUrl}/hledani?q={search_term_string}`,
-            "query-input": "required name=search_term_string",
-          },
-        }}
-      />
-      <JsonLd
-        data={{
-          "@context": "https://schema.org",
-          "@type": "Organization",
-          name: "ZISKLY",
-          url: baseUrl,
-          logo: `${baseUrl}/logo.png`,
-          identifier: { "@type": "PropertyValue", name: "IČO", value: "19421915" },
-          address: {
-            "@type": "PostalAddress",
-            streetAddress: "U smaltovny 1375/25",
-            addressLocality: "Praha 7 – Holešovice",
-            postalCode: "170 00",
-            addressCountry: "CZ",
-          },
-          sameAs: SOCIAL_LINKS,
-          contactPoint: {
-            "@type": "ContactPoint",
-            email: "info@ziskly.cz",
-            contactType: "customer support",
-            areaServed: "CZ",
-            availableLanguage: "Czech",
-          },
+          "@graph": [
+            {
+              "@type": "Organization",
+              "@id": `${baseUrl}/#organization`,
+              name: "ZISKLY",
+              alternateName: "ZISKLY.cz",
+              url: `${baseUrl}/`,
+              logo: {
+                "@type": "ImageObject",
+                url: `${baseUrl}/logo.png`,
+              },
+              identifier: { "@type": "PropertyValue", name: "IČO", value: "19421915" },
+              address: {
+                "@type": "PostalAddress",
+                streetAddress: "U smaltovny 1375/25",
+                addressLocality: "Praha 7 – Holešovice",
+                postalCode: "170 00",
+                addressCountry: "CZ",
+              },
+              founder: getFounderPersonSchema(baseUrl),
+              publishingPrinciples: `${baseUrl}/jak-hodnotime`,
+              knowsAbout: [
+                "Cashback v České republice",
+                "Ověřené slevové kódy a kupóny",
+                "Bankovní bonusy za založení účtu",
+                "Investiční platformy, ETF a DIP",
+                "Pojištění a energie",
+              ],
+              sameAs: [...SOCIAL_LINKS, PRAKTIKATOR_URL],
+              contactPoint: {
+                "@type": "ContactPoint",
+                email: "info@ziskly.cz",
+                contactType: "customer support",
+                areaServed: "CZ",
+                availableLanguage: "Czech",
+              },
+            },
+            {
+              "@type": "WebSite",
+              "@id": `${baseUrl}/#website`,
+              name: "ZISKLY",
+              url: `${baseUrl}/`,
+              inLanguage: "cs-CZ",
+              description:
+                "Porovnáváme ověřené bankovní bonusy, investice, pojištění, slevové kódy a cashback u stovek partnerů v ČR.",
+              publisher: { "@id": `${baseUrl}/#organization` },
+              potentialAction: {
+                "@type": "SearchAction",
+                target: `${baseUrl}/hledani?q={search_term_string}`,
+                "query-input": "required name=search_term_string",
+              },
+            },
+          ],
         }}
       />
 

@@ -118,6 +118,8 @@ export default function ONasPage() {
           <li><strong>Sídlo:</strong> U smaltovny 1375/25, 170 00 Praha 7 – Holešovice</li>
           <li><strong>Kontaktní e-mail:</strong> <a href="mailto:info@ziskly.cz">info@ziskly.cz</a></li>
           <li><strong>Metodika hodnocení:</strong> Podrobná pravidla testování a bodování najdete na stránce <Link href="/jak-hodnotime">Jak ověřujeme a hodnotíme nabídky</Link>.</li>
+          <li><strong>Vlastní výzkum a data:</strong> Pravidelně publikujeme souhrnná data z českého trhu v reportu <Link href="/vyzkum/index-bonusu-2026">Index bankovních a cashbackových bonusů ČR 2026</Link>.</li>
+          <li><strong>Nástroje v prohlížeči:</strong> Nabídky hlídá také bezplatné rozšíření <Link href="/rozsireni">ZISKLY Asistent pro Chrome</Link>.</li>
           <li><strong>Financování projektu:</strong> Web je pro uživatele 100 % zdarma. Příjmy pocházejí z partnerských (affiliate) provizí při prokliku vybraných odkazů, což nikdy nezvyšuje cenu pro uživatele ani neovlivňuje objektivitu recenzí.</li>
         </ul>
 

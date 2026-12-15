@@ -54,7 +54,18 @@ export default function OchranaSoukromiPage() {
           Osobní údaje nikdy neprodáváme. Pro technický provoz využíváme prověřené infrastruktury v souladu s GDPR (hosting Vercel, databáze Supabase v EU regionu, rozesílání transakčních e-mailů Resend).
         </p>
 
-        <h2>4. Vaše práva podle GDPR</h2>
+        <h2>4. Rozšíření prohlížeče ZISKLY Asistent (Chrome)</h2>
+        <p>
+          Rozšíření prohlížeče <strong>ZISKLY Asistent</strong> vyhodnocuje doménu navštíveného e-shopu výhradně lokálně ve vašem prohlížeči oproti staženému seznamu zapojených obchodů z adresy{" "}
+          <code>https://ziskly.cz/api/extension/merchants</code>.
+        </p>
+        <ul>
+          <li><strong>Žádná historie prohlížení:</strong> Navštívené URL adresy ani obsah stránek se nikdy neodesílají na naše servery ani třetím stranám.</li>
+          <li><strong>Lokální úložiště:</strong> Stav aktivovaného cashbacku pro konkrétní obchod a dočasně skrytá upozornění ukládáme pouze lokálně pomocí rozhraní prohlížeče (<code>chrome.storage.local</code>).</li>
+          <li><strong>Přesměrování jen na vyžádání:</strong> K prokliku na partnerský odkaz dojde výhradně tehdy, když sami kliknete na tlačítko aktivace cashbacku nebo slevové akce.</li>
+        </ul>
+
+        <h2>5. Vaše práva podle GDPR</h2>
         <p>
           Máte právo požadovat přístup ke svým údajům, jejich opravu, výmaz („právo být zapomenut“), omezení zpracování či podání stížnosti u Úřadu pro ochranu osobních údajů (ÚOOÚ). Jakýkoliv požadavek vyřídíme obratem na{" "}
           <a href="mailto:info@ziskly.cz">info@ziskly.cz</a>.

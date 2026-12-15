@@ -8,6 +8,12 @@ export const searchSchema = z.object({
   q: z.string().min(1).max(100),
 });
 
+export const cashbackTierSchema = z.object({
+  label: z.string().trim().min(1),
+  rate: z.string().trim().min(1),
+  note: z.string().trim().optional(),
+});
+
 export const offerSchema = z.object({
   name: z.string().min(1, "Název je povinný"),
   slug: z.string().min(1, "Slug je povinný"),
@@ -23,6 +29,7 @@ export const offerSchema = z.object({
   requirements: z.array(z.string()).default([]),
   pros: z.array(z.string()).default([]),
   cons: z.array(z.string()).default([]),
+  exclusions: z.array(z.string()).default([]),
   referralUrl: z.string().url("Zadejte platnou URL"),
   affiliateUrl: z.string().url().optional().or(z.literal("")),
   trackingSlug: z.string().min(1, "Tracking slug je povinný"),
@@ -31,6 +38,7 @@ export const offerSchema = z.object({
   partnerCommissionRate: z.string().optional().nullable(),
   cashbackSharePct: z.number().min(0).max(95).optional().nullable(),
   userCashbackLabel: z.string().optional().nullable(),
+  cashbackTiers: z.array(cashbackTierSchema).optional().nullable(),
   rating: z.number().min(0).max(5).optional(),
   featured: z.boolean().default(false),
   active: z.boolean().default(true),

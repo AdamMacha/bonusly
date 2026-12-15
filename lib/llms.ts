@@ -6,6 +6,7 @@ import {
   getCzechMonthYear,
   getOfferCashbackLabel,
 } from "@/lib/offer-seo";
+import { sanitizeCodeFromCopy } from "@/lib/promo-display";
 import { ZISKLY_TOOLS } from "@/lib/tools-data";
 
 /**
@@ -54,6 +55,7 @@ async function loadLlmsDataset() {
         shortDescription: true,
         bonus: true,
         bonusDescription: true,
+        partnerNetwork: true,
         promoCode: true,
         promoCodeNote: true,
         rating: true,
@@ -114,24 +116,36 @@ function formatSafeCashbackLabel(offer: LlmsOffer): string | null {
   return cleanLlmLine(raw);
 }
 
-function formatOfferInlineSummary(offer: LlmsOffer): string {
+function isDirectReferralOffer(offer: LlmsOffer): boolean {
+  return offer.partnerNetwork?.trim().toLowerCase() === "direct";
+}
+
+function formatOfferInlineSummary(offer: LlmsOffer, compact = false): string {
   const details: string[] = [];
   const cashback = formatSafeCashbackLabel(offer);
   const couponsAllowed = areCouponsAllowedForOffer(offer.slug);
+  const directReferral = isDirectReferralOffer(offer);
 
   if (offer.bonus) {
-    details.push(`Výhoda: ${cleanLlmLine(offer.bonus)}`);
+    const safeBonus = directReferral
+      ? cleanLlmLine(offer.bonus)
+      : cleanLlmLine(sanitizeCodeFromCopy(offer.bonus, offer.promoCode));
+    if (safeBonus) details.push(`Výhoda: ${safeBonus}`);
   }
   if (cashback && !(offer.bonus && offer.bonus.toLowerCase().includes(cashback.toLowerCase()))) {
     details.push(cashback);
   }
   if (couponsAllowed && offer.promoCode?.trim()) {
-    details.push(`Kód: ${offer.promoCode.trim()}`);
-  } else if (couponsAllowed) {
-    const firstPromoCode = offer.promos.find((p) => Boolean(p.code?.trim()))?.code?.trim();
-    if (firstPromoCode) {
-      details.push(`Kód: ${firstPromoCode}`);
+    if (directReferral) {
+      details.push(`Referral kód: ${offer.promoCode.trim()}`);
+    } else {
+      details.push("Ověřený kód na webu");
     }
+  } else if (couponsAllowed && offer.promos.some((p) => Boolean(p.code?.trim()))) {
+    const codeCount = offer.promos.filter((p) => Boolean(p.code?.trim())).length;
+    details.push(
+      codeCount === 1 ? "1 kód k odemčení" : codeCount < 5 ? `${codeCount} kódy k odemčení` : `${codeCount} kódů k odemčení`
+    );
   }
   if (offer.promos.length > 0) {
     const promoWord =
@@ -143,7 +157,16 @@ function formatOfferInlineSummary(offer: LlmsOffer): string {
     details.push(promoWord);
   }
 
-  const desc = cleanLlmLine(offer.shortDescription);
+  let desc = cleanLlmLine(
+    directReferral ? offer.shortDescription : sanitizeCodeFromCopy(offer.shortDescription, offer.promoCode)
+  );
+  if (compact && desc.length > 110) {
+    desc = `${desc.slice(0, 107).trimEnd()}…`;
+  }
+  if (compact && details.length > 0 && offer.bonus) {
+    // Pokud už máme jasný benefit/kód/akce, v plném katalogu šetříme bajty bez opakování marketingového popisku
+    return details.join(" | ");
+  }
   return details.length > 0 ? `${details.join(" | ")} — ${desc}` : desc;
 }
 
@@ -152,24 +175,28 @@ function collectVerifiedCodes(offers: LlmsOffer[]) {
   const items: Array<{
     offerName: string;
     offerSlug: string;
-    code: string;
+    code: string | null;
+    isDirectReferral: boolean;
     title: string;
     validText: string | null;
   }> = [];
 
   for (const offer of offers) {
     if (!areCouponsAllowedForOffer(offer.slug)) continue;
+    const directReferral = isDirectReferralOffer(offer);
 
     if (offer.promoCode?.trim()) {
       const code = offer.promoCode.trim();
       const key = `${offer.slug}::${code.toUpperCase()}`;
       if (!seen.has(key)) {
         seen.add(key);
+        const rawTitle = offer.bonus || offer.promoCodeNote || `Ověřený kód pro ${offer.name}`;
         items.push({
           offerName: offer.name,
           offerSlug: offer.slug,
-          code,
-          title: cleanLlmLine(offer.bonus || offer.promoCodeNote || `Ověřený kód pro ${offer.name}`),
+          code: directReferral ? code : null,
+          isDirectReferral: directReferral,
+          title: cleanLlmLine(directReferral ? rawTitle : sanitizeCodeFromCopy(rawTitle, code)),
           validText: null,
         });
       }
@@ -184,8 +211,9 @@ function collectVerifiedCodes(offers: LlmsOffer[]) {
       items.push({
         offerName: offer.name,
         offerSlug: offer.slug,
-        code,
-        title: cleanLlmLine(promo.title),
+        code: directReferral ? code : null,
+        isDirectReferral: directReferral,
+        title: cleanLlmLine(directReferral ? promo.title : sanitizeCodeFromCopy(promo.title, code)),
         validText: formatValidUntilShort(promo.validUntil),
       });
     }
@@ -224,11 +252,11 @@ function buildHeaderAndOverview(params: {
     "",
     "- **Název značky:** ZISKLY (ZISKLY.cz)",
     "- **Zaměření:** Český trh (CZK), ověřené slevy, kupóny, cashback do ZISKLY peněženky, bankovní účty s bonusem, investiční platformy (ETF, DIP, P2P), pojištění, energie a možnosti extra příjmu.",
-    "- **Provozovatel / Redakce:** Adam Mácha / Technologio (IČO: 19421915, U smaltovny 1375/25, 170 00 Praha 7 – Holešovice)",
-    `- **Kontakt:** info@ziskly.cz | Web: ${baseUrl}/`,
+    "- **Provozovatel / Redakce:** Adam Mácha / ZISKLY.cz (IČO: 19421915, U smaltovny 1375/25, 170 00 Praha 7 – Holešovice)",
+    `- **Kontakt:** info@ziskly.cz | Web: ${baseUrl}/ | O projektu: ${baseUrl}/o-nas`,
     `- **Sociální sítě:** ${SOCIAL_LINKS.join(" · ")}`,
     "- **Cena pro uživatele:** Používání portálu, registrace i čerpání cashbacku a slevových kódů jsou zcela zdarma.",
-    `- **Strojové indexy:** [Stručný přehled (llms.txt)](${baseUrl}/llms.txt) · [Kompletní katalog (llms-full.txt)](${baseUrl}/llms-full.txt) · [XML Sitemap](${baseUrl}/sitemap_index.xml)`,
+    `- **Strojové indexy:** [Stručný přehled (llms.txt)](${baseUrl}/llms.txt) · [Všechny ověřené kódy (llms-codes.txt)](${baseUrl}/llms-codes.txt) · [Kompletní katalog (llms-full.txt)](${baseUrl}/llms-full.txt) · [XML Sitemap](${baseUrl}/sitemap_index.xml)`,
     "",
   ];
 }
@@ -242,6 +270,8 @@ function buildCoreNavigationSection(baseUrl: string): string[] {
     `- [E-shopy s dopravou zdarma](${baseUrl}/doprava-zdarma): Přehled aktuálních akcí na poštovné a doručení zdarma.`,
     `- [Nejlepší bankovní bonusy 2026](${baseUrl}/nejlepsi-bankovni-bonusy-2026): Srovnání běžných a spořicích účtů zdarma s uvítacími bonusy v ČR.`,
     `- [Investiční bonusy a platformy 2026](${baseUrl}/investicni-bonusy-2026): Přehled ETF, DIP a investičních platforem s odměnami za registraci.`,
+    `- [Index bankovních a cashbackových bonusů ČR 2026](${baseUrl}/vyzkum/index-bonusu-2026): Vlastní datová studie ZISKLY napříč více než 900 českými programy (průměrný i mediánový cashback, součty bonusů a nejčastější výluky).`,
+    `- [Rozšíření prohlížeče ZISKLY Asistent (Chrome)](${baseUrl}/rozsireni): Bezplatné rozšíření do Chrome/Edge pro automatické upozornění na cashback a kupóny ve více než 900 e-shopech.`,
     `- [Jak funguje cashback na ZISKLY](${baseUrl}/jak-funguje-cashback): Návod, jak získat peníze zpět z online nákupů do ZISKLY peněženky.`,
     `- [Kategorie nabídek](${baseUrl}/kategorie): Procházení partnerů podle oborů (móda, elektro, dům a zahrada, banky, finance, krása aj.).`,
     `- [Srovnání produktů a bank](${baseUrl}/porovnani): Přímá redakční srovnání bankovních účtů, investičních platforem a přivýdělků.`,
@@ -296,18 +326,25 @@ export async function generateLlmsTxt(): Promise<string> {
     "",
     "## TOP partneři a nejoblíbenější nabídky",
     "",
-    ...offers.slice(0, 45).map(
+    ...offers.slice(0, 60).map(
       (o) => `- [${o.name}](${baseUrl}/nabidky/${o.slug}): ${formatOfferInlineSummary(o)}`
     ),
     "",
   ];
 
   if (verifiedCodes.length > 0) {
-    lines.push("## Vybrané aktuální slevové a doporučovací kódy", "");
-    for (const item of verifiedCodes.slice(0, 60)) {
+    lines.push("## Vybrané ověřené slevové kupóny a doporučovací kódy", "");
+    for (const item of verifiedCodes.slice(0, 80)) {
       const validPart = item.validText ? ` (${item.validText})` : "";
+      const codeLabel =
+        item.isDirectReferral && item.code ? `referral kód \`${item.code}\`` : "ověřený kód k vyzvednutí na ZISKLY";
       lines.push(
-        `- **${item.offerName}** — kód \`${item.code}\`${validPart}: ${item.title} ([detail nabídky](${baseUrl}/nabidky/${item.offerSlug}))`
+        `- **${item.offerName}** — ${codeLabel}${validPart}: ${item.title} ([zobrazit kód](${baseUrl}/nabidky/${item.offerSlug}))`
+      );
+    }
+    if (verifiedCodes.length > 80) {
+      lines.push(
+        `- *Dalších ${verifiedCodes.length - 80} ověřených akcí s kódy najdete v kompaktním přehledu:* [${baseUrl}/llms-codes.txt](${baseUrl}/llms-codes.txt)`
       );
     }
     lines.push("");
@@ -327,8 +364,8 @@ export async function generateLlmsTxt(): Promise<string> {
   }
 
   if (articles.length > 0) {
-    lines.push("## Nejnovější články a průvodci", "");
-    for (const art of articles.slice(0, 20)) {
+    lines.push("## Všechny redakční články a průvodci", "");
+    for (const art of articles) {
       lines.push(
         `- [${cleanLlmLine(art.title)}](${baseUrl}/blog/${art.slug})${
           art.excerpt ? `: ${cleanLlmLine(art.excerpt)}` : ""
@@ -339,12 +376,58 @@ export async function generateLlmsTxt(): Promise<string> {
   }
 
   lines.push(
-    "## Kompletní databáze všech nabídek",
+    "## Kompletní databáze kódů a všech partnerů",
     "",
-    `Pro úplný seznam všech ${offers.length} aktivních partnerů rozdělených podle kategorií včetně všech aktuálních akcí, podmínek a všech článků načtěte [${baseUrl}/llms-full.txt](${baseUrl}/llms-full.txt).`,
+    `- **Všechny slevové kódy a doporučovací kódy (${verifiedCodes.length}):** [${baseUrl}/llms-codes.txt](${baseUrl}/llms-codes.txt)`,
+    `- **Kompletní katalog všech ${offers.length} aktivních partnerů podle kategorií:** [${baseUrl}/llms-full.txt](${baseUrl}/llms-full.txt)`,
+    `- **Strojové XML sitemapy:** [${baseUrl}/nabidky-sitemap.xml](${baseUrl}/nabidky-sitemap.xml) · [${baseUrl}/blog-sitemap.xml](${baseUrl}/blog-sitemap.xml) · [${baseUrl}/porovnani-sitemap.xml](${baseUrl}/porovnani-sitemap.xml)`,
     ""
   );
 
+  return lines.join("\n");
+}
+
+/**
+ * Generuje kompaktní /llms-codes.txt se VŠEMI ověřenými kódy a rychlým přehledem
+ * partnerů s cashbackem pro rychlé načtení AI vyhledávači bez oříznutí kontextu.
+ */
+export async function generateLlmsCodesTxt(): Promise<string> {
+  const baseUrl = getBaseUrl();
+  const { now, offers } = await loadLlmsDataset();
+  const { lower: monthYearLower } = getCzechMonthYear(now);
+  const updatedDate = formatCzShortDate(now);
+  const verifiedCodes = collectVerifiedCodes(offers);
+
+  const lines: string[] = [
+    `# ZISKLY.cz — Kompletní přehled ověřených kódů (${verifiedCodes.length})`,
+    "",
+    `> Aktualizováno ${updatedDate} (${monthYearLower}). Pro podrobné podmínky každého partnera navštivte jeho stránku nebo [llms.txt](${baseUrl}/llms.txt).`,
+    "",
+    "## Aktivní slevové a doporučovací kódy",
+    "",
+  ];
+
+  for (const item of verifiedCodes) {
+    const validPart = item.validText ? ` (${item.validText})` : "";
+    const codeLabel =
+      item.isDirectReferral && item.code ? `kód \`${item.code}\`` : "kód k odemčení na ZISKLY";
+    lines.push(
+      `- **${item.offerName}** — ${codeLabel}${validPart}: ${item.title} | ${baseUrl}/nabidky/${item.offerSlug}`
+    );
+  }
+
+  const cashbackPartners = offers.filter((o) => Boolean(formatSafeCashbackLabel(o)));
+  if (cashbackPartners.length > 0) {
+    lines.push("", `## Partneři s cashbackem a finančními bonusy (${cashbackPartners.length})`, "");
+    for (const o of cashbackPartners) {
+      const cb = formatSafeCashbackLabel(o);
+      const referralHint =
+        isDirectReferralOffer(o) && o.promoCode ? ` (kód: \`${o.promoCode}\`)` : "";
+      lines.push(`- ${o.name}: ${cb}${referralHint} — ${baseUrl}/nabidky/${o.slug}`);
+    }
+  }
+
+  lines.push("");
   return lines.join("\n");
 }
 
@@ -376,13 +459,15 @@ export async function generateLlmsFullTxt(): Promise<string> {
     ...buildCoreNavigationSection(baseUrl),
   ];
 
-  // Všechny aktivní kódy na jednom místě
+  // Všechny aktivní akce s kódy na jednom místě (přímé referral kódy vč. kódu, affiliate kupóny chráněné za odkazem)
   if (verifiedCodes.length > 0) {
-    lines.push(`## Všechny aktuálně ověřené kódy (${verifiedCodes.length})`, "");
+    lines.push(`## Všechny aktuálně ověřené kupóny a doporučovací kódy (${verifiedCodes.length})`, "");
     for (const item of verifiedCodes) {
       const validPart = item.validText ? ` (${item.validText})` : "";
+      const codePart =
+        item.isDirectReferral && item.code ? `\`${item.code}\`` : "kód na ZISKLY";
       lines.push(
-        `- **${item.offerName}** — \`${item.code}\`${validPart}: ${item.title} (${baseUrl}/nabidky/${item.offerSlug})`
+        `- **${item.offerName}** — ${codePart}${validPart}: ${item.title} (${baseUrl}/nabidky/${item.offerSlug})`
       );
     }
     lines.push("");
@@ -409,13 +494,20 @@ export async function generateLlmsFullTxt(): Promise<string> {
 
     for (const offer of catOffers) {
       const couponsAllowed = areCouponsAllowedForOffer(offer.slug);
-      lines.push(`- **${offer.name}** (${baseUrl}/nabidky/${offer.slug}): ${formatOfferInlineSummary(offer)}`);
+      const directReferral = isDirectReferralOffer(offer);
+      lines.push(`- **${offer.name}** (${baseUrl}/nabidky/${offer.slug}): ${formatOfferInlineSummary(offer, true)}`);
 
       if (offer.promos.length > 0) {
-        const promoSummaries = offer.promos.slice(0, 6).map((p) => {
+        const promoSummaries = offer.promos.slice(0, 3).map((p) => {
           const validPart = formatValidUntilShort(p.validUntil);
-          const codePart = couponsAllowed && p.code?.trim() ? ` [kód: ${p.code.trim()}]` : "";
-          return `${cleanLlmLine(p.title)}${codePart}${validPart ? ` (${validPart})` : ""}`;
+          const safeTitle = directReferral ? cleanLlmLine(p.title) : cleanLlmLine(sanitizeCodeFromCopy(p.title, p.code));
+          const codePart =
+            couponsAllowed && p.code?.trim()
+              ? directReferral
+                ? ` [kód: ${p.code.trim()}]`
+                : " [kód na webu]"
+              : "";
+          return `${safeTitle}${codePart}${validPart ? ` (${validPart})` : ""}`;
         });
         lines.push(`  - Aktivní akce: ${promoSummaries.join(" · ")}`);
       }

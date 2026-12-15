@@ -169,7 +169,8 @@ export function CopyCodeButton({
    * 3) Pokud prohlížeč zablokuje novou kartu, plynule otevře modál přímo zde + zkopíruje kód.
    */
   const handleRevealClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
-    if (!effectiveRevealUrl) return;
+    const targetHref = e.currentTarget.getAttribute("href") || effectiveRevealUrl;
+    if (!targetHref) return;
     e.preventDefault();
     trackPromoCodeCopy({ promoCode: code, offerSlug });
     void copyTextToClipboard(code);
@@ -181,7 +182,7 @@ export function CopyCodeButton({
 
       if (openedTab) {
         // Původní tab na pozadí provede affiliate přesměrování a uloží cookie u partnera
-        window.location.href = effectiveRevealUrl;
+        window.location.href = targetHref;
         return;
       }
     } catch {

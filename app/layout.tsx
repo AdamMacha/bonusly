@@ -83,6 +83,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="min-h-full flex flex-col font-sans">
         <Script id="google-tag-init" strategy="beforeInteractive">
           {`(function(){
+  try {
+    if (!navigator.webdriver) {
+      var sec = window.location.protocol === 'https:' ? '; Secure' : '';
+      document.cookie = 'ziskly_h=1; Path=/; Max-Age=86400; SameSite=Lax' + sec;
+    }
+  } catch (e) {}
   var isAdmin = window.location.pathname === '/admin' || window.location.pathname.indexOf('/admin/') === 0;
   window['ga-disable-${GA_MEASUREMENT_ID}'] = isAdmin;
   if (isAdmin) return;

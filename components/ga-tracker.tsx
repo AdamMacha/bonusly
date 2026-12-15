@@ -8,12 +8,17 @@ import {
   trackSignUp,
   trackSignUpInitiated,
 } from "@/lib/analytics";
+import {
+  appendAiSourceToGoUrl,
+  detectAiSourceFromBrowser,
+  getStoredAiSource,
+  persistAiSource,
+} from "@/lib/ai-attribution";
 
 /**
  * Globální GA4 tracker:
  * 1) Vypíná měření GA4 na /admin a /admin/* (včetně klientské navigace).
- * 2) Automaticky zachytává 100 % affiliate prokliků na /go/... a /go/promo/...
- *    včetně Server Components a přiložených data-ga-* atributů.
+ * 2) Zachytává 100 % affiliate prokliků na /go/... a /go/promo/... včetně AI atribuce (ChatGPT aj.).
  */
 export function GaTracker() {
   const pathname = usePathname();
@@ -24,6 +29,10 @@ export function GaTracker() {
     if (!navigator.webdriver) {
       const secure = window.location.protocol === "https:" ? "; Secure" : "";
       document.cookie = `ziskly_h=1; Path=/; Max-Age=86400; SameSite=Lax${secure}`;
+    }
+    const aiSource = detectAiSourceFromBrowser(window.location.search, document.referrer);
+    if (aiSource) {
+      persistAiSource(aiSource);
     }
   }, [pathname]);
 
@@ -36,7 +45,19 @@ export function GaTracker() {
       const rawHref = anchor.getAttribute("href") || "";
       if (!rawHref.startsWith("/go/")) return;
 
-      const cleanPath = rawHref.split("?")[0].split("#")[0];
+      const aiSource =
+        detectAiSourceFromBrowser(window.location.search, document.referrer) ||
+        getStoredAiSource() ||
+        undefined;
+      const trackedHref = aiSource
+        ? appendAiSourceToGoUrl(rawHref, aiSource)
+        : rawHref;
+
+      if (aiSource && trackedHref !== rawHref) {
+        anchor.setAttribute("href", trackedHref);
+      }
+
+      const cleanPath = trackedHref.split("?")[0].split("#")[0];
       const isPromo = cleanPath.startsWith("/go/promo/");
       const slugFromHref = isPromo
         ? cleanPath.slice("/go/promo/".length)
@@ -57,11 +78,12 @@ export function GaTracker() {
       trackAffiliateClick({
         offerSlug,
         promoSlug,
-        linkUrl: rawHref,
+        linkUrl: trackedHref,
         sourcePage: window.location.pathname,
         offerCategory,
         hasCashback,
         ctaLocation,
+        aiSource,
       });
     };
 

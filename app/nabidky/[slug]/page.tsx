@@ -19,6 +19,8 @@ import { ExpiredCouponsCarousel } from "@/components/expired-coupons-carousel";
 import { OfferDealList } from "@/components/offer-deal-list";
 import { OfferStickyBar } from "@/components/offer-sticky-bar";
 import { OfferReviews } from "@/components/offer-reviews";
+import { OfferTermsSection } from "@/components/offer-terms-section";
+import { resolveOfferTerms } from "@/lib/offer-terms";
 import {
   buildCanonical,
   getBaseUrl,
@@ -41,6 +43,7 @@ import {
   isEshopCategory,
 } from "@/lib/offer-seo";
 import { formatCzDate } from "@/lib/date";
+import { sanitizeCodeFromCopy } from "@/lib/promo-display";
 
 export const revalidate = 86400;
 export const dynamicParams = true;
@@ -345,6 +348,12 @@ export default async function OfferPage({ params }: Props) {
       .filter((c): c is string => Boolean(c?.trim()))
       .map((c) => c.trim().toUpperCase())
   );
+  // Generické e-shopové kódy z affiliate sítí (eHUB, CJ, Dognet, Affial...) v prostém HTML NIKDY nezobrazujeme předem,
+  // aby uživatel musel kliknout na „Zobrazit kód“ a zapsala se affiliate cookie.
+  // Výjimkou jsou pouze přímé referral kódy svázané s naším účtem (partnerNetwork === "direct").
+  const showDirectReferralCodeInSummary = Boolean(
+    offer.promoCode?.trim() && (offer.partnerNetwork === "direct" || isReferralCode)
+  );
   const filteredExpiredCodes = expiredCodePromos.filter(
     (p) => !p.code || !activeCodeSet.has(p.code.trim().toUpperCase())
   );
@@ -398,8 +407,8 @@ export default async function OfferPage({ params }: Props) {
       : null;
 
   const entitySchema: Record<string, unknown> = {
-    "@context": "https://schema.org",
     "@type": schemaType,
+    "@id": `${pageUrl}#product`,
     name: offer.name,
     description: offer.seoDescription || offer.shortDescription,
     url: pageUrl,
@@ -489,42 +498,116 @@ export default async function OfferPage({ params }: Props) {
 
   const cashbackDisplayLabel = getOfferCashbackLabel(offer);
   const cashbackSentencePhrase = getOfferCashbackSentencePhrase(offer);
+  const offerTerms = resolveOfferTerms(offer);
+  const safeOfferBonus = offer.bonus
+    ? showDirectReferralCodeInSummary
+      ? offer.bonus
+      : sanitizeCodeFromCopy(offer.bonus, offer.promoCode)
+    : null;
+  const offerAnswerCapsule = [
+    `Na ZISKLY.cz je pro ${offer.name} (${monthYearLower}) připraveno ${dealRows.length} ${dealsCountWord} (naposledy ověřeno ${verifiedDateFormatted || updatedShortDate}).`,
+    safeOfferBonus ? `Hlavní výhoda: ${safeOfferBonus}.` : null,
+    cashbackSentencePhrase
+      ? `Pro registrované uživatele navíc platí ${cashbackSentencePhrase} zpět do ZISKLY peněženky${offerTerms.cookieDuration ? ` (měřicí cookie ${offerTerms.cookieDuration})` : ""}.`
+      : null,
+    showDirectReferralCodeInSummary && offer.promoCode
+      ? `Doporučovací kód je ${offer.promoCode}.`
+      : couponsAllowed && activeCodeCount > 0
+        ? `K dispozici ${activeCodeCount === 1 ? "je 1 ověřený slevový kód" : activeCodeCount < 5 ? `jsou ${activeCodeCount} ověřené slevové kódy` : `je ${activeCodeCount} ověřených slevových kódů`} k odemčení přímo na stránce.`
+        : null,
+  ]
+    .filter(Boolean)
+    .join(" ");
+
+  const dealsItemListSchema = {
+    "@type": "ItemList",
+    "@id": `${pageUrl}#deals`,
+    name: `Aktuální akce a výhody pro ${offer.name} (${monthYearLower})`,
+    numberOfItems: dealRows.length,
+    itemListElement: dealRows.slice(0, 12).map((deal, idx) => ({
+      "@type": "ListItem",
+      position: idx + 1,
+      item: {
+        "@type": "Offer",
+        "@id": `${pageUrl}#deal-${deal.revealId}`,
+        url: `${pageUrl}#promos-heading`,
+        name: deal.title,
+        ...(deal.description && { description: deal.description }),
+        availability: "https://schema.org/OnlineOnly",
+        category: offer.category.name,
+        ...(deal.validUntil &&
+          deal.validUntil.getUTCFullYear() < 2029 && {
+            validThrough: deal.validUntil.toISOString().split("T")[0],
+          }),
+        offeredBy: {
+          "@type": "Organization",
+          name: offer.name,
+        },
+      },
+    })),
+  };
+
+  const graphSchema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": `${pageUrl}#webpage`,
+        url: pageUrl,
+        name: offer.seoTitle || offerH1,
+        description: offer.seoDescription || offer.shortDescription,
+        inLanguage: "cs-CZ",
+        datePublished: offer.createdAt.toISOString(),
+        dateModified: verifiedDateObj.toISOString(),
+        isPartOf: { "@id": `${baseUrl}/#website` },
+        publisher: { "@id": `${baseUrl}/#organization` },
+        about: { "@id": `${pageUrl}#product` },
+        mainEntity: { "@id": `${pageUrl}#deals` },
+        breadcrumb: { "@id": `${pageUrl}#breadcrumb` },
+        ...(faqItems.length > 0 && { hasPart: { "@id": `${pageUrl}#faq` } }),
+        speakable: {
+          "@type": "SpeakableSpecification",
+          cssSelector: [".geo-answer-capsule"],
+        },
+      },
+      entitySchema,
+      dealsItemListSchema,
+      {
+        "@type": "BreadcrumbList",
+        "@id": `${pageUrl}#breadcrumb`,
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "ZISKLY", item: `${baseUrl}/` },
+          { "@type": "ListItem", position: 2, name: "Nabídky", item: `${baseUrl}/nabidky` },
+          {
+            "@type": "ListItem",
+            position: 3,
+            name: offer.category.name,
+            item: `${baseUrl}/kategorie/${offer.category.slug}`,
+          },
+          { "@type": "ListItem", position: 4, name: offer.name, item: pageUrl },
+        ],
+      },
+      ...(faqItems.length > 0
+        ? [
+            {
+              "@type": "FAQPage",
+              "@id": `${pageUrl}#faq`,
+              inLanguage: "cs-CZ",
+              isPartOf: { "@id": `${pageUrl}#webpage` },
+              mainEntity: faqItems.map((f) => ({
+                "@type": "Question",
+                name: f.question,
+                acceptedAnswer: { "@type": "Answer", text: f.answer },
+              })),
+            },
+          ]
+        : []),
+    ],
+  };
 
   return (
     <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10 lg:py-14 pb-24 lg:pb-14">
-      <JsonLd data={entitySchema} />
-
-      {faqItems.length > 0 && (
-        <JsonLd
-          data={{
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            mainEntity: faqItems.map((f) => ({
-              "@type": "Question",
-              name: f.question,
-              acceptedAnswer: { "@type": "Answer", text: f.answer },
-            })),
-          }}
-        />
-      )}
-
-      <JsonLd
-        data={{
-          "@context": "https://schema.org",
-          "@type": "BreadcrumbList",
-          itemListElement: [
-            { "@type": "ListItem", position: 1, name: "ZISKLY", item: `${baseUrl}/` },
-            { "@type": "ListItem", position: 2, name: "Nabídky", item: `${baseUrl}/nabidky` },
-            {
-              "@type": "ListItem",
-              position: 3,
-              name: offer.category.name,
-              item: `${baseUrl}/kategorie/${offer.category.slug}`,
-            },
-            { "@type": "ListItem", position: 4, name: offer.name, item: pageUrl },
-          ],
-        }}
-      />
+      <JsonLd data={graphSchema} />
 
       <Breadcrumbs
         items={[
@@ -674,6 +757,15 @@ export default async function OfferPage({ params }: Props) {
                       {cashbackDisplayLabel}
                     </a>
                   )}
+                  {(offerTerms.tiers.length > 0 || offerTerms.exclusions.length > 0) && (
+                    <a
+                      href="#cashback-podminky"
+                      className="inline-flex items-center gap-1 rounded-full border border-slate-200 bg-white px-2.5 py-1 text-slate-700 hover:border-green/50 hover:text-navy transition-colors"
+                    >
+                      <span aria-hidden="true">📋</span>
+                      Sazby &amp; výluky
+                    </a>
+                  )}
                 </nav>
               )}
             </div>
@@ -817,9 +909,12 @@ export default async function OfferPage({ params }: Props) {
             />
           )}
 
-          {/* Quick Summary Facts Table */}
+          {/* Quick Summary Facts Table (GEO-přehledná fakta v SSR HTML pro uživatele i AI vyhledávače) */}
           <section className="mt-10 rounded-xl border border-slate-200 bg-slate-50/70 p-5 sm:p-6">
-            <h2 className="text-base font-bold text-navy mb-4">Rychlý přehled: {offer.name}</h2>
+            <h2 className="text-base font-bold text-navy mb-2">Rychlý přehled: {offer.name}</h2>
+            <p className="geo-answer-capsule text-xs sm:text-sm text-slate-600 leading-relaxed mb-4">
+              {offerAnswerCapsule}
+            </p>
             <dl className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-3 text-sm">
               <div className="flex justify-between sm:block border-b border-slate-200/70 pb-2">
                 <dt className="text-slate-500 text-xs uppercase tracking-wider">Kategorie</dt>
@@ -831,16 +926,60 @@ export default async function OfferPage({ params }: Props) {
                   {offer.rating ? `${offer.rating.toFixed(1)} / 5,0 ★` : "Ověřeno"}
                 </dd>
               </div>
+              {cashbackDisplayLabel && (
+                <div className="flex justify-between sm:block border-b border-slate-200/70 pb-2">
+                  <dt className="text-slate-500 text-xs uppercase tracking-wider">Cashback / Odměna</dt>
+                  <dd className="font-semibold text-green-dark mt-0.5">{cashbackDisplayLabel}</dd>
+                </div>
+              )}
               {offer.bonus && (
                 <div className="flex justify-between sm:block border-b border-slate-200/70 pb-2">
                   <dt className="text-slate-500 text-xs uppercase tracking-wider">Hlavní výhoda</dt>
                   <dd className="font-semibold text-green-dark mt-0.5">{offer.bonus}</dd>
                 </div>
               )}
-              {offer.promoCode && (
+              {showDirectReferralCodeInSummary ? (
                 <div className="flex justify-between sm:block border-b border-slate-200/70 pb-2">
-                  <dt className="text-slate-500 text-xs uppercase tracking-wider">Slevový / Referral kód</dt>
+                  <dt className="text-slate-500 text-xs uppercase tracking-wider">Doporučovací kód</dt>
                   <dd className="font-mono font-bold text-navy mt-0.5">{offer.promoCode}</dd>
+                </div>
+              ) : (
+                couponsAllowed &&
+                activeCodeCount > 0 && (
+                  <div className="flex justify-between sm:block border-b border-slate-200/70 pb-2">
+                    <dt className="text-slate-500 text-xs uppercase tracking-wider">Ověřené kódy</dt>
+                    <dd className="font-semibold text-navy mt-0.5">
+                      {activeCodeCount}{" "}
+                      {activeCodeCount === 1
+                        ? "kód k odemčení"
+                        : activeCodeCount < 5
+                          ? "kódy k odemčení"
+                          : "kódů k odemčení"}{" "}
+                      <a href="#promos-heading" className="text-green-dark hover:underline">
+                        (zobrazit výše ↑)
+                      </a>
+                    </dd>
+                  </div>
+                )
+              )}
+              <div className="flex justify-between sm:block border-b border-slate-200/70 pb-2">
+                <dt className="text-slate-500 text-xs uppercase tracking-wider">Poslední ověření</dt>
+                <dd className="font-semibold text-navy mt-0.5">
+                  <time dateTime={verifiedDateObj.toISOString().split("T")[0]}>
+                    {verifiedDateFormatted || updatedShortDate}
+                  </time>
+                </dd>
+              </div>
+              <div className="flex justify-between sm:block border-b border-slate-200/70 pb-2">
+                <dt className="text-slate-500 text-xs uppercase tracking-wider">Počet aktivních akcí</dt>
+                <dd className="font-semibold text-navy mt-0.5">
+                  {dealRows.length} {dealsCountWord} ({monthYearLower})
+                </dd>
+              </div>
+              {offerTerms.cookieDuration && (
+                <div className="flex justify-between sm:block border-b border-slate-200/70 pb-2">
+                  <dt className="text-slate-500 text-xs uppercase tracking-wider">Platnost cookie</dt>
+                  <dd className="font-semibold text-navy mt-0.5">{offerTerms.cookieDuration}</dd>
                 </div>
               )}
             </dl>
@@ -1001,6 +1140,15 @@ export default async function OfferPage({ params }: Props) {
               </ul>
             </section>
           )}
+
+          {/* Přesné sazby cashbacku po kategoriích & výluky */}
+          <OfferTermsSection
+            offerName={offer.name}
+            isEshop={eshopIntent}
+            hasCashback={offer.cashbackAllowed || Boolean(cashbackDisplayLabel)}
+            terms={offerTerms}
+            monthYearLower={monthYearLower}
+          />
 
           {/* Pros & Cons */}
           {(offer.pros.length > 0 || offer.cons.length > 0) && (

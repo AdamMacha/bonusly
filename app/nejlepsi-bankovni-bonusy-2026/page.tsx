@@ -249,6 +249,11 @@ export default async function NejlepsiBankovniBonusyPage() {
                   Raiffeisenbank vs. Revolut →
                 </Link>
               </li>
+              <li>
+                <Link href="/vyzkum/index-bonusu-2026" className="hover:text-green-dark">
+                  📊 Datová studie: Index bonusů ČR 2026 →
+                </Link>
+              </li>
             </ul>
           </div>
         </aside>

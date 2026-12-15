@@ -54,6 +54,8 @@ export async function GET() {
     { loc: `${baseUrl}/investicni-bonusy-2026`, lastmod: maxDate(staticDate, offersLastMod) },
     { loc: `${baseUrl}/srovnani-rychlych-pujcek-2026`, lastmod: maxDate(staticDate, offersLastMod) },
     { loc: `${baseUrl}/kalkulacka-bonusu`, lastmod: maxDate(staticDate, offersLastMod) },
+    { loc: `${baseUrl}/rozsireni`, lastmod: maxDate(staticDate, offersLastMod) },
+    { loc: `${baseUrl}/vyzkum/index-bonusu-2026`, lastmod: maxDate(staticDate, offersLastMod) },
     ...TOOL_URLS_FOR_SITEMAP.map((path) => ({
       loc: `${baseUrl}${path}`,
       lastmod: maxDate(staticDate, offersLastMod),

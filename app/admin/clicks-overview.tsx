@@ -2,11 +2,13 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
+import { isAiAttributionClick, matchAiSourceLabel } from "@/lib/ai-attribution";
 
 export interface AdminClickRow {
   id: string;
   createdAt: string; // ISO string
   referrer: string | null;
+  utmSource: string | null;
   utmCampaign: string | null;
   userAgent: string | null;
   userEmail: string | null;
@@ -109,6 +111,7 @@ export function ClicksOverview({ clicks, totalAllTime, nowIso }: ClicksOverviewP
   const [chartMode, setChartMode] = useState<"daily" | "hourly">("daily");
   const [selectedDay, setSelectedDay] = useState<string | null>(null);
   const [networkFilter, setNetworkFilter] = useState<string>("all");
+  const [sourceFilter, setSourceFilter] = useState<"all" | "ai" | "logged_in" | "other">("all");
   const [search, setSearch] = useState("");
   const [visibleRows, setVisibleRows] = useState(25);
 
@@ -121,12 +124,21 @@ export function ClicksOverview({ clicks, totalAllTime, nowIso }: ClicksOverviewP
 
   const enriched = useMemo(
     () =>
-      clicks.map((c) => ({
-        ...c,
-        dayKey: getPragueDateKey(c.createdAt),
-        hour: getPragueHour(c.createdAt),
-        network: formatNetworkLabel(c.partnerNetwork),
-      })),
+      clicks.map((c) => {
+        const isAi = isAiAttributionClick({ utmSource: c.utmSource, referrer: c.referrer });
+        const aiSourceLabel =
+          matchAiSourceLabel(c.utmSource) ||
+          matchAiSourceLabel(c.referrer) ||
+          (isAi ? "chatgpt.com" : null);
+        return {
+          ...c,
+          dayKey: getPragueDateKey(c.createdAt),
+          hour: getPragueHour(c.createdAt),
+          network: formatNetworkLabel(c.partnerNetwork),
+          isAi,
+          aiSourceLabel,
+        };
+      }),
     [clicks]
   );
 
@@ -140,26 +152,53 @@ export function ClicksOverview({ clicks, totalAllTime, nowIso }: ClicksOverviewP
     const last7Keys = new Set(buildLastNDaysKeys(7, nowMs));
     let today = 0;
     let todayLoggedIn = 0;
+    let todayAi = 0;
     let yesterday = 0;
+    let yesterdayAi = 0;
     let last7 = 0;
+    let last7Ai = 0;
+    let last30Ai = 0;
     for (const c of enriched) {
+      if (c.isAi) last30Ai++;
       if (c.dayKey === todayKey) {
         today++;
         if (c.userEmail) todayLoggedIn++;
+        if (c.isAi) todayAi++;
       }
-      if (c.dayKey === yesterdayKey) yesterday++;
-      if (last7Keys.has(c.dayKey)) last7++;
+      if (c.dayKey === yesterdayKey) {
+        yesterday++;
+        if (c.isAi) yesterdayAi++;
+      }
+      if (last7Keys.has(c.dayKey)) {
+        last7++;
+        if (c.isAi) last7Ai++;
+      }
     }
-    return { today, todayLoggedIn, yesterday, last7, last30: enriched.length };
+    return {
+      today,
+      todayLoggedIn,
+      todayAi,
+      yesterday,
+      yesterdayAi,
+      last7,
+      last7Ai,
+      last30: enriched.length,
+      last30Ai,
+    };
   }, [enriched, todayKey, yesterdayKey, nowMs]);
 
   const dayKeys = useMemo(() => buildLastNDaysKeys(rangeDays, nowMs), [rangeDays, nowMs]);
   const dayKeySet = useMemo(() => new Set(dayKeys), [dayKeys]);
 
   const networkFiltered = useMemo(() => {
-    if (networkFilter === "all") return enriched;
-    return enriched.filter((c) => c.network === networkFilter);
-  }, [enriched, networkFilter]);
+    return enriched.filter((c) => {
+      if (networkFilter !== "all" && c.network !== networkFilter) return false;
+      if (sourceFilter === "ai" && !c.isAi) return false;
+      if (sourceFilter === "logged_in" && !c.userEmail) return false;
+      if (sourceFilter === "other" && (c.isAi || Boolean(c.userEmail))) return false;
+      return true;
+    });
+  }, [enriched, networkFilter, sourceFilter]);
 
   // Daily bar chart data
   const dailySeries = useMemo(() => {
@@ -288,6 +327,22 @@ export function ClicksOverview({ clicks, totalAllTime, nowIso }: ClicksOverviewP
             </div>
           )}
 
+          {/* Source filter (AI / Logged-in / Other) */}
+          <select
+            value={sourceFilter}
+            onChange={(e) => {
+              setSourceFilter(e.target.value as "all" | "ai" | "logged_in" | "other");
+              setVisibleRows(25);
+            }}
+            aria-label="Filtrovat podle zdroje"
+            className="rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-xs font-semibold text-navy focus:border-green focus:outline-none"
+          >
+            <option value="all">Všechny zdroje</option>
+            <option value="ai">🤖 ChatGPT &amp; AI ({kpis.last30Ai})</option>
+            <option value="logged_in">👤 Přihlášení</option>
+            <option value="other">🌐 Ostatní anonymní</option>
+          </select>
+
           {/* Network filter */}
           <select
             value={networkFilter}
@@ -323,11 +378,16 @@ export function ClicksOverview({ clicks, totalAllTime, nowIso }: ClicksOverviewP
           <span className="text-[11px] font-semibold uppercase tracking-wider text-slate-500">
             Dnes
           </span>
-          <div className="mt-0.5 flex items-baseline gap-2">
+          <div className="mt-0.5 flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
             <span className="text-xl font-extrabold text-navy">{kpis.today}</span>
             <span className="text-[11px] text-green-dark font-semibold">
               {kpis.todayLoggedIn} přihl.
             </span>
+            {kpis.todayAi > 0 && (
+              <span className="text-[11px] text-violet-700 font-semibold">
+                🤖 {kpis.todayAi} AI
+              </span>
+            )}
           </div>
         </button>
 
@@ -344,9 +404,14 @@ export function ClicksOverview({ clicks, totalAllTime, nowIso }: ClicksOverviewP
           <span className="text-[11px] font-semibold uppercase tracking-wider text-slate-500">
             Včera
           </span>
-          <div className="mt-0.5 flex items-baseline gap-2">
+          <div className="mt-0.5 flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
             <span className="text-xl font-extrabold text-navy">{kpis.yesterday}</span>
             <span className="text-[11px] text-slate-400">prokliků</span>
+            {kpis.yesterdayAi > 0 && (
+              <span className="text-[11px] text-violet-700 font-semibold">
+                🤖 {kpis.yesterdayAi} AI
+              </span>
+            )}
           </div>
         </button>
 
@@ -354,11 +419,16 @@ export function ClicksOverview({ clicks, totalAllTime, nowIso }: ClicksOverviewP
           <span className="text-[11px] font-semibold uppercase tracking-wider text-slate-500">
             Posledních 7 dní
           </span>
-          <div className="mt-0.5 flex items-baseline gap-2">
+          <div className="mt-0.5 flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
             <span className="text-xl font-extrabold text-navy">{kpis.last7}</span>
             <span className="text-[11px] text-slate-400">
               ~{Math.round(kpis.last7 / 7)} / den
             </span>
+            {kpis.last7Ai > 0 && (
+              <span className="text-[11px] text-violet-700 font-semibold">
+                🤖 {kpis.last7Ai} AI
+              </span>
+            )}
           </div>
         </div>
 
@@ -596,7 +666,12 @@ export function ClicksOverview({ clicks, totalAllTime, nowIso }: ClicksOverviewP
                             <span className="text-slate-400">Anonymní</span>
                           )}
                         </td>
-                        <td className="py-2.5 pr-3 text-slate-500 max-w-[180px] truncate" title={row.referrer || ""}>
+                        <td className="py-2.5 pr-3 text-slate-500 max-w-[210px] truncate" title={row.referrer || row.utmSource || ""}>
+                          {row.isAi && (
+                            <span className="mr-1.5 inline-flex items-center rounded-full bg-violet-100 px-1.5 py-0.5 text-[10px] font-bold text-violet-800">
+                              🤖 {row.aiSourceLabel === "chatgpt.com" ? "ChatGPT" : row.aiSourceLabel}
+                            </span>
+                          )}
                           {formatReferrerPath(row.referrer)}
                         </td>
                         <td className="py-2.5 whitespace-nowrap text-slate-600">

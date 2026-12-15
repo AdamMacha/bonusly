@@ -38,6 +38,7 @@ model Offer {
   requirements     String[]
   pros             String[]
   cons             String[]
+  exclusions       String[]   @default([])
   referralUrl      String
   affiliateUrl     String?
   trackingSlug     String     @unique
@@ -56,6 +57,7 @@ model Offer {
   partnerCommissionRate String?
   cashbackSharePct      Float?
   userCashbackLabel     String?
+  cashbackTiers         Json?
   promoCode             String?
   promoCodeNote         String?
   ctaLabel              String?

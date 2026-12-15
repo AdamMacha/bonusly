@@ -204,6 +204,20 @@ export default async function EditOfferPage({ params }: Props) {
           </div>
         </div>
 
+        <div>
+          <label htmlFor="exclusions" className="block text-sm font-medium text-navy mb-1">
+            Výluky z cashbacku / na co si dát pozor (každá na nový řádek)
+          </label>
+          <textarea
+            id="exclusions"
+            name="exclusions"
+            rows={3}
+            defaultValue={Array.isArray(offer.exclusions) ? offer.exclusions.join("\n") : ""}
+            placeholder={"Nákup dárkových poukazů\nPoužití neschváleného slevového kódu mimo ZISKLY"}
+            className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:outline-none focus:border-green"
+          />
+        </div>
+
         <div className="rounded-xl border border-emerald-200/70 bg-emerald-50/40 p-4 space-y-4">
           <div className="flex items-center justify-between">
             <h3 className="text-sm font-bold text-navy">Provize &amp; Cashback (eHUB)</h3>
@@ -270,6 +284,26 @@ export default async function EditOfferPage({ params }: Props) {
                 className="w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm focus:outline-none focus:border-green"
               />
             </div>
+          </div>
+          <div>
+            <label htmlFor="cashbackTiers" className="block text-xs font-medium text-navy mb-1">
+              Sazby cashbacku podle kategorií (formát na řádek: Kategorie | Sazba | Poznámka)
+            </label>
+            <textarea
+              id="cashbackTiers"
+              name="cashbackTiers"
+              rows={3}
+              defaultValue={
+                Array.isArray(offer.cashbackTiers)
+                  ? (offer.cashbackTiers as Array<{ label?: string; rate?: string; note?: string }>)
+                      .filter((t) => t?.label && t?.rate)
+                      .map((t) => (t.note ? `${t.label} | ${t.rate} | ${t.note}` : `${t.label} | ${t.rate}`))
+                      .join("\n")
+                  : ""
+              }
+              placeholder={"Standardní sortiment | 4 % | Z ceny bez DPH a dopravy\nVýprodej a akce | 2 % | Snížená provize"}
+              className="w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm font-mono focus:outline-none focus:border-green"
+            />
           </div>
         </div>
 

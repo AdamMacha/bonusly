@@ -142,61 +142,70 @@ export default async function ArticlePage({ params }: Props) {
       <JsonLd
         data={{
           "@context": "https://schema.org",
-          "@type": "Article",
-          headline: article.title,
-          description: article.seoDescription || article.excerpt,
-          image: [schemaImage],
-          author: isOrgAuthor
-            ? { "@type": "Organization", name: article.author.name, url: `${baseUrl}/o-nas` }
-            : getFounderPersonSchema(baseUrl, "Zakladatel a finanční analytik ZISKLY"),
-          datePublished: article.publishedAt?.toISOString(),
-          dateModified: article.updatedAt.toISOString(),
-          wordCount,
-          ...(article.keywords.length > 0 && { keywords: article.keywords.join(", ") }),
-          inLanguage: "cs-CZ",
-          mainEntityOfPage: {
-            "@type": "WebPage",
-            "@id": pageUrl,
-          },
-          publisher: {
-            "@type": "Organization",
-            name: "ZISKLY",
-            url: `${baseUrl}/`,
-            logo: {
-              "@type": "ImageObject",
-              url: `${baseUrl}/logo.png`,
-            },
-          },
-          url: pageUrl,
-        }}
-      />
-      {faqs.length > 0 && (
-        <JsonLd
-          data={{
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            mainEntity: faqs.map((f) => ({
-              "@type": "Question",
-              name: f.question,
-              acceptedAnswer: { "@type": "Answer", text: f.answer },
-            })),
-          }}
-        />
-      )}
-      <JsonLd
-        data={{
-          "@context": "https://schema.org",
-          "@type": "BreadcrumbList",
-          itemListElement: [
-            { "@type": "ListItem", position: 1, name: "ZISKLY", item: `${baseUrl}/` },
-            { "@type": "ListItem", position: 2, name: "Blog", item: `${baseUrl}/blog` },
+          "@graph": [
             {
-              "@type": "ListItem",
-              position: 3,
-              name: article.category.name,
-              item: `${baseUrl}/kategorie/${article.category.slug}`,
+              "@type": "Article",
+              "@id": `${pageUrl}#article`,
+              headline: article.title,
+              description: article.seoDescription || article.excerpt,
+              image: [schemaImage],
+              author: isOrgAuthor
+                ? { "@type": "Organization", name: article.author.name, url: `${baseUrl}/o-nas` }
+                : getFounderPersonSchema(baseUrl, "Zakladatel a finanční analytik ZISKLY"),
+              datePublished: article.publishedAt?.toISOString(),
+              dateModified: article.updatedAt.toISOString(),
+              wordCount,
+              ...(article.keywords.length > 0 && { keywords: article.keywords.join(", ") }),
+              inLanguage: "cs-CZ",
+              speakable: {
+                "@type": "SpeakableSpecification",
+                cssSelector: [".geo-answer-capsule"],
+              },
+              mainEntityOfPage: {
+                "@type": "WebPage",
+                "@id": pageUrl,
+              },
+              publisher: {
+                "@type": "Organization",
+                "@id": `${baseUrl}/#organization`,
+                name: "ZISKLY",
+                url: `${baseUrl}/`,
+                logo: {
+                  "@type": "ImageObject",
+                  url: `${baseUrl}/logo.png`,
+                },
+              },
+              url: pageUrl,
             },
-            { "@type": "ListItem", position: 4, name: article.title, item: pageUrl },
+            {
+              "@type": "BreadcrumbList",
+              "@id": `${pageUrl}#breadcrumb`,
+              itemListElement: [
+                { "@type": "ListItem", position: 1, name: "ZISKLY", item: `${baseUrl}/` },
+                { "@type": "ListItem", position: 2, name: "Blog", item: `${baseUrl}/blog` },
+                {
+                  "@type": "ListItem",
+                  position: 3,
+                  name: article.category.name,
+                  item: `${baseUrl}/kategorie/${article.category.slug}`,
+                },
+                { "@type": "ListItem", position: 4, name: article.title, item: pageUrl },
+              ],
+            },
+            ...(faqs.length > 0
+              ? [
+                  {
+                    "@type": "FAQPage",
+                    "@id": `${pageUrl}#faq`,
+                    inLanguage: "cs-CZ",
+                    mainEntity: faqs.map((f) => ({
+                      "@type": "Question",
+                      name: f.question,
+                      acceptedAnswer: { "@type": "Answer", text: f.answer },
+                    })),
+                  },
+                ]
+              : []),
           ],
         }}
       />
@@ -220,7 +229,9 @@ export default async function ArticlePage({ params }: Props) {
           <h1 className="text-3xl sm:text-4xl font-extrabold text-navy tracking-tight leading-tight">
             {article.title}
           </h1>
-          <p className="mt-4 text-lg text-slate-600 leading-relaxed">{article.excerpt}</p>
+          <p className="geo-answer-capsule mt-4 text-lg text-slate-600 leading-relaxed">
+            {article.excerpt}
+          </p>
           <div className="mt-6 flex flex-wrap items-center gap-3 text-sm text-slate-500">
             <Link href="/o-nas" className="flex items-center gap-2.5 hover:text-navy transition-colors">
               <div className="w-8 h-8 rounded-full bg-navy text-green flex items-center justify-center font-bold text-xs">

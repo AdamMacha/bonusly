@@ -67,6 +67,30 @@ export default async function NovaOfferPage() {
             <textarea id="cons" name="cons" rows={3} className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:outline-none focus:border-green" />
           </div>
         </div>
+        <div>
+          <label htmlFor="exclusions" className="block text-sm font-medium text-navy mb-1">
+            Výluky z cashbacku / upozornění (každá na nový řádek)
+          </label>
+          <textarea
+            id="exclusions"
+            name="exclusions"
+            rows={2}
+            placeholder={"Nákup dárkových poukazů\nPoužití cizího kódu mimo ZISKLY"}
+            className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:outline-none focus:border-green"
+          />
+        </div>
+        <div>
+          <label htmlFor="cashbackTiers" className="block text-sm font-medium text-navy mb-1">
+            Sazby podle kategorií (Kategorie | Sazba | Poznámka)
+          </label>
+          <textarea
+            id="cashbackTiers"
+            name="cashbackTiers"
+            rows={2}
+            placeholder={"Standardní nákup | 3 % | Z ceny bez DPH a dopravy"}
+            className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm font-mono focus:outline-none focus:border-green"
+          />
+        </div>
         <div className="flex gap-6">
           <label className="flex items-center gap-2 text-sm"><input type="checkbox" name="featured" className="rounded" /> Featured</label>
           <label className="flex items-center gap-2 text-sm"><input type="checkbox" name="active" className="rounded" defaultChecked /> Aktivní</label>

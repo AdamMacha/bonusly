@@ -22,6 +22,8 @@ const footerLinks = {
     { href: "/akce-a-kupony", label: "Akce a slevové kódy" },
     { href: "/doprava-zdarma", label: "Doprava zdarma v e-shopech" },
     { href: "/nastroje", label: "Finanční nástroje & kalkulačky" },
+    { href: "/rozsireni", label: "Chrome rozšíření ZISKLY" },
+    { href: "/vyzkum/index-bonusu-2026", label: "Index bonusů ČR 2026 (studie)" },
     { href: "/nastroje/hypotecni-kalkulacka", label: "Hypoteční kalkulačka 2026" },
     { href: "/kalkulacka-bonusu", label: "Kalkulačka bonusů 2026" },
     { href: "/jak-funguje-cashback", label: "Jak funguje cashback" },

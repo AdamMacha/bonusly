@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <title>ZISKLY Asistent</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <span class="badge-z" aria-hidden="true">Z</span>
+      <div>
+        <h1>ZISKLY Asistent</h1>
+        <p id="sync-status" class="sub">Načítám obchody…</p>
+      </div>
+    </div>
+    <button type="button" id="refresh-btn" class="icon-btn" title="Aktualizovat seznam obchodů">↻</button>
+  </header>
+
+  <main class="main">
+    <section id="current-store-section" class="store-box hidden" aria-live="polite"></section>
+
+    <section class="search-section">
+      <label for="merchant-search" class="sr-only">Hledat e-shop nebo banku</label>
+      <input
+        id="merchant-search"
+        type="search"
+        placeholder="Hledat z 900+ e-shopů a bank…"
+        autocomplete="off"
+      >
+      <div id="merchant-list" class="merchant-list" role="list"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="https://ziskly.cz/dashboard" target="_blank" rel="noopener">Moje peněženka</a>
+    <a href="https://ziskly.cz/rozsireni" target="_blank" rel="noopener">Nápověda</a>
+    <a href="https://ziskly.cz/ochrana-soukromi" target="_blank" rel="noopener">Soukromí</a>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>

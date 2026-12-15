@@ -2,33 +2,76 @@
 
 import { Prisma } from "@prisma/client";
 import { prisma } from "@/lib/db";
-import { offerSchema } from "@/lib/validations";
+import { cashbackTierSchema, offerSchema } from "@/lib/validations";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { requireAdminAuth } from "@/lib/auth";
 import { submitIndexNow } from "@/lib/indexnow";
 import { z } from "zod";
 
-export async function createOffer(formData: FormData) {
-  await requireAdminAuth();
+function parseMultilineList(rawValue: FormDataEntryValue | undefined): string[] {
+  return rawValue
+    ? String(rawValue)
+        .split(/\r?\n/)
+        .map((line) => line.trim())
+        .filter(Boolean)
+    : [];
+}
 
+function parseCashbackTiersInput(
+  rawValue: FormDataEntryValue | undefined
+): z.infer<typeof cashbackTierSchema>[] | null {
+  const lines = parseMultilineList(rawValue);
+  if (lines.length === 0) return null;
+
+  const tiers: z.infer<typeof cashbackTierSchema>[] = [];
+  for (const line of lines) {
+    const parts = line.split("|").map((p) => p.trim());
+    if (parts.length < 2 || !parts[0] || !parts[1]) continue;
+    tiers.push(
+      cashbackTierSchema.parse({
+        label: parts[0],
+        rate: parts[1],
+        note: parts[2] || undefined,
+      })
+    );
+  }
+  return tiers.length > 0 ? tiers : null;
+}
+
+function parseOfferFormData(formData: FormData, defaultActive: boolean) {
   const raw = Object.fromEntries(formData.entries());
-
-  const data = offerSchema.parse({
+  const parsed = offerSchema.parse({
     ...raw,
-    requirements: raw.requirements ? String(raw.requirements).split("\n").filter(Boolean) : [],
-    pros: raw.pros ? String(raw.pros).split("\n").filter(Boolean) : [],
-    cons: raw.cons ? String(raw.cons).split("\n").filter(Boolean) : [],
+    requirements: parseMultilineList(raw.requirements),
+    pros: parseMultilineList(raw.pros),
+    cons: parseMultilineList(raw.cons),
+    exclusions: parseMultilineList(raw.exclusions),
     featured: raw.featured === "on",
-    active: raw.active === "on" || raw.active === undefined,
+    active: defaultActive ? raw.active === "on" || raw.active === undefined : raw.active === "on",
     verified: raw.verified === "on",
     cashbackAllowed: raw.cashbackAllowed === "on",
     ehubCampaignId: raw.ehubCampaignId ? String(raw.ehubCampaignId).trim() : null,
-    partnerCommissionRate: raw.partnerCommissionRate ? String(raw.partnerCommissionRate).trim() : null,
+    partnerCommissionRate: raw.partnerCommissionRate
+      ? String(raw.partnerCommissionRate).trim()
+      : null,
     cashbackSharePct: raw.cashbackSharePct ? parseFloat(String(raw.cashbackSharePct)) : null,
     userCashbackLabel: raw.userCashbackLabel ? String(raw.userCashbackLabel).trim() : null,
+    cashbackTiers: parseCashbackTiersInput(raw.cashbackTiers),
     rating: raw.rating ? parseFloat(String(raw.rating)) : undefined,
   });
+
+  const { cashbackTiers, ...rest } = parsed;
+  return {
+    ...rest,
+    cashbackTiers: cashbackTiers === null || cashbackTiers === undefined ? Prisma.DbNull : cashbackTiers,
+  };
+}
+
+export async function createOffer(formData: FormData) {
+  await requireAdminAuth();
+
+  const data = parseOfferFormData(formData, true);
 
   await prisma.offer.create({ data });
   revalidatePath("/");
@@ -48,23 +91,7 @@ export async function createOffer(formData: FormData) {
 export async function updateOffer(id: string, formData: FormData) {
   await requireAdminAuth();
 
-  const raw = Object.fromEntries(formData.entries());
-
-  const data = offerSchema.parse({
-    ...raw,
-    requirements: raw.requirements ? String(raw.requirements).split("\n").filter(Boolean) : [],
-    pros: raw.pros ? String(raw.pros).split("\n").filter(Boolean) : [],
-    cons: raw.cons ? String(raw.cons).split("\n").filter(Boolean) : [],
-    featured: raw.featured === "on",
-    active: raw.active === "on",
-    verified: raw.verified === "on",
-    cashbackAllowed: raw.cashbackAllowed === "on",
-    ehubCampaignId: raw.ehubCampaignId ? String(raw.ehubCampaignId).trim() : null,
-    partnerCommissionRate: raw.partnerCommissionRate ? String(raw.partnerCommissionRate).trim() : null,
-    cashbackSharePct: raw.cashbackSharePct ? parseFloat(String(raw.cashbackSharePct)) : null,
-    userCashbackLabel: raw.userCashbackLabel ? String(raw.userCashbackLabel).trim() : null,
-    rating: raw.rating ? parseFloat(String(raw.rating)) : undefined,
-  });
+  const data = parseOfferFormData(formData, false);
 
   await prisma.offer.update({ where: { id }, data });
   revalidatePath("/");
