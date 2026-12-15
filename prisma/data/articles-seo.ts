@@ -2880,4 +2880,313 @@ Pokud odstoupíte od kupní smlouvy a zboží ve 14denní lhůtě vrátíte, če
 ### Za jak dlouho si cashback z vánočních nákupů pošlu na účet?
 Zaznamenání nákupu v peněžence ZISKLY trvá obvykle **30 minut až 48 hodin**. Po uplynutí zákonné lhůty pro vrácení zboží a potvrzení objednávky e-shopem (standardně 30 až 60 dnů) si schválenou částku zdarma vyplatíte na svůj bankovní účet.`,
   },
+  {
+    slug: "raiffeisenbank-kreditni-karta-style-cashback-1-procento",
+    title: "Cashback 1 % s kreditní kartou Raiffeisenbank STYLE: Jak získat až 1 800 Kč ročně + všechny benefity (2026)",
+    seoTitle: "Kreditní karta RB STYLE: 1 % cashback (až 1 800 Kč)",
+    seoDescription:
+      "Jak funguje 1 % cashback u kreditní karty Raiffeisenbank STYLE? Získejte až 1 800 Kč ročně z každé platby, 1. rok vedení zdarma (do 31. 12. 2026) a pojištění KOMFORT.",
+    excerpt:
+      "Kreditní karta STYLE od Raiffeisenbank vrací 1 % z každé provedené platby kartou — tedy až 150 Kč měsíčně a až 1 800 Kč ročně. Navíc má v akci do 31. 12. 2026 první rok vedení zdarma, pojištění KOMFORT s prodlouženou zárukou a bezúročné období až 55 dní.",
+    featuredImage: "/blog/raiffeisenbank-kreditni-karta-style-cashback.jpg",
+    categorySlug: "banky",
+    authorSlug: "adam-macha",
+    offerSlug: "raiffeisenbank-kreditni-karta",
+    featured: true,
+    draft: false,
+    publishedAt: "2026-12-14T10:00:00Z",
+    keywords: [
+      "raiffeisenbank kreditní karta style",
+      "cashback 1 procento raiffeisenbank",
+      "kreditní karta style cashback 1800 kč",
+      "kreditní karta s cashbackem 2026",
+      "raiffeisenbank style výhody pojištění komfort",
+      "nejlepší kreditní karta s odměnou čr",
+    ],
+    content: `Většina lidí platí každý měsíc tisíce korun za potraviny, pohonné hmoty, lékárnu, oblečení, restaurace i online objednávky obyčejnou debetní kartou — a nedostane z toho zpět ani korunu. Přitom stačí změnit jedinou věc v peněžence (nebo v Apple Pay / Google Pay): platit nákupní kartou, která vrací peníze z **každé jednotlivé transakce**.
+
+Právě proto patří **[Raiffeisenbank Kreditní karta STYLE](/nabidky/raiffeisenbank-kreditni-karta)** mezi nejzajímavější platební karty na českém trhu v roce 2026. Z každé provedené bezhotovostní platby vám totiž připíše **1 % cashback zpět** (až **150 Kč měsíčně**, tedy až **1 800 Kč ročně**), přidává balíček pojištění **KOMFORT** s prodlouženou zárukou na elektroniku a při sjednání **do 31. 12. 2026** ji získáte **na celý první rok zcela zdarma**.
+
+V tomto podrobném průvodci si krok za krokem ukážeme, jak z karty STYLE vytěžit plných **1 800 Kč ročně**, jak díky odměnám udržet kartu zadarmo i v dalších letech a jak nastavit splácení tak, abyste bance nikdy nezaplatili ani korunu na úrocích.
+
+## Parametry kreditní karty Raiffeisenbank STYLE v kostce
+
+Než se podíváme na konkrétní výpočty a skryté vychytávky, tady je kompletní přehled všeho, co karta STYLE nabízí:
+
+| Parametr / Výhoda | Hodnota u karty STYLE | Praktický přínos pro vás |
+| :--- | :--- | :--- |
+| **Cashback z každé platby** | **1 % zpět** (max. 150 Kč/měsíc) | Až **1 800 Kč ročně** zpět z běžných útrat |
+| **Vedení karty (1. rok)** | **0 Kč** (akce do 31. 12. 2026) | Všech 1 800 Kč v prvním roce je čistý zisk |
+| **Standardní vedení (od 2. roku)** | **50 Kč / měsíc** (600 Kč/rok) | Lze **kompletně pokrýt za 500 Kč z nasbíraných odměn** |
+| **Bezúročné období** | **Až 55 dní** | Při včasném splacení platíte **0 % úrok** |
+| **Úvěrový limit** | **10 000 – 500 000 Kč** | Flexibilní rezerva i jistina na dovolenou a autopůjčovnu |
+| **Pojištění KOMFORT v ceně** | **Zdarma ke kartě** | Ochrana věcí + **prodloužená záruka +1 rok** |
+| **Zdraví a asistence** | **uLékaře.cz + Asistent 24/7** | Lékař online zdarma + pomoc s řemeslníky a nákupy |
+| **Slevy a zážitky** | **RB Club + Priceless** | Okamžité slevy u stovek partnerů po celé ČR |
+| **Placení mobilem** | **Apple Pay & Google Pay** | Okamžité bezkontaktní platby po schválení |
+
+## Jak funguje 1 % cashback z každé platby (až 1 800 Kč ročně)
+
+Největší předností karty STYLE je její jednoduchost. Nemusíte hlídat žádné vybrané kategorie, aktivovat měsíční kupóny ani nakupovat jen u konkrétních partnerů. **1 % cashback se počítá ze všech běžných bezhotovostních plateb kartou** — v českých i zahraničních obchodech, v e-shopech, na benzínce i při placení dovolené.
+
+- **Měsíční strop odměny:** Maximálně **150 Kč za jedno zúčtovací období** (plný limit využijete při měsíční útratě **15 000 Kč** kartou, což odpovídá běžným výdajům domácnosti za jídlo, nákupy a dopravu).
+- **Roční výdělek:** **12 × 150 Kč = 1 800 Kč ročně**.
+
+Podívejte se na přehlednou tabulku, kolik vám karta vrátí při různých běžných útratách:
+
+| Průměrná měsíční útrata kartou | Měsíční cashback (1 %) | Roční cashback za 12 měsíců | Čistý zisk v 1. roce (vedení 0 Kč) | Čistý zisk od 2. roku (po předplacení poplatku 500 Kč) |
+| :--- | :--- | :--- | :--- | :--- |
+| **5 000 Kč / měsíc** | 50 Kč | **600 Kč** | **+600 Kč** | **+100 Kč** (karta zdarma + zisk) |
+| **10 000 Kč / měsíc** | 100 Kč | **1 200 Kč** | **+1 200 Kč** | **+700 Kč** |
+| **15 000+ Kč / měsíc** | 150 Kč (max) | **1 800 Kč** | **+1 800 Kč** | **+1 300 Kč** |
+
+### Jak nasbíraný cashback vybrat nebo použít na kartu zdarma?
+S nasbíranými korunami můžete v internetovém či mobilním bankovnictví naložit dvěma způsoby:
+1. **Převod peněz přímo na váš účet:** Jakmile nasbíráte násobek **250 Kč**, necháte si odměnu vyplatit v korunách na svůj běžný nebo spořicí účet u Raiffeisenbank a utratíte je za cokoliv.
+2. **Předplacení ročního poplatku za kartu se slevou:** Standardně stojí vedení karty od druhého roku 50 Kč měsíčně (600 Kč za rok). Pokud ale v bankovnictví vyměníte **500 Kč ze svých nasbíraných odměn**, získáte **vedení karty na celý další rok bez poplatků**. Ušetříte tak 100 Kč na poplatku a zbylých až **1 300 Kč** si necháte jako čistou hotovost.
+
+> **Praktický příklad:** V prvním roce (při sjednání [kreditní karty STYLE do 31. 12. 2026](/nabidky/raiffeisenbank-kreditni-karta)) máte vedení zcela zdarma. Celých až **1 800 Kč** tak zůstává přímo vám!
+
+## Další cenné výhody, které máte v ceně karty STYLE
+
+Mnoho lidí vnímá u karty STYLE jen samotný 1% cashback, ale přidaná hodnota doplňkových služeb v ceně často převýší i samotnou finanční odměnu:
+
+### 1. Balíček pojištění KOMFORT v ceně
+V ceně karty získáváte pojištění **KOMFORT**, které kryje hned několik rizik z běžného života:
+- **Prodloužená záruka o 1 rok:** Pokud kartou STYLE zaplatíte novou ledničku, televizi, pračku, kávovar nebo telefon, získáte automaticky o rok delší ochranu po vypršení standardní dvouleté záruky (u jednoho spotřebiče tak snadno ušetříte tisíce korun za servis či dokupování prodloužené záruky v obchodě).
+- **Pojištění bezpečného nakupování a osobních věcí:** Ochrana zakoupeného zboží proti poškození či odcizení a pojistná ochrana osobních věcí (včetně samotné karty).
+
+### 2. Slevový program RB Club a Mastercard Priceless
+Kromě plošného **1 % cashbacku** můžete s kartou využívat slevový program **RB Club**, kde na vás čekají dodatečné slevy v desítkách procent u stovek partnerů z oblasti módy, gastronomie, sportu, elektroniky i cestování. Po registraci karty na portálu **Priceless.com** navíc získáte přístup k exkluzivním zážitkům, přednostním nákupům vstupenek a zvýhodněným vstupům do vybraných letištních salonků (například v Praze či ve Vídni).
+
+### 3. Online lékař uLékaře.cz a Mastercard Asistent 24/7
+- **uLékaře.cz zdarma:** Nepřetržitá lékařská poradna pro vás i vaši rodinu — kdykoliv můžete online konzultovat zdravotní potíže s lékařem nebo si nechat zařídit rychlé objednání ke specialistovi bez zdlouhavého obvolávání ordinací.
+- **Mastercard Asistent 24/7:** Telefonická asistenční služba, která vám pomůže zajistit spolehlivého řemeslníka při havárii v domácnosti, doručení nákupu nebo doporučení ověřených služeb.
+
+### 4. Rezervace hotelů, autopůjčoven a splátkové programy
+Při cestách do zahraničí narážejí debetní karty v autopůjčovnách nebo dražších hotelech na zamítnutí kauce (depozitu). S kreditní kartou STYLE tento problém odpadá — blokace proběhne z úvěrového limitu banky (až 500 000 Kč) a nesahá vám na vlastní úspory na běžném účtu. Pokud se navíc objeví nečekaný větší výdaj, můžete ho rozložit do výhodnějšího splátkového programu.
+
+## Bezúročné období až 55 dní: Zlaté pravidlo pro 0 Kč úrok
+
+Kreditní karta je vynikající sluha, pokud dodržíte jedno jednoduché pravidlo: **nikdy na ní nenechávat nezaplacený zůstatek po konci bezúročného období**.
+
+Jak funguje bezúročné období až **55 dní** v praxi?
+1. Všechny vaše bezhotovostní nákupy během jednoho zúčtovacího měsíce (cca 30 dní) banka sčítá na měsíční výpis.
+2. Po vystavení výpisu máte dalších zhruba **25 dní** na jeho úhradu (proto celkem až **55 dní** od prvního nákupu v měsíci).
+3. Pokud celou vyčerpanou částku uhradíte v řádném termínu, **úrok je přesně 0 Kč**.
+
+**Nejlepší nastavení ihned po aktivaci karty:** V internetovém bankovnictví zapněte **100% automatické inkaso (automatickou úhradu celé dlužné částky)**. Banka si pak každý měsíc sama strhne přesně tolik, kolik jste utratili, z vašeho běžného účtu. Nemůžete na splátku zapomenout, neplatíte žádné úroky (standardně kolem 23,99 % p.a.) a jen každý měsíc sbíráte 1 % cashback.
+
+**Na co si dát pozor:**
+- **Nikdy kreditní kartou nevybírejte hotovost z bankomatu** ani z ní neposílejte převody na účet — na tyto transakce se bezúročné období nevztahuje, úročí se ihned (cca 29,99 % p.a.) a u výběru se účtuje poplatek (3,5 %, min. 89 Kč). Karta STYLE patří výhradně k terminálům v obchodech a k online platbám.
+
+## Jak z Raiffeisenbank vytěžit až 4 800 Kč (Chytrý účet + karta STYLE)
+
+Pokud ještě u Raiffeisenbank nemáte běžný účet, můžete odměny chytře zkombinovat:
+1. Nejprve si založte **[Raiffeisenbank Chytrý účet](/nabidky/raiffeisenbank)** s vedením zdarma, výběry ze všech bankomatů v ČR i zahraničí za 0 Kč a uvítacím bonusem **až 3 000 Kč** za aktivní placení kartou.
+2. Poté si přes **[detail nabídky Kreditní karty STYLE](/nabidky/raiffeisenbank-kreditni-karta)** sjednejte kartu STYLE na 1. rok zdarma a přesuňte na ni běžné nákupy do 15 000 Kč měsíčně — získáte dalších **až 1 800 Kč ročně** z 1% cashbacku.
+
+Dohromady tak v prvním roce získáte **až 4 800 Kč** čistého přínosu bez jakýchkoliv poplatků za vedení.
+
+## Jak o kreditní kartu STYLE požádat krok za krokem
+
+1. Přejděte na stránku **[Raiffeisenbank Kreditní karta STYLE na ZISKLY.cz](/nabidky/raiffeisenbank-kreditni-karta)** a klikněte na tlačítko **Požádat o kreditku STYLE na rok zdarma** (přímo přes náš [ověřený odkaz](/go/raiffeisenbank-kreditni-karta)).
+2. Vyplňte online žádost ve webovém prohlížeči a potvrďte totožnost (nejrychleji přes BankID) včetně doložení příjmu.
+3. Po schválení úvěrového limitu si kartu přidejte do **Apple Pay / Google Pay** a v internetovém bankovnictví zapněte **100% automatickou splátku** dlužné částky.
+4. Plaťte kartou běžné nákupy v obchodech a na internetu — z každé platby se vám automaticky načítá **1 % cashback** až do výše **150 Kč měsíčně**.
+
+## Často kladené otázky
+
+### Kolik procent vrací kreditní karta Raiffeisenbank STYLE z nákupů?
+Kreditní karta STYLE vrací **1 % zpět z každé provedené bezhotovostní platby** (v kamenných obchodech i online v ČR i zahraničí), a to až do limitu **150 Kč měsíčně** (tedy až **1 800 Kč ročně**).
+
+### Platí se za vedení kreditní karty STYLE měsíční poplatek?
+Při sjednání v aktuální akci **do 31. 12. 2026** máte vedení karty na **celý první rok za 0 Kč**. Od druhého roku je standardní poplatek 50 Kč měsíčně (600 Kč ročně), ale můžete si ho za 500 Kč předplatit přímo z nasbíraného 1% cashbacku a kartu mít dál fakticky zdarma.
+
+### Započítává se do 1% cashbacku i platba na internetu nebo v zahraničí?
+Ano, 1 % cashback získáváte ze všech běžných bezhotovostních plateb kartou u obchodníků v ČR, v zahraničí i na internetu (včetně plateb přes Apple Pay a Google Pay). Cashback se nevztahuje na výběry hotovosti z bankomatu ani na převody peněz z karty.
+
+### Jak si mohu nasbíraný cashback z karty STYLE vybrat?
+Odměny lze převést jako peníze přímo na váš běžný nebo spořicí účet u Raiffeisenbank (v násobcích 250 Kč), nebo je vyměnit za předplacení ročního poplatku za kartu (500 Kč v odměnách pokryje celý rok vedení karty).
+
+### Co musím udělat, abych s kartou STYLE neplatil žádné úroky?
+Stačí kartu používat pouze na bezhotovostní nákupy (nevybírat z bankomatu) a nastavit si automatické 100% splácení z běžného účtu. Díky bezúročnému období až **55 dní** pak zaplatíte vždy přesně tolik, kolik jste utratili — bez jediného haléře na úrocích.
+
+### Vyplatí se karta STYLE i tehdy, když neutratím 15 000 Kč měsíčně?
+Ano. V prvním roce neplatíte za vedení karty ani korunu, takže i při nižší útratě (například 6 000 Kč měsíčně = 720 Kč ročně) je veškerý cashback čistý zisk a navíc získáte zdarma pojištění KOMFORT s prodlouženou zárukou o 1 rok a službu uLékaře.cz. Od druhého roku se karta finančně vyplatí přibližně od útraty 4 200 Kč měsíčně (kdy roční cashback 504 Kč pokryje předplacený roční poplatek 500 Kč).`,
+  },
+  {
+    slug: "vanocni-darky-pro-gamery-teenagery-a-studenty-2026-cashback",
+    title: "Vánoční dárky pro gamery, teenagery a studenty 2026: 18 tipů pod stromeček s cashbackem až 20 %",
+    seoTitle: "Dárky pro gamery a teenagery 2026: Cashback až 20 %",
+    seoDescription:
+      "Nevíte, co koupit hráči, teenagerovi nebo studentovi? 18 vánočních tipů 2026 (herní židle, sluchátka, PC, merch) se slevami až 50 % a cashbackem až 20 %.",
+    excerpt:
+      "Vybíráte vánoční dárek pro teenagera, vášnivého hráče nebo vysokoškoláka a nechcete sáhnout vedle? Přinášíme 18 konkrétních tipů od herních židlí a sluchátek přes repasované notebooky až po merch a digitální předplatné — s prosincovými slevami až 50 % a cashbackem až 20 % přes ZISKLY.",
+    featuredImage: "/blog/vanocni-darky-pro-gamery-teenagery-a-studenty-2026-cashback.jpg",
+    categorySlug: "elektro",
+    authorSlug: "adam-macha",
+    offerSlug: "diablochairs",
+    featured: true,
+    draft: false,
+    publishedAt: "2026-12-15T09:00:00Z",
+    keywords: [
+      "vánoční dárky pro gamery 2026",
+      "vánoční dárky pro teenagery",
+      "dárky pro studenty pod stromeček",
+      "herní židle vánoční sleva cashback",
+      "dárek pro hráče pc her",
+      "studentské vánoční dárky slevový kód",
+      "ziskly cashback elektronika",
+    ],
+    content: `Vybrat vánoční dárek pro teenagera, vášnivého hráče nebo vysokoškoláka patří každoročně k nejtěžším úkolům. Měkké dárky koupené naslepo často zůstanou ležet ve skříni, zatímco kvalitní herní vybavení, bezdrátová sluchátka, ergonomická výbava ke stolu nebo licencovaný merch dokážou udělat opravdovou radost a slouží každý den.
+
+K **15. prosinci 2026** většinu dárků stále bez problémů stihnete objednat s doručením do Štědrého dne — a zároveň nemusíte platit plnou katalogovou cenu. Pokud před samotnou objednávkou projdete přes [přehled ověřených nabídek ZISKLY](/nabidky) a spojíte platné prosincové akce s cashbackem, vrátí se vám zpět **stovky až tisíce korun** z jediného nákupního seznamu.
+
+V tomto průvodci najdete **18 konkrétních tipů na vánoční dárky pro gamery, teenagery a studenty** rozdělených podle typu zájmů a rozpočtu — včetně modelových propočtů úspory v korunách i ověřených slevových kódů.
+
+---
+
+## Modelový rozpočet v Kč: Kolik ušetříte na výbavě pro hráče a studenta?
+
+Podívejte se na reálné scénáře předvánočních nákupů v prosinci 2026. V tabulce kombinujeme výhradně aktuálně platné prosincové akce či kódy přímo z karet partnerů s cashbackem na ZISKLY:
+
+| Typ vánočního dárku | E-shop | Orientační cena | Platná prosincová akce / kód | Cashback na ZISKLY | Celková úspora |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Ergonomická herní židle** | Diablo Chairs | 6 990 Kč | Prosincová akce až **-30 %** (do 20. 12.) | **2,25 %** (~110 Kč) | **až 2 200 Kč** |
+| **ANC sluchátka přes uši** | Dyson.cz | 12 490 Kč | Kód \`DYSON50ONTRAC\` (**-50 %**, do 23. 12.) | **2 %** (~125 Kč) | **~6 370 Kč** |
+| **Repasovaný notebook** | Počítače24.cz | 11 990 Kč | Kód \`mamslevu600\` (**-600 Kč**, do 31. 12.) | **2 %** (~228 Kč) | **828 Kč** |
+| **Přenosný druhý monitor** | Misura.shop | 4 990 Kč | Přímý proklik přes ZISKLY | **6 %** (~299 Kč) | **299 Kč** |
+| **Bluetooth audio / sluchátka** | JBL.cz | 3 990 Kč | Kód \`if2w4t\` (**-15 %** na nezlevněné) | **2,4 %** (~81 Kč) | **680 Kč** |
+| **Zánovní iPhone se zárukou** | iPhoneMarket.cz | 12 900 Kč | Kód \`SLEVA400\` (**-400 Kč**, do 31. 12.) | **2 %** (~250 Kč) | **650 Kč** |
+| **Streetwear mikina a tenisky** | Answear.cz | 3 500 Kč | XMAS SALE až **-50 %** (do 22. 12.) | **4 %** (140 Kč) | **až 1 890 Kč** |
+| **Roční předplatné NordVPN** | NordVPN | 1 800 Kč | Okamžité digitální doručení | **20 %** (360 Kč) | **360 Kč** |
+
+> **Rychlý tip před nákupem:** Jakou část vánočního rozpočtu dokážete pokrýt z uvítacích odměn, si během půl minuty spočítáte v naší [Kalkulačce bonusů 2026](/kalkulacka-bonusu). Kompletní postup bezpečného nákupu pak najdete v průvodci [Jak funguje cashback na ZISKLY](/jak-funguje-cashback).
+
+---
+
+## 1. Herní doupě a studentský stůl: Židle, monitory a notebooky
+
+Teenageři a vysokoškoláci tráví u pracovního či herního stolu dlouhé hodiny denně — při přípravě do školy, programování, střihu videí i večerním hraní s kamarády. Právě ergonomie a spolehlivý hardware patří k dárkům s nejdelší životností.
+
+### 1. Ergonomická herní židle Diablo Chairs (cashback 2,25 %)
+Kvalitní židle s nastavitelnými područkami, bederním polštářkem a opěrkou hlavy chrání záda při sezení u monitoru. Na oficiálním e-shopu [Diablo Chairs](/nabidky/diablochairs) běží **do 20. prosince 2026** prosincová akce se slevami **až 30 %** na vybrané modely herních a kancelářských židlí — a navrch získáte **2,25 % cashback**. U židle za 6 000 Kč po slevě tak dostanete dalších zhruba 135 Kč zpět.
+
+### 2. Ocelová klasika DXRacer (cashback až 4 %)
+Pokud obdarovaný preferuje sportovní skořepinové sezení s vysokou nosností a ocelovým rámem, sáhněte po modelu z [DXRacer.cz](/nabidky/dxracer). E-shop vrací **cashback až 4 %** (až 300 Kč zpět u židle za 7 500 Kč).
+
+### 3. Přenosný druhý monitor nebo stojan (cashback 6 %)
+Studentům na kolejích i programátorům na cestách usnadní práci přídavný displej k notebooku nebo hliníkový stojan. [Misura.shop](/nabidky/misura) připisuje **cashback 6 %** — z nákupu za 5 000 Kč získáte **300 Kč zpět**.
+
+### 4. Repasovaný notebook nebo herní PC (kódy až -600 Kč + cashback 2 %)
+Do 8 000–14 000 Kč pořídíte na [Počítače24.cz](/nabidky/pocitace24) odolné firemní řady (ThinkPad, Latitude, EliteBook) se zárukou a **do 31. 12. 2026** i kupóny: **\`mamslevu200\`** (-200 Kč od 2 000 Kč), **\`mamslevu400\`** (-400 Kč od 5 000 Kč) a **\`mamslevu600\`** (-600 Kč nad 10 000 Kč) + **2 % cashback**.
+
+### 5. Apple MacBook, iPad nebo zánovní iPhone (cashback až 3,2 %)
+Partner [iStyle.cz](/nabidky/istyle) vrací **cashback až 3,2 %** a podporuje studentské zvýhodnění i výkup na protiúčet. Dostupnější iPhone se zárukou nabízí [iPhoneMarket.cz](/nabidky/iphonemarket), kde do **31. 12. 2026** platí kód **\`SLEVA400\`** (-400 Kč nad 2 000 Kč) + **2 % cashback**. Více v článku [Apple a elektronika pod stromeček 2026](/blog/apple-a-elektronika-pod-stromecek-2026-cashback).
+
+---
+
+## 2. Zvuk, chytré hodinky, drony a herní příslušenství
+
+### 6. Sluchátka Dyson OnTrac™ za polovinu (kód \`DYSON50ONTRAC\` + cashback 2 %)
+Na [Dyson.cz](/nabidky/dyson) platí **do 23. 12. 2026** kód **\`DYSON50ONTRAC\`**, který zlevňuje bezdrátová sluchátka Dyson OnTrac™ s aktivním potlačením hluku ve všech barvách o **50 %** + **2 % cashback**.
+
+### 7. Sluchátka a repráky JBL (kód \`if2w4t\` -15 % + cashback 2,4 %)
+Na [JBL.cz](/nabidky/jbl) platí do 31. 1. 2027 kód **\`if2w4t\`** se **slevou 15 % na nezlevněný sortiment** + **2,4 % cashback** na herní headsety Quantum i repráky Flip a Charge.
+
+### 8. Chytré hodinky a fitness náramky (cashback 5 %)
+Pro sportovce i studenty pro kontrolu notifikací a spánku vrací [Smartyhodinky.cz](/nabidky/smartyhodinky) rovných **5 % cashback** (200 Kč zpět z hodinek za 4 000 Kč).
+
+### 9. Dron DJI, akční kamera nebo gimbal (cashback 2,4 %)
+Pro natáčení na hory, kolo či sítě nabízí [DronPro.cz](/nabidky/dronpro) odborný servis a **2,4 % cashback** na drony DJI a stabilizátory. Menší rozpočet vyřeší OXE.cz (**cashback 3 %**) s kamerami a powerbankami.
+
+### 10. Hry ke konzoli, ovladače a LED osvětlení
+- **[Allegro.cz](/nabidky/allegro) (cashback až 2 %):** Krabicové hry na PS5/Xbox/Switch, ovladače, mechanické klávesnice a LEGO s dopravou Allegro Smart!.
+- **TIPA.eu (cashback až 5 %):** LED pásky za monitor a pájecí sady pro kutily (doprava zdarma nad 1 999 Kč do 31. 12. 2026).
+
+---
+
+## 3. Merch, sběratelské karty, manga a audioknihy
+
+### 11. Herní, filmový a hudební merch (cashback až 3,5 %)
+Trička kapel, mikiny Zaklínače či Marvelu nebo figurky Funko Pop pořídíte na [EMP-shop.cz](/nabidky/emp-shop) s **cashbackem až 3,5 %**.
+
+### 12. Karty Pokémon, Magic a deskovky (až -20 % + cashback)
+Na [Najáda.games CZ](/nabidky/najada-games-cz) běží **do 24. 12. 2026** vánoční slevy **až 20 %** na sběratelské karty a deskovky plus **cashback až 0,5 %**.
+
+### 13. Manga, odborné knihy a audioknihy (cashback až 5 %)
+KnihyDobrovsky.cz (**cashback až 5 %**) pokrývá mangu a fantasy, Grada.cz (**4,5 %**) IT a studijní knihy. Na cesty do školy se hodí Audioteka.cz s kódem **\`AFFSLEVA5\`** (**-5 %** do 31. 12. 2026) a **cashbackem až 5 %**.
+
+---
+
+## 4. Streetwear, pohodlné oblečení a fitness výbava
+
+### 14. Značkový streetwear a tenisky (XMAS SALE až -50 % + cashback 4 %)
+Na [Answear.cz](/nabidky/answear) probíhá **do 22. 12. 2026** akce XMAS SALE se slevami **až 50 %** na Nike, Adidas, Vans či Tommy Hilfiger, bezplatným vrácením do 30 dnů a **4 % cashbackem**.
+
+### 15. Teplákovky a mikiny Lelosi (kód \`AFFCJ15\` -15 % + cashback 2,5 %)
+Na [Lelosi.cz](/nabidky/lelosi) platí **do 31. 12. 2026** kód **\`AFFCJ15\`** na **15 % slevu na vše** (mimo Outlet, poukazy a výhodné balíčky) + **2,5 % cashback**.
+
+### 16. Značkové boxerky a pyžama (kód \`SNEHULAK26\` -26 % + cashback až 7,5 %)
+Na [Trenýrkárna.cz](/nabidky/trenyrkarna) platí **do 31. 12. 2026** kód **\`SNEHULAK26\`** na **26 % slevu na vše** (Calvin Klein, Styx, Tommy Hilfiger) + **cashback až 7,5 %**.
+
+### 17. Proteiny a sportovní výživa (kód \`MP42EHUB\` -42 % + cashback 4 %)
+Pro studenty v posilovně funguje na [Myprotein CZ SK](/nabidky/myprotein-cz-sk) kód **\`MP42EHUB\`** se **slevou 42 %** z původních cen (do 31. 1. 2027) + **4 % cashback**. Doma i venku potěší také inSPORTline.cz (**2,25 %**) nebo Skinners.cz (**6,5 %** + kód \`cj15\` -15 % nad 1 000 Kč).
+
+---
+
+## 5. Digitální dárky s rekordním cashbackem až 20 %
+
+### 18. NordVPN (20 %), NordPass a Kaspersky (15 %)
+Studenti ocení zabezpečení na kolejních Wi-Fi sítích a hráči ochranu proti DDoS. Předplatné [NordVPN](/nabidky/nordvpn) vrací **20 % cashback** — aktivaci zvládnete za dvě minuty a předáte jako voucher. Správce hesel NordPass i antivirus Kaspersky pak připisují **15 % cashback**. Další tipy shrnuje článek [Digitální vánoční dárky 2026](/blog/digitalni-vanocni-darky-a-darky-na-posledni-chvili-2026).
+
+---
+
+## Přehled platných prosincových kódů (k 15. 12. 2026)
+
+Všechny kódy platí k **15. 12. 2026** a kombinují se s cashbackem (další najdete v sekci [Akce a slevové kódy](/akce-a-kupony) a v přehledu [Vánoční slevové kódy prosinec 2026](/blog/vanocni-slevove-kody-prosinec-2026-cashback)):
+
+| E-shop | Kód | Sleva | Platnost do | Cashback |
+| :--- | :--- | :--- | :--- | :--- |
+| **Dyson.cz** | \`DYSON50ONTRAC\` | **50 %** na Dyson OnTrac™ | 23. 12. 2026 | **+ 2 %** |
+| **Myprotein CZ SK** | \`MP42EHUB\` | **42 %** z původních cen | 31. 1. 2027 | **+ 4 %** |
+| **Trenýrkárna.cz** | \`SNEHULAK26\` | **26 %** na vše | 31. 12. 2026 | **+ až 7,5 %** |
+| **JBL.cz** | \`if2w4t\` | **15 %** na nezlevněné | 31. 1. 2027 | **+ 2,4 %** |
+| **Lelosi.cz** | \`AFFCJ15\` | **15 %** na vše (mimo Outlet) | 31. 12. 2026 | **+ 2,5 %** |
+| **Počítače24.cz** | \`mamslevu600\` | **600 Kč** nad 10 000 Kč | 31. 12. 2026 | **+ 2 %** |
+| **iPhoneMarket.cz** | \`SLEVA400\` | **400 Kč** nad 2 000 Kč | 31. 12. 2026 | **+ 2 %** |
+| **Audioteka.cz** | \`AFFSLEVA5\` | **5 %** na nezlevněné | 31. 12. 2026 | **+ až 5 %** |
+
+---
+
+## 4 zásady pro včasné doručení a připsání cashbacku
+
+1. **Objednávejte do 17.–18. prosince:** Dnes je **15. prosince 2026** — u skladového zboží do boxů máte 2–3 dny rezervu, herní židle objednejte ideálně dnes.
+2. **Vybírejte e-shopy s vrácením po Vánocích:** U módy oceníte bezplatnou výměnu velikosti do 30 dnů.
+3. **Nakupujte přes čistý proklik ze ZISKLY.cz:** Přihlaste se, vypněte AdBlock, klikněte ze ZISKLY, povolte cookies a dokončete nákup v jedné záložce.
+4. **Nepoužívejte cizí kupóny:** Neověřený kód může cashback zrušit — používejte výhradně kódy z karet partnerů na ZISKLY.cz.
+
+---
+
+## Často kladené otázky
+
+### Které dárky pro gamery a studenty mají na ZISKLY nejvyšší cashback?
+Procentuálně vedou digitální licence — NordVPN vrací **20 %**, NordPass **15 %** a Kaspersky **15 %**. Z fyzického zboží vyniká Trenýrkárna.cz (**až 7,5 %**), Skinners.cz (**6,5 %**), Misura.shop (**6 %**) a Smartyhodinky.cz (**5 %**). V korunách ušetříte nejvíce s kódy \`DYSON50ONTRAC\` a \`mamslevu600\`.
+
+### Vyplatí se studentovi nebo teenagerovi repasovaný notebook?
+Ano. Mezi 8 000 a 14 000 Kč bývá repasovaný firemní notebook (ThinkPad, Dell Latitude, HP EliteBook) odolnější a tišší než levné nové plastové modely. Na Počítače24.cz získáte záruku, slevu až 600 Kč s kódem \`mamslevu600\` a **2 % cashback**.
+
+### Funguje cashback i při použití prosincových slevových kódů?
+Ano, pokud jde o kódy z karet partnerů na ZISKLY.cz (\`DYSON50ONTRAC\`, \`if2w4t\`, \`AFFCJ15\`, \`SNEHULAK26\`, \`SLEVA400\`). Cashback se počítá z konečné ceny zboží bez DPH a dopravy po slevě.
+
+### Do kdy nejpozději objednat herní židli nebo elektroniku pod stromeček?
+Skladovou elektroniku a oblečení objednejte nejpozději **17.–18. prosince 2026**, herní židle raději **15.–16. prosince**. Po 20. prosinci zvolte digitální licence nebo osobní odběr.
+
+### Co se stane s cashbackem při vrácení nevhodné velikosti?
+Při vrácení celého zboží se čekající cashback stornuje. Pokud e-shop vymění velikost v rámci původní objednávky nebo vrátíte jen část balíku, cashback za ponechané položky zůstává.
+
+### Kdy si mohu vyplatit nasbíraný cashback z vánočních nákupů?
+Transakce se v peněžence ZISKLY zobrazí obvykle do **30 minut až 48 hodin**. Po uplynutí lhůty pro vrácení zboží a schválení partnerem (30–60 dnů) si peníze zdarma vyplatíte na bankovní účet.`,
+  },
 ];
