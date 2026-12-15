@@ -14,8 +14,8 @@ const canonical = buildCanonical("/akce-a-kupony");
 
 export async function generateMetadata(): Promise<Metadata> {
   const { capitalized: monthYear, lower: monthYearLower } = getCzechMonthYear();
-  const title = `Slevové kódy a kupóny (${monthYear}) – ověřené akce`;
-  const description = `Ověřené slevové kódy, kupóny a doprava zdarma (${monthYearLower}) pro Allegro, Lidl-shop, Answear, eObuv a 700+ e-shopů. Navíc cashback zpět přes ZISKLY.`;
+  const title = `Slevové kódy a kupóny (${monthYear}): 1 200+ ověřených kódů`;
+  const description = `Dnešní ověřené slevové kódy a akce (${monthYearLower}) pro Samsung, Adidas, LEGO, Allegro, Lidl-shop, Answear a 930+ e-shopů. Navíc cashback + 50 Kč bonus.`;
 
   return {
     title,

@@ -94,7 +94,7 @@ export default function JakHodnotimePage() {
 
         <h2>3. Pravidelná kontrola platnosti kódů a akcí</h2>
         <p>
-          U každé nabídky uvádíme datum posledního redakčního ověření a u časově omezených akcí i přesné datum platnosti (např. do 30. 11. 2026 nebo 31. 12. 2026). Pokud partner kampaň dočasně pozastaví — jako například u akce na akcii zdarma u Trading 212 — na stránce to okamžitě a otevřeně uvádíme.
+          U každé nabídky uvádíme datum posledního redakčního ověření a u časově omezených akcí i přesné datum platnosti (např. do 31. 12. 2026 nebo 14. 1. 2027). Pokud některý partner promo akci dočasně pozastaví nebo změní její výši, na stránce to okamžitě a otevřeně aktualizujeme.
         </p>
 
         <h2>4. Redakční nezávislost a financování webu</h2>

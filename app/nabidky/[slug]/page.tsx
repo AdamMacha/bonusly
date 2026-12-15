@@ -377,12 +377,9 @@ export default async function OfferPage({ params }: Props) {
     offer.category.slug === "extra-prijem" ||
     offer.category.slug === "finance";
 
-  const schemaType =
-    offer.category.slug === "banky" || offer.category.slug === "finance"
-      ? "FinancialProduct"
-      : offer.category.slug === "extra-prijem" || offer.category.slug === "pojisteni-a-sluzby"
-        ? "Service"
-        : "Product";
+  // Google Review Snippets podporují `review` a `aggregateRating` pouze na typu `Product`
+  // (nikoliv `FinancialProduct` nebo `Service`, které v GSC hlásí chybu `parent_node`).
+  const schemaType = "Product";
 
   const latestPromoValidUntil = offer.promos
     .map((p) => p.validUntil)
@@ -410,9 +407,7 @@ export default async function OfferPage({ params }: Props) {
         ? `${baseUrl}${offer.logo}`
         : `${pageUrl}/opengraph-image`,
     category: offer.category.name,
-    ...(schemaType === "Product"
-      ? { brand: { "@type": "Brand", name: offer.name } }
-      : { provider: { "@type": "Organization", name: offer.name } }),
+    brand: { "@type": "Brand", name: offer.name },
     // Google Merchant Listings vyžaduje u Product -> offers povinnou cenu (price).
     // U e-shopů neprodáváme konkrétní produkt, proto `offers` emitujeme jen pro bezplatné finanční/účtové kategorie (price: "0").
     ...(offer.bonus &&

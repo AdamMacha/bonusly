@@ -695,12 +695,15 @@ Věrnostní program Revolutu umožňuje automaticky sbírat body z každé platb
     name: "Trading 212",
     categorySlug: "finance",
     shortDescription:
-      "Evropský broker pro nákup akcií a ETF bez komisí s českou aplikací a denním úročením neinvestované hotovosti.",
+      "Evropský broker pro nákup akcií a ETF bez komisí — nyní s akcí na akcii zdarma v hodnotě 8–100 EUR (cca 200–2 500 Kč) do 14. 1. 2027.",
     description: `
 **Trading 212** patří mezi nejoblíbenější evropské brokery pro drobné i pokročilé investory. Umožňuje nakupovat a prodávat světové akcie a ETF (včetně zlomkových akcií už od 1 EUR / 30 Kč) zcela **bez poplatků za obchodování**.
 
-### Aktuální stav promo akce (Akcie zdarma)
-*Transparentní informace:* Trading 212 spouští kampaň **akcie zdarma v hodnotě až 100 EUR** v pravidelných vlnách — **momentálně je akce dočasně pozastavena**. Platforma přesto zůstává špičkovou volbou díky nulovým komisím, funkcím investičních „koláčů“ (Pies) a dennímu úročení volných peněz.
+### Aktivní promo akce: Akcie zdarma v hodnotě 8–100 EUR (do 14. 1. 2027)
+**Akce je aktuálně spuštěná (15. 12. 2026 – 14. 1. 2027)!** Noví klienti z ČR, kteří si založí účet **Trading 212 Invest** přes náš odkaz (nebo do 10 dnů od registrace zadají v menu kód **\`11PpKcAETf\`**), ověří totožnost a vloží minimální vklad do **10 kalendářních dnů** od otevření účtu, získají zdarma zlomkovou akcii v hodnotě **8 až 100 EUR (cca 200–2 500 Kč)** do 3 pracovních dnů.
+
+- **Pravděpodobnost hodnoty odměny:** 80 % šance na 8–25 EUR, 15 % na 25,01–50 EUR, 3 % na 50,01–75 EUR a 2 % na 75,01–100 EUR.
+- **Podmínky výběru:** Darovanou akcii můžete ihned prodat, ale její peněžní hodnotu lze vybrat až po **30 dnech** od připsání (a původní vklad nevybírejte alespoň 7 dní po připsání odměny). Akce platí pro účet **Invest** (neplatí pro CFD ani Crypto).
 
 ### Hlavní přednosti Trading 212
 - **0 % komise za nákup a prodej** reálných akcií a ETF (S&P 500, MSCI World aj.).
@@ -709,39 +712,48 @@ Věrnostní program Revolutu umožňuje automaticky sbírat body z každé platb
 - **Intuitivní mobilní aplikace kompletně v češtině** a regulace v EU (CySEC / FCA).
     `.trim(),
     logo: "/logos/trading-212.png",
-    bonus: "0 % komise za akcie & ETF (promo akcie až 100 EUR sezónně)",
+    bonus: "Akcie zdarma 8–100 EUR (cca 200–2 500 Kč) + 0 % komise",
     bonusDescription:
-      "Momentálně bez aktivního vstupního bonusu — broker spouští akci na akcie zdarma až 100 EUR v periodických vlnách.",
-    ctaLabel: "Prohlédnout Trading 212",
+      "Získejte zdarma zlomkovou akcii v hodnotě 8 až 100 EUR za založení účtu Trading 212 Invest, ověření totožnosti a vklad do 10 dní (platí 15. 12. 2026 – 14. 1. 2027).",
+    ctaLabel: "Získat akcii zdarma 8–100 EUR",
     requirements: [
-      "Věk minimálně 18 let",
-      "Online ověření totožnosti (OP nebo pas)",
-      "První vklad již od 30 Kč / 1 EUR",
+      "Nový klient z ČR (18+), který dosud neměl účet Trading 212 Invest ani nezískal jinou promo odměnu",
+      "Registrace přes zvací odkaz nebo zadání kódu 11PpKcAETf v menu „Použít promo kód“ do 10 dnů",
+      "Online ověření totožnosti (OP nebo pas) a první vklad alespoň minimální částky na účet Invest do 10 kalendářních dnů",
+      "Nevybírat celý vklad v prvních 7 dnech po připsání odměny; hodnotu samotné odměny lze vybrat po 30 dnech",
     ],
     pros: [
-      "Nulové poplatky za nákup a prodej akcií i ETF",
-      "Zlomkové akcie a automatické investiční koláče (Pies)",
-      "Denní úročení neinvestovaných peněz v CZK, EUR i USD",
+      "Aktivní akce na akcii zdarma v hodnotě 8–100 EUR do 14. 1. 2027",
+      "Nulové poplatky za nákup a prodej akcií i ETF včetně zlomkových akcií",
+      "Automatické investiční koláče (Pies) a denní úročení hotovosti v CZK, EUR i USD",
     ],
     cons: [
-      "Uvítací bonus akcie zdarma až 100 EUR momentálně není aktivní",
-      "Poplatek 0,15 % za měnovou konverzi při nákupu v cizí měně",
+      "Hodnotu získané akcie zdarma lze vybrat na bankovní účet až po 30 dnech od připsání",
+      "Poplatek 0,15 % za měnovou konverzi při nákupu v cizí měně (lze obejít vkladem v EUR)",
     ],
-    referralUrl: "https://www.trading212.com",
+    referralUrl: "https://www.trading212.com/invite/11PpKcAETf",
     trackingSlug: "trading-212",
     partnerNetwork: "direct",
+    promoCode: "11PpKcAETf",
+    promoCodeNote:
+      "Získáte akcii zdarma 8–100 EUR při registraci přes odkaz nebo zadání kódu 11PpKcAETf v aplikaci do 10 dnů od založení účtu.",
     rating: 4.8,
-    featured: false,
+    featured: true,
     active: true,
     verified: true,
-    seoTitle: "Trading 212 recenze 2026: ETF bez poplatků",
+    seoTitle: "Trading 212 akcie zdarma 8–100 EUR: Kód & recenze (2027)",
     seoDescription:
-      "Aktuální recenze brokera Trading 212 v češtině. Nulové poplatky na ETF a akcie, denní úročení hotovosti a aktuální stav akce na akcii zdarma.",
+      "Získejte akcii zdarma v hodnotě 8–100 EUR (cca 200–2 500 Kč) na Trading 212 do 14. 1. 2027. Podmínky, kód 11PpKcAETf, 0 % za ETF a recenze na ZISKLY.cz.",
     faq: [
       {
-        question: "Nabízí Trading 212 právě teď akcii zdarma?",
+        question: "Jak získat akcii zdarma až 100 EUR na Trading 212?",
         answer:
-          "V tuto chvíli je referral kampaň na akcii zdarma až 100 EUR ze strany Trading 212 dočasně pozastavena. Jakmile se znovu otevře, tuto stránku okamžitě aktualizujeme.",
+          "Vlnu odměn Trading 212 spustil od 15. 12. 2026 do 14. 1. 2027. Stačí se jako nový uživatel z ČR zaregistrovat na účet Invest přes náš odkaz (nebo do 10 dnů zadat v menu kód 11PpKcAETf), ověřit totožnost a vložit alespoň minimální vklad do 10 kalendářních dnů. Akcie v hodnotě 8–100 EUR se připíše do 3 pracovních dnů.",
+      },
+      {
+        question: "Jaká je pravděpodobnost hodnoty darované akcie a kdy ji můžu vybrat?",
+        answer:
+          "Podle oficiálních podmínek Trading 212 získá 80 % uživatelů akcii v hodnotě 8–25 EUR, 15 % v hodnotě 25,01–50 EUR, 3 % v hodnotě 50,01–75 EUR a 2 % v hodnotě 75,01–100 EUR. Akcii můžete prodat okamžitě, ale vybrat její peněžní hodnotu lze po 30 dnech od připsání.",
       },
       {
         question: "Kolik stojí nákup ETF na Trading 212?",

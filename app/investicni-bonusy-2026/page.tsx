@@ -16,7 +16,7 @@ const canonical = buildCanonical("/investicni-bonusy-2026");
 export const metadata: Metadata = {
   title: "Nejlepší investiční platformy a bonusy 2026",
   description:
-    "Srovnání nejlepších investičních platforem v ČR pro rok 2026: Portu, Patria Finance (ETF bez poplatku), Investown (+1 500 Kč), Ronda Invest (+1 %), Roier a Trading 212.",
+    "Srovnání nejlepších investičních platforem v ČR pro rok 2026: Portu, Patria Finance (ETF bez poplatku), Investown (+1 500 Kč), Ronda Invest (+1 %), Roier a Trading 212 (akcie až 100 EUR).",
   alternates: { canonical },
   openGraph: {
     type: "website",
@@ -187,7 +187,7 @@ export default async function InvesticniBonusyPage() {
           <h2>Jak sestavit vyvážené portfolio v roce 2026</h2>
           <ul>
             <li>
-              <strong>Jádro portfolia (60–80 %) — Globální ETF & DIP:</strong> Pro bezstarostný automatizovaný start zvolte <Link href="/nabidky/portu">Portu.cz</Link> nebo <Link href="/nabidky/patria-finance">Patria Finance</Link> (pravidelné ETF bez nákupních poplatků do 31. 12. 2026); zkušení investoři ocení 0% komise na <Link href="/nabidky/trading-212">Trading 212</Link>.
+              <strong>Jádro portfolia (60–80 %) — Globální ETF & DIP:</strong> Pro bezstarostný automatizovaný start zvolte <Link href="/nabidky/portu">Portu.cz</Link> nebo <Link href="/nabidky/patria-finance">Patria Finance</Link> (pravidelné ETF bez nákupních poplatků do 31. 12. 2026); pro 0% komise a aktuální akci na <Link href="/nabidky/trading-212">akcii zdarma 8–100 EUR (do 14. 1. 2027)</Link> pak <Link href="/nabidky/trading-212">Trading 212</Link>.
             </li>
             <li>
               <strong>Měsíční cashflow (15–30 %) — Úvěry zajištěné nemovitostmi:</strong> Rozložte vklady napříč <Link href="/nabidky/investown">Investownem (+1 500 Kč bonus)</Link>, <Link href="/nabidky/rondainvest">Ronda Invest (+1 % vstupní bonus)</Link> a konzervativním <Link href="/nabidky/roier">Roierem (LTV max. 70 %)</Link>.

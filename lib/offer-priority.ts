@@ -45,7 +45,7 @@ export const CURATED_OFFER_PRIORITIES: Record<string, number> = {
   flowpay: 715, // PPS 0,65 % až 16 250 Kč (100 % nám — cashback zakázán)
   airbnb: 700, // Direct referral + 500 Kč uvítací bonus
   "portu-gallery": 685, // PPL 200 Kč, nízký vstup od 1 Kč
-  "trading-212": 675, // Direct referral, 0 % komise ETF/akcie
+  "trading-212": 815, // Direct referral: aktivní akce na akcii zdarma 8–100 EUR (15. 12. 2026 – 14. 1. 2027) + 0 % komise ETF/akcie
   "foodora-kuryr": 665, // Direct referral
   booking: 655, // Direct referral
 

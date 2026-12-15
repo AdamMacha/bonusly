@@ -103,33 +103,49 @@ Ano, účet není nijak vázaný a zrušení účtu je ze zákona zcela zdarma b
   },
   {
     slug: "trading-212-akcie-zdarma-navod",
-    title: "Trading 212 recenze 2026: Akcie a ETF bez poplatků, úročení hotovosti a daně",
+    title: "Trading 212 akcie zdarma 8–100 EUR (2026/2027): Návod, kód i recenze ETF",
     excerpt:
-      "Kompletní český průvodce brokerem Trading 212: nulové komise za akcie a ETF, investiční koláče (Pies), denní úročení neinvestovaných korun, stav akce na akcii zdarma i zdanění.",
+      "Promo akce Trading 212 na akcii zdarma v hodnotě 8–100 EUR (cca 200–2 500 Kč) je opět spuštěná (15. 12. 2026 – 14. 1. 2027). Přesný návod, pravděpodobnosti, poplatky a zdanění v ČR.",
     featuredImage:
       "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=1200&auto=format&fit=crop&q=80",
     categorySlug: "finance",
     offerSlug: "trading-212",
-    publishedAt: "2026-08-28",
+    publishedAt: "2026-12-15",
     featured: false,
     keywords: [
+      "trading 212 akcie zdarma",
+      "trading 212 promo kod",
       "trading 212 recenze 2026",
       "trading 212 poplatky",
       "trading 212 etf bez poplatku",
-      "trading 212 zdanění",
-      "trading 212 akcie zdarma",
     ],
-    seoTitle: "Trading 212 recenze 2026: 0 % za ETF, úroky a daně v ČR",
+    seoTitle: "Trading 212 akcie zdarma 8–100 EUR: Kód & návod 2026",
     seoDescription:
-      "Investování na Trading 212 v roce 2026: nulové komise za ETF, trik na 0 % FX, denní úroky z hotovosti, daně v ČR i srovnání s Portu a Patria.",
+      "Trading 212 znovu rozdává akcie zdarma 8–100 EUR (do 14. 1. 2027). Kód 11PpKcAETf, přesné podmínky vkladu, 0 % za ETF a trik na 0 % FX poplatek v ČR.",
     content: `
 **Trading 212** patří mezi nejoblíbenější investiční aplikace v Evropě pro dlouhodobé pasivní investování do světových ETF fondů i jednotlivých akcií (Apple, Microsoft, NVIDIA, Coca-Cola aj.). Hlavním důvodem jeho popularity jsou **0% poplatky za nákup i prodej akcií a ETF**, zlomkové akcie už od 30 Kč a mimořádně přehledná česká mobilní aplikace.
 
-V této aktualizované recenzi pro rok 2026 upřímně rozebíráme všechny poplatky včetně skrytého FX převodu, vysvětlujeme aktuální stav kampaně *„Akcie zdarma až 100 EUR“* a ukazujeme, jak si nastavit automatické portfolio a vyřešit české daně.
+**Skvělá zpráva:** Po přestávce je od **15. 12. 2026 do 14. 1. 2027** opět aktivní kampaň **Akcie zdarma v hodnotě 8 až 100 EUR (cca 200–2 500 Kč)** pro nové investory z České republiky. Níže najdete přesný návod, oficiální podmínky, pravděpodobnosti odměn i rozbor poplatků a daní.
 
-## Aktuální stav promo akce: Akcie zdarma až 100 EUR
+## Jak získat akcii zdarma 8–100 EUR (15. 12. 2026 – 14. 1. 2027)
 
-Na rozdíl od zastaralých článků na internetu hrajeme na ZISKLY vždy fér: **referral kampaň na náhodnou akcii zdarma až 100 EUR je ze strany Trading 212 momentálně dočasně pozastavena**. Broker ji otevírá v časově omezených vlnách během roku. Pokud aktuálně hledáte investiční platformu s aktivním uvítacím bonusem nebo akcí právě teď, podívejte se na náš přehled **[Nejlepší investiční bonusy 2026](/investicni-bonusy-2026)** (např. [Patria Finance pravidelné ETF bez poplatků](/nabidky/patria-finance) nebo [Investown +500 Kč](/nabidky/investown)).
+1. **[Otevřete si účet Trading 212 Invest přes tento zvací odkaz](/go/trading-212)** *(nebo si stáhněte aplikaci a do **10 dnů** od registrace zadejte v \`Menu ☰ → Použít promo kód\` kód **\`11PpKcAETf\`** — akce platí pouze pro **účet Invest**, nikoliv CFD ani Crypto)*.
+2. **Dokončete ověření totožnosti (KYC):** Nahrajte občanský průkaz nebo cestovní pas.
+3. **Vložte alespoň minimální vklad do 10 kalendářních dnů:** Vklad je nutné provést do 10 dní od otevření účtu (interní převod mezi účty Trading 212 se nepočítá).
+4. **Získejte zlomkovou akcii do 3 pracovních dnů:** Po splnění podmínek vám Trading 212 automaticky připíše náhodnou zlomkovou akcii v hodnotě **8 až 100 EUR**.
+
+### Oficiální pravděpodobnosti hodnoty odměny a pravidla výběru
+
+| Hodnota akcie zdarma | Pravděpodobnost | Orientačně v Kč |
+| :--- | :---: | :--- |
+| **8,00 – 25,00 EUR** | **80 %** | cca 200 – 625 Kč |
+| **25,01 – 50,00 EUR** | **15 %** | cca 625 – 1 250 Kč |
+| **50,01 – 75,00 EUR** | **3 %** | cca 1 250 – 1 875 Kč |
+| **75,01 – 100,00 EUR** | **2 %** | cca 1 875 – 2 500 Kč |
+
+- **Prodej vs. výběr:** Darovanou akcii můžete v aplikaci prodat klidně okamžitě (a peníze uvnitř účtu reinvestovat), ale **peněžní hodnotu odměny lze vybrat na bankovní účet až po 30 dnech** od jejího připsání.
+- **Pozor na předčasný výběr vkladu:** Během prvních **7 kalendářních dnů** po připsání odměny nevybírejte celý svůj vklad ani nerušte účet, jinak může Trading 212 odměnu odebrat.
+- **Podmínka pro nové klienty:** Platí pro nové klienty z ČR (18+), kteří ještě nikdy neměli účet u Trading 212 ani nevyužili jinou promo akci/kód. Pokud hledáte i další bonusy nebo český daňový DIP, prohlédněte si také **[Nejlepší investiční bonusy 2026](/investicni-bonusy-2026)**.
 
 ## Poplatky u Trading 212: Kde broker reálně vydělává?
 
