@@ -3343,4 +3343,154 @@ Na **Investownu** ano — participaci lze prodat ostatním investorům na aktivn
 ### Jak se výnosy z crowdfundingu daní v Česku?
 Výnosy z nemovitostních participací v ČR podléhají dani z příjmů fyzických osob (standardně sazbou **15 %** v daňovém přiznání; česká platforma vám po konci roku vygeneruje hotový daňový podklad).`,
   },
+  {
+    slug: "sperky-hodinky-a-investicni-zlato-pod-stromecek-2026-cashback",
+    title: "Šperky, hodinky a zlato pod stromeček 2026: Kde nakoupit s cashbackem až 8,4 % a slevami až -70 %",
+    seoTitle: "Šperky a hodinky k Vánocům 2026: Cashback až 8,4 %",
+    seoDescription:
+      "Kde koupit šperky, hodinky a zlato pod stromeček 2026? Pandora (-25 %), Klenoty Aurum (-50 %), Eppi (XMAS15) i Hodinky.cz (-70 %) + cashback až 8,4 %.",
+    excerpt:
+      "Šperk nebo hodinky patří k nejkrásnějším vánočním dárkům — a v polovině prosince jde navíc o kategorii s nejvyšší kombinací akčních slev a cashbacku. Ukážeme vám, jak na Pandoru, Klenoty Aurum, Eppi, Hodinky.cz či investiční zlato s úsporou v tisících korun i doručením do Štědrého dne.",
+    featuredImage: "/blog/sperky-hodinky-a-investicni-zlato-pod-stromecek-2026-cashback.jpg",
+    categorySlug: "nakupy-a-volny-cas",
+    authorSlug: "adam-macha",
+    offerSlug: "pandora",
+    featured: true,
+    draft: false,
+    publishedAt: "2026-12-16T09:00:00Z",
+    keywords: [
+      "šperky pod stromeček 2026 cashback",
+      "hodinky vánoční dárek sleva 2026",
+      "pandora vánoční slevy cashback",
+      "klenoty aurum slevy vánoce",
+      "eppi slevový kód xmas15",
+      "investiční zlato jako dárek cashback",
+    ],
+    content: `Polovina prosince je z hlediska vánočních nákupů zlomová. Kdo nechce riskovat vyprodané velikosti oblečení nebo zpožděné balíky ze zahraničí, sáhne po klasice, která nikdy nezklame: **zlatý či stříbrný šperk, kvalitní náramkové nebo chytré hodinky, případně sběratelská mince ze zlata**.
+
+Výhoda této kategorie v roce 2026 je dvojnásobná. Jde o dárky s vyšší cenovkou, takže i běžná **cashback sazba 2 až 8,4 %** vrací do ZISKLY peněženky **stovky až tisíce korun v hotovosti**. Zároveň u českých klenotnictví a hodinářství právě teď běží silné **prosincové akce a slevové kódy** (až **-45 % až -70 %**) s expresním odesláním zboží skladem nebo osobním vyzvednutím na prodejně před Štědrým dnem.
+
+Připravili jsme přehledný nákupní manuál podle rozpočtu i typu obdarovaného — s kódy ověřenými k **16. prosinci 2026** a konkrétními výpočty úspory.
+
+---
+
+## Rychlý přehled úspor v Kč: Šperky, hodinky i zlato (prosinec 2026)
+
+| Vánoční dárek | Ověřený e-shop | Běžná cena | Prosincová akce / kód | Po slevě | Cashback ZISKLY | Celková úspora |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| Dárková sada náramku a přívěsků | Pandora.cz | 4 400 Kč | **-25 %** na dárkové sady (do 24. 12.) | 3 300 Kč | **2,15 %** (71 Kč) | **1 171 Kč** |
+| Zlaté náušnice / prsten skladem | Eppi.cz | 8 000 Kč | Kód \`XMAS15\` (**-15 %**, do 31. 12.) | 6 800 Kč | **5 %** (340 Kč) | **1 540 Kč** |
+| Sada s laboratorními diamanty | Klenoty Aurum | 12 000 Kč | Klubová sleva **-30 %** (do 31. 1. 2027) | 8 400 Kč | **3,5 %** (294 Kč) | **3 894 Kč** |
+| Značkové hodinky | Hodinky.cz | 6 000 Kč | Výprodej **až -70 %** (např. -30 %) | 4 200 Kč | **až 5,5 %** (231 Kč) | **2 031 Kč** |
+| Designový stříbrný šperk | francobene.cz | 1 800 Kč | Kód \`VANOCE45\` (**-45 %**, do 27. 12.) | 990 Kč | **až 7,5 %** (74 Kč) | **884 Kč** |
+| Chytré hodinky Watch GT | Huawei.cz | 5 990 Kč | Kód \`ACPSBTS\` (**-15 %**, do 20. 12.) | 5 091 Kč | **až 4 %** (204 Kč) | **1 103 Kč** |
+| Investiční zlatý slitek / mince | ZlatoProRadost.cz | 10 000 Kč | Akční ceny drahých kovů (do 31. 12.) | 10 000 Kč | **až 8,4 %** (840 Kč) | **840 Kč** |
+
+> **Tip před nákupem:** Zkopírujte si kód vždy z našeho přehledu [Akce a ověřené kupóny](/akce-a-kupony). Použití cizího kódu mimo ZISKLY může zablokovat připsání cashbacku.
+
+---
+
+## 1. Zlaté, diamantové a ikonické šperky pro partnerku, maminku i dceru
+
+V předvánočním týdnu rozhoduje **bezpečný výběr bez nutnosti znát obvod prstu** a **garance dodání do Vánoc**. Náušnice, náhrdelníky, náramky s nastavitelným zapínáním nebo dárkové sety padnou vždy.
+
+### Pandora.cz: -25 % na dárkové sady a doprava zdarma do 21. 12.
+U značky **[Pandora.cz](/nabidky/pandora)** letos nemusíte skládat přívěsky za plnou cenu. Až do **24. prosince 2026** běží akce **-25 % na hotové dárkové sady** (náramek s korálky nebo sladěné sety náušnic a náhrdelníku v dárkové krabičce). Do **21. 12. 2026** navíc platí **doprava zdarma** a přes ZISKLY získáte **2,15 % cashback**.
+
+### Klenoty Aurum: Klubové slevy 20 až 50 % + osobní odběr
+Klenotnictví **[Klenoty Aurum](/nabidky/klenoty-aurum)** nabízí členům věrnostního klubu (online registrace zdarma) silné prosincové slevy:
+- **50 % sleva** na kolekci ICON a **40 %** na vybrané hodinky (do 31. 12. 2026),
+- **30 % sleva** na sety laboratorních diamantů (do 31. 1. 2027),
+- **30 % sleva** na šperky Calvin Klein a kolekci LE SOLEIL a **20 %** na další vybraný sortiment (do 31. 12. 2026).
+
+Přes ZISKLY k tomu dostanete **3,5 % cashback** a objednávku si díky síti poboček po celé ČR můžete vyzvednout osobně.
+
+### Eppi.cz: Zlaté a diamantové šperky skladem o 15 % levněji
+České zlatnictví **[Eppi.cz](/nabidky/eppi)** sází na eticky získané diamanty, drahé kameny a minimalistický design. Až do **31. 12. 2026** platí kód **\`XMAS15\`** na **15 % slevu ze všech šperků skladem** — tedy kousků připravených k okamžitému odeslání pod stromeček. ZISKLY navrch připíše **5 % cashback**.
+
+### Brilianty.cz a TOUS: Česká výroba i hravá elegance
+- **[Brilianty.cz](/nabidky/brilianty) (cashback 3,75 %):** Tradiční dílna Danfil Jewellery dodává zlaté a briliantové šperky s certifikátem pravosti. U dárku za 10 000 Kč získáte **375 Kč zpět**.
+- **[TOUS](/nabidky/tous) (cashback 3,31 %):** Ikonické šperky s motivem medvídka, náušnice i kožené doplňky.
+
+---
+
+## 2. Cenově dostupné šperky, minerály a chirurgická ocel (do 1 500 Kč)
+
+Pro sestru, kamarádku, kolegyni nebo teenagera v rozmezí **400 až 1 500 Kč** platí v prosinci nejvyšší slevové kódy roku:
+
+- **[francobene.cz](/nabidky/francobene) (cashback až 7,5 %):** Do **27. 12. 2026** platí mimořádný kód **\`VANOCE45\`** na **45 % slevu na vše** (a do 31. 12. kód \`SLEVA100\` na 100 Kč nad 500 Kč).
+- **[Šperky.cz](/nabidky/sperky) (cashback až 5,5 %):** Do **22. 12. 2026** uplatníte kód **\`10EXTRA\`** na **extra slevu 10 %** na označené produkty a do **31. 12. 2026** kód **\`FURIOSA20\`** (**-20 %** na značku Furiosa).
+- **[Nefertitis.cz](/nabidky/nefertitis) (cashback 5 %):** Minerální náramky, drahé kameny a stříbro s kódem **\`NCZ20AF\`** (**20 % sleva na vše** nad 300 Kč do 31. 12. 2026).
+- **[Ocelovesperky1.cz](/nabidky/ocelovesperky1) (cashback 5 %):** Hypoalergenní chirurgická ocel s kódem **\`DAREK26\`** na **10 % slevu** do konce roku.
+
+Další tipy v nižších cenách najdete v našem přehledu vánočních dárků do 500 a 1 000 Kč na blogu ZISKLY.
+
+---
+
+## 3. Klasické, sportovní i chytré hodinky pod stromeček
+
+Hodinky jsou praktický a osobní dárek pro muže i ženy, který na rozdíl od běžné elektroniky nestárne za dva roky.
+
+### Klasické a značkové náramkové hodinky
+- **[Hodinky.cz](/nabidky/hodinky) (cashback až 5,5 %):** Až do **31. 12. 2026** běží **výprodej až -70 %** na oblíbené značky (Seiko, Citizen, Festina, Tissot, Polar, Garmin) — v kombinaci s cashbackem jde o nejsilnější hodinářskou akci prosince.
+- **[IRISIMO.cz](/nabidky/irisimo) (cashback 2,25 %):** Autorizovaný prodejce s velkým skladem japonských i švýcarských značek (Casio G-Shock, Orient, Seiko, Tissot) a rychlou expedicí.
+- **[Vivantis.cz](/nabidky/vivantis) (cashback až 5,5 %):** Silná sekce hodinek s kódem **\`10VIVA\`** (**extra sleva 10 %** na označený sortiment do 31. 1. 2027) a garancí doručení dárkového poukazu do **21. 12. 2026**.
+- Další volbou je **ZlatnictviNoemi.cz** (cashback **3,25 %** na hodinky i šperky) nebo **Řemínky-pásky.cz** (cashback **2 %**, doprava zdarma nad 600 Kč), pokud chcete oživit stávající hodinky novým koženým řemínkem.
+
+### Chytré hodinky, sporttestery a chytré prsteny
+- **[Smartyhodinky.cz](/nabidky/smartyhodinky) (cashback 5 %):** Specialista na chytré hodinky, fitness náramky a dětské hodinky s GPS. Rovných **5 % cashback** vám z hodinek za 4 000 Kč vrátí **200 Kč**.
+- **[Huawei.cz](/nabidky/huawei) (cashback až 4 %):** Na hodinky řady Watch GT s dlouhou výdrží baterie uplatníte do **20. 12. 2026** kód **\`ACPSBTS\`** (**-15 % na vše**).
+- **[Samsung.cz](/nabidky/samsung) (cashback až 0,8 %):** Do **24. 12. 2026** běží *Vánoce se Samsungem* (slevy až 30 %) a do 31. 1. 2027 *Akční dvojka* (**-30 % na levnější produkt** při koupi dvou zařízení).
+- Pro sportovce a milovníky dat o regeneraci doplňují výběr finské hodinky **[Suunto](/nabidky/suunto) (cashback 0,9 %)** a chytrý prsten **[Ultrahuman](/nabidky/ultrahuman) (cashback 2,8 %)**, který neruší klasické ručičkové hodinky.
+
+---
+
+## 4. Investiční zlato a sběratelské mince: Dárek, který drží hodnotu
+
+Hledáte hodnotný dárek pro rodiče, prarodiče nebo k jubileu, který neztratí cenu? Stále více rodin kupuje pod stromeček **malé investiční zlaté slitky (1 g až 10 g)** nebo **sběratelské mince**.
+
+Na e-shopu **[ZlatoProRadost.cz](/nabidky/zlatoproradost)** získáte přes ZISKLY **cashback až 8,4 %** (nejvyšší procentní sazbu dnešního přehledu) i na investiční drahé kovy, drahokamy a pamětní mince v dárkovém balení.
+
+---
+
+## 5. Jak na dražší šperk bez půjčky? Využijte bankovní uvítací bonusy
+
+Zlatý šperk nebo švýcarské hodinky za 8 000 Kč nemusíte řešit úvěrem ani splátkami. Část rozpočtu snadno pokryjete z **uvítacích bonusů českých bank** za online účet zdarma:
+
+- **[Raiffeisenbank Chytrý účet](/nabidky/raiffeisenbank):** Vedení účtu za 0 Kč a s doporučovacím kódem **\`lWcT2P\`** uvítací bankovní bonus **až 3 000 Kč** po splnění podmínek plateb kartou (přímá odměna banky novým klientům, nikoliv e-shop cashback).
+- **[mBank mKonto](/nabidky/mbank):** S kódem **\`adamm1863\`** získáte uvítací bankovní bonus **1 000 Kč** (100 Kč zpět za každou z prvních 10 běžných plateb kartou).
+- **[Revolut](/nabidky/revolut):** Po založení účtu zdarma a 3 platbách připisujeme **ZISKLY odměnu 500 Kč** — a v zahraničních e-shopech zaplatíte mezibankovním kurzem bez přirážky.
+
+Přesnou částku ze všech bank, které ještě nemáte, si spočítáte v [Kalkulačce bonusů](/kalkulacka-bonusu).
+
+---
+
+## 6. Poslední kontrola před objednáním (16.–21. prosince 2026)
+
+1. **Hlídejte štítek „Skladem“:** Od 16. prosince objednávejte jen položky skladem — u Eppi.cz kód \`XMAS15\` cílí právě na ně. Klenoty Aurum a Pandora navíc umožňují osobní odběr na pobočkách.
+2. **Nejdřív ZISKLY, pak e-shop:** Přihlaste se na ZISKLY, vypněte AdBlock a proklikněte se tlačítkem přímo z detailu vybrané nabídky (viz [Jak funguje cashback 50/50](/jak-funguje-cashback)).
+3. **Používejte jen ověřené kódy:** Kódy \`XMAS15\`, \`VANOCE45\`, \`10EXTRA\`, \`10VIVA\`, \`DAREK26\`, \`NCZ20AF\` a \`ACPSBTS\` jsou v prosinci 2026 platné. Další akce sledujte v přehledu [Vánoční slevové kódy prosinec 2026](/blog/vanocni-slevove-kody-prosinec-2026-cashback).
+
+---
+
+## Často kladené otázky
+
+### Stihnou mi šperky a hodinky objednané 16. prosince dorazit do Štědrého dne?
+Ano, u zboží **skladem** většina českých e-shopů (Eppi.cz, Hodinky.cz, IRISIMO.cz, Šperky.cz, Vivantis.cz i Pandora.cz) garantuje doručení při objednání zhruba do **18.–21. prosince 2026**. U Klenoty Aurum nebo Pandory můžete využít i osobní vyzvednutí v prodejně.
+
+### Jaký slevový kód na šperky je v prosinci 2026 nejvýhodnější?
+Procentuálně nejvyšší slevu nabízí francobene.cz s kódem **\`VANOCE45\` (-45 % na vše do 27. 12. 2026)** plus cashback až **7,5 %**. U zlatých a diamantových šperků vyniká Eppi.cz s kódem **\`XMAS15\` (-15 % na šperky skladem do 31. 12. 2026)** a **5 % cashbackem**, případně klubové slevy **30–50 %** v Klenoty Aurum (+ 3,5 % cashback).
+
+### Kde koupím značkové hodinky s největším cashbackem a slevou?
+Nejvyšší kombinaci přináší Hodinky.cz, kde běží výprodej až **-70 %** a přes ZISKLY získáte **až 5,5 % cashback**. Stejný cashback až **5,5 %** nabízí i Vivantis.cz (kód \`10VIVA\` -10 %), u chytrých hodinek vede Smartyhodinky.cz (**5 % cashback**) a Huawei.cz (kód \`ACPSBTS\` -15 % do 20. 12. + až **4 % cashback**).
+
+### Jak vybrat prsten nebo náramek jako překvapení bez znalosti velikosti?
+Nejbezpečnější volbou jsou **náušnice, přívěsky na řetízku** nebo **náramky s posuvným zapínáním**. U prstenu si tajně změřte vnitřní průměr jiného prstenu, který obdarovaná nosí na stejném prstu, a předem zkontrolujte lhůtu pro povánoční výměnu velikosti.
+
+### Mohu nákup šperku se ZISKLY cashbackem zaplatit kartou k novému bankovnímu účtu?
+Ano! Pokud jste si nově založili účet zdarma u Raiffeisenbank nebo mBank a vánoční dárek zaplatíte novou kartou po prokliku přes ZISKLY, splníte zároveň podmínku plateb kartou pro bankovní uvítací bonus a získáte i standardní 50/50 cashback z e-shopu.
+
+### Dostanu cashback i při nákupu investičního zlata nebo sběratelských mincí?
+Ano, u partnera ZlatoProRadost.cz ZISKLY vyplácí **cashback až 8,4 %** i na investiční drahé kovy, drahokamy a sběratelské mince, pokud objednávku dokončíte online po prokliku ze ZISKLY se zapnutými cookies.`,
+  },
 ];
