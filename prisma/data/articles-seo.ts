@@ -3493,4 +3493,143 @@ Ano! Pokud jste si nově založili účet zdarma u Raiffeisenbank nebo mBank a v
 ### Dostanu cashback i při nákupu investičního zlata nebo sběratelských mincí?
 Ano, u partnera ZlatoProRadost.cz ZISKLY vyplácí **cashback až 8,4 %** i na investiční drahé kovy, drahokamy a sběratelské mince, pokud objednávku dokončíte online po prokliku ze ZISKLY se zapnutými cookies.`,
   },
+  {
+    slug: "konec-roku-2026-danova-uspora-dip-bonusy-a-energie-cashback",
+    title: "Konec roku 2026 ve financích: Daňová úspora na DIP až 7 200 Kč, bonusy do 31. 12. a levnější energie",
+    seoTitle: "Konec roku 2026: DIP až 7 200 Kč a bonusy do 31.12.",
+    seoDescription:
+      "Jak do 31. 12. 2026 ušetřit až 7 200 Kč na daních přes DIP (Portu, Patria), získat investiční a bankovní bonusy a zafixovat levnější energie i pojištění.",
+    excerpt:
+      "Poslední dva týdny prosince rozhodují o tom, kolik necháte na daních, účtech za energie i pojištění v příštím roce. Přinášíme konkrétní finanční checklist do 31. 12. 2026: daňový odpočet na DIP až 7 200 Kč, končící investiční i bankovní bonusy a chytré fixace s cashbackem přes ZISKLY.",
+    featuredImage: "/blog/konec-roku-2026-danova-uspora-dip-bonusy-a-energie-cashback.jpg",
+    categorySlug: "finance",
+    authorSlug: "adam-macha",
+    offerSlug: "portu",
+    featured: true,
+    draft: false,
+    publishedAt: "2026-12-17T09:00:00Z",
+    keywords: [
+      "daňová úspora dip 2026",
+      "dlouhodobý investiční produkt bonus 2026",
+      "portu slevový kód vyzkousejportu",
+      "bankovní a investiční bonusy do konce roku 2026",
+      "fixace energií 2027 cashback",
+      "levnější autopojištění konec roku 2026",
+      "ziskly cashback finance a pojištění",
+    ],
+    content: `V polovině prosince většina domácností řeší dárky pod stromeček, v osobních financích ale právě běží nejdůležitější odpočet roku. Do **31. prosince 2026** musíte mít připsané vklady na **Dlouhodobý investiční produkt (DIP)** nebo penzijní spoření, chcete-li si za rok 2026 odečíst ze základu daně až **48 000 Kč** a snížit daň z příjmů až o **7 200 Kč** (v 23% pásmu až o **11 040 Kč**).
+
+Stejné datum uzavírá také **prosincové poplatkové prázdniny, vstupní bonusy a zimní tarify na energie či pojištění**. Kdo si finance srovná mezi **17. a 31. prosincem 2026**, vyhne se lednovému zdražení záloh a posbírá tisíce korun v bonusech a [50/50 cashbacku na ZISKLY](/jak-funguje-cashback).
+
+---
+
+## Plán úspor a bonusů do 31. 12. 2026 (přehled v Kč)
+
+| Oblast do konce roku | Partner přes ZISKLY | Akce nebo kód | Termín | Bonus / cashback / úspora |
+| :--- | :--- | :--- | :--- | :--- |
+| Daňový odpočet DIP + ETF | [Portu.cz](/nabidky/portu) | Kód \`VYZKOUSEJPORTU\` (**3 měsíce ZDARMA**) | **do 31. 12. 2026** | **7 200 Kč** na dani + **až 200 Kč** cashback |
+| Pravidelné ETF bez poplatku | [Patria Finance](/nabidky/patria-finance) | Pravidelné ETF **bez nákupních poplatků** | **do 31. 12. 2026** | **310 Kč** cashback + úspora poplatků |
+| Akciové / ETF portfolio | [Trading 212](/nabidky/trading-212) | Kód \`11PpKcAETf\` (akcie **8–100 EUR**) | **do 14. 1. 2027** | **cca 200–2 500 Kč** v akcii + 0 % komise |
+| Nemovitostní crowdfunding | [Investown](/nabidky/investown) | Odkaz \`0G1ADBC5\` (vklad min. 7 500 Kč) | prosinec 2026 | **1 500 Kč** (1 000 Kč + 500 Kč ZISKLY) |
+| P2P úvěry se zajištěním | [BONDSTER.com](/nabidky/bondster) | První investice od 5 000 Kč přes ZISKLY | prosinec 2026 | **500 Kč** cashback do peněženky |
+| Podnikatelský účet (OSVČ) | [RB Podnikatelský účet](/nabidky/raiffeisenbank-podnikatelsky-ucet) | Vedení zdarma + bonus od banky | **do 31. 12. 2026** | **1 000 Kč** od banky + **500 Kč** cashback |
+| Spoření k novému účtu | [mBank mSpořicí účet Plus](/nabidky/mbank-sporici-ucet) | Úrok **až 4,41 % p.a.** k novému mKontu | **do 31. 1. 2027** | **až 250 Kč** cashback + vyšší úrok |
+| Fixace elektřiny a plynu | [innogy.cz](/nabidky/innogy) / [E.ON.cz](/nabidky/eon) | Zimní sleva **11 %** / fixace **36 měsíců** | **do 31. 12. 2026** | **120–150 Kč** cashback + nižší zálohy |
+| Autopojištění, majetek | [ČSOB Pojišťovna](/nabidky/csob-pojistovna) / [Suri.cz](/nabidky/suri) | Sleva **10–50 %** + Alza poukázka **500 Kč** | **do 31. 12. 2026** | Cashback **až 32 %** (ČSOB) / **8,05 %** (Suri) |
+| Cestovní pojištění na zimu | [Ušetřeno.cz](/nabidky/usetreno) | Kód \`TOP5\` (**5 % sleva** online) | **do 30. 12. 2026** | Cashback **až 15 %** (nebo až 70 Kč) |
+
+> **Pozor na bankovní převody před Silvestrem:** Aby se platba započítala do daňového roku 2026, pošlete vklady na DIP nejpozději **29. prosince dopoledne** — poskytovatel potřebuje připsání a spárování v pracovním dni.
+
+---
+
+## Krok 1: Daňová úspora až 7 200 Kč na DIP a investiční bonusy
+
+**Dlouhodobý investiční produkt (DIP)** patří i v roce 2026 k nejvýhodnějším cestám k rezervě na stáří. Společný limit pro daňový odpočet (DIP, penzijko i životní pojištění dohromady) činí **48 000 Kč ročně** — při 15% dani tak ušetříte **7 200 Kč** (při 23% sazbě **11 040 Kč**). Na rozdíl od starých penzijních fondů peníze pracují v nízkonákladových světových **ETF** nebo akciích.
+
+### Portu.cz: DIP pod dohledem ČNB + kód \`VYZKOUSEJPORTU\`
+U **[Portu.cz](/nabidky/portu)** investujete automaticky už od **500 Kč**:
+- S kódem **\`VYZKOUSEJPORTU\`** (platí **do 31. 12. 2026**) získáte **3 měsíce správy ZDARMA** a k tomu **cashback až 200 Kč**.
+- Dlouhodobé zhodnocení si snadno nasimulujete v [kalkulačce složeného úročení](/nastroje/kalkulacka-slozeneho-uroceni).
+
+### Patria Finance: Pravidelné ETF bez nákupních poplatků do 31. 12.
+U brokera **[Patria Finance](/nabidky/patria-finance)** ze skupiny ČSOB běží do **31. 12. 2026** **pravidelné investice do ETF bez nákupních poplatků** (a *Investice pro mladé* bez vstupního poplatku) plus **310 Kč cashback** přes ZISKLY.
+
+### Další investiční platformy do konce roku
+- **[Direct Fondee](/nabidky/direct-fondee-cz):** Čistě online alternativa pro automatizovaná ETF portfolia a daňově zvýhodněný DIP.
+- **[Trading 212](/nabidky/trading-212):** Mimo DIP běží od 15. 12. 2026 do **14. 1. 2027** kampaň s kódem **\`11PpKcAETf\`** — za registraci a minimální vklad získáte **zlomkovou akcii zdarma v hodnotě 8–100 EUR** (cca 200–2 500 Kč) a 0% komisi. Návod rozebírá článek [Trading 212 akcie zdarma 2026/2027](/blog/trading-212-akcie-zdarma-navod).
+- **[Investown](/nabidky/investown):** Při registraci přes náš odkaz (kód \`0G1ADBC5\`) a vkladu min. 7 500 Kč do 7 dnů získáte **1 000 Kč bonus od Investownu + 500 Kč ZISKLY odměnu**.
+- **[BONDSTER.com](/nabidky/bondster):** Při první investici od 5 000 Kč přes ZISKLY připisujeme **cashback 500 Kč**.
+- **[Ronda Invest](/nabidky/rondainvest)** (cashback **250 Kč** + vstupní bonus 1 %) a **[Roier.cz](/nabidky/roier)** (cashback **až 450 Kč**, LTV max. 70 %) nabízejí měsíční výnosy z nemovitostních úvěrů. Srovnání najdete v článku [Investown, Ronda Invest nebo Roier 2026](/blog/investown-vs-ronda-vs-roier-srovnani-nemovitosti-2026) a v přehledu [Nejlepší investiční bonusy 2026](/investicni-bonusy-2026).
+
+---
+
+## Krok 2: Bankovní a podnikatelské bonusy do 31. 12. 2026
+
+Prosinec je ideální příležitostí zbavit se poplatků za účty a slabého úročení na spoření:
+
+- **[Raiffeisenbank Podnikatelský účet](/nabidky/raiffeisenbank-podnikatelsky-ucet) (OSVČ):** Vedení účtu zdarma bez podmínek, do **31. 12. 2026** **bonus 1 000 Kč od banky** a navrch **cashback 500 Kč** od ZISKLY (**celkem 1 500 Kč**).
+- **[mBank mKonto + mSpořicí účet Plus](/nabidky/mbank-sporici-ucet):** Do **31. 1. 2027** získáte k novému účtu úrok **až 4,41 % p.a.** na spoření a přes ZISKLY **cashback až 250 Kč**.
+- **[Raiffeisenbank Chytrý účet](/nabidky/raiffeisenbank) a [mBank mKonto](/nabidky/mbank):** Pokud tyto osobní účty ještě nemáte, obě banky vyplácejí přímý **uvítací bankovní bonus** novým klientům (Raiffeisenbank až **3 000 Kč**, mBank **1 000 Kč** za prvních 10 plateb kartou).
+- **[Revolut](/nabidky/revolut):** Po založení účtu, dobití, objednání fyzické karty a 3 platbách min. 100 Kč připisujeme **ZISKLY odměnu 500 Kč**.
+
+Kolik přesně získáte podle bank, které ještě nemáte, spočítáte v [Kalkulačce bonusů](/kalkulacka-bonusu), v přehledu [Nejlepší bankovní bonusy 2026](/nejlepsi-bankovni-bonusy-2026) a v žebříčku [Nejlepší spořicí účty 2026](/nejlepsi-sporici-ucty-2026).
+
+---
+
+## Krok 3: Zafixujte levnější energie a tarify před rokem 2027
+
+Končí vám fixace elektřiny nebo plynu, případně jste na drahém ceníku na dobu neurčitou? Před 31. prosincem máte na výběr silné zimní nabídky:
+
+- **[innogy.cz](/nabidky/innogy) (cashback 120 Kč):** Do **31. 12. 2026** platí *Zimní sleva 11 % na energie na následující 3 roky*.
+- **[E.ON.cz](/nabidky/eon) (cashback 150 Kč):** Tarif *3 zimy bez starostí* se stálou cenou a fixací až na **36 měsíců** platí rovněž **do 31. 12. 2026**.
+- **[Srovnejto.cz](/nabidky/srovnejto) (cashback až 100 Kč)** a **[Ušetřeno.cz](/nabidky/usetreno) (cashback 35–70 Kč za poptávku energií/tarifů):** Rychlé srovnání více dodavatelů podle vaší poslední faktury.
+- **[Vodafone.cz](/nabidky/vodafone) (cashback až 1 000 Kč):** K nové mobilní nebo internetové službě získáte do **31. 12. 2026** navíc **Disney+ na 3 měsíce zdarma**.
+- **[NejPřipojení.cz](/nabidky/nejpripojeni) (cashback až 625 Kč):** Srovnání optiky a domácího internetu podle adresy.
+
+---
+
+## Krok 4: Zlevněte povinné ručení, majetek i zimní cestovní pojištění
+
+Nenechávejte si smlouvu na auto nebo byt automaticky prodloužit za dražší předpis. V prosinci 2026 zkombinujete vysoké online slevy s cashbackem:
+
+- **[ČSOB Pojišťovna](/nabidky/csob-pojistovna) (cashback až 32 %):** Do **31. 12. 2026** platí online **20 % sleva na autopojištění a cestovní pojištění** a **10 % sleva na pojištění majetku a odpovědnosti**. K pojištění majetku či životnímu pojištění navíc do 28. 2. 2027 získáte **Alza poukázku 500 Kč**.
+- **[Suri.cz](/nabidky/suri) (cashback 8,05 %):** Do **31. 12. 2026** ušetříte **až 50 % na autopojištění** — z pojistného 8 000 Kč se vám navíc vrátí **644 Kč** do ZISKLY peněženky.
+- **[ePojištění.cz](/nabidky/epojisteni) (cashback až 325 Kč):** Odměna až **325 Kč** za havarijní pojištění, **50 Kč** za povinné ručení či majetek nebo **7,5 %** z cestovního.
+- **[Ušetřeno.cz](/nabidky/usetreno) (cashback až 15 % z cestovního pojištění):** Na Silvestra či lednové lyžování využijte do **30. 12. 2026** kód **\`TOP5\`** (**5 % sleva**) plus **15 % cashback**.
+- **[AXA Assistance](/nabidky/axa-assistance) (cashback 9 %):** Trvalá **50 % online sleva na cestovní pojištění** (nebo 10 % na autoasistenci) plus **9 % cashback**.
+
+Chystáte-li se pojistit i mazlíčka, mrkněte na recenzi [PetExpert pojištění psa a kočky 2026](/blog/petexpert-pojisteni-psa-a-kocky-recenze-2026) (do 31. 12. 2 měsíce zdarma + 200 Kč cashback).
+
+---
+
+## Rychlý kontrolní seznam před proklikem
+
+1. **Kódy berte přímo z [Akcí a kupónů](/akce-a-kupony):** Zejména \`VYZKOUSEJPORTU\` (Portu, do 31. 12.) a \`TOP5\` (Ušetřeno.cz, do 30. 12.).
+2. **Nejdřív ZISKLY, pak partner:** Vypněte AdBlock/VPN a proklikněte se přihlášeni z detailu nabídky (viz [Jak funguje cashback](/jak-funguje-cashback)).
+3. **Odešlete vklady včas:** Převody na DIP zadejte nejpozději **29. prosince 2026 dopoledne**.
+
+*Upozornění (YMYL): Investování do ETF, akcií i úvěrových participací je spojeno s tržním či kreditním rizikem a hodnota investice může kolísat. Článek slouží jako informační přehled, nikoliv jako individuální investiční nebo daňové poradenství.*
+
+---
+
+## Často kladené otázky
+
+### Do kdy musím poslat peníze na DIP, aby se započítaly za rok 2026?
+Peníze musí dorazit na váš účet DIP nejpozději **31. prosince 2026**. Doporučujeme však odeslat převod nejpozději **29. prosince dopoledne**, aby se platba stihla spárovat v pracovním dni.
+
+### Kolik přesně ušetřím na daních díky DIP za rok 2026?
+Ze základu daně si odečtete až **48 000 Kč** ročně v součtu za DIP, penzijní spoření a podporované životní pojištění. Při 15% dani ušetříte až **7 200 Kč**, při 23% sazbě až **11 040 Kč**.
+
+### Který investiční kód nebo akce končí 31. 12. 2026?
+Na **Portu.cz** platí do **31. 12. 2026** kód **\`VYZKOUSEJPORTU\`** na **3 měsíce správy zdarma** (+ cashback až **200 Kč**). Do stejného data běží u **Patria Finance** pravidelné ETF bez nákupních poplatků (+ **310 Kč** cashback) a bonus **1 000 Kč** u **Raiffeisenbank Podnikatelského účtu** (+ **500 Kč** cashback).
+
+### Mohu zkombinovat online slevu na pojištění nebo energie se ZISKLY cashbackem?
+Ano. Po prokliku z detailu nabídky na **ČSOB Pojišťovnu**, **Suri.cz**, **innogy.cz** nebo **E.ON.cz** získáte akční ceník či online slevu partnera a zároveň **cashback do své ZISKLY peněženky** (např. až **32 %** u ČSOB Pojišťovny nebo **8,05 %** u Suri.cz).
+
+### Jak fungují uvítací odměny u Raiffeisenbank Chytrého účtu a mBank mKonta?
+U osobních běžných účtů **Raiffeisenbank Chytrý účet** (až 3 000 Kč) a **mBank mKonto** (1 000 Kč) vyplácí **přímý uvítací bonus přímo banka** po splnění podmínek plateb kartou. Naproti tomu u **Raiffeisenbank Podnikatelského účtu** dostanete jak 1 000 Kč od banky, tak **500 Kč cashback** od ZISKLY, a u **mBank mSpořicího účtu Plus** až **250 Kč cashback**.
+
+### Kdy má smysl zafixovat si elektřinu a plyn před rokem 2027?
+Kdykoli vám končí smlouva na dobu určitou nebo máte nevýhodný ceník na dobu neurčitou. Srovnání přes **innogy.cz**, **E.ON.cz** nebo **Srovnejto.cz** zabere pár minut a do **31. 12. 2026** využijete zimní slevu **11 %** či fixaci na **36 měsíců** plus cashback od ZISKLY.`,
+  },
 ];
