@@ -7,6 +7,7 @@ import { HomepageSectionRenderer } from "@/components/homepage-section-renderer"
 import { CategoryGrid } from "@/components/category-grid";
 import { ArticleGrid } from "@/components/article-grid";
 import { TrustBadges } from "@/components/trust-badges";
+import { ExtensionCtaBanner } from "@/components/extension-cta-banner";
 import { NewsletterForm } from "@/components/newsletter-form";
 import { JsonLd } from "@/components/json-ld";
 import {
@@ -327,6 +328,9 @@ export default async function Home() {
           index={idx}
         />
       ))}
+
+      {/* Chrome Extension CTA Banner */}
+      <ExtensionCtaBanner totalOfferCount={totalOfferCount} />
 
       {/* Categories */}
       <section className="bg-white border-b border-slate-200/70 home-section-deferred">

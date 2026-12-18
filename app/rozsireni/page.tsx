@@ -5,6 +5,11 @@ import { Breadcrumbs } from "@/components/breadcrumbs";
 import { Faq } from "@/components/faq";
 import { JsonLd } from "@/components/json-ld";
 import { buildCanonical, getBaseUrl } from "@/lib/seo";
+import {
+  CHROME_WEB_STORE_URL,
+  EXTENSION_VERSION,
+  EXTENSION_ZIP_PATH,
+} from "@/lib/extension-config";
 
 export const revalidate = 86400;
 
@@ -131,13 +136,24 @@ export default async function ExtensionLandingPage() {
             </p>
 
             <div className="mt-7 flex flex-wrap items-center gap-3.5">
-              <a
-                href="/downloads/ziskly-asistent-chrome.zip"
-                download
-                className="inline-flex items-center gap-2 rounded-xl bg-green px-6 py-3.5 text-sm font-extrabold text-navy hover:bg-green-light transition-colors shadow-sm"
-              >
-                <span aria-hidden="true">⬇️</span> Stáhnout pro Chrome (ZIP · v1.0.1)
-              </a>
+              {CHROME_WEB_STORE_URL ? (
+                <a
+                  href={CHROME_WEB_STORE_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-xl bg-green px-6 py-3.5 text-sm font-extrabold text-navy hover:bg-green-light transition-colors shadow-sm"
+                >
+                  <span aria-hidden="true">🧩</span> Přidat do Chrome z Chrome Web Store
+                </a>
+              ) : (
+                <a
+                  href={EXTENSION_ZIP_PATH}
+                  download
+                  className="inline-flex items-center gap-2 rounded-xl bg-green px-6 py-3.5 text-sm font-extrabold text-navy hover:bg-green-light transition-colors shadow-sm"
+                >
+                  <span aria-hidden="true">⬇️</span> Stáhnout pro Chrome (ZIP · v{EXTENSION_VERSION})
+                </a>
+              )}
               <Link
                 href="/ochrana-soukromi"
                 className="inline-flex items-center gap-1.5 rounded-xl border border-white/20 bg-white/5 px-4 py-3.5 text-sm font-semibold text-white hover:bg-white/10 transition-colors"
@@ -146,7 +162,9 @@ export default async function ExtensionLandingPage() {
               </Link>
             </div>
             <p className="mt-3 text-xs text-slate-400">
-              Zdarma navždy · Žádné sledování historie prohlížení · Aktuální feed synchronizován každých 6 hodin
+              {CHROME_WEB_STORE_URL
+                ? `Oficiálně v Chrome Web Store (v${EXTENSION_VERSION}) · Zdarma navždy · Žádné sledování historie`
+                : "Zdarma navždy · Žádné sledování historie prohlížení · Aktuální feed synchronizován každých 6 hodin"}
             </p>
           </div>
 
@@ -183,38 +201,66 @@ export default async function ExtensionLandingPage() {
         </div>
       </section>
 
-      {/* How to install (Developer mode instructions until Chrome Web Store approval) */}
+      {/* How to install */}
       <section className="mt-12 rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 shadow-xs">
         <h2 className="text-2xl font-extrabold text-navy">
-          Jak ZISKLY Asistenta nainstalovat za 30 sekund
+          {CHROME_WEB_STORE_URL
+            ? "Jak ZISKLY Asistenta nainstalovat na 1 kliknutí"
+            : "Jak ZISKLY Asistenta nainstalovat za 30 sekund"}
         </h2>
         <p className="mt-2 text-sm text-slate-600">
-          Balíček je připravený v oficiálním standardu Chrome Manifest V3. Níže je rychlý postup instalace v prohlížečích Chrome, Edge nebo Brave:
+          {CHROME_WEB_STORE_URL
+            ? "Rozšíření je oficiálně dostupné v Chrome Web Store a funguje v Google Chrome, Microsoft Edge, Brave i Opeře:"
+            : "Balíček je připravený v oficiálním standardu Chrome Manifest V3. Níže je rychlý postup instalace v prohlížečích Chrome, Edge nebo Brave:"}
         </p>
 
         <ol className="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-          {[
-            {
-              step: "1",
-              title: "Stáhněte a rozbalte ZIP",
-              desc: "Klikněte výše na Stáhnout pro Chrome a stažený archiv rozbalte do libovolné složky v počítači.",
-            },
-            {
-              step: "2",
-              title: "Otevřete Správce rozšíření",
-              desc: "Do adresního řádku v Chrome zadejte chrome://extensions/ (v Edge edge://extensions/) a vpravo nahoře zapněte Režim pro vývojáře.",
-            },
-            {
-              step: "3",
-              title: "Načtěte složku",
-              desc: "Klikněte na tlačítko „Načíst rozbalené“ (Load unpacked) a vyberte rozbalenou složku s rozšířením.",
-            },
-            {
-              step: "4",
-              title: "Připněte ikonu ZISKLY",
-              desc: "V horní liště prohlížeče klikněte na ikonu puzzle a připněte si ZISKLY Asistenta, aby vám už žádný cashback neutekl.",
-            },
-          ].map((item) => (
+          {(CHROME_WEB_STORE_URL
+            ? [
+                {
+                  step: "1",
+                  title: "Otevřete Chrome Web Store",
+                  desc: "Klikněte výše na „Přidat do Chrome z Chrome Web Store“ a potvrďte tlačítkem Přidat rozšíření.",
+                },
+                {
+                  step: "2",
+                  title: "Připněte ikonu ZISKLY",
+                  desc: "V horní liště prohlížeče klikněte na ikonu puzzle a připněte si ZISKLY Asistenta pro okamžitý přehled.",
+                },
+                {
+                  step: "3",
+                  title: "Nakupujte jako obvykle",
+                  desc: "Při návštěvě zapojeného e-shopu se automaticky zobrazí lišta s dostupným cashbackem a kódy.",
+                },
+                {
+                  step: "4",
+                  title: "Aktivujte 1 kliknutím",
+                  desc: "Klikněte na „Aktivovat cashback & přejít“ a odměna se po dokončení nákupu připíše do vaší peněženky.",
+                },
+              ]
+            : [
+                {
+                  step: "1",
+                  title: "Stáhněte a rozbalte ZIP",
+                  desc: "Klikněte výše na Stáhnout pro Chrome a stažený archiv rozbalte do libovolné složky v počítači.",
+                },
+                {
+                  step: "2",
+                  title: "Otevřete Správce rozšíření",
+                  desc: "Do adresního řádku v Chrome zadejte chrome://extensions/ (v Edge edge://extensions/) a vpravo nahoře zapněte Režim pro vývojáře.",
+                },
+                {
+                  step: "3",
+                  title: "Načtěte složku",
+                  desc: "Klikněte na tlačítko „Načíst rozbalené“ (Load unpacked) a vyberte rozbalenou složku s rozšířením.",
+                },
+                {
+                  step: "4",
+                  title: "Připněte ikonu ZISKLY",
+                  desc: "V horní liště prohlížeče klikněte na ikonu puzzle a připněte si ZISKLY Asistenta, aby vám už žádný cashback neutekl.",
+                },
+              ]
+          ).map((item) => (
             <li
               key={item.step}
               className="rounded-xl border border-slate-200 bg-slate-50/70 p-4 flex flex-col gap-2"

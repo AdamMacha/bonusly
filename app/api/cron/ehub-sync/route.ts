@@ -83,7 +83,9 @@ export async function GET(request: NextRequest) {
   if (couponsChanged) {
     revalidatePath("/");
     revalidatePath("/akce-a-kupony");
-    revalidatePath("/nabidky/[slug]", "page");
+    for (const slug of coupons.touchedOfferSlugs) {
+      revalidatePath(`/nabidky/${slug}`);
+    }
     revalidatePath("/kategorie/[slug]", "page");
     revalidatePath("/admin");
     revalidatePath("/admin/provize");

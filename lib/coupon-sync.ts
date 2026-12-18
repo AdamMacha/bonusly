@@ -20,6 +20,7 @@ export interface NetworkCouponSyncStats {
   createdCount: number;
   updatedCount: number;
   skippedCount: number;
+  touchedOfferSlugs?: string[];
   error?: string;
 }
 
@@ -29,6 +30,7 @@ export interface CouponSyncResult {
   cj: NetworkCouponSyncStats;
   dognet: NetworkCouponSyncStats;
   affiliateport: NetworkCouponSyncStats;
+  touchedOfferSlugs: string[];
   totalActiveCodes: number;
   totalActivePromos: number;
   message: string;
@@ -427,6 +429,7 @@ export async function syncEhubCoupons(
   let createdCount = 0;
   let updatedCount = 0;
   let skippedCount = 0;
+  const touchedOfferSlugs = new Set<string>();
 
   for (const v of vouchers) {
     if (!v.id || v.isValid === false) {
@@ -478,6 +481,7 @@ export async function syncEhubCoupons(
         },
       });
       updatedCount++;
+      touchedOfferSlugs.add(offer.slug);
       continue;
     }
 
@@ -492,6 +496,7 @@ export async function syncEhubCoupons(
             data: { validUntil, active: true },
           });
           updatedCount++;
+          touchedOfferSlugs.add(offer.slug);
         } else {
           skippedCount++;
         }
@@ -535,6 +540,7 @@ export async function syncEhubCoupons(
       byOfferTitle.set(`${offer.id}::${title.toLowerCase()}`, record);
     }
     createdCount++;
+    touchedOfferSlugs.add(offer.slug);
   }
 
   return {
@@ -545,6 +551,7 @@ export async function syncEhubCoupons(
     createdCount,
     updatedCount,
     skippedCount,
+    touchedOfferSlugs: Array.from(touchedOfferSlugs),
   };
 }
 
@@ -664,6 +671,7 @@ export async function syncCjCoupons(
   let createdCount = 0;
   let updatedCount = 0;
   let skippedCount = 0;
+  const touchedOfferSlugs = new Set<string>();
 
   for (const link of allLinks) {
     const validUntil = parseEndDate(link.promotionEndDate);
@@ -715,6 +723,7 @@ export async function syncCjCoupons(
         },
       });
       updatedCount++;
+      touchedOfferSlugs.add(offer.slug);
       continue;
     }
 
@@ -728,6 +737,7 @@ export async function syncCjCoupons(
             data: { validUntil, active: true },
           });
           updatedCount++;
+          touchedOfferSlugs.add(offer.slug);
         } else {
           skippedCount++;
         }
@@ -782,6 +792,7 @@ export async function syncCjCoupons(
       byOfferTitle.set(`${offer.id}::${title.toLowerCase()}`, record);
     }
     createdCount++;
+    touchedOfferSlugs.add(offer.slug);
   }
 
   return {
@@ -792,6 +803,7 @@ export async function syncCjCoupons(
     createdCount,
     updatedCount,
     skippedCount,
+    touchedOfferSlugs: Array.from(touchedOfferSlugs),
   };
 }
 
@@ -887,6 +899,7 @@ async function syncDognetCoupons(
     let createdCount = 0;
     let updatedCount = 0;
     let skippedCount = 0;
+    const touchedOfferSlugs = new Set<string>();
 
     for (const cp of coupons) {
       const targetHost = extractDognetTargetHost(cp.url);
@@ -951,6 +964,7 @@ async function syncDognetCoupons(
           },
         });
         updatedCount++;
+        touchedOfferSlugs.add(offer.slug);
       } else {
         await prisma.offerPromo.create({
           data: {
@@ -967,6 +981,7 @@ async function syncDognetCoupons(
           },
         });
         createdCount++;
+        touchedOfferSlugs.add(offer.slug);
       }
     }
 
@@ -989,6 +1004,7 @@ async function syncDognetCoupons(
       createdCount,
       updatedCount,
       skippedCount,
+      touchedOfferSlugs: Array.from(touchedOfferSlugs),
     };
   } catch (err) {
     return {
@@ -1075,6 +1091,7 @@ async function syncAffiliatePortCoupons(
     let createdCount = 0;
     let updatedCount = 0;
     let skippedCount = 0;
+    const touchedOfferSlugs = new Set<string>();
 
     for (const cp of coupons) {
       const cleanShop = cp.shopName
@@ -1152,6 +1169,7 @@ async function syncAffiliatePortCoupons(
           },
         });
         updatedCount++;
+        touchedOfferSlugs.add(offer.slug);
       } else {
         await prisma.offerPromo.create({
           data: {
@@ -1168,6 +1186,7 @@ async function syncAffiliatePortCoupons(
           },
         });
         createdCount++;
+        touchedOfferSlugs.add(offer.slug);
       }
     }
 
@@ -1190,6 +1209,7 @@ async function syncAffiliatePortCoupons(
       createdCount,
       updatedCount,
       skippedCount,
+      touchedOfferSlugs: Array.from(touchedOfferSlugs),
     };
   } catch (err) {
     return {
@@ -1314,12 +1334,22 @@ export async function syncAllCoupons(options?: {
     })
     .catch(() => {});
 
+  const touchedOfferSlugs = Array.from(
+    new Set([
+      ...(ehub.touchedOfferSlugs ?? []),
+      ...(cj.touchedOfferSlugs ?? []),
+      ...(dognet.touchedOfferSlugs ?? []),
+      ...(affiliateport.touchedOfferSlugs ?? []),
+    ])
+  );
+
   return {
     success,
     ehub,
     cj,
     dognet,
     affiliateport,
+    touchedOfferSlugs,
     totalActiveCodes,
     totalActivePromos,
     message,

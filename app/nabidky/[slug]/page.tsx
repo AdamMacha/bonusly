@@ -144,117 +144,66 @@ export default async function OfferPage({ params }: Props) {
   const now = new Date();
   const thirtyDaysAgo = new Date(now.getTime() - 30 * 24 * 60 * 60 * 1000);
   const [
-    topCategoryOffers,
-    nextCategoryOffers,
-    prevCategoryOffers,
+    categoryOffers,
     relatedArticles,
-    expiredCodePromos,
-    expiredActionPromos,
-    expiredCodesCount,
-    expiredPromosTotalCount,
+    expiredPromos,
     clicks30d,
-    categoryCashbackCandidates,
   ] = await Promise.all([
-      prisma.offer.findMany({
-        where: {
-          categoryId: offer.categoryId,
-          active: true,
-          slug: { notIn: excludedRelatedSlugs },
-        },
-        include: { category: true },
-        orderBy: [{ priority: "desc" }, { featured: "desc" }, { rating: "desc" }],
-        take: 3,
-      }),
-      // Deterministické sousední nabídky v kategorii (zajišťuje interní prolinkování napříč všemi 450+ nabídkami pro Googlebota)
-      prisma.offer.findMany({
-        where: {
-          categoryId: offer.categoryId,
-          active: true,
-          slug: { gt: offer.slug, notIn: excludedRelatedSlugs },
-        },
-        include: { category: true },
-        orderBy: { slug: "asc" },
-        take: 3,
-      }),
-      prisma.offer.findMany({
-        where: {
-          categoryId: offer.categoryId,
-          active: true,
-          slug: { lt: offer.slug, notIn: excludedRelatedSlugs },
-        },
-        include: { category: true },
-        orderBy: { slug: "desc" },
-        take: 3,
-      }),
-      prisma.article.findMany({
-        where: {
-          draft: false,
-          OR: [{ offerId: offer.id }, { categoryId: offer.categoryId }],
-        },
-        include: { category: true, author: true },
-        orderBy: { publishedAt: "desc" },
-        take: 3,
-      }),
-      prisma.offerPromo.findMany({
-        where: {
-          offerId: offer.id,
-          active: true,
-          code: { not: null },
-          validUntil: { lt: now },
-        },
-        orderBy: { validUntil: "desc" },
-        take: 12,
-      }),
-      prisma.offerPromo.findMany({
-        where: {
-          offerId: offer.id,
-          active: true,
-          code: null,
-          validUntil: { lt: now },
-        },
-        orderBy: { validUntil: "desc" },
-        take: 6,
-      }),
-      prisma.offerPromo.count({
-        where: {
-          offerId: offer.id,
-          active: true,
-          code: { not: null },
-          validUntil: { lt: now },
-        },
-      }),
-      prisma.offerPromo.count({
-        where: {
-          offerId: offer.id,
-          active: true,
-          validUntil: { lt: now },
-        },
-      }),
-      prisma.click.count({
-        where: {
-          offerId: offer.id,
-          createdAt: { gte: thirtyDaysAgo },
-        },
-      }),
-      prisma.offer.findMany({
-        where: {
-          categoryId: offer.categoryId,
-          active: true,
-          cashbackAllowed: true,
-          userCashbackLabel: { not: null },
-          slug: { notIn: excludedRelatedSlugs },
-        },
-        select: {
-          slug: true,
-          name: true,
-          logo: true,
-          userCashbackLabel: true,
-          priority: true,
-        },
-        orderBy: [{ priority: "desc" }, { rating: "desc" }],
-        take: 30,
-      }),
-    ]);
+    prisma.offer.findMany({
+      where: {
+        categoryId: offer.categoryId,
+        active: true,
+        slug: { notIn: excludedRelatedSlugs },
+      },
+      include: { category: true },
+      orderBy: [{ priority: "desc" }, { featured: "desc" }, { rating: "desc" }],
+    }),
+    prisma.article.findMany({
+      where: {
+        draft: false,
+        OR: [{ offerId: offer.id }, { categoryId: offer.categoryId }],
+      },
+      include: { category: true, author: true },
+      orderBy: { publishedAt: "desc" },
+      take: 3,
+    }),
+    prisma.offerPromo.findMany({
+      where: {
+        offerId: offer.id,
+        active: true,
+        validUntil: { lt: now },
+      },
+      orderBy: { validUntil: "desc" },
+    }),
+    prisma.click.count({
+      where: {
+        offerId: offer.id,
+        createdAt: { gte: thirtyDaysAgo },
+      },
+    }),
+  ]);
+
+  const topCategoryOffers = categoryOffers.slice(0, 3);
+  const nextCategoryOffers = categoryOffers
+    .filter((o) => o.slug > offer.slug)
+    .sort((a, b) => (a.slug < b.slug ? -1 : a.slug > b.slug ? 1 : 0))
+    .slice(0, 3);
+  const prevCategoryOffers = categoryOffers
+    .filter((o) => o.slug < offer.slug)
+    .sort((a, b) => (a.slug > b.slug ? -1 : a.slug < b.slug ? 1 : 0))
+    .slice(0, 3);
+
+  const expiredCodesAll = expiredPromos.filter((p) => p.code !== null);
+  const expiredCodePromos = expiredCodesAll.slice(0, 12);
+  const expiredActionPromos = expiredPromos
+    .filter((p) => p.code === null)
+    .slice(0, 6);
+  const expiredCodesCount = expiredCodesAll.length;
+  const expiredPromosTotalCount = expiredPromos.length;
+
+  const categoryCashbackCandidates = categoryOffers
+    .filter((o) => o.cashbackAllowed && o.userCashbackLabel !== null)
+    .slice(0, 30);
 
   const currentCashbackPercent = offer.cashbackAllowed
     ? parseCashbackPercent(offer.userCashbackLabel)

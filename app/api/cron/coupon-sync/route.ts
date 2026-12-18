@@ -21,11 +21,17 @@ export async function GET(request: NextRequest) {
     result.ehub.createdCount > 0 ||
     result.ehub.updatedCount > 0 ||
     result.cj.createdCount > 0 ||
-    result.cj.updatedCount > 0
+    result.cj.updatedCount > 0 ||
+    result.dognet.createdCount > 0 ||
+    result.dognet.updatedCount > 0 ||
+    result.affiliateport.createdCount > 0 ||
+    result.affiliateport.updatedCount > 0
   ) {
     revalidatePath("/");
     revalidatePath("/akce-a-kupony");
-    revalidatePath("/nabidky/[slug]", "page");
+    for (const slug of result.touchedOfferSlugs) {
+      revalidatePath(`/nabidky/${slug}`);
+    }
     revalidatePath("/kategorie/[slug]", "page");
     revalidatePath("/admin");
     revalidatePath("/admin/provize");
