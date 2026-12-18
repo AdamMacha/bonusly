@@ -3632,4 +3632,147 @@ U osobních běžných účtů **Raiffeisenbank Chytrý účet** (až 3 000 Kč)
 ### Kdy má smysl zafixovat si elektřinu a plyn před rokem 2027?
 Kdykoli vám končí smlouva na dobu určitou nebo máte nevýhodný ceník na dobu neurčitou. Srovnání přes **innogy.cz**, **E.ON.cz** nebo **Srovnejto.cz** zabere pár minut a do **31. 12. 2026** využijete zimní slevu **11 %** či fixaci na **36 měsíců** plus cashback od ZISKLY.`,
   },
+  {
+    slug: "povanocni-a-zimni-vyprodeje-2026-cashback-navod",
+    title: "Povánoční a zimní výprodeje 2026/2027: Kde ušetřit až 70 % + získat cashback",
+    seoTitle: "Povánoční výprodeje 2026/2027: Až -70 % + cashback",
+    seoDescription:
+      "Kdy začínají povánoční výprodeje 2026/2027 a jak utratit peníze od Ježíška chytře? Slevy až 70 %, ověřené kódy do ledna 2027 a 50/50 cashback na ZISKLY.",
+    excerpt:
+      "Povánoční a zimní výprodeje startují už mezi 25. prosincem a začátkem ledna a přinášejí slevy až 70 %. Podívejte se, které české e-shopy mají výprodeje i platné kódy až do ledna 2027 a jak je zkombinovat s 50/50 cashbackem na ZISKLY.",
+    featuredImage: "/blog/povanocni-a-zimni-vyprodeje-2026-cashback-navod.jpg",
+    categorySlug: "bonusy",
+    authorSlug: "adam-macha",
+    offerSlug: "vivantis",
+    featured: true,
+    draft: false,
+    publishedAt: "2026-12-18T09:00:00Z",
+    keywords: [
+      "povánoční výprodeje 2026",
+      "zimní výprodeje 2027 cashback",
+      "kdy začínají povánoční výprodeje",
+      "jak utratit peníze od ježíška",
+      "povánoční slevové kódy prosinec 2026",
+      "cashback na výprodeje ziskly",
+      "zimní výprodej elektronika móda sport",
+    ],
+    content: `Patříte k těm, kdo pod stromečkem najdou obálku s hotovostí nebo dárkový poukaz — případně jste si nákup zimní bundy, elektroniky či nové pračky vědomě odložili na konec roku? Pak vás čeká cenově nejvýhodnější období zimy. **Povánoční a zimní výprodeje 2026/2027** srážejí ceny v českých e-shopech o **30 až 70 %** a u řady partnerů navíc běží slevové kódy platné až do **31. prosince 2026 nebo 31. ledna 2027**.
+
+Největší chyba, kterou většina nakupujících dělá, je spokojit se jen se samotnou výprodejovou cenovkou. Když nákup v povánoční akci spojíte se [50/50 cashbackem na ZISKLY](/jak-funguje-cashback) a platným kupónem ze sekce [Akce a slevové kódy](/akce-a-kupony), snížíte si výslednou cenu o další stovky až tisíce korun.
+
+---
+
+## Kdy začínají povánoční výprodeje 2026/2027?
+
+České e-shopy spouštějí zimní výprodeje ve třech vlnách, podle kterých se vyplatí nákup načasovat:
+
+1. **Předvánoční a vánoční doprodeje (18.–24. prosince 2026):** Někteří prodejci zlevňují dárkové balíčky a zimní kolekce ještě před Štědrým dnem. Například [Answear.cz](/nabidky/answear) drží XMAS SALE až 50 % do 22. 12., [Douglas.cz](/nabidky/douglas) má slevy až 30 % do 27. 12. a Teta drogerie sráží ceny vánočních balíčků až o 50 % do 31. 12.
+2. **Hlavní vlna povánočních výprodejů (25.–31. prosince 2026):** Hned po Štědrém dni startuje doprodej zásob u elektroniky, spotřebičů, hodinek i zimního vybavení. Právě mezi Vánoci a Silvestrem končí většina prosincových kódů (do **31. 12. 2026**).
+3. **Lednový zimní výprodej (1.–31. ledna 2027):** Nejhlubší slevy na módu, knihy, batohy a fitness doplňky. Platnost dlouhých akcí u partnerů jako Vivantis.cz, Albatrosmedia.cz, JBL.cz, CCC.eu nebo Myprotein pokračuje až do konce ledna 2027.
+
+> **Praktické pravidlo:** U elektroniky, spotřebičů a konkrétních velikostí bot nečekejte na polovinu ledna — nejoblíbenější modely mizí mezi **26. a 30. prosincem**. Naopak u knih a oblečení se vyplatí sledovat i lednové vlny.
+
+---
+
+## Kolik ušetříte ve výprodejích díky kombinaci slevy, kódu a cashbacku
+
+Podívejte se na modelový povánoční rozpočet domácnosti, která chytře utratí peníze z vánočních obálek přes ZISKLY:
+
+| Kategorie nákupu | Partner přes ZISKLY | Běžná cena | Výprodej / akční kód | Cashback ZISKLY | Celková úspora |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Velký spotřebič (trouba / pračka) | **Gorenje.cz** | 15 000 Kč | Kód \`TROUBY30-AFF\` (**-30 %**) → 10 500 Kč | **1,5 %** (158 Kč) | **4 658 Kč** |
+| Televize nebo soundbar | **LG.cz** | 22 000 Kč | Vánoční sleva **až 40 %** (např. -25 %) → 16 500 Kč | **1,65 %** (272 Kč) | **5 772 Kč** |
+| Značkové hodinky | **Hodinky.cz** | 6 000 Kč | Velký výprodej **až -70 %** (např. -40 %) → 3 600 Kč | **až 5,5 %** (198 Kč) | **2 598 Kč** |
+| Parfém a luxusní kosmetika | **Vivantis.cz** | 3 200 Kč | Kód \`10VIVA\` (**-10 %**) → 2 880 Kč | **až 5,5 %** (158 Kč) | **478 Kč** |
+| Zimní sportovní výbava | **Swix.cz** | 5 000 Kč | Zimní výprodej **až -60 %** (např. -40 %) → 3 000 Kč | **2,5 %** (75 Kč) | **2 075 Kč** |
+| Novoroční fitness balíček | **Myprotein CZ SK** | 3 000 Kč | Kód \`MP42EHUB\` (**-42 %**) → 1 740 Kč | **4 %** (70 Kč) | **1 330 Kč** |
+| Knihy na zimní večery | **Albatrosmedia.cz** | 1 800 Kč | Zimní výprodej **až -70 %** (např. -50 %) → 900 Kč | **4 %** (36 Kč) | **936 Kč** |
+| **Celkem pro domácnost** | **7 povánočních objednávek** | **56 000 Kč** | **Výprodejové ceny + kódy** | **967 Kč zpět** | **17 847 Kč** |
+
+Na stejném nákupním seznamu ušetříte téměř **18 000 Kč** a téměř tisícovka se vám vrátí v hotovosti do ZISKLY peněženky.
+
+---
+
+## Povánoční výprodeje elektroniky a spotřebičů (až -40 % + kódy)
+
+Elektronika a bílá technika přinášejí v povánočních akcích nejvyšší absolutní úspory:
+
+- **[Gorenje.cz](/nabidky/gorenje) (cashback 1,5 %):** Do **31. 12. 2026** běží konkrétní slevové kódy na celou domácnost — například **\`TROUBY30-AFF\`** (-30 % na trouby), **\`MALESPOTREBICE30-AFF\`** (-30 % na malé spotřebiče), **\`LEDNICE20-AFF\`** (-20 % na lednice) nebo **\`PRACKY15-AFF\`** (-15 % na pračky).
+- **[LG.cz](/nabidky/lg-cz) (cashback 1,65 %):** Do **31. 12. 2026** platí vánoční slevy **až 40 %** na vybrané modely a akce *Čím více, tím levněji* (15–20 % dolů + doprava zdarma).
+- **[JBL.cz](/nabidky/jbl) (cashback 2,4 %):** Na nezlevněná sluchátka a reproduktory uplatníte kód **\`if2w4t\`** se **slevou 15 %** až do **31. 1. 2027**.
+- **[FotoŠkoda.cz](/nabidky/fotoskoda) (cashback až 4 %):** Slevy na techniku Nikon běží do **25. 1. 2027**, na Canon s kódem **\`RF7500\`** (sleva 7 500 Kč do **3. 1. 2027**) a na objektiv Sony s kódem **\`SA5L\`** (-5 000 Kč do **31. 12. 2026**).
+- **Počítače24.cz (cashback 2 %):** Na repasované notebooky a PC platí do **31. 12. 2026** kupóny **\`mamslevu200\`** (od 2 000 Kč), **\`mamslevu400\`** (od 5 000 Kč) a **\`mamslevu600\`** (nad 10 000 Kč).
+- **[iPhoneMarket.cz](/nabidky/iphonemarket) (cashback 2 %):** Při nákupu zánovního iPhonu nad 2 000 Kč získáte do **31. 12. 2026** s kódem **\`SLEVA400\`** okamžitou slevu 400 Kč + cashback.
+
+---
+
+## Móda, obuv, šperky a parfémy se slevami až 75 %
+
+Po Vánocích obchody vyklízejí zimní sklady a přidávají slevy i na parfémy, šperky a hodinky, které si lidé nejraději vybírají sami:
+
+- **[Lounge by Zalando](/nabidky/lounge-by-zalando) (cashback 0,4 %):** Bleskové výprodejové kampaně značkové módy se slevami **až 75 %** běží průběžně celé svátky i v lednu.
+- **[CCC.eu](/nabidky/ccc) (cashback až 3,5 %):** Až do **31. 1. 2027** platí **sleva 40 % na tašky, batohy a kufry**, ideální k zimním bundám i na cesty.
+- **[Trenýrkárna.cz](/nabidky/trenyrkarna) (cashback až 7,5 %):** Vysoký cashback zkombinujete do **31. 12. 2026** s kódem **\`SNEHULAK26\`** (**26 % sleva na vše**).
+- **Lelosi.cz (cashback 2,5 %):** Do **31. 12. 2026** uplatníte kód **\`AFFCJ15\`** (**15 % sleva na vše**).
+- **[Hodinky.cz](/nabidky/hodinky) (cashback až 5,5 %):** Do **31. 12. 2026** běží *Velký výprodej* se slevami **až -70 %** na klasické i chytré hodinky.
+- **[Klenoty Aurum](/nabidky/klenoty-aurum) (cashback 3,5 %):** Do konce prosince platí klubová sleva **20 % na vše**, **40 % na vybrané hodinky** a **50 % na kolekci ICON**; až do **31. 1. 2027** pak **30 % na sety laboratorních diamantů**.
+- **[Vivantis.cz](/nabidky/vivantis) (cashback až 5,5 %):** Do **31. 12. 2026** funguje kód **\`OUTLET30\`** v outletu parfémů a až do **31. 1. 2027** kód **\`10VIVA\`** na extra slevu **10 %**.
+- **[Teta drogerie](/nabidky/teta-drogerie) (cashback až 2 %):** Vánoční dárkové sady jsou se slevou **až 50 %** do **31. 12. 2026**, do **28. 12.** navíc běží akce **1+1 zdarma na dekorativní kosmetiku**.
+
+---
+
+## Sport, knihy a domácnost: Výbava na hory i do bytu
+
+Povánoční týden je také ideální chvílí pro mimosezónní nákup kola, lyžařského oblečení, novoroční výživy nebo knih na dlouhé večery:
+
+- **[Swix.cz](/nabidky/swix) (cashback 2,5 %):** *Zimní výprodej* běžeckého oblečení, rukavic a vosků se slevami **až 60 %** běží do **31. 12. 2026**.
+- **[Kola-radotin.cz](/nabidky/kola-radotin) (cashback 1 %):** *Velký výprodej kol a cyklo vybavení* sráží ceny **až o 70 %** do **31. 12. 2026**.
+- **[Myprotein CZ SK](/nabidky/myprotein-cz-sk) (cashback 4 %):** Pro novoroční fitness předsevzetí platí až do **31. 1. 2027** kód **\`MP42EHUB\`** se **slevou 42 %** z původních cen.
+- **[Albatrosmedia.cz](/nabidky/albatrosmedia) (cashback 4 %)** a **KnihyDobrovsky.cz (cashback až 5 %):** Na Albatrosmedia běží *Velký zimní výprodej* **až -70 %** až do **31. 1. 2027** (plus kód **\`DISNEYVANOCE\`** -20 % do 31. 12.), na Knihy Dobrovský výprodejová sekce *Dobro.blešák*.
+- **Lidl-shop.cz (cashback 1,5 %)** a **[Allegro.cz](/nabidky/allegro) (cashback až 2 %):** Pravidelné povánoční akce na nářadí Parkside, domácí spotřebiče Silvercrest i vybavení bytu s dopravou zdarma (na Lidlu nad 1 300 Kč do 31. 12., na Allegru přes program Smart!).
+
+---
+
+## Jak navýšit rozpočet na výprodeje bez půjčky a dluhů?
+
+Chcete si v povánočních akcích pořídit dražší elektroniku, ale hotovost z obálky nestačí? Nikdy si na výprodeje neberte spotřebitelský úvěr — úroky by celou slevu rychle vymazaly. Místo toho využijte **uvítací bonusy českých bank** za založení účtu zdarma:
+
+- **[Raiffeisenbank Chytrý účet](/nabidky/raiffeisenbank):** Přímý uvítací bonus banky **až 3 000 Kč** pro nové klienty při registraci s kódem \`lWcT2P\` a splnění podmínek plateb kartou (vedení účtu je za 0 Kč).
+- **[mBank mKonto](/nabidky/mbank):** Přímý uvítací bonus banky **1 000 Kč** (100 Kč za každou z prvních 10 plateb kartou) při založení s kódem \`adamm1863\`.
+- **Revolut:** Po založení účtu, objednání fyzické karty a 3 platbách kartou získáte **ZISKLY odměnu 500 Kč** — a navíc výhodný směnný kurz při nákupech v eurech.
+
+Všechny bankovní a investiční odměny, na které máte nárok, si spočítáte během 30 sekund v [Kalkulačce bonusů 2026](/kalkulacka-bonusu). Další přehled kupónů a tipů najdete v článcích [Vánoční slevové kódy prosinec 2026](/blog/vanocni-slevove-kody-prosinec-2026-cashback), [Velké srovnání cashback e-shopů](/blog/srovnani-nejlepsich-cashback-eshopu-na-vanocni-darky-2026) a [Konec roku 2026 ve financích](/blog/konec-roku-2026-danova-uspora-dip-bonusy-a-energie-cashback).
+
+---
+
+## 5 pravidel, aby vám cashback z výprodejů vždy prošel
+
+1. **Vždy začínejte na ZISKLY:** Přihlaste se ke svému účtu a do e-shopu se proklikněte z detailu nabídky v [katalogu partnerů](/nabidky). Nikdy neotevírejte e-shop přes starou záložku nebo srovnávač cen až po prokliku.
+2. **Používejte pouze kódy z ZISKLY:** Cizí slevové kódy z e-mailů nebo jiných webů mohou cashback zneplatnit. Kupóny uvedené přímo u partnera a v sekci Akce a kupóny jsou pro kombinaci s cashbackem ověřené.
+3. **Vypněte AdBlock a povolte cookies:** Blokátory reklam zablokují i měřicí cookie partnera, takže by se vám nákup do peněženky nepřipsal.
+4. **Pozor při placení dárkovým poukazem:** Některé e-shopy neuznávají cashback za část objednávky uhrazenou dárkovou kartou. Zbytek nákupu vždy doplaťte kartou v jedné čisté relaci prohlížeče.
+5. **Počítejte se lhůtou na vrácení zboží:** Cashback se finálně schvaluje po uplynutí zákonné 14denní (u některých obchodů 30–60denní) lhůty pro vrácení zboží.
+
+---
+
+## Často kladené otázky
+
+### Kdy přesně začínají povánoční výprodeje 2026/2027 v českých e-shopech?
+První vlna doprodejů startuje už před Vánoci mezi 18. a 24. prosincem 2026, hlavní povánoční výprodeje pak začínají 25. až 26. prosince a plynule přecházejí v lednové zimní výprodeje, které u mnoha obchodů běží až do 31. ledna 2027.
+
+### Funguje ZISKLY cashback i na již zlevněné zboží ve výprodeji?
+Ano, u drtivé většiny partnerských e-shopů na ZISKLY se 50/50 cashback počítá z finální zaplacené ceny bez DPH a dopravy i u položek ve výprodeji. Výjimky jsou vždy uvedené přímo v podmínkách konkrétní nabídky.
+
+### Které slevové kódy platí i po Vánocích až do ledna 2027?
+Až do 31. ledna 2027 platí například kód 10VIVA na extra slevu 10 % na Vivantis.cz, kód if2w4t na 15 % na nezlevněný sortiment na JBL.cz nebo kód MP42EHUB na 42 % slevu u Myprotein. Řada dalších kódů (Gorenje, Trenýrkárna, Lelosi, iPhoneMarket, Počítače24, FotoŠkoda) platí minimálně do 31. prosince 2026.
+
+### Mohu v povánočním výprodeji kombinovat slevový kód a cashback?
+Ano, pokud použijete slevový kód uvedený přímo u daného partnera na ZISKLY. Použití cizího kupónu z externích kupónových webů nebo soukromých e-mailů může způsobit zamítnutí cashbacku ze strany e-shopu.
+
+### Kdy dorazí peníze z cashbacku po povánočním nákupu?
+Krátce po odeslání objednávky se cashback objeví v peněžence jako čekající. Ke schválení dochází po uplynutí lhůty na vrácení zboží (obvykle 14 až 45 dnů podle e-shopu), poté si odměnu vyplatíte na svůj bankovní účet.
+
+### Je výhodnější koupit dárky pro sebe na konci prosince, nebo až v lednu?
+U elektroniky, spotřebičů, konkrétních velikostí zimních bot a hodinek je lepší nakoupit mezi 25. a 31. prosincem 2026, kdy je ještě dobrý výběr modelů i velikostí a běží silné prosincové kódy. Na knihy, oblečení a fitness doplňky se vyplatí sledovat i lednové výprodeje do 31. ledna 2027.`,
+  },
 ];
