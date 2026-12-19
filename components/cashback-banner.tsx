@@ -140,6 +140,12 @@ export function CashbackBanner({
               </Link>
               .
             </p>
+            <p className="inline-flex items-center gap-1.5 text-xs font-medium text-emerald-900 bg-emerald-100/80 border border-emerald-200 rounded-lg px-2.5 py-1.5 w-fit">
+              <span aria-hidden="true">🍪</span>
+              <span>
+                Pro správné připsání v e-shopu vždy <strong>povolte cookies</strong> a vypněte AdBlock.
+              </span>
+            </p>
           </div>
           <div className="flex flex-row sm:flex-col items-center sm:items-end gap-3 shrink-0">
             <Link
@@ -226,6 +232,12 @@ export function CashbackBanner({
               <span aria-hidden="true" className="text-green-light font-bold">✓</span> Platí i se slevou u partnera
             </li>
           </ul>
+          <p className="inline-flex items-center gap-1.5 text-xs font-medium text-amber-200 bg-white/5 border border-white/10 rounded-lg px-2.5 py-1.5 w-fit">
+            <span aria-hidden="true">🍪</span>
+            <span>
+              Pro správné měření nákupu v e-shopu vždy <strong className="text-white">povolte cookies</strong> a vypněte AdBlock.
+            </span>
+          </p>
         </div>
 
         <div className="flex flex-col items-stretch sm:items-end gap-2.5 shrink-0">
