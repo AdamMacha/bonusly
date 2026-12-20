@@ -251,9 +251,17 @@ export default async function AdminProvizePage() {
 
       {/* Transactions Ledger */}
       <div className="rounded-2xl border border-slate-200 bg-white shadow-sm overflow-hidden">
-        <div className="px-6 py-4 border-b border-slate-100 flex items-center justify-between">
+        <div className="px-6 py-4 border-b border-slate-100 flex flex-wrap items-center justify-between gap-2">
           <h3 className="font-bold text-navy">Poslední transakce &amp; rozpočet provizí</h3>
-          <span className="text-xs text-slate-400">{transactions.length} záznamů</span>
+          <div className="flex items-center gap-3">
+            <span className="text-xs text-slate-400">{transactions.length} záznamů</span>
+            <Link
+              href="/admin/transakce"
+              className="text-xs font-semibold text-green-dark hover:text-green transition-colors"
+            >
+              Zobrazit vše s filtry →
+            </Link>
+          </div>
         </div>
         {transactions.length === 0 ? (
           <div className="px-6 py-10 text-center text-xs text-slate-400">
