@@ -3919,4 +3919,156 @@ Pouze za předpokladu, že celou vyčerpanou částku splatíte najednou v bezú
 ### Musím z bankovních a registračních bonusů platit daň z příjmu?
 Běžné uvítací bonusy českých bank bývají buď zdaněny srážkovou daní u banky, nebo u příležitostných příjmů platí zákonný limit osvobození podle § 10 zákona o daních z příjmů. Vždy si uschovejte přehled vyplacených odměn.`,
   },
+  {
+    slug: "autopojisteni-2027-a-darky-pro-ridice-cashback",
+    title: "Povinné ručení 2027, zimní výbava a dárky pro řidiče: Jak na autě ušetřit tisíce Kč",
+    seoTitle: "Povinné ručení 2027: Sleva až 50 % + cashback 32 %",
+    seoDescription:
+      "Srovnejte povinné ručení pro rok 2027 se slevou až 50 % a cashbackem až 32 %. Navíc tipy na zimní pneu, servis a dárky pro řidiče s 50/50 cashbackem.",
+    excerpt:
+      "Konec prosince je nejlepší chvíle, kdy srazit náklady na auto pro celý rok 2027. Podívejte se, jak do 31. 12. 2026 získat online slevu až 20–50 % na povinné ručení, vysoký 50/50 cashback i praktické dárky pro motoristy ještě před svátky.",
+    featuredImage: "/blog/autopojisteni-2027-a-darky-pro-ridice-cashback.jpg",
+    categorySlug: "pojisteni-a-sluzby",
+    authorSlug: "adam-macha",
+    offerSlug: "csob-pojistovna",
+    featured: true,
+    draft: false,
+    publishedAt: "2026-12-20T09:00:00Z",
+    keywords: [
+      "povinné ručení 2027 srovnání",
+      "autopojištění cashback 2026",
+      "sleva na povinné ručení 2027",
+      "dárky pro řidiče pod stromeček",
+      "zimní pneumatiky cashback",
+      "autoasistence na zimu",
+      "ziskly cashback pojištění",
+    ],
+    content: `Provoz auta patří vedle bydlení a energií k nejvyšším položkám rodinného rozpočtu. Jen za povinné ručení, havarijní pojištění, přezutí pneumatik a pravidelný servis zaplatí běžná domácnost **18 000 až 35 000 Kč ročně** — a před vánočními cestami na hory se tyto výdaje často potkávají v jednom měsíci.
+
+Právě **do 31. prosince 2026** však běží u českých pojišťoven, srovnávačů i auto-moto e-shopů silné koncoroční akce. Když k nim přidáte **50/50 cashback přes ZISKLY** (polovinu partnerské provize vracíme do vaší peněženky) a chytré financování z bankovních bonusů, ušetříte na autě pro rok 2027 **4 500 až 10 000 Kč**.
+
+V tomto průvodci najdete ověřené slevy na **autopojištění 2027**, **zimní pneu a autoasistenci** i praktické **dárky pro řidiče**, které pořídíte ještě před svátky nebo mezi svátky.
+
+---
+
+## Kolik reálně ušetříte na autě pro rok 2027? (Rozpočtová tabulka)
+
+Podívejme se na konkrétní modelový příklad českého řidiče, který v prosinci řeší obnovu pojistky na rok 2027, kontrolu před zimní cestou a pár užitečných doplňků do garáže či pod stromeček:
+
+| Výdaj motoristy (konec 2026 / rok 2027) | Běžná cena | Chytrý postup přes ZISKLY | Odhadovaná úspora |
+| :--- | :--- | :--- | :--- |
+| **Povinné ručení + havarijní** (11 000 Kč/rok) | 11 000 Kč | Srovnání na [Suri.cz](/nabidky/suri) (až -50 % + 8,05 % cashback) nebo [ČSOB Pojišťovna](/nabidky/csob-pojistovna) (-20 % online + až 32 % cashback) | **2 200–4 500 Kč** |
+| **Zimní pneumatiky (sada 4 ks)** (10 000 Kč) | 10 000 Kč | [Pneumatiky.cz](/nabidky/pneumatiky) (1,9 % cashback + 500 Kč palivový poukaz k vybraným Bridgestone) | **690 Kč** |
+| **Výměna oleje a servisní prohlídka** (3 000 Kč) | 3 000 Kč | [Bestdrive.cz](/nabidky/bestdrive) (balíček od 2 472 Kč + klubová sleva až 10 % + 2,5 % cashback) | **300–600 Kč** |
+| **Autoasistence + cestovní pojištění** (1 800 Kč) | 1 800 Kč | [AXA Assistance](/nabidky/axa-assistance) (-10 % autoasistence, -50 % cestovní online + 9 % cashback) | **500–750 Kč** |
+| **Autokamera, myčka či nářadí pod stromeček** (6 000 Kč) | 6 000 Kč | [KÄRCHER.cz](/nabidky/karcher) (2,5 %), [TIPA.eu](/nabidky/tipa) (až 5 %), [AUTODOC.cz](/nabidky/autodoc) (až 3 %) | **180–300 Kč** |
+| **Úhrada pojistky z bankovního bonusu** | Z běžného účtu | Nový účet u [Raiffeisenbank](/nabidky/raiffeisenbank) (kód \`lWcT2P\`, až 3 000 Kč) nebo [mBank](/nabidky/mbank) (kód \`adamm1863\`, 1 000 Kč) | **1 000–4 000 Kč** |
+| **CELKEM UŠETŘENO** | — | Kombinace slev, 50/50 cashbacku a bonusů | **4 870–10 850 Kč** |
+
+> **Hlavní lekce před koncem roku:** Největší chybou řidičů je nechat starou smlouvu povinného ručení automaticky protočit na další rok. Pojišťovny stávajícím klientům často zdražují o 8–15 %, zatímco novým klientům přes online kalkulačku nabízejí o **20 až 50 % nižší cenu** — a přes ZISKLY k tomu získáte vysoký cashback zpět.
+
+---
+
+## 1. Povinné ručení a havarijní pojištění 2027: Kde srazit cenu do 31. 12.
+
+Pokud vám výročí pojistné smlouvy vychází na začátek roku 2027 (výpověď je nutné poslat minimálně **6 týdnů před výročím**, případně při zdražení pojistného do 1 měsíce od doručení předpisu), nebo pořizujete další vůz do rodiny, prosinec je ideální na přepočet.
+
+### ČSOB Pojišťovna — 20 % online sleva do 31. 12. + cashback až 32 %
+U **[ČSOB Pojišťovny](/nabidky/csob-pojistovna)** aktuálně platí do **31. 12. 2026** **online sleva 20 % na autopojištění** při sjednání přes web, a uživatelé ZISKLY k tomu získávají **cashback až 32 %** (podle typu pojistky). Stejná **20% online sleva do 31. 12. 2026** platí i na cestovní pojištění, a u pojištění majetku či života dostanete navíc **Alza poukázku na 500 Kč** (akce do 28. 2. 2027).
+
+*Důležitá podmínka:* Smlouvu vždy dokončete **v online webové kalkulačce po prokliku ze ZISKLY**, nikoliv v mobilní aplikaci ČSOB SMART, kde by se partnerská cookie nespárovala.
+
+### Srovnávače pojištění: Suri, ePojištění, Ušetřeno a Srovnejto
+Nechcete obcházet pojišťovny jednotlivě? Porovnejte nabídky více ústavů najednou a odneste si odměnu za sjednání:
+
+- **[Suri.cz](/nabidky/suri) (cashback 8,05 %):** Do **31. 12. 2026** nabízí úsporu **až 50 % na autopojištění**. Při pojistce za 9 000 Kč vám 8,05% cashback vrátí přes **720 Kč**.
+- **[ePojištění.cz](/nabidky/epojisteni) (cashback až 325 Kč):** Oblíbený srovnávač povinného ručení i havarijního pojištění; u cestovního pojištění vrací **7,5 %**.
+- **[Ušetřeno.cz](/nabidky/usetreno) (cashback až 15 % nebo až 70 Kč):** Hodí se i na cestovní pojištění na hory — s kódem **\`TOP5\`** získáte **5% slevu** online (platí do **30. 12. 2026**).
+- **[Srovnejto.cz](/nabidky/srovnejto) (cashback až 100 Kč):** Rychlé srovnání autopojištění, energií i tarifů na jednom místě.
+
+---
+
+## 2. Zimní cesty na Vánoce a na hory: Autoasistence, pneu a servis
+
+Před vánoční cestou za rodinou nebo Silvestrem na horách zkontrolujte tři věci: **asistenční krytí, vzorek pneumatik a technický stav auta**. Další tipy pro zimní rozpočet shrnuje průvodce [Jak ušetřit na vánoční dovolené a horách 2026](/blog/jak-usetrit-na-vanocni-dovolene-a-horach-2026-cashback).
+
+### AXA Assistance — 10 % sleva na autoasistenci + 9 % cashback
+Základní asistence v povinném ručení mívá nízký limit odtahu (často 1 500–3 000 Kč) a někdy kryje jen nehodu, nikoliv poruchu nebo vybitou baterii v mrazech. U **[AXA Assistance](/nabidky/axa-assistance)** získáte:
+- **10 % slevu na autoasistenci AXA** po ČR i Evropě (kryje defekt, vybitou baterii, odtah i náhradní vůz),
+- **50 % online slevu** na cestovní pojištění (ideální na lyžování v Alpách),
+- a **cashback 9 %** přes ZISKLY.
+
+### Zimní pneumatiky s palivem navíc a servisní prohlídka
+Minimální zákonný vzorek zimní pneu v ČR jsou 4 mm; v Rakousku a Německu navíc platí povinnost alpského symbolu 3PMSF. Pokud přezouváte na poslední chvíli nebo plánujete výměnu po svátcích, využijte tyto partnery:
+- **[Pneumatiky.cz](/nabidky/pneumatiky) (cashback 1,9 %):** K vybraným celoročním pneu Bridgestone 16"+ a zimním pneu Blizzak 17"+ získáte do **31. 12. 2026** **PDF poukázku na 500 Kč na palivo**.
+- **[Bestdrive.cz](/nabidky/bestdrive) (cashback až 2,5 %):** Nabízí pneumatiky i **balíčky výměny motorového oleje od 2 472 Kč** (do **31. 12. 2026**) a klubovou slevu **až 10 %**.
+- **[NejlevnějšíPneu.cz](/nabidky/nejlevnejsipneu) (cashback až 1,5 %):** Do 31. 12. 2026 platí **doprava zdarma** na osobní pneu.
+- **[Originálnípneu.cz](/nabidky/originalnipneu) (cashback 1,1 %):** Přehledná dostupnost s uvedením stáří pneumatiky (DOT) a rychlým odesláním.
+
+### Půjčení auta nebo cesta vlakem na svátky
+Jedete za rodinou vlakem či letadlem a na místě potřebujete vlastní vůz? Přes **[AutoRentals.com](/nabidky/autorentals)** (**cashback 3,2 %**) porovnáte autopůjčovny po celém světě a do **20. 12. 2026** běží *Holiday Deals* se slevami až 40 %. Na cestu vlakem po ČR a Slovensku se pak vyplatí **[Leo Express](/nabidky/leo-express)** s kódem **\`10LEOVLAK\`** (sleva 10 % do **31. 12. 2026**) a **cashbackem 2,5 %**.
+
+---
+
+## 3. Praktické dárky pro řidiče a motoristy pod stromeček (2026)
+
+Hledáte ještě smysluplný dárek pro tátu, partnera nebo kutila do garáže? Řidiči nejvíc ocení vybavení, které reálně šetří čas v zimě a pomáhá při údržbě auta (další tipy najdete v článku [Vánoční dárky pro muže 2026](/blog/vanocni-darky-pro-muze-2026-cashback)):
+
+| Dárek pro řidiče | Orientační cena | Kde nakoupit přes ZISKLY | Odměna / výhoda navíc |
+| :--- | :--- | :--- | :--- |
+| **Tlaková myčka nebo aku vysavač do auta** | 2 500–6 000 Kč | **[KÄRCHER.cz](/nabidky/karcher)** | **Cashback 2,5 %** přímo od výrobce |
+| **Autokamera, startovací kabely, měnič 12V/230V** | 800–3 500 Kč | **[TIPA.eu](/nabidky/tipa)** | **Cashback až 5 %** + doprava zdarma nad 1 999 Kč |
+| **Nářadí, stěrače, filtry a sady do garáže** | 500–4 000 Kč | **[AUTODOC.cz](/nabidky/autodoc)** / **[Automobilovedily24.cz](/nabidky/automobilovedily24)** | **Cashback až 3 % / až 4 %** |
+| **Aku kompresor, autokosmetika, držák MagSafe** | 400–2 500 Kč | **[Allegro.cz](/nabidky/allegro)** | **Cashback až 2 %** (do 20. 12. akce až -40 %) |
+| **Dílenský vozík, momentový klíč, svítilna** | 1 000–5 000 Kč | **[AHProfi.cz](/nabidky/ahprofi)** | **Cashback 4,5 %** na profi nářadí |
+| **Dárková bedna s autokosmetikou a páčidlem** | 1 500–3 000 Kč | **[Manboxeo.cz](/nabidky/manboxeo)** | **Cashback až 8 %** (PPL zdarma od 3 000 Kč) |
+
+*Pozor u Allegro.cz:* Na **[Allegro.cz](/nabidky/allegro)** platí měřicí cookie jen **24 hodin** a cashback se nespáruje v mobilní aplikaci. Objednávku proto vždy dokončete v prohlížeči ihned po prokliku ze ZISKLY a neplaťte dárkovým poukazem.
+
+---
+
+## 4. Jak zaplatit povinné ručení z bankovních bonusů (bez zásahu do úspor)
+
+Pokud nechcete platit 8 000 až 12 000 Kč za pojistku a servis ze své vánoční rezervy, využijte **uvítací bankovní bonusy** — nejde o e-shopový cashback, ale o přímou finanční odměnu samotných bank pro nové klienty (kompletní návod popisuje článek [Vánoce bez dluhů 2026](/blog/jak-zaplatit-vanoce-z-bankovnich-bonusu-bez-dluhu-2026)):
+
+1. **[Raiffeisenbank Chytrý účet](/nabidky/raiffeisenbank) (kód \`lWcT2P\`):** Banka vyplácí novým klientům **až 3 000 Kč přímý bonus na účet** za aktivní placení kartou. Vedení účtu je za 0 Kč.
+2. **[mBank mKonto](/nabidky/mbank) (kód \`adamm1863\`):** Banka připíše **1 000 Kč** (100 Kč zpět za každou z prvních 10 plateb kartou — stačí běžné nákupy nebo tankování).
+3. **[Revolut](/nabidky/revolut):** Po ověření identity, objednání fyzické karty a 3 platbách min. 100 Kč získáte **ZISKLY odměnu 500 Kč** a k tomu nejlepší kurzy při nákupu zahraničních dálničních známek a paliva mimo ČR.
+
+Přesnou částku podle toho, u kterých bank už účet máte, si během půl minuty spočítáte v naší [Kalkulačce bonusů 2026](/kalkulacka-bonusu).
+
+---
+
+## 5. Pět pravidel, jak při sjednání pojištění a nákupu nepřijít o cashback
+
+Aby se vám odměna spolehlivě připsala do ZISKLY peněženky (podrobnosti vysvětluje stránka [Jak funguje 50/50 cashback](/jak-funguje-cashback)), pohlídejte si těchto pět kroků:
+
+1. **Vždy začínejte na ZISKLY:** Přihlaste se ke svému účtu a do kalkulačky pojišťovny nebo e-shopu se proklikněte přímo z detailu nabídky.
+2. **Vypněte AdBlock a povolte cookies:** Blokátory reklam odstřihnou měřicí cookie partnera.
+3. **Nakupujte v prohlížeči, ne v aplikacích:** U ČSOB Pojišťovny nesjednávejte smlouvu v aplikaci ČSOB SMART a u Allegra nepoužívejte mobilní appku.
+4. **Používejte jen kódy ze ZISKLY:** Aktuální platné kupóny hlídáme v přehledu [Akce a slevové kódy](/akce-a-kupony); cizí kódy z newsletterů mohou cashback zrušit.
+5. **Pojistku včas uhraďte:** U pojištění se cashback schvaluje po zaplacení pojistného a uplynutí zákonné lhůty pro odstoupení od smlouvy.
+
+---
+
+## Často kladené otázky
+
+### Kdy musím vypovědět staré povinné ručení před rokem 2027?
+Standardní výpověď ke konci pojistného období musí být pojišťovně doručena nejpozději 6 týdnů před výročím smlouvy. Pokud vám ale pojišťovna poslala předpis s vyšší cenou na rok 2027, můžete smlouvu vypovědět pro nesouhlas se změnou pojistného do 1 měsíce od doručení oznámení — i když zbývá méně než 6 týdnů.
+
+### Platí 20% online sleva na autopojištění u ČSOB Pojišťovny i se ZISKLY cashbackem?
+Ano. Po prokliku ze ZISKLY do online webové kalkulačky ČSOB Pojišťovny získáte jak online slevu 20 % na autopojištění (platnou do 31. 12. 2026), tak následný ZISKLY cashback až 32 %. Smlouvu jen uzavřete na webu, nikoliv v mobilní aplikaci ČSOB SMART.
+
+### Vyplatí se připojistit si k povinnému ručení i samostatnou autoasistenci na zimu?
+Při cestách na hory a do zahraničí rozhodně ano. Základní asistence v povinném ručení má často nízký finanční limit a ne vždy kryje poruchy. Autoasistence od AXA Assistance (s 10% slevou a 9% cashbackem přes ZISKLY) pokrývá odtah, opravu na místě, vybitou baterii i náhradní vůz v ČR i Evropě.
+
+### Co koupit řidiči jako dárek na poslední chvíli 20. až 23. prosince?
+Sázkou na jistotu je zboží skladem s rychlou expedicí nebo osobním odběrem — například autokamera či startovací kabely z TIPA.eu, tlaková myčka z KÄRCHER.cz, sada nářadí z AUTODOC.cz nebo dárková bedna s autokosmetikou z Manboxeo.cz. Pokud kurýr nestíhá, skvěle poslouží vytištěný voucher na zaplacenou autoasistenci nebo zážitek.
+
+### Funguje cashback i při nákupu zimních pneumatik přes ZISKLY?
+Ano. U partnerů Pneumatiky.cz (cashback 1,9 %), Bestdrive.cz (až 2,5 %), NejlevnějšíPneu.cz (až 1,5 %) a Originálnípneu.cz (1,1 %) se cashback počítá z ceny pneumatik bez DPH a dopravy. Na Pneumatiky.cz navíc do 31. 12. 2026 získáte k vybraným sadám Bridgestone poukázku 500 Kč na palivo.
+
+### Mohu zaplatit autopojištění kartou z nového účtu kvůli bankovnímu bonusu?
+Ano, je to velmi efektivní postup. Založíte-li si přes ZISKLY Raiffeisenbank Chytrý účet (kód \`lWcT2P\`, bonus až 3 000 Kč) nebo mBank mKonto (kód \`adamm1863\`, bonus 1 000 Kč za 10 plateb kartou), můžete novou kartou uhradit běžné nákupy, tankování, dárky pro řidiče i samotnou pojistku.`,
+  },
 ];
