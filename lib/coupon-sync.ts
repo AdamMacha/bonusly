@@ -410,7 +410,11 @@ export async function syncEhubCoupons(
       trackingSlug: true,
       code: true,
       title: true,
+      description: true,
+      badge: true,
       validUntil: true,
+      affiliateUrl: true,
+      active: true,
     },
   });
 
@@ -468,6 +472,20 @@ export async function syncEhubCoupons(
 
     const existingBySlug = byTrackingSlug.get(trackingSlug);
     if (existingBySlug) {
+      const sameValid =
+        (existingBySlug.validUntil?.getTime() ?? null) === (validUntil?.getTime() ?? null);
+      if (
+        existingBySlug.active &&
+        existingBySlug.title === title &&
+        (existingBySlug.description ?? null) === (description ?? null) &&
+        (existingBySlug.badge ?? null) === (badge ?? null) &&
+        (existingBySlug.code ?? null) === (code ?? null) &&
+        sameValid &&
+        existingBySlug.affiliateUrl === affiliateUrl
+      ) {
+        skippedCount++;
+        continue;
+      }
       await prisma.offerPromo.update({
         where: { id: existingBySlug.id },
         data: {
@@ -531,7 +549,11 @@ export async function syncEhubCoupons(
       trackingSlug: created.trackingSlug,
       code: created.code,
       title: created.title,
+      description: created.description,
+      badge: created.badge,
       validUntil: created.validUntil,
+      affiliateUrl: created.affiliateUrl,
+      active: created.active,
     };
     byTrackingSlug.set(trackingSlug, record);
     if (code) {
@@ -652,7 +674,11 @@ export async function syncCjCoupons(
       trackingSlug: true,
       code: true,
       title: true,
+      description: true,
+      badge: true,
       validUntil: true,
+      affiliateUrl: true,
+      active: true,
     },
   });
 
@@ -710,6 +736,20 @@ export async function syncCjCoupons(
 
     const existingBySlug = byTrackingSlug.get(trackingSlug);
     if (existingBySlug) {
+      const sameValid =
+        (existingBySlug.validUntil?.getTime() ?? null) === (validUntil?.getTime() ?? null);
+      if (
+        existingBySlug.active &&
+        existingBySlug.title === title &&
+        (existingBySlug.description ?? null) === (description ?? null) &&
+        (existingBySlug.badge ?? null) === (badge ?? null) &&
+        (existingBySlug.code ?? null) === (code ?? null) &&
+        sameValid &&
+        existingBySlug.affiliateUrl === link.clickUrl
+      ) {
+        skippedCount++;
+        continue;
+      }
       await prisma.offerPromo.update({
         where: { id: existingBySlug.id },
         data: {
@@ -783,7 +823,11 @@ export async function syncCjCoupons(
       trackingSlug: created.trackingSlug,
       code: created.code,
       title: created.title,
+      description: created.description,
+      badge: created.badge,
       validUntil: created.validUntil,
+      affiliateUrl: created.affiliateUrl,
+      active: created.active,
     };
     byTrackingSlug.set(trackingSlug, record);
     if (code) {

@@ -122,7 +122,15 @@ export default async function CategoryPage({ params }: Props) {
   const [articles, otherCategories] = await Promise.all([
     prisma.article.findMany({
       where: { categoryId: category.id, draft: false },
-      include: { category: true, author: true },
+      select: {
+        slug: true,
+        title: true,
+        excerpt: true,
+        featuredImage: true,
+        publishedAt: true,
+        category: { select: { name: true, slug: true } },
+        author: { select: { name: true, avatar: true } },
+      },
       take: 6,
       orderBy: { publishedAt: "desc" },
     }),

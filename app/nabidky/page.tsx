@@ -28,7 +28,20 @@ export default async function NabidkyPage() {
   const [offers, categories] = await Promise.all([
     prisma.offer.findMany({
       where: { active: true },
-      include: {
+      select: {
+        slug: true,
+        trackingSlug: true,
+        name: true,
+        shortDescription: true,
+        logo: true,
+        bonus: true,
+        promoCode: true,
+        cashbackAllowed: true,
+        userCashbackLabel: true,
+        rating: true,
+        priority: true,
+        verified: true,
+        featured: true,
         category: { select: { name: true, slug: true, icon: true } },
         _count: { select: { promos: { where: { active: true } } } },
       },
