@@ -4071,4 +4071,161 @@ Ano. U partnerů Pneumatiky.cz (cashback 1,9 %), Bestdrive.cz (až 2,5 %), Nejle
 ### Mohu zaplatit autopojištění kartou z nového účtu kvůli bankovnímu bonusu?
 Ano, je to velmi efektivní postup. Založíte-li si přes ZISKLY Raiffeisenbank Chytrý účet (kód \`lWcT2P\`, bonus až 3 000 Kč) nebo mBank mKonto (kód \`adamm1863\`, bonus 1 000 Kč za 10 plateb kartou), můžete novou kartou uhradit běžné nákupy, tankování, dárky pro řidiče i samotnou pojistku.`,
   },
+  {
+    slug: "mobilni-tarify-internet-televize-a-streaming-2027-cashback",
+    title:
+      "Mobilní tarify, internet, televize a streaming 2027: Jak ušetřit tisíce Kč ročně + vánoční cashback",
+    seoTitle: "Tarify, internet a TV 2027: Cashback až 1 000 Kč",
+    seoDescription:
+      "Ušetřete v roce 2027 na mobilním tarifu, optickém internetu, online TV (SkyShowtime, CANAL+, Lepší.TV) i cestovní eSIM a získejte cashback až 1 000 Kč.",
+    excerpt:
+      "Konec prosince je ideální chvíle zkrotit pravidelné měsíční účty za telefon, domácí internet a televizi na celý rok 2027 — nebo darovat předplatné bez čekání na kurýra. Ukážeme vám, jak zkombinovat vánoční akce operátorů, srovnávače tarifů a 50/50 cashback na ZISKLY.",
+    featuredImage: "/blog/mobilni-tarify-internet-televize-a-streaming-2027-cashback.jpg",
+    categorySlug: "pojisteni-a-sluzby",
+    authorSlug: "adam-macha",
+    offerSlug: "vodafone",
+    featured: true,
+    draft: false,
+    publishedAt: "2026-12-21T09:00:00Z",
+    keywords: [
+      "mobilní tarify 2027 srovnání",
+      "levnější internet na doma cashback",
+      "vodafone disney plus zdarma cashback",
+      "online televize a streaming slevy 2027",
+      "skyshowtime canal plus lepsi tv cashback",
+      "cestovní esim do zahraničí cashback",
+      "jak ušetřit za telefon a internet",
+    ],
+    content: `Průměrná česká domácnost zaplatí za mobilní tarify, pevný internet a televizní či streamovací předplatné **1 800 až 3 500 Kč měsíčně** — tedy **21 600 až 42 000 Kč ročně**. Na rozdíl od jednorázových vánočních dárků jde o tiché trvalé příkazy, které z účtu odcházejí dvanáctkrát do roka, často za zastaralé a předražené tarify.
+
+Právě poslední dny prosince před startem roku **2027** přinášejí dvě výhody najednou: operátoři i televizní platformy drží **vánoční akce platné do 31. 12. 2026** (například Disney+ na 3 měsíce zdarma u Vodafone nebo dárkové TV karty) a přes **ZISKLY** navíc získáte **50/50 cashback až 1 000 Kč** za zřízení nové služby. Snadno tak ještě před Štědrým dnem vyřešíte digitální dárek pro filmové a sportovní fanoušky, nebo si snížíte fixní účty na celý příští rok.
+
+---
+
+## Kolik ušetří česká domácnost na tarifech, internetu a TV v roce 2027?
+
+Podívejte se na modelový rozpočet dvoučlenné domácnosti, která na přelomu roku 2026 a 2027 zreviduje své telekomunikační a mediální výdaje přes ZISKLY:
+
+| Pravidelná služba / nákup | Běžný roční výdaj | Chytrý postup přes ZISKLY | Roční úspora + cashback |
+| :--- | :--- | :--- | :--- |
+| **Mobilní tarify pro 2 osoby** | 16 800 Kč (1 400 Kč/měs.) | Srovnání na [Srovnejto.cz](/nabidky/srovnejto) (až 100 Kč CB), [Kalkulátor.cz](/nabidky/kalkulator) (až 67 Kč CB) nebo přechod k [Vodafone.cz](/nabidky/vodafone) | **3 600–6 000 Kč + až 1 000 Kč** |
+| **Domácí optický internet** | 7 200 Kč (600 Kč/měs.) | Ověření na [NejPřipojení.cz](/nabidky/nejpripojeni) (až 625 Kč CB), [ÚVTnet.cz](/nabidky/uvtnet) (500 Kč CB) nebo [PODA.cz](/nabidky/poda) (až 350 Kč CB) | **1 200–2 400 Kč + 350–625 Kč** |
+| **Streaming & online televize** | 6 000 Kč (500 Kč/měs.) | [SkyShowtime](/nabidky/skyshowtime) (až 90 Kč CB), [CANAL+ CZ](/nabidky/canalplus) (150 Kč CB), [Lepší.TV](/nabidky/lepsi-tv) (CB z objednávky) | **500–1 500 Kč + 90–240 Kč** |
+| **Bezpečnost & správa hesel** | 2 400 Kč | [NordVPN](/nabidky/nordvpn) (20 % cashback) + [NordPass](/nabidky/nordpass) (15 % cashback) | **420–600 Kč** |
+| **Cestovní data mimo EU (eSIM)** | 1 800 Kč (roaming) | [eSIMania](/nabidky/esimania) (5,25 % CB), [ByteSIM](/nabidky/bytesim) (-5 % + 4 % CB), [Nomad eSIM](/nabidky/nomad-esim) (až 4 % CB) | **900–1 300 Kč** |
+| **Nový telefon nebo chytrá TV** | 20 000 Kč (jednorázově) | [LG.cz](/nabidky/lg-cz) (až -40 % + 1,65 % CB), [Huawei.cz](/nabidky/huawei) (až 4 % CB), [iPhoneMarket.cz](/nabidky/iphonemarket) (\`SLEVA400\` + 2 % CB) | **1 500–4 500 Kč + 330–800 Kč** |
+| **Celkový potenciál pro rok 2027** | — | Kombinace nižších paušálů, slev a 50/50 cashbacku | **8 100–16 500+ Kč** |
+
+> **Spočítejte si vlastní odměnu za 20 sekund:** Vložte plánované služby a předvánoční či povánoční výdaje do naší [Kalkulačky bonusů a cashbacku](/kalkulacka-bonusu).
+
+---
+
+## 1. Mobilní tarify a domácí internet 2027: Kde získáte až 1 000 Kč zpět
+
+Mnoho lidí platí operátorovi **700 až 950 Kč měsíčně** za jediný tarif jen ze setrvačnosti. Přenos čísla přes OKU kód přitom trvá pár pracovních dnů bez výpadku signálu a vše vyřídíte online. Stejně tak u pevného internetu se často platí zbytečně vysoká cena za starší přípojku, přestože na stejné adrese vede levnější a rychlejší optika.
+
+### Vodafone.cz — až 1 000 Kč cashback + Disney+ na 3 měsíce zdarma
+U **[Vodafone.cz](/nabidky/vodafone)** získají registrovaní uživatelé ZISKLY za aktivovaný mobilní tarif nebo pevný internet **cashback až 1 000 Kč**. Až do **31. prosince 2026** navíc běží vánoční akce, kdy ke zvolené nové službě dostanete **Disney+ na 3 měsíce zdarma** jako dárek — ušetříte tak i na rodinném streamování.
+
+*Podmínka pro připsání:* Objednávku nebo poptávku vždy dokončete **přímo v prohlížeči na webu Vodafone.cz** po prokliku ze ZISKLY, nikoliv v aplikaci Můj Vodafone, a uveďte platné kontaktní údaje pro aktivaci služby.
+
+### Srovnávače internetu a tarifů podle adresy (Cashback 67 až 625 Kč)
+Nechcete ověřovat dostupnost u každého poskytovatele zvlášť? Zadejte adresu do srovnávače a hned uvidíte reálné možnosti:
+
+- **[NejPřipojení.cz](/nabidky/nejpripojeni) (cashback až 625 Kč):** Srovnávač pevného internetu a TV podle ulice a čísla popisného s odměnou **až 625 Kč** za zřízení připojení.
+- **[ÚVTnet.cz](/nabidky/uvtnet) (cashback 500 Kč):** Český poskytovatel optického a bezdrátového internetu s odměnou **500 Kč** do peněženky ZISKLY.
+- **[PODA.cz](/nabidky/poda) (cashback až 350 Kč):** Operátor optického internetu a digitální TV; za schválenou poptávku získáte **cashback až 350 Kč**.
+- **[Srovnejto.cz](/nabidky/srovnejto) (cashback až 100 Kč) & [Kalkulátor.cz](/nabidky/kalkulator) (cashback až 67 Kč):** Rychlé porovnání mobilních tarifů i energií na jednom místě. Další tipy k zimním fixacím shrnuje článek [Konec roku 2026 ve financích: Daňová úspora na DIP, bonusy a energie](/blog/konec-roku-2026-danova-uspora-dip-bonusy-a-energie-cashback).
+- **[Ušetřeno.cz](/nabidky/usetreno) (cashback až 15 % nebo až 70 Kč):** Kromě tarifů se hodí i před zimní cestou za hranice — na cestovní pojištění zde do **30. 12. 2026** platí kód **\`TOP5\` (-5 %)**.
+
+---
+
+## 2. Televize přes internet a streaming 2027 (i jako dárek do 24. 12.)
+
+Platíte přes tisíc korun měsíčně za kabelovku nebo satelit, na kterém stejně sledujete pět programů? Přechod na **internetovou televizi (IPTV) a streamovací platformy** snižuje měsíční náklady často na polovinu a nevyžaduje dlouhodobý závazek. Zároveň jde o rychlý **vánoční dárek na poslední chvíli** s aktivací online bez čekání na kurýra.
+
+### Cashback na streamovací a TV platformy přes ZISKLY
+- **[CANAL+ CZ](/nabidky/canalplus) (cashback 150 Kč):** Ideální volba pro fanoušky fotbalové Premier League, tenisu WTA i filmů z produkce CANAL+ a Apple TV+. Po aktivaci získáte **150 Kč cashback**.
+- **[SkyShowtime](/nabidky/skyshowtime) (cashback až 90 Kč):** Filmy ze studií Universal a Paramount i seriály typu *Yellowstone*. Do **31. 12. 2026** začíná předplatné od **199 Kč měsíčně** a ZISKLY přidá **cashback až 90 Kč**.
+- **[Lepší.TV](/nabidky/lepsi-tv) (cashback z objednávky):** Česká internetová TV se zpětným zhlédnutím až 100 dní, nahráváním a jednoduchým ovládáním vhodným i pro rodiče a prarodiče.
+
+### Dárková TV karta pod stromeček bez čekání na poštu
+Hledáte-li televizní dárek pro rodiče či sportovní nadšence ještě do **24. prosince 2026**, mrkněte na **[Telly (DIGI TV)](/nabidky/telly)**. Do Štědrého dne nabízí **dárkovou TV kartu**, kterou vytisknete nebo pošlete elektronicky, a balíčky pro až šest obrazovek začínají do **31. 12. 2026** od **249 Kč měsíčně** *(u Telly jde o přímou vánoční nabídku bez peněžní vratky)*.
+
+### Jak zkrotit „únavu z předplatných“ v roce 2027?
+Místo placení čtyř služeb najednou využijte **rotaci předplatného**: přes svátky a leden sledujte například SkyShowtime nebo Disney+ od Vodafone, v únoru přepněte na CANAL+ CZ a ostatní služby jedním klikem pozastavte. Ročně tak ušetříte **3 000 až 5 000 Kč**. Další tipy na okamžité elektronické dárky najdete v průvodci [Digitální vánoční dárky a dárky na poslední chvíli 2026](/blog/digitalni-vanocni-darky-a-darky-na-posledni-chvili-2026).
+
+---
+
+## 3. Chytrá televize, telefon a domácí síť: Vánoční slevy + cashback
+
+Nový tarif nebo 4K streaming vyniknou naplno až na kvalitním hardwaru. Pokud plánujete pod stromeček nebo po svátcích nový telefon či televizor, zkombinujte prosincové slevy s 50/50 cashbackem:
+
+- **[LG.cz](/nabidky/lg-cz) (cashback 1,65 %):** Do **31. 12. 2026** běží **vánoční slevy LG až 40 %** na vybrané modely OLED/QNED TV a soundbarů. Při nákupu 2 produktů navíc získáte 15% slevu a u 3 produktů 20% slevu + dopravu zdarma.
+- **[Samsung.cz](/nabidky/samsung) (cashback až 0,8 %):** Akce *Vánoce se Samsungem* nabízí do **24. 12. 2026** slevy až **30 %** a dvojnásobné Rewards body; do **31. 1. 2027** pak platí *Akční dvojka* (30 % sleva na levnější ze dvou produktů) a výkup Trade-In.
+- **[Huawei.cz](/nabidky/huawei) (cashback až 4 %):** Do **27. 12. 2026** probíhají *Vánoční nabídky Huawei* na hodinky, sluchátka a tablety.
+- **[iPhoneMarket.cz](/nabidky/iphonemarket) (kód \`SLEVA400\` + cashback 2 %):** Na zánovní iPhone s diagnostikou uplatníte do **31. 12. 2026** kód **\`SLEVA400\`** (-400 Kč nad 2 000 Kč). Nové modely Apple pořídíte u **[iStyle.cz](/nabidky/istyle)** (**cashback až 3,2 %** s výkupem na protiúčet).
+
+Další tipy na techniku i lednové akce najdete v článcích [Povánoční a zimní výprodeje 2026/2027](/blog/povanocni-a-zimni-vyprodeje-2026-cashback-navod) a [Apple a elektronika pod stromeček 2026](/blog/apple-a-elektronika-pod-stromecek-2026-cashback).
+
+---
+
+## 4. Cestovní eSIM a bezpečí na Wi-Fi při zimních cestách (Cashback až 20 %)
+
+Vyrážíte na Silvestra nebo v lednu mimo EU (Švýcarsko, Velká Británie, Egypt, Turecko či USA)? Klasický roaming mimo EU zvedne účet o tisíce korun týdně. Řešením je **cestovní eSIM** přes QR kód, zatímco česká SIM zůstává aktivní pro hovory a bankovní SMS:
+
+- **[eSIMania](/nabidky/esimania) (cashback 5,25 %):** Datové eSIM pro více než **200 zemí světa** (platí do **31. 12. 2026**).
+- **[ByteSIM](/nabidky/bytesim) (cashback 4 %):** Do **31. 12. 2026** běží *Winter Sale* se slevou až **5 %** na data + **4% cashback**.
+- **[Nomad eSIM](/nabidky/nomad-esim) (cashback až 4 %):** Flexibilní datové balíčky ve více než **200 destinacích** (do **28. 2. 2027**).
+- **[NordVPN](/nabidky/nordvpn) (cashback 20 %) & [NordPass](/nabidky/nordpass) (cashback 15 %):** Na hotelových Wi-Fi chraňte připojení přes VPN a hesla k předplatným v šifrovaném správci.
+
+Pro platby v cizích měnách bez kurzových přirážek využijte kartu **[Revolut](/nabidky/revolut)** — noví uživatelé přes ZISKLY navíc po splnění podmínek získají **odměnu 500 Kč**.
+
+---
+
+## 5. Jak pokrýt roční účty za internet a streaming z bankovních bonusů
+
+Nechcete, aby roční předplatné či telefon ukrojily z vánočních úspor? Využijte **přímé uvítací bonusy českých bank** za účet zdarma (nejde o e-shopový cashback, ale o přímou odměnu banky novým klientům):
+
+1. **[Raiffeisenbank Chytrý účet](/nabidky/raiffeisenbank) (kód \`lWcT2P\`):** Banka vyplácí **až 3 000 Kč přímo na účet** za placení kartou (vedení za 0 Kč, založení přes BankID).
+2. **[mBank mKonto](/nabidky/mbank) (kód \`adamm1863\`):** Získáte **1 000 Kč** (100 Kč zpět za prvních 10 běžných plateb kartou).
+
+Celkem tak získáte **až 4 000 Kč z bankovních bonusů**, což pokryje celý rok internetu nebo streamování. Podrobný postup popisuje článek [Vánoce bez dluhů 2026: Jak zaplatit dárky z bankovních bonusů](/blog/jak-zaplatit-vanoce-z-bankovnich-bonusu-bez-dluhu-2026).
+
+---
+
+## 6. Pět pravidel, aby se cashback za tarif a internet spolehlivě připsal
+
+Princip modelu vysvětluje stránka [Jak funguje 50/50 cashback](/jak-funguje-cashback). U telekomunikačních služeb si ohlídejte těchto pět bodů:
+
+1. **Začínejte proklikem ze ZISKLY:** Přihlaste se a proklikněte těsně před vyplněním objednávky.
+2. **Objednávejte v prohlížeči:** U Vodafone.cz nepoužívejte aplikaci Můj Vodafone, ale web.
+3. **Vypněte AdBlock a povolte cookies:** Blokátory reklam zablokují měřicí cookie partnera.
+4. **Hlídejte si kódy ze sekce [Akce a slevové kódy](/akce-a-kupony):** Cizí kupóny mohou cashback zrušit.
+5. **Počítejte se schvalovací lhůtou:** Odměna se schvaluje po reálné aktivaci služby a uplynutí zákonné lhůty (14–60 dnů).
+
+---
+
+## Často kladené otázky
+
+### Jak získám u Vodafone.cz Disney+ na 3 měsíce zdarma i cashback až 1 000 Kč?
+Přihlaste se na ZISKLY, proklikněte se na Vodafone.cz v internetovém prohlížeči (bez AdBlocku) a objednejte novou mobilní nebo internetovou službu do 31. 12. 2026. Dárek Disney+ na 3 měsíce zdarma získáte od operátora a po aktivaci služby se vám připíše cashback až 1 000 Kč.
+
+### Kdy se připíše cashback za pevný internet nebo mobilní tarif?
+Hned po odeslání objednávky se transakce zaznamená jako čekající. Ke schválení dojde poté, co operátor službu aktivuje a uplyne zákonná lhůta pro odstoupení od smlouvy (zpravidla 30 až 60 dní).
+
+### Mohu při změně operátora v roce 2027 zůstat u svého stávajícího čísla?
+Ano. Přenos čísla je ze zákona zdarma a probíhá během několika pracovních dnů pomocí tzv. OKU kódu ze smlouvy nebo klientské zóny stávajícího operátora.
+
+### Co darovat pod stromeček na poslední chvíli, když už nestíhají kurýři?
+Rychlou volbou je online předplatné SkyShowtime (od 199 Kč/měs. s cashbackem až 90 Kč), CANAL+ CZ (cashback 150 Kč), Lepší.TV, nebo licence NordVPN (cashback 20 %) a NordPass (cashback 15 %).
+
+Pro milovníky klasických kanálů lze do 24. 12. 2026 využít také dárkovou TV kartu Telly bez peněžní vratky.
+
+### Jaký je rozdíl mezi cestovní eSIM a klasickým roamingem?
+V EU datujete za domácí ceny, ale mimo EU stojí roaming i stovky korun za pár desítek megabajtů. Cestovní eSIM od eSIMania (5,25 % cashback), ByteSIM (4 % cashback) nebo Nomad eSIM (až 4 % cashback) nahrajete přes QR kód za zlomek ceny.
+
+### Lze zkombinovat slevový kód a cashback při nákupu telefonu?
+Ano, pokud jde o kód ze ZISKLY — například na iPhoneMarket.cz uplatníte do 31. 12. 2026 kód SLEVA400 (-400 Kč nad 2 000 Kč) a zároveň získáte 2 % cashback.`,
+  },
 ];
