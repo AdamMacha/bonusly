@@ -4228,4 +4228,169 @@ V EU datujete za domácí ceny, ale mimo EU stojí roaming i stovky korun za pá
 ### Lze zkombinovat slevový kód a cashback při nákupu telefonu?
 Ano, pokud jde o kód ze ZISKLY — například na iPhoneMarket.cz uplatníte do 31. 12. 2026 kód SLEVA400 (-400 Kč nad 2 000 Kč) a zároveň získáte 2 % cashback.`,
   },
+  {
+    slug: "vanocni-darkove-poukazy-a-zazitky-2026-cashback",
+    title:
+      "Vánoční dárkové poukazy a zážitky do e-mailu 2026: Jak vyřešit dárek za 2 minuty s cashbackem až 35 %",
+    seoTitle: "Dárkové poukazy & zážitky 2026: Cashback až 35 %",
+    seoDescription:
+      "Nestíháte doručení do Štědrého dne? Přehled vánočních dárkových poukazů a zážitků e-mailem (2026) se slevami až 30 % a cashbackem až 35 % na ZISKLY.",
+    excerpt:
+      "Je 22. prosince a kurýři už dárky do Štědrého dne nestihnou? Elektronický dárkový poukaz nebo zážitek vyřešíte za dvě minuty z domova — a obdarovaný si vybere přesně to, co chce. Přinášíme přehled e-voucherů do e-mailu, kde v prosinci 2026 získáte až 35 % cashback.",
+    featuredImage: "/blog/vanocni-darkove-poukazy-a-zazitky-2026-cashback.jpg",
+    categorySlug: "zvirata-a-darky",
+    authorSlug: "adam-macha",
+    offerSlug: "firmanazazitky",
+    featured: true,
+    draft: false,
+    publishedAt: "2026-12-22T09:00:00Z",
+    keywords: [
+      "vánoční dárkové poukazy do emailu",
+      "dárkový poukaz na poslední chvíli 2026",
+      "zážitkové dárky s cashbackem",
+      "vánoční vouchery e-mailem cashback",
+      "firmanazazitky sleva cashback",
+      "jak vyřešit vánoční dárek za 2 minuty",
+      "dárkový poukaz pod stromeček 2026",
+    ],
+    content: `Zbývají poslední desítky hodin do Štědrého večera a dopravci už většinu balíků do 24. prosince nedoručí. Místo stresujícího objíždění přeplněných obchodních center existuje mnohem chytřejší cesta: **vánoční dárkové poukazy v PDF a zážitkové vouchery doručené do e-mailu během pár minut**.
+
+Dobře zvolený poukaz na zážitek, výběrovou kávu, knihy, luxusní prádlo, fototechniku nebo jazykový kurz dává obdarovanému svobodu výběru — a často ho využije v [povánočních výprodejích 2026/2027](/blog/povanocni-a-zimni-vyprodeje-2026-cashback-navod) za výrazně nižší ceny. Když nakoupíte přes **ZISKLY**, vrátí se vám díky **50/50 cashbacku** zpět **2,1 až 35 % z ceny poukazu**.
+
+Pokud hledáte i audioknihy či software, navazuje tento průvodce na článek [Digitální vánoční dárky a dárky na poslední chvíli 2026](/blog/digitalni-vanocni-darky-a-darky-na-posledni-chvili-2026). Zde se zaměříme čistě na **e-poukazy, zážitky a chytré vouchery do obálky**.
+
+---
+
+## Rozpočet na vánoční poukazy v Kč: Kolik ušetříte přes ZISKLY?
+
+Podívejte se na modelový vánoční seznam pěti dárkových poukazů pro celou rodinu pořízených online těsně před svátky:
+
+| Pro koho / kategorie | Konkrétní poukaz přes ZISKLY | Cena poukazu | Sleva / promo akce | 50/50 Cashback zpět |
+| :--- | :--- | :--- | :--- | :--- |
+| **Partner / zážitek v ČR** | [FirmaNaZážitky.cz](/nabidky/firmanazazitky) (e-poukaz ihned) | 3 500 Kč | Vánoční akce na poslední chvíli | **87 Kč** (2,5 %) |
+| **Pro ni (luxusní prádlo)** | [OxalisDessous.cz](/nabidky/oxalisdessous) (PDF voucher) | 2 500 Kč | Okamžité doručení e-mailem | **125 Kč** (5 %) |
+| **Pro něj (kosmetika / káva)** | [Angry Beards](/nabidky/angry-beards) nebo [Kafista.cz](/nabidky/kafista) | 1 500 Kč | Voucher v PDF do minuty | **52–63 Kč** (3,5–4,2 %) |
+| **Rodina s dětmi (vstupenky)** | [vstupenky.MuseumofBricks.cz](/nabidky/vstupenky-museumofbricks) | 1 200 Kč | Kód \`PARTNER30\` (**-30 %**, ušetříte 360 Kč) | **101 Kč** (12 % z 840 Kč) |
+| **Cestovatel (zážitek v cizině)** | [KKday.com](/nabidky/kkday) nebo [GetYourGuide](/nabidky/getyourguide) | 3 000 Kč | Aktivity po celém světě | **84–1 050 Kč** (2,8 až 35 %) |
+| **Celkový nákup poukazů** | **5 elektronických dárků za 10 minut** | **11 700 Kč** | **360 Kč okamžitá sleva** | **449–1 426 Kč zpět** |
+
+> **Spočítejte si vlastní vratku:** Přesnou úsporu pro svůj seznam dárků si ověříte v naší [Kalkulačce bonusů a cashbacku](/kalkulacka-bonusu).
+
+---
+
+## 1. Zážitkové poukazy a vstupenky do e-mailu (Cashback 1,75 až 35 %)
+
+Zážitky nezabírají místo ve skříni, nepodléhají konfekčním velikostem a zůstávají jako vzpomínka na celý rok 2027. Většina zážitkových portálů vystavuje **PDF voucher automaticky ihned po platbě kartou**.
+
+### FirmaNaZážitky.cz — e-poukaz do minuty (2,5 % cashback)
+Na **[FirmaNaZážitky.cz](/nabidky/firmanazazitky)** běží až do **26. prosince 2026** sekce *Dárky na poslední chvíli* a *Vánoční dárky*. Vybírat můžete od degustační večeře pro dva přes wellness pobyty až po jízdu v rallye speciálu. Obdarovaný má dostatek času na rezervaci termínu a vy získáte **2,5 % cashback**.
+
+### KKday.com (cashback až 35 %) & GetYourGuide (cashback 2,8 %)
+Vyráží někdo z rodiny v roce 2027 do zahraničí?
+- **[KKday.com](/nabidky/kkday)** nabízí místní aktivity, městské pasy a jednodenní výlety po Asii, Evropě i Americe s **cashbackem až 35 %** (platí do **31. 12. 2026**).
+- **[GetYourGuide](/nabidky/getyourguide)** je ideální na vstupenky bez front (památky, plavby, muzea) s **cashbackem 2,8 %** a bezplatným stornem u většiny termínů.
+
+### vstupenky.MuseumofBricks.cz — sleva 30 % + 12 % cashback
+Pro rodiny s dětmi a fanoušky stavebnic LEGO je hitem **[vstupenky.MuseumofBricks.cz](/nabidky/vstupenky-museumofbricks)**. Při nákupu online zadáte kód **\`PARTNER30\`** (sleva **30 %** platná do **31. 1. 2027**) a ze zaplacené částky získáte ještě **12 % cashback**. E-vstupenky dorazí ihned a využijete je mezi svátky i o jarních prázdninách.
+
+### Excursia.cz — poznávací zájezdy a lyžování v exotice (1,75 % cashback)
+Pro větší cestovatelský sen na rok 2027 mrkněte na **[Excursia.cz](/nabidky/excursia)** (**cashback 1,75 %**). Do **31. 12. 2026** běží vánoční nabídka *Darujte nezapomenutelný zážitek*. Další tipy najdete v článku [Jak ušetřit na vánoční dovolené a horách 2026](/blog/jak-usetrit-na-vanocni-dovolene-a-horach-2026-cashback).
+
+---
+
+## 2. Dárkové poukazy do českých e-shopů v PDF (Cashback 2,1 až 5,25 %)
+
+Pokud přesně znáte vkus partnera či kamaráda, vyberte si specializovaný český e-shop, který posílá **elektronické vouchery do e-mailu**:
+
+- **[Angry Beards](/nabidky/angry-beards) (cashback až 3,5 %):** Pánská kosmetika na vousy, vlasy i tělo má do **26. 12. 2026** připravený *Dárkový poukaz — dárek vyřešený do minuty*.
+- **[OxalisDessous.cz](/nabidky/oxalisdessous) (cashback 5 %):** Luxusní francouzské spodní prádlo včetně značky Chantelle. *Dárkový voucher* přijde obratem e-mailem a vyhnete se trefování velikosti.
+- **[NanoShop.cz](/nabidky/nanoshop) (cashback 5,25 %):** Funkční nanooblečení (se slevami až 30 % do **31. 12. 2026**) a doplňky ALIVE. *Dárkové poukazy* v PDF obdržíte ihned e-mailem.
+- **[Kafista.cz](/nabidky/kafista) (cashback až 4,2 %):** Pro milovníky výběrové kávy nabízí *Dárkové vouchery pro všechny kávoholiky!* v PDF na e-mail (do **31. 12. 2026**).
+- **[vinisto.cz](/nabidky/vinisto) (cashback 3 %):** Najdete zde *Dárkové poukazy na vína, destiláty, potraviny i krásu*. Na silvestrovský nákup platí i kódy **\`alkohol\` (-5 % na destiláty)** a **\`VILMONT5\` (-5 % na šampaňské De Vilmont)**.
+- **[FotoŠkoda.cz](/nabidky/fotoskoda) (cashback až 4 %):** *Dárkový voucher od Fotoškoda* přistane ihned po uhrazení v e-mailu a platí na fototechniku i kurzy (na vybrané sestavy Canon/Sony platí kódy **\`RF7500\`** a **\`SA5L\`**).
+- **[Comfor.cz](/nabidky/comfor) (cashback až 2,1 %):** IT a herní příslušenství — do **24. 12. 2026** nabízí dárkové poukazy pro studenty i hráče.
+
+---
+
+## 3. Knihy, kurzy, cestopisy a autoškola pod stromeček (Cashback 3,25 až 5 %)
+
+Skvělým dárkem na poslední chvíli jsou také knihy, jazyky a dovednosti do roku **2027**:
+
+1. **[Palmknihy.cz](/nabidky/palmknihy) (cashback 3,5 %):** Kromě *Dárkového poukazu na poslední chvíli* platí do **24. 12. 2026** sleva **33 % na e-knihy** a pro členy Klubu Palmknihy do **31. 12. 2026** kód **\`KLUBDIGI10\` (-10 % na digitální produkci)**.
+2. **[Svojtka.cz](/nabidky/svojtka) (cashback 3,5 %):** Dětské leporela a encyklopedie — nakladatelství nabízí *Dárkový poukaz na nákup* na e-shopu i v prodejně (do **31. 12. 2026**).
+3. **[Lonelyplanet.cz](/nabidky/lonelyplanet) (cashback 3,5 %):** *Dárkový poukaz na průvodce a cestopisy* pro všechny cestovatele plánující rok 2027.
+4. **[British Council](/nabidky/british-council) (cashback 3,25 %):** Do **31. 12. 2026** běží **slevy až 10 % na výukové balíčky** angličtiny + cashback **3,25 %**.
+5. **[Nobé.cz](/nabidky/nobe) (cashback až 3,5 %):** Praktický dárek pro teenagery a mladé dospělé: *Darujte pod stromeček poukaz na autoškolu* (do **31. 12. 2026**).
+
+---
+
+## 4. Cestovní pobyty i televizní zábava bez kurýra
+
+Darujete-li konkrétní víkendový pobyt nebo TV balíček, vyřídíte je online stejně rychle jako poukaz:
+
+- **[Radisson Hotels](/nabidky/radisson-hotels) (cashback 2,8 %):** Při rezervaci víkendového pobytu předem s kódem **\`PREPAID\`** (do **31. 12. 2026**) ušetříte **až 25 %** a získáte **2,8 % cashback**.
+- **[Telly (DIGI TV)](/nabidky/telly):** Pro rodiče nebo sportovní fanoušky nabízí Telly do **24. 12. 2026** *dárkovou TV kartu* a balíčky pro šest obrazovek od **249 Kč měsíčně** *(přímá vánoční nabídka bez peněžní vratky)*.
+
+---
+
+## Pozor na výjimku: Kdy poukaz cashback nepřinese?
+
+Na **ZISKLY** hrajeme fér, proto si pohlídejte jedno důležité pravidlo: **u velkých multi-brandových portálů bývají samotné dárkové poukazy z cashbacku vyřazeny**, protože provize vzniká až při nákupu zboží.
+
+Například na **[Vivantis.cz](/nabidky/vivantis)** je v podmínkách uvedena výluka na dárkové poukazy — pokud si tam ale pořídíte přímo parfém, kosmetiku či šperk s kódem **\`10VIVA\` (-10 %)**, získáte plný **cashback až 5,5 %**. Naopak u specializovaných partnerů z oddílů 1–3 výše (FirmaNaZážitky.cz, Angry Beards, OxalisDessous.cz, Kafista.cz, FotoŠkoda.cz, Palmknihy.cz či Museum of Bricks) žádná výluka na poukazy v podmínkách není.
+
+---
+
+## Jak zabalit PDF poukaz, aby pod stromečkem zazářil
+
+1. **Vytiskněte voucher na tvrdší papír** (160–250 g/m²) a vložte jej do obálky se stuhou a ručním věnováním.
+2. **Přidejte drobnou rekvizitu:** K poukazu z Kafista.cz přibalte hořkou čokoládu, k GetYourGuide cestopis z Lonelyplanet.cz a k poukazu na autoškolu Nobé.cz klíčenku s autem.
+3. **Uveďte termín platnosti:** Napište obdarovanému do přání, do kdy poukaz uplatnit.
+
+---
+
+## Jak pokrýt vánoční poukazy až 4 000 Kč z bankovních bonusů?
+
+Nechcete ukrojit z úspor? Zkombinujte nákup poukazů s **přímými uvítacími bonusy bank** za účet zdarma (nejde o e-shopový cashback, ale o přímou odměnu banky novým klientům):
+
+- **[Raiffeisenbank Chytrý účet](/nabidky/raiffeisenbank) (kód \`lWcT2P\`):** Online přes BankID za 0 Kč měsíčně, po splnění plateb kartou získáte **až 3 000 Kč přímo na účet**.
+- **[mBank mKonto](/nabidky/mbank) (kód \`adamm1863\`):** Za prvních 10 plateb kartou dostanete **1 000 Kč** (10 × 100 Kč).
+- **[Revolut](/nabidky/revolut):** Noví uživatelé získají přes ZISKLY po splnění podmínek **odměnu 500 Kč** — navíc se hodí pro platbu zahraničních zážitků na KKday či GetYourGuide v cizí měně bez kurzové přirážky.
+
+Více podrobností shrnuje článek [Vánoce bez dluhů 2026: Jak zaplatit dárky z bankovních bonusů](/blog/jak-zaplatit-vanoce-z-bankovnich-bonusu-bez-dluhu-2026).
+
+---
+
+## 5 pravidel, aby se cashback z poukazu vždy připsal
+
+Princip rozdělení provize vysvětluje stránka [Jak funguje 50/50 cashback](/jak-funguje-cashback). Před zaplacením dodržte těchto pět kroků:
+
+1. **Začínejte proklikem ze ZISKLY** těsně před vložením poukazu do košíku.
+2. **Vypněte AdBlock a povolte cookies**, aby se měřicí cookie nezablokovala.
+3. **Nakupujte v prohlížeči**, nikoliv v mobilní aplikaci obchodu.
+4. **Používejte jen kódy ze sekce [Akce a slevové kódy](/akce-a-kupony)** — cizí kupóny mohou odměnu zrušit.
+5. **Počítejte se lhůtou schválení** (obvykle 14–60 dnů po zaplacení a uplynutí zákonné lhůty).
+
+---
+
+## Často kladené otázky
+
+### Stihne mi elektronický dárkový poukaz přijít do Štědrého dne?
+Ano. Většina e-shopů a zážitkových portálů (například FirmaNaZážitky.cz, Angry Beards, OxalisDessous.cz, Kafista.cz, FotoŠkoda.cz, Palmknihy.cz, NanoShop.cz nebo vstupenky.MuseumofBricks.cz) generuje PDF voucher automaticky ihned po online platbě kartou. E-mail máte ve schránce během pár minut i 23. nebo 24. prosince.
+
+### Dostanu cashback při nákupu dárkového poukazu vždy?
+Ne u každého e-shopu stejně. U specializovaných značek a zážitků (FirmaNaZážitky.cz 2,5 %, KKday až 35 %, GetYourGuide 2,8 %, Angry Beards až 3,5 %, OxalisDessous.cz 5 %, Kafista.cz až 4,2 %) v podmínkách výluka na poukazy není. Velká tržiště jako Vivantis.cz však nákup samotných poukazů z cashbacku v podmínkách vyřazují. Vždy proto zkontrolujte detaily konkrétní nabídky na ZISKLY.
+
+### Jaký je nejlepší zážitkový dárek pro rodinu s dětmi na poslední chvíli?
+Skvěle funguje vstupenka do muzea stavebnic LEGO přes vstupenky.MuseumofBricks.cz, kde s kódem PARTNER30 ušetříte 30 % z ceny a získáte 12 % cashback, nebo rodinný výlet či vstupenka na atrakce přes GetYourGuide (2,8 % cashback) a FirmaNaZážitky.cz (2,5 % cashback).
+
+### Jakou kartou platit zahraniční zážitky na KKday nebo GetYourGuide?
+Při platbě v eurech nebo dolarech ušetříte 2 až 4 % na kurzu, když zaplatíte kartou Revolut místo běžné české banky. Noví uživatelé přes ZISKLY navíc u Revolutu získají po splnění podmínek odměnu 500 Kč.
+
+### Mohu dárkový poukaz zkombinovat se slevovým kódem?
+Záleží na obchodě. Na vstupenky.MuseumofBricks.cz platí kód PARTNER30 (-30 %) i na okamžité e-vstupenky a na Palmknihy.cz lze v Klubu využít kód KLUBDIGI10 (-10 % na digitální produkci). U jiných e-shopů se procentní slevový kód uplatní až při směně poukazu za zboží v lednových výprodejích.
+
+### Kdy se odměna za nákup poukazu připíše do profilu?
+Zaznamenání transakce u partnera trvá minuty až 48 hodin. Pokud jste vypli AdBlock, povolili cookies a objednávku dokončili v okně otevřeném proklikem ze ZISKLY, odměna se zobrazí jako čekající a schválí se po uplynutí lhůty partnera.`,
+  },
 ];
