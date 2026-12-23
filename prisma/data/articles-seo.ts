@@ -4393,4 +4393,178 @@ Záleží na obchodě. Na vstupenky.MuseumofBricks.cz platí kód PARTNER30 (-30
 ### Kdy se odměna za nákup poukazu připíše do profilu?
 Zaznamenání transakce u partnera trvá minuty až 48 hodin. Pokud jste vypli AdBlock, povolili cookies a objednávku dokončili v okně otevřeném proklikem ze ZISKLY, odměna se zobrazí jako čekající a schválí se po uplynutí lhůty partnera.`,
   },
+  {
+    slug: "silvestr-2026-a-novy-rok-2027-oslavy-pobyt-cashback",
+    title:
+      "Silvestr 2026 a Nový rok 2027: Jak ušetřit na pohoštění, bublinkách, párty i pobytu s cashbackem až 32 %",
+    seoTitle: "Silvestr 2026: Slevy až 55 % + cashback na oslavy",
+    seoDescription:
+      "Plánujete Silvestr 2026? Ušetřete na šampaňském, pohoštění, deskovkách, cestovním pojištění i klidu pro mazlíčky díky slevám až 55 % a cashbacku na ZISKLY.",
+    excerpt:
+      "Mezi Štědrým dnem a Silvestrem utratí české domácnosti další tisíce korun za přípitky, chlebíčky, párty výzdobu, výlety na hory nebo klidný večer pro psy a kočky. Přinášíme praktický přehled ověřených akcí pro konec roku 2026, kde zkombinujete slevy až 55 % s 50/50 cashbackem.",
+    featuredImage: "/blog/silvestr-2026-a-novy-rok-2027-oslavy-pobyt-cashback.jpg",
+    categorySlug: "nakupy-a-volny-cas",
+    authorSlug: "adam-macha",
+    offerSlug: "vinisto",
+    featured: true,
+    draft: false,
+    publishedAt: "2026-12-23T09:00:00Z",
+    keywords: [
+      "silvestr 2026 slevy a cashback",
+      "jak ušetřit na silvestra 2026",
+      "silvestrovské pohoštění a šampaňské sleva",
+      "silvestr na horách cestovní pojištění",
+      "silvestr bez stresu pro psy sleva",
+      "nový rok 2027 wellness a pobyty",
+      "ziskly cashback",
+    ],
+    content: `Jakmile opadne předvánoční shon, přichází druhá vlna prosincových výdajů: **Silvestr 2026 a přivítání roku 2027**. Ať už chystáte domácí oslavu s přáteli, silvestrovskou chatu na horách, nebo klidný večer s rodinou a domácími mazlíčky, účet za bublinky, delikatesy, hry, ubytování a zimní pojištění se snadno vyšplhá na **5 000 až 15 000 Kč**.
+
+Dobrá zpráva je, že právě v týdnu od 23. do 31. prosince běží u partnerů na **ZISKLY** speciální silvestrovské akce — od výprodejů sektů a prosecca až o **55 %** přes slevové kódy na wellness a deskovky až po **50/50 cashback**, kdy vám polovinu partnerské provize vracíme v korunách do peněženky.
+
+Níže najdete kompletní silvestrovský plán, se kterým oslavíte konec roku bez zbytečného přeplácení a bez lednové finanční kocoviny.
+
+---
+
+## Modelový rozpočet na Silvestra 2026: Kolik vrátí ZISKLY v Kč?
+
+Podívejte se na příklad rozpočtu pro partu 6–8 lidí nebo rodinnou oslavu, kde zkombinujete platné prosincové akce a cashback:
+
+| Položka silvestrovských oslav | Ověřený partner přes ZISKLY | Orientační útrata | Platná akce / slevový kód | 50/50 Cashback zpět |
+| :--- | :--- | :--- | :--- | :--- |
+| **Šampaňské, prosecco a vína** | [vinisto.cz](/nabidky/vinisto) | 3 200 Kč | Silvestrovské sety až -55 % + kód \`VILMONT5\` / \`alkohol\` (-5 %) | **96 Kč** (3 %) |
+| **Koktejly, rum a barmanské sklo** | [Barman.cz](/nabidky/barman-cz) nebo [1er.cz](/nabidky/1er-cz) | 2 400 Kč | Sety a prémiové lahve | **120 Kč** (až 5 %) |
+| **Delikatesy na prkénko a ořechy** | [Pravaklobasa.cz](/nabidky/pravaklobasa) + [Svět Plodů](/nabidky/svet-plodu) | 1 800 Kč | Výběrové uzeniny, sýry a ořechy | **84 Kč** (6 % / 3 %) |
+| **Výzdoba, balonky a párty hry** | [BalonkyPraha.cz](/nabidky/balonkypraha) + [TLAMA games](/nabidky/tlama-games) | 1 500 Kč | Párty sety a deskovky | **55 Kč** (až 3–4 %) |
+| **Klidný Silvestr pro psa a kočku** | [Zoohit.cz](/nabidky/zoohit) | 1 200 Kč | *Silvestr bez stresu* až **-20 %** (do 31. 12.) | **54 Kč** (4,5 %) |
+| **Novoroční wellness / únikovka** | [SkveleCesko.cz](/nabidky/skvelecesko) | 2 000 Kč | Kód \`CESKO100\` (**-100 Kč** nad 500 Kč) | **76 Kč** (4 % z 1 900 Kč) |
+| **Cestovní pojištění na hory** | [ČSOB Pojišťovna](/nabidky/csob-pojistovna) nebo [AXA Assistance](/nabidky/axa-assistance) | 1 200 Kč | Online sleva **20–50 %** na pojistné | **108–384 Kč** (9 až 32 %) |
+| **Celkový silvestrovský účet** | **Kompletní oslava a program** | **13 300 Kč** | **Stovky až tisíce Kč okamžitě dolů** | **593–869 Kč zpět** |
+
+> **Rychlý výpočet na míru:** Přesnou odměnu pro svůj vlastní seznam nákupů na Silvestra i leden si spočítáte v [Kalkulačce bonusů a cashbacku](/kalkulacka-bonusu).
+
+---
+
+## 1. Přípitek o půlnoci, koktejly a domácí bar (Cashback 2,5 až 5 %)
+
+Alkoholem a nealko nápoji na Silvestru nešetřete na kvalitě — raději nakupujte degustační sety a vícenásobné balíčky, kde cena za lahev klesá o desítky procent oproti supermarketu.
+
+### vinisto.cz — silvestrovská smršť slev až 55 % + 3 % cashback
+Na tržišti vín a destilátů **[vinisto.cz](/nabidky/vinisto)** běží do **31. prosince 2026** speciální silvestrovská kampaň s doručením od různých prodejců v jedné pojištěné zásilce:
+- **Bubliny k půlnoci a sety šumivých vín:** akce se slevou až **55 %** (například sety 3+1 prosecco zdarma nebo Magnum lahve).
+- **Koktejlové sety a ciderové balíčky:** slevy **33–38 %** na míchané drinky, piva a cidery pro celou partu.
+- **Slevové kódy k tomu:** pro šampaňské zadejte kód **\`VILMONT5\`** (sleva **5 %** na šampaňské De Vilmont do 1. 1. 2027), na všechny destiláty platí kód **\`alkohol\`** (sleva **5 %** do 31. 1. 2027) a na moravská vína kód **\`20-necas\`** (**-20 %** do 30. 1. 2027) nebo **\`DRABEK20\`** (**-20 %** do 31. 12. 2026).
+
+### Prémiové destiláty, champagne a barmanské potřeby
+Chcete namíchat hostům poctivý Gin & Tonic nebo servírovat kvalitní rum a champagne?
+- **[1er.cz (Premier Wines & Spirits)](/nabidky/1er-cz) (cashback 5 %):** Široký výběr champagne, šumivých vín, prémiových destilátů i nealkoholických sektů pro řidiče.
+- **[Barman.cz](/nabidky/barman-cz) (cashback až 5 %):** Kompletní výbava pro domácí bar — sirupy, shakery, koktejlové sklo i prémiové lahve.
+- **[Bottlesandstories.cz](/nabidky/bottlesandstories) (cashback 2,5 %):** Průběžně nabízí akci **1+1 na vybrané prémiové nápoje**, což u silvestrovských zásob výrazně srazí cenu za lahev.
+- **[Warehouse1.cz](/nabidky/warehouse1) (cashback 2,5 %):** Specialista na rumy, whisky, giny a přírodní vína.
+
+Další tipy na kávu, čaje a gurmánské koše shrnuje článek [Jedlé vánoční dárky, delikatesy, káva a víno 2026](/blog/jedle-vanocni-darky-delikatesy-kava-vino-2026-cashback).
+
+---
+
+## 2. Silvestrovské pohoštění, delikatesy a rozvoz bez vaření (Cashback až 10 %)
+
+Místo hodin strávených mazáním jednohubek skvěle fungují **degustační prkénka** (sýry, uzeniny, ořechy, hrozny) a chytré občerstvení, které na stůl vyskládáte za deset minut.
+
+- **[Pravaklobasa.cz](/nabidky/pravaklobasa) (cashback 6 %):** Kvalitní klobásy, šunky, pršuty, paštiky a vyzrálé sýry z Čech i světa — základ poctivého silvestrovského prkénka.
+- **[Svět Plodů](/nabidky/svet-plodu) (cashback 3 %):** Čerstvé pražené ořechy, semínka a lyofilizované ovoce jako zdravější zobání k vínu.
+- **[Hot-chip.cz](/nabidky/hot-chip) (cashback 10 %):** Pálivé chilli snacky a párty výzvy pro odvážné hosty s vysokým cashbackem **10 %**.
+- **[Wolt](/nabidky/wolt-com-cs-cze) (cashback 100 Kč + kód \`TDWOLTCZE26H2\`):** Pokud se vám na Silvestra nebo 1. ledna nechce vařit ani chodit nakupovat, noví uživatelé Woltu získají při první objednávce nad 250 Kč (restaurace i potraviny z Wolt Marketu) **cashback 100 Kč** a promo kód **\`TDWOLTCZE26H2\`**.
+
+---
+
+## 3. Párty výzdoba, deskové hry a zvuk na večer (Cashback až 4 %)
+
+Dobrou náladu nedělá drahá pyrotechnika, ale skvělá společnost, hudba a rychlé párty hry, které rozesmějí celou místnost.
+
+1. **[BalonkyPraha.cz](/nabidky/balonkypraha) (cashback až 3 %):** Číselné fóliové balonky, konfety, girlandy a dekorace na oslavu přelomu roku.
+2. **[TLAMA games](/nabidky/tlama-games) (cashback až 4 %):** Přes 5 000 deskových a párty her pro větší skupiny i rodinu. Další herní tipy najdete v článku [Knihy, deskové hry, puzzle a kreativní dárky 2026](/blog/knihy-deskovky-puzzle-kreativni-darky-2026-cashback).
+3. **[JBL.cz](/nabidky/jbl) (cashback 2,4 % + kód \`if2w4t\`):** Jedete na chatu a potřebujete pořádný přenosný reproduktor? S kódem **\`if2w4t\`** ušetříte **15 %** na všechen nezlevněný sortiment (platí až do 31. 1. 2027) a získáte **2,4 % cashback**.
+
+---
+
+## 4. Silvestr bez stresu pro psy a kočky: Sleva až 20 % + 4,5 % cashback
+
+Pro majitele mazlíčků bývá silvestrovská noc nejnáročnější nocí v roce. Petardy dokážou zvířata silně vystresovat — a právě teď je nejvyšší čas připravit domácí útočiště.
+
+Na **[Zoohit.cz](/nabidky/zoohit)** běží až do **31. prosince 2026** speciální kampaň ***Silvestr bez stresu se slevou až 20 %*** (doprava zdarma od 799 Kč) a přes ZISKLY k tomu dostanete **4,5 % cashback**. Vyplatí se pořídit zejména:
+- **Zklidňující pamlsky, difuzéry a kapky** na přírodní bázi před začátkem ohňostrojů.
+- **Lízací podložky a plnicí hračky**, které psa či kočku zabaví a odvedou pozornost od hluku zvenčí.
+- **Kryté pelíšky** pro vytvoření klidného úkrytu v nejtišší místnosti bytu.
+
+Pro celoroční ochranu mazlíčka mrkněte také na recenzi [PetExpert pojištění psa a kočky](/blog/petexpert-pojisteni-psa-a-kocky-recenze-2026).
+
+---
+
+## 5. Silvestr na horách, novoroční wellness a cestovní pojištění (Cashback až 32 %)
+
+Trávíte přelom roku v Alpách, v Krkonoších, nebo plánujete 1.–3. ledna novoroční wellness? Nepodceňujte **cestovní pojištění na zimní sporty** ani včasnou rezervaci pobytu:
+
+- **[ČSOB Pojišťovna](/nabidky/csob-pojistovna) (cashback až 32 %):** Při online sjednání cestovního pojištění do **31. 12. 2026** získáte **20 % online slevu**. *(Pozor: pojistku sjednejte v online webové kalkulačce po prokliku ze ZISKLY, nikoliv v mobilní aplikaci.)*
+- **[AXA Assistance](/nabidky/axa-assistance) (cashback 9 %):** Automatická **50 % online sleva** na cestovní pojištění po Evropě i světě a **10 % sleva** na autoasistenci.
+- **[Radisson Hotels](/nabidky/radisson-hotels) (cashback 2,8 % + kód \`PREPAID\`):** Kód **\`PREPAID\`** do **31. 12. 2026** snižuje cenu včasné rezervace hotelu až o **25 %**.
+- **[SkveleCesko.cz](/nabidky/skvelecesko) (cashback 4 % + kód \`CESKO100\`):** Přes 4 000 zážitků v ČR (wellness, sauny, únikovky, bowling) — kód **\`CESKO100\`** odečte **100 Kč** nad 500 Kč (do 31. 12. 2026).
+- **[Nev-dama.cz](/nabidky/nev-dama) (cashback 2 %):** Lyžařské pobyty v Alpách se skipasem v ceně pro leden až březen 2027.
+
+Podrobný návod na zimní cesty shrnuje článek [Jak ušetřit na vánoční dovolené a horách 2026](/blog/jak-usetrit-na-vanocni-dovolene-a-horach-2026-cashback).
+
+---
+
+## 6. Ráno 1. ledna 2027: Hydratace, hořčík a regenerace
+
+První den roku 2027 zvládnete mnohem snáz s hořčíkem, vitamíny skupiny B a doplňky pro trávení:
+
+- **[Lékárna.cz](/nabidky/lekarna) (cashback až 3 %):** Do **31. 12. 2026** platí kód **\`MAGN10\`** (**-10 %** na Magne B6), kód **\`STADA15\`** (**-15 %** na vybrané doplňky stravy), akce **3 za cenu 2** na vitamíny VITAR a kód **\`DOPRAVA12\`** (doprava zdarma nad 500 Kč).
+- **[Blendea.cz](/nabidky/blendea) (cashback 2,5 % + kód \`SLEVA10\`):** Zelené superpotraviny a doplňky pro energii a trávení se slevou **10 %** na nezlevněné produkty.
+
+---
+
+## Jak zaplatit Silvestra z bankovních bonusů nebo si o svátcích přivydělat?
+
+Nechcete, aby oslavy ukrojily z vaší lednové rezervy? Využijte přímé uvítací odměny bank za bezplatné účty online (nejde o e-shopový cashback, ale o přímý bankovní bonus novým klientům):
+
+- **[Raiffeisenbank Chytrý účet](/nabidky/raiffeisenbank) (kód \`lWcT2P\`):** Založíte za 10 minut přes BankID za 0 Kč měsíčně. Po splnění běžných plateb kartou získáte **až 3 000 Kč přímo od banky na účet**.
+- **[mBank mKonto](/nabidky/mbank) (kód \`adamm1863\`):** Za prvních 10 plateb kartou obdržíte **1 000 Kč** (100 Kč za každou z prvních 10 plateb).
+- **[Revolut](/nabidky/revolut):** Noví uživatelé přes ZISKLY po splnění podmínek získají **odměnu 500 Kč** a v cizině ušetří na směně eur bez kurzové přirážky.
+
+Chcete-li si mezi svátky a v lednu rozpočet naopak aktivně navýšit, přes **[Wolt kurýr](/nabidky/wolt-kuryr)** s kódem **\`CPUCRJAA3\`** získáte **startovací bonus 4 000 Kč + 2 500 Kč ZISKLY odměnu**.
+
+---
+
+## 5 pravidel, aby se vám cashback ze silvestrovských nákupů vždy připsal
+
+Princip rozdělení provize na polovinu popisuje stránka [Jak funguje 50/50 cashback](/jak-funguje-cashback). Před každým nákupem si hlídejte těchto pět kroků:
+
+1. **Vždy začínejte proklikem ze ZISKLY** v prohlížeči těsně před vložením položek do košíku.
+2. **Vypněte AdBlock a povolte cookies** na webu e-shopu i pojišťovny.
+3. **Dokončete objednávku na webu** (nepřepínejte do mobilní aplikace obchodu či pojišťovny).
+4. **Používejte výhradně kódy ze sekce [Akce a slevové kódy](/akce-a-kupony)** — cizí kupóny mohou cashback zrušit.
+5. **Zkontrolujte podmínky konkrétní nabídky** (u ubytování se odměna schvaluje až po uskutečnění pobytu).
+
+---
+
+## Často kladené otázky
+
+### Stihne mi objednávka vína a pohoštění na Silvestra dorazit včas?
+Ano, pokud objednáte ihned po Vánocích (27.–29. prosince). Marketplace vinisto.cz doručuje vína a destiláty v jedné pojištěné zásilce obvykle do druhého pracovního dne. Na poslední chvíli 30. či 31. prosince pak pomůže rozvoz potravin z Wolt Marketu nebo restaurací přes Wolt (s kódem TDWOLTCZE26H2 a 100 Kč cashbackem pro nové uživatele).
+
+### Lze při nákupu šampaňského na vinisto.cz zkombinovat slevu a cashback?
+Ano. Na vinisto.cz se 3 % cashback přes ZISKLY počítá i na zlevněné silvestrovské sety (slevy až 55 %) a lze jej kombinovat s kódy uvedenými na ZISKLY, například VILMONT5 (-5 % na šampaňské De Vilmont do 1. 1. 2027) nebo alkohol (-5 % na destiláty do 31. 1. 2027).
+
+### Jak nejlevněji pojistit silvestrovskou cestu na hory do zahraničí?
+Nejvýhodnější je sjednat cestovní pojištění online v prohlížeči po prokliku ze ZISKLY. U AXA Assistance máte automatickou 50 % online slevu + 9 % cashback, u ČSOB Pojišťovny 20 % online slevu (do 31. 12. 2026) + až 32 % cashback. Vždy zkontrolujte krytí zimních sportů a odpovědnosti.
+
+### Jak připravit psa na silvestrovské ohňostroje a ušetřit?
+Na Zoohit.cz běží do 31. 12. 2026 akce Silvestr bez stresu se slevou až 20 % a přes ZISKLY získáte 4,5 % cashback. Doporučujeme objednat zklidňující pamlsky, difuzéry a plnicí hračky ještě před koncem prosince, aby si pes na bezpečný pelíšek zvykl dříve, než začnou první petardy.
+
+### Platí slevové kódy ze ZISKLY i v lednu 2027?
+Část prosincových kódů končí 31. 12. 2026 (například CESKO100 na SkveleCesko.cz, PREPAID u Radisson Hotels nebo MAGN10 na Lékárna.cz), ale řada výhod pokračuje i v lednu 2027 — kód if2w4t (-15 % na JBL.cz) či alkohol (-5 % na destiláty na vinisto.cz) platí do 31. 1. 2027. Další lednové slevy shrnuje článek [Povánoční a zimní výprodeje 2026/2027](/blog/povanocni-a-zimni-vyprodeje-2026-cashback-navod).
+
+### Kdy se připíše odměna za silvestrovský pobyt nebo pojištění?
+Transakce se v profilu na ZISKLY zobrazí jako čekající obvykle během hodin až 48 hodin od zaplacení. U e-shopů se schvaluje zpravidla do 14–45 dnů po doručení, zatímco u hotelů a zájezdů (Radisson Hotels, Nev-dama.cz) až po uskutečnění pobytu.`,
+  },
 ];
