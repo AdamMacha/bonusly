@@ -95,7 +95,7 @@ export default function PorovnaniIndexPage() {
             Nejlepší bankovní bonusy →
           </h2>
           <p className="mt-1 text-xs text-slate-500">
-            Raiffeisenbank až 3 000 Kč, mBank 1 000 Kč, Air Bank a Revolut 500 Kč.
+            Raiffeisenbank až 3 000 Kč, mBank spoření 4,41 % (+ až 250 Kč), Air Bank a Revolut 500 Kč.
           </p>
         </Link>
         <Link

@@ -29,10 +29,9 @@ export const metadata: Metadata = {
 };
 
 const SAVINGS_SLUGS = [
-  "mbank-sporici-ucet",
+  "mbank",
   "raiffeisenbank",
   "air-bank",
-  "mbank",
   "revolut",
 ];
 

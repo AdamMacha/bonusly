@@ -48,7 +48,6 @@ const EXPLICIT_MERCHANT_DOMAINS: Record<string, string[]> = {
   "raiffeisenbank-kreditni-karta": ["rb.cz"],
   "raiffeisenbank-podnikatelsky-ucet": ["rb.cz"],
   mbank: ["mbank.cz"],
-  "mbank-sporici-ucet": ["mbank.cz"],
   "air-bank": ["airbank.cz"],
   revolut: ["revolut.com"],
   "trading-212": ["trading212.com"],

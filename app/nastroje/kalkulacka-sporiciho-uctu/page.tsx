@@ -129,7 +129,7 @@ export default function KalkulackaSporicihoUctuPage() {
       </div>
 
       <ToolPartnerCards
-        slugs={["mbank-sporici-ucet", "raiffeisenbank", "rondainvest"]}
+        slugs={["mbank", "raiffeisenbank", "rondainvest"]}
         title="Kam uložit úspory s nejlepším úrokem a bonusem"
         subtitle="Spořicí účty zdarma, bankovní odměny za založení účtu i alternativy s vyšším zhodnocením."
         gaLocation="tool_savings_partners"

@@ -33,7 +33,7 @@ const footerLinks = {
     { href: "/nejlepsi-sporici-ucty-2026", label: "Spořicí účty 2026" },
     { href: "/investicni-bonusy-2026", label: "Investiční bonusy 2026" },
     { href: "/srovnani-rychlych-pujcek-2026", label: "Srovnání rychlých půjček 2026" },
-    { href: "/blog/mbank-mkonto-recenze-bonus-1000", label: "mBank mKonto bonus 1 000 Kč" },
+    { href: "/blog/mbank-mkonto-recenze-bonus-1000", label: "mBank mKonto + spoření 4,41 %" },
     { href: "/porovnani", label: "Srovnání nabídek" },
     { href: "/blog", label: "Blog & Magazín" },
   ],

@@ -1,6 +1,7 @@
 import { prisma } from "@/lib/db";
 import { calculateCashbackSplit } from "@/lib/cashback";
 import { sendPendingCashbackEmail } from "@/lib/email";
+import { notifyAdminTransactionEvent } from "@/lib/ntfy";
 import { evaluateUserBonusUnlocks } from "@/lib/rewards";
 import { TransactionStatus } from "@prisma/client";
 
@@ -291,7 +292,7 @@ export async function syncAffialTransactions(options?: {
             existingTx.amount === nextAmount &&
             existingTx.userId === targetUserId
           ) {
-            return { action: "skipped" as const, newlyApproved: false, targetUserId };
+            return { action: "skipped" as const, newlyApproved: false, previousStatus: oldStatus, targetUserId };
           }
 
           await tx.transaction.update({
@@ -315,7 +316,7 @@ export async function syncAffialTransactions(options?: {
             },
           });
 
-          return { action: "updated" as const, newlyApproved, targetUserId };
+          return { action: "updated" as const, newlyApproved, previousStatus: oldStatus, targetUserId };
         }
 
         await tx.transaction.create({
@@ -346,11 +347,29 @@ export async function syncAffialTransactions(options?: {
           newlyApproved = true;
         }
 
-        return { action: "created" as const, newlyApproved, targetUserId: user?.id ?? null };
+        return {
+          action: "created" as const,
+          newlyApproved,
+          previousStatus: null,
+          targetUserId: user?.id ?? null,
+        };
       });
 
       if (txResult.action === "created") {
         createdCount++;
+        await notifyAdminTransactionEvent({
+          event: "created",
+          source: "Affial",
+          status,
+          offerName: labelName,
+          grossCommission: split.grossCommission,
+          userCashback: split.userCashback,
+          platformProfit: split.platformProfit,
+          userEmail: user?.email,
+          hasAssignedUser: Boolean(txResult.targetUserId),
+          orderAmount: orderAmountCzk,
+          affiliateId,
+        });
         if (
           user?.email &&
           status === TransactionStatus.PENDING &&
@@ -364,6 +383,22 @@ export async function syncAffialTransactions(options?: {
         }
       } else if (txResult.action === "updated") {
         updatedCount++;
+        if (txResult.previousStatus && txResult.previousStatus !== status) {
+          await notifyAdminTransactionEvent({
+            event: "status_changed",
+            source: "Affial",
+            status,
+            previousStatus: txResult.previousStatus,
+            offerName: labelName,
+            grossCommission: split.grossCommission,
+            userCashback: split.userCashback,
+            platformProfit: split.platformProfit,
+            userEmail: user?.email,
+            hasAssignedUser: Boolean(txResult.targetUserId),
+            orderAmount: orderAmountCzk,
+            affiliateId,
+          });
+        }
       } else {
         skippedCount++;
       }

@@ -54,7 +54,7 @@ Nejdřív si pojďme položit na stůl konkrétní čísla. Všechny níže uved
 | Zdroj peněz přes ZISKLY | Potenciální zisk | Časová náročnost | Kdy peníze dorazí |
 | --- | --- | --- | --- |
 | [Raiffeisenbank Chytrý účet](/nabidky/raiffeisenbank) (kód \`lWcT2P\`) | **až 3 000 Kč** | ~10 minut (BankID) | Postupně po splnění plateb kartou |
-| [mBank mKonto](/nabidky/mbank) (kód \`adamm1863\`) | **1 000 Kč** | ~8 minut online | 100 Kč za prvních 10 plateb kartou |
+| [mBank mKonto + mSpořicí účet Plus](/nabidky/mbank) | **až 250 Kč + 4,41 % p.a.** | ~8 minut online | Cashback přes eHUB + spoření (do 31. 1. 2027) |
 | [Revolut + ZISKLY odměna](/nabidky/revolut) | **500 Kč** | ~10 minut v mobilu | Po 3 platbách kartou a ověření |
 | [Investown vstupní bonus](/nabidky/investown) (kód \`0G1ADBC5\`) | **500 Kč** | ~8 minut online | Po první investici od 5 000 Kč |
 | [Tipsport pozvánka](/nabidky/tipsport) (18+) | **až 1 300 Kč** | ~5 minut (BankID) | 300 Kč ihned + 1 000 Kč přes pozvánku |
@@ -73,8 +73,8 @@ Nejrychlejší a nejspolehlivější cestou k penězům na dárky jsou **uvítac
 ### 1. Raiffeisenbank Chytrý účet — až 3 000 Kč (kód \`lWcT2P\`)
 Aktuálně nejštědřejší bankovní odměna na českém trhu. Založení přes BankID zabere zhruba 10 minut z gauče. Stačí při online registraci přes [detail nabídky Raiffeisenbank](/nabidky/raiffeisenbank) použít doporučovací kód \`lWcT2P\` a následně platit novou kartou za běžné předvánoční nákupy (potraviny, drogerie, dárky). Vedení účtu je za 0 Kč.
 
-### 2. mBank mKonto — 1 000 Kč za běžné platby kartou (kód \`adamm1863\`)
-Skvělý druhý krok, který zvládnete za 8 minut. S kódem \`adamm1863\` u [mBank mKonto](/nabidky/mbank) dostanete **100 Kč zpět za každou z prvních 10 plateb kartou** (celkem rovných 1 000 Kč). Klidně si za těchto 10 plateb nakupte drobnosti pod stromeček nebo běžné nákupy v supermarketu — v podstatě dostanete tisícovku zpět do kapsy.
+### 2. mBank mKonto + mSpořicí účet Plus — 4,41 % p.a. a cashback až 250 Kč
+Skvělý druhý krok, který zvládnete za 8 minut. Přes partnerskou akci eHUB u [mBank mKonto](/nabidky/mbank) získáte **mSpořicí účet Plus s úrokem až 4,41 % p.a.** (do 31. 1. 2027) a po přihlášení na ZISKLY navíc **cashback až 250 Kč** *(dřívější doporučovací kód na 1 000 Kč již vypršel)*.
 
 ### 3. Revolut — 500 Kč odměna od ZISKLY
 Pokud ještě nemáte účet u [Revolutu](/nabidky/revolut), jeho založení trvá pár minut. Po objednání fyzické karty a provedení 3 běžných plateb získáte odměnu přímo do své ZISKLY peněženky — a kartu navíc využijete na bezpečné jednorázové online platby v zahraničních e-shopech s vánočními dárky.
@@ -207,7 +207,7 @@ Chcete si spočítat svůj vlastní přesný cíl? Stačí si odklikat nabídky,
 Největší chybou při šetření na dovolenou je nechávat peníze na hlavním běžném účtu, kde se rozpustí v běžných nákupech. Vytvořte si oddělený dovolenkový fond a rovnou ho naplňte uvítacími bonusy od českých bank:
 
 1. **[Raiffeisenbank Chytrý účet](/nabidky/raiffeisenbank) (kód \`lWcT2P\`):** Získáte **až 3 000 Kč** jen za online založení přes BankID a běžné platby kartou. Vedení je za 0 Kč.
-2. **[mBank mKonto](/nabidky/mbank) (kód \`adamm1863\`) + [mSpořicí účet Plus](/nabidky/mbank-sporici-ucet):** Získáte **1 000 Kč** (100 Kč za prvních 10 plateb kartou) a navíc perfektní místo, kam ukládat peníze na dovolenou — mSpořicí účet Plus úročí vklady až **4,41 % p.a.**, takže peníze do odletu ještě samy pracují.
+2. **[mBank mKonto + mSpořicí účet Plus](/nabidky/mbank):** Získáte **ZISKLY cashback až 250 Kč** (přes eHUB) a perfektní místo, kam ukládat peníze na dovolenou — mSpořicí účet Plus úročí vklady až **4,41 % p.a.** (do 31. 1. 2027), takže peníze do odletu ještě samy pracují *(dřívější kód na 1 000 Kč již vypršel)*.
 3. **[Revolut](/nabidky/revolut):** Nejdůležitější karta každého cestovatele. Získáte **500 Kč odměnu od ZISKLY** do peněženky a zároveň nejlepší směnné kurzy pro platby v zahraničí.
 4. **[Raiffeisenbank Podnikatelský účet](/nabidky/raiffeisenbank-podnikatelsky-ucet) (pro OSVČ):** Pokud máte IČO, přidáte dalších **1 000 Kč od banky + 500 Kč cashback** z ZISKLY peněženky.
 
@@ -331,7 +331,7 @@ Nejjednodušší cesta v ČR je [Raiffeisenbank Chytrý účet](/nabidky/raiffei
 
 ### Varianta 2: Už Raiffeisenbank máte? Nakombinujte 2–3 rychlé bonusy
 Žádný problém — na ZISKLY máme hned několik dalších ověřených možností za 0 Kč:
-1. **[mBank mKonto](/nabidky/mbank) (kód \`adamm1863\`):** Dostanete **1 000 Kč** (100 Kč zpět za každou z prvních 10 běžných plateb kartou). Založení trvá 8 minut.
+1. **[mBank mKonto + mSpořicí účet Plus](/nabidky/mbank):** Získáte **cashback až 250 Kč** přes ZISKLY × eHUB a úrok **až 4,41 % p.a.** na spořicím účtu (do 31. 1. 2027) *(dřívější kód na 1 000 Kč již vypršel)*. Založení trvá 8 minut.
 2. **[Revolut](/nabidky/revolut):** Založíte za 10 minut v mobilu, uděláte 3 drobné platby a získáte **500 Kč odměnu od ZISKLY** do své peněženky.
 3. **[Tipsport bonus 1 300 Kč](/nabidky/tipsport) (pouze 18+):** 300 Kč zdarma ihned za online ověření přes BankID bez nutnosti vkladu + dalších 1 000 Kč přes ověřenou pozvánku. *(Upozornění: Určeno výhradně hráčům 18+, hrajte vždy zodpovědně.)*
 4. **[Investown](/nabidky/investown) (kód \`0G1ADBC5\`):** Pokud si můžete dočasně uložit 5 000 Kč do nemovitostních projektů, dostanete **500 Kč vstupní bonus**.
@@ -345,7 +345,7 @@ Hrajete zatím jen na starší PS4 nebo slabším PC a chcete si GTA 6 užít na
 ### Krok 1: Posbírejte maximum z online bonusů (5 500–7 300 Kč)
 Otevřete naši [Kalkulačku bonusů 2026](/kalkulacka-bonusu) a projděte si všechny nabídky, kde ještě nejste klientem:
 - Raiffeisenbank Chytrý účet (\`lWcT2P\`): **+3 000 Kč**
-- mBank mKonto (\`adamm1863\`): **+1 000 Kč**
+- mBank mKonto + mSpořicí účet Plus (eHUB cashback): **až +250 Kč** (+ úrok 4,41 % p.a.)
 - Revolut (přes ZISKLY): **+500 Kč**
 - Investown (\`0G1ADBC5\`): **+500 Kč**
 - Tipsport (18+): **+1 300 Kč**
@@ -383,7 +383,7 @@ S blížícím se vydáním GTA 6 zaplavují YouTube, TikTok i Discord podvodné
 
 1. **Spočítejte si svůj cíl** v [Kalkulačce bonusů 2026](/kalkulacka-bonusu) (2 500 Kč na hru vs. 15 000 Kč na hru + PS5).
 2. **Založte 1–3 účty zdarma** hned teď — nečekejte na týden vydání, protože banky připisují bonusy typicky během 2 až 6 týdnů po splnění podmínek plateb kartou.
-3. **Odložte připsané bonusy stranou** (například na [mSpořicí účet Plus 4,41 %](/nabidky/mbank-sporici-ucet)), ať je do vydání GTA 6 neutratíte za nic jiného.
+3. **Odložte připsané bonusy stranou** (například na [mSpořicí účet Plus 4,41 %](/nabidky/mbank)), ať je do vydání GTA 6 neutratíte za nic jiného.
 4. **Při nákupu příslušenství nebo předobjednávky** sledujte sekci [Akce a slevové kódy](/akce-a-kupony) a aktivujte cashback v přihlášeném profilu ZISKLY.
 
 ## Často kladené otázky
@@ -527,7 +527,7 @@ Velký chyták cashback portálů bývá v tom, že když použijete náhodný s
 
 ## Profi trik: Spojte cashback s bankovními bonusy (až +4 500 Kč navíc)
 
-Chcete si letošní Vánoce zafinancovat skoro celé zdarma? Cashback z nákupů dárků můžete zkombinovat s **uvítacími bonusy za bezplatné bankovní účty** (např. [Raiffeisenbank až 3 000 Kč](/nabidky/raiffeisenbank), [mBank 1 000 Kč](/nabidky/mbank) a [Revolut 500 Kč](/nabidky/revolut)) — přesně ty platby, kterými koupíte vánoční dárky přes ZISKLY, vám totiž současně splní i podmínku plateb kartou u nové banky!
+Chcete si letošní Vánoce zafinancovat skoro celé zdarma? Cashback z nákupů dárků můžete zkombinovat s **uvítacími bonusy za bezplatné bankovní účty** (např. [Raiffeisenbank až 3 000 Kč](/nabidky/raiffeisenbank), [mBank mSpořicí účet 4,41 % + cashback až 250 Kč](/nabidky/mbank) a [Revolut 500 Kč](/nabidky/revolut)) — přesně ty platby, kterými koupíte vánoční dárky přes ZISKLY, vám totiž současně splní i podmínku plateb kartou u nové banky!
 
 Detailní návod, jak si na dárky tímto způsobem během prosince přivydělat, najdete v našem sesterském článku **[Jak si přivydělat na vánoční dárky díky ZISKLY](/blog/jak-si-privydelat-na-vanocni-darky-diky-ziskly)**.
 
@@ -3458,7 +3458,7 @@ Na e-shopu **[ZlatoProRadost.cz](/nabidky/zlatoproradost)** získáte přes ZISK
 Zlatý šperk nebo švýcarské hodinky za 8 000 Kč nemusíte řešit úvěrem ani splátkami. Část rozpočtu snadno pokryjete z **uvítacích bonusů českých bank** za online účet zdarma:
 
 - **[Raiffeisenbank Chytrý účet](/nabidky/raiffeisenbank):** Vedení účtu za 0 Kč a s doporučovacím kódem **\`lWcT2P\`** uvítací bankovní bonus **až 3 000 Kč** po splnění podmínek plateb kartou (přímá odměna banky novým klientům, nikoliv e-shop cashback).
-- **[mBank mKonto](/nabidky/mbank):** S kódem **\`adamm1863\`** získáte uvítací bankovní bonus **1 000 Kč** (100 Kč zpět za každou z prvních 10 běžných plateb kartou).
+- **[mBank mKonto + mSpořicí účet Plus](/nabidky/mbank):** Přes eHUB získáte **mSpořicí účet Plus s úrokem až 4,41 % p.a.** (do 31. 1. 2027) a **ZISKLY cashback až 250 Kč** *(dřívější kód na 1 000 Kč již vypršel)*.
 - **[Revolut](/nabidky/revolut):** Po založení účtu zdarma a 3 platbách připisujeme **ZISKLY odměnu 500 Kč** — a v zahraničních e-shopech zaplatíte mezibankovním kurzem bez přirážky.
 
 Přesnou částku ze všech bank, které ještě nemáte, si spočítáte v [Kalkulačce bonusů](/kalkulacka-bonusu).
@@ -3533,7 +3533,7 @@ Stejné datum uzavírá také **prosincové poplatkové prázdniny, vstupní bon
 | Nemovitostní crowdfunding | [Investown](/nabidky/investown) | Odkaz \`0G1ADBC5\` (vklad min. 7 500 Kč) | prosinec 2026 | **1 500 Kč** (1 000 Kč + 500 Kč ZISKLY) |
 | P2P úvěry se zajištěním | [BONDSTER.com](/nabidky/bondster) | První investice od 5 000 Kč přes ZISKLY | prosinec 2026 | **500 Kč** cashback do peněženky |
 | Podnikatelský účet (OSVČ) | [RB Podnikatelský účet](/nabidky/raiffeisenbank-podnikatelsky-ucet) | Vedení zdarma + bonus od banky | **do 31. 12. 2026** | **1 000 Kč** od banky + **500 Kč** cashback |
-| Spoření k novému účtu | [mBank mSpořicí účet Plus](/nabidky/mbank-sporici-ucet) | Úrok **až 4,41 % p.a.** k novému mKontu | **do 31. 1. 2027** | **až 250 Kč** cashback + vyšší úrok |
+| Spoření k novému účtu | [mBank mSpořicí účet Plus](/nabidky/mbank) | Úrok **až 4,41 % p.a.** k novému mKontu | **do 31. 1. 2027** | **až 250 Kč** cashback + vyšší úrok |
 | Fixace elektřiny a plynu | [innogy.cz](/nabidky/innogy) / [E.ON.cz](/nabidky/eon) | Zimní sleva **11 %** / fixace **36 měsíců** | **do 31. 12. 2026** | **120–150 Kč** cashback + nižší zálohy |
 | Autopojištění, majetek | [ČSOB Pojišťovna](/nabidky/csob-pojistovna) / [Suri.cz](/nabidky/suri) | Sleva **10–50 %** + Alza poukázka **500 Kč** | **do 31. 12. 2026** | Cashback **až 32 %** (ČSOB) / **8,05 %** (Suri) |
 | Cestovní pojištění na zimu | [Ušetřeno.cz](/nabidky/usetreno) | Kód \`TOP5\` (**5 % sleva** online) | **do 30. 12. 2026** | Cashback **až 15 %** (nebo až 70 Kč) |
@@ -3568,8 +3568,8 @@ U brokera **[Patria Finance](/nabidky/patria-finance)** ze skupiny ČSOB běží
 Prosinec je ideální příležitostí zbavit se poplatků za účty a slabého úročení na spoření:
 
 - **[Raiffeisenbank Podnikatelský účet](/nabidky/raiffeisenbank-podnikatelsky-ucet) (OSVČ):** Vedení účtu zdarma bez podmínek, do **31. 12. 2026** **bonus 1 000 Kč od banky** a navrch **cashback 500 Kč** od ZISKLY (**celkem 1 500 Kč**).
-- **[mBank mKonto + mSpořicí účet Plus](/nabidky/mbank-sporici-ucet):** Do **31. 1. 2027** získáte k novému účtu úrok **až 4,41 % p.a.** na spoření a přes ZISKLY **cashback až 250 Kč**.
-- **[Raiffeisenbank Chytrý účet](/nabidky/raiffeisenbank) a [mBank mKonto](/nabidky/mbank):** Pokud tyto osobní účty ještě nemáte, obě banky vyplácejí přímý **uvítací bankovní bonus** novým klientům (Raiffeisenbank až **3 000 Kč**, mBank **1 000 Kč** za prvních 10 plateb kartou).
+- **[mBank mKonto + mSpořicí účet Plus](/nabidky/mbank):** Do **31. 1. 2027** získáte k novému účtu úrok **až 4,41 % p.a.** na spoření a přes ZISKLY **cashback až 250 Kč**.
+- **[Raiffeisenbank Chytrý účet](/nabidky/raiffeisenbank) a [mBank mKonto](/nabidky/mbank):** U Raiffeisenbank získáte přímý **uvítací bankovní bonus** až **3 000 Kč**, u mBank pak **mSpořicí účet Plus až 4,41 % p.a.** (do 31. 1. 2027) a **cashback až 250 Kč** přes eHUB *(dřívější kód mBank na 1 000 Kč již vypršel)*.
 - **[Revolut](/nabidky/revolut):** Po založení účtu, dobití, objednání fyzické karty a 3 platbách min. 100 Kč připisujeme **ZISKLY odměnu 500 Kč**.
 
 Kolik přesně získáte podle bank, které ještě nemáte, spočítáte v [Kalkulačce bonusů](/kalkulacka-bonusu), v přehledu [Nejlepší bankovní bonusy 2026](/nejlepsi-bankovni-bonusy-2026) a v žebříčku [Nejlepší spořicí účty 2026](/nejlepsi-sporici-ucty-2026).
@@ -3627,7 +3627,7 @@ Na **Portu.cz** platí do **31. 12. 2026** kód **\`VYZKOUSEJPORTU\`** na **3 m�
 Ano. Po prokliku z detailu nabídky na **ČSOB Pojišťovnu**, **Suri.cz**, **innogy.cz** nebo **E.ON.cz** získáte akční ceník či online slevu partnera a zároveň **cashback do své ZISKLY peněženky** (např. až **32 %** u ČSOB Pojišťovny nebo **8,05 %** u Suri.cz).
 
 ### Jak fungují uvítací odměny u Raiffeisenbank Chytrého účtu a mBank mKonta?
-U osobních běžných účtů **Raiffeisenbank Chytrý účet** (až 3 000 Kč) a **mBank mKonto** (1 000 Kč) vyplácí **přímý uvítací bonus přímo banka** po splnění podmínek plateb kartou. Naproti tomu u **Raiffeisenbank Podnikatelského účtu** dostanete jak 1 000 Kč od banky, tak **500 Kč cashback** od ZISKLY, a u **mBank mSpořicího účtu Plus** až **250 Kč cashback**.
+U osobního účtu **Raiffeisenbank Chytrý účet** (až 3 000 Kč) vyplácí **přímý uvítací bonus přímo banka** po splnění podmínek plateb kartou. Naproti tomu u **Raiffeisenbank Podnikatelského účtu** dostanete jak 1 000 Kč od banky, tak **500 Kč cashback** od ZISKLY, a u **mBank mKonto + mSpořicího účtu Plus** až **250 Kč cashback** přes eHUB *(dřívější kód mBank na 1 000 Kč již vypršel)*.
 
 ### Kdy má smysl zafixovat si elektřinu a plyn před rokem 2027?
 Kdykoli vám končí smlouva na dobu určitou nebo máte nevýhodný ceník na dobu neurčitou. Srovnání přes **innogy.cz**, **E.ON.cz** nebo **Srovnejto.cz** zabere pár minut a do **31. 12. 2026** využijete zimní slevu **11 %** či fixaci na **36 měsíců** plus cashback od ZISKLY.`,
@@ -3738,7 +3738,7 @@ Povánoční týden je také ideální chvílí pro mimosezónní nákup kola, l
 Chcete si v povánočních akcích pořídit dražší elektroniku, ale hotovost z obálky nestačí? Nikdy si na výprodeje neberte spotřebitelský úvěr — úroky by celou slevu rychle vymazaly. Místo toho využijte **uvítací bonusy českých bank** za založení účtu zdarma:
 
 - **[Raiffeisenbank Chytrý účet](/nabidky/raiffeisenbank):** Přímý uvítací bonus banky **až 3 000 Kč** pro nové klienty při registraci s kódem \`lWcT2P\` a splnění podmínek plateb kartou (vedení účtu je za 0 Kč).
-- **[mBank mKonto](/nabidky/mbank):** Přímý uvítací bonus banky **1 000 Kč** (100 Kč za každou z prvních 10 plateb kartou) při založení s kódem \`adamm1863\`.
+- **[mBank mKonto + mSpořicí účet Plus](/nabidky/mbank):** Přes eHUB získáte úrok **až 4,41 % p.a.** (do 31. 1. 2027) a **ZISKLY cashback až 250 Kč** *(dřívější kód na 1 000 Kč již vypršel)*.
 - **Revolut:** Po založení účtu, objednání fyzické karty a 3 platbách kartou získáte **ZISKLY odměnu 500 Kč** — a navíc výhodný směnný kurz při nákupech v eurech.
 
 Všechny bankovní a investiční odměny, na které máte nárok, si spočítáte během 30 sekund v [Kalkulačce bonusů 2026](/kalkulacka-bonusu). Další přehled kupónů a tipů najdete v článcích [Vánoční slevové kódy prosinec 2026](/blog/vanocni-slevove-kody-prosinec-2026-cashback), [Velké srovnání cashback e-shopů](/blog/srovnani-nejlepsich-cashback-eshopu-na-vanocni-darky-2026) a [Konec roku 2026 ve financích](/blog/konec-roku-2026-danova-uspora-dip-bonusy-a-energie-cashback).
@@ -3797,7 +3797,7 @@ U elektroniky, spotřebičů, konkrétních velikostí zimních bot a hodinek je
       "účet s bonusem prosinec 2026",
       "jak se vyhnout vánoční půjčce",
       "raiffeisenbank bonus 3000 kód lWcT2P",
-      "mbank bonus 1000 kód adamm1863",
+      "mbank cashback 250 kč",
     ],
     content: `Poslední týden před Štědrým dnem bývá pro rozpočet nejkritičtější. Průměrná česká domácnost utratí za Vánoce **12 000 až 18 000 Kč** a právě teď roste pokušení sáhnout po kontokorentu nebo rychlé půjčce s úrokem 12 až 29 % RPSN.
 
@@ -3829,9 +3829,8 @@ Níže jsou výhradně aktuálně aktivní a ověřené nabídky pro české kli
 | Partner přes ZISKLY | Typ odměny | Výše pro 1 osobu | Pro pár (2 osoby) | Klíčová podmínka / platnost |
 | :--- | :--- | :--- | :--- | :--- |
 | **[Raiffeisenbank Chytrý účet](/nabidky/raiffeisenbank)** | Přímý uvítací bonus banky | **až 3 000 Kč** | **až 6 000 Kč** | Kód \`lWcT2P\`, aktivní platby kartou |
-| **[mBank mKonto](/nabidky/mbank)** | Přímý uvítací bonus banky | **1 000 Kč** | **2 000 Kč** | Kód \`adamm1863\`, 10 plateb kartou (100 Kč/platba) |
+| **[mBank mKonto + mSpořicí účet Plus](/nabidky/mbank)** | Úrok 4,41 % p.a. + ZISKLY cashback | **až 250 Kč** | **až 500 Kč** | Nový klient mBank přes eHUB, akce do **31. 1. 2027** |
 | **[Revolut](/nabidky/revolut)** | Odměna od ZISKLY | **500 Kč** | **1 000 Kč** | Fyzická karta + 3 platby min. 100 Kč |
-| **[mSpořicí účet Plus](/nabidky/mbank-sporici-ucet)** | Úrok 4,41 % p.a. + ZISKLY cashback | **až 250 Kč** | **až 500 Kč** | Nový klient mBank, akce do **31. 1. 2027** |
 | **[RB Podnikatelský účet](/nabidky/raiffeisenbank-podnikatelsky-ucet)** (OSVČ) | Bonus banky + ZISKLY cashback | **1 500 Kč** | až **3 000 Kč** | 1 000 Kč banka (do **31. 12. 2026**) + 500 Kč ZISKLY |
 | **[Investown](/nabidky/investown)** | Vstupní bonus + ZISKLY odměna | **1 500 Kč** | **3 000 Kč** | Kód \`0G1ADBC5\`, investice min. 7 500 Kč do 7 dnů |
 | **[Trading 212](/nabidky/trading-212)** | Akcie zdarma pro nové klienty | **8–100 EUR** (cca 200–2 500 Kč) | **až 5 000 Kč** | Kód \`11PpKcAETf\`, platí do **14. 1. 2027** |
@@ -3848,10 +3847,8 @@ Pokud účet založíte před Vánoci nebo mezi svátky, stihnete akce končíc�
 ### 1. Raiffeisenbank Chytrý účet — až 3 000 Kč od banky
 [Raiffeisenbank Chytrý účet](/nabidky/raiffeisenbank) nabízí nejvyšší odměnu pro nové klienty. Založení přes BankID zabere 10 minut: zadejte kód **\`lWcT2P\`**, vedení je za **0 Kč** a kartu v Apple Pay či Google Pay použijte na běžné nákupy.
 
-### 2. mBank mKonto — 1 000 Kč za 10 malých plateb
-U [mBank mKonto](/nabidky/mbank) s kódem **\`adamm1863\`** dostanete **100 Kč zpět za každou z prvních 10 plateb kartou** (celkem **1 000 Kč**). Stačí deset běžných nákupů, podrobnosti shrnuje [recenze mBank mKonto](/blog/mbank-mkonto-recenze-bonus-1000).
-
-Noví klienti navíc mohou přidat [mSpořicí účet Plus](/nabidky/mbank-sporici-ucet) s úrokem až **4,41 % p.a.** (do 31. 1. 2027) a ZISKLY cashbackem až **250 Kč**.
+### 2. mBank mKonto + mSpořicí účet Plus — 4,41 % p.a. a cashback až 250 Kč
+U [mBank mKonto](/nabidky/mbank) přes partnerskou síť eHUB získáte **mSpořicí účet Plus s úrokem až 4,41 % p.a.** (do 31. 1. 2027) a po přihlášení do ZISKLY navíc **cashback až 250 Kč** *(dřívější doporučovací kód na 1 000 Kč již vypršel)*. Podrobnosti shrnuje [recenze mBank mKonto](/blog/mbank-mkonto-recenze-bonus-1000).
 
 ### 3. Revolut — 500 Kč odměna od ZISKLY
 U [Revolutu](/nabidky/revolut) získáte po ověření identity, dobití, objednání fyzické karty a **3 platbách min. 100 Kč** **ZISKLY odměnu 500 Kč** (viz [recenze Revolutu](/blog/revolut-recenze-a-zkusenosti)).
@@ -3892,7 +3889,7 @@ Aktuální platné kupóny najdete vždy pohromadě v přehledu [Akce a slevové
 ## Akční plán na 30 minut: Jak to celé nastavit ještě dnes
 
 1. **Spočítejte si svůj nárok (2 minuty):** Otevřete [Kalkulačku bonusů](/kalkulacka-bonusu) a zaškrtněte banky a platformy, kde ještě nemáte účet.
-2. **Založte bezplatné účty online (20 minut):** Zaregistrujte si přes ZISKLY kombinaci **Raiffeisenbank Chytrý účet** (kód \`lWcT2P\`), **mBank mKonto** (kód \`adamm1863\`) a **Revolut**. Pokud máte IČO, přidejte **RB Podnikatelský účet** ještě do **31. 12. 2026**.
+2. **Založte bezplatné účty online (20 minut):** Zaregistrujte si přes ZISKLY kombinaci **Raiffeisenbank Chytrý účet** (kód \`lWcT2P\`), **mBank mKonto + mSpořicí účet Plus** (eHUB cashback) a **Revolut**. Pokud máte IČO, přidejte **RB Podnikatelský účet** ještě do **31. 12. 2026**.
 3. **Plaťte prosincové a sváteční nákupy novými kartami:** Virtuální karty nahrajte do Apple Pay / Google Pay hned po založení — podmínku počtu plateb splníte na běžných nákupech jídla, benzínu a vánočních dárků.
 4. **Proklikávejte e-shopy přes ZISKLY:** Před každou online objednávkou začněte na ZISKLY s povolenými cookies a vypnutým AdBlockem, abyste ke slevovým kódům přičetli i **50/50 cashback**.
 5. **V lednu vyrovnejte účty:** Připsané bonusy z bank a ZISKLY peněženky použijte na dorovnání případné útraty na kartě — do února 2027 tak vstoupíte s nulovým dluhem.
@@ -3908,10 +3905,10 @@ Ano. Online založení účtu přes BankID u Raiffeisenbank, mBank i Revolutu tr
 Ano, v České republice neexistuje žádné zákonné omezení počtu běžných účtů. Všechny zde uvedené účty (Raiffeisenbank Chytrý účet, mBank mKonto, Revolut Standard i RB Podnikatelský účet) mají vedení za 0 Kč bez povinných měsíčních poplatků.
 
 ### Je rozdíl mezi přímým bonusem od banky a ZISKLY cashbackem?
-Ano. U osobních účtů Raiffeisenbank Chytrý účet (až 3 000 Kč) a mBank mKonto (1 000 Kč) vyplácí uvítací odměnu přímo banka na váš nový účet po splnění podmínek. Naopak u Revolutu (500 Kč), RB Podnikatelského účtu (500 Kč navíc k 1 000 Kč od banky) nebo při nákupech v e-shopech (Vivantis, Allegro, JBL, KnihyDobrovsky) se vám připisuje odměna přímo do vaší ZISKLY peněženky.
+Ano. U osobního účtu Raiffeisenbank Chytrý účet (až 3 000 Kč) vyplácí uvítací odměnu přímo banka na váš nový účet po splnění podmínek. Naopak u mBank mKonto + mSpořicího účtu Plus (až 250 Kč přes eHUB), Revolutu (500 Kč), RB Podnikatelského účtu (500 Kč navíc k 1 000 Kč od banky) nebo při nákupech v e-shopech (Vivantis, Allegro, JBL, KnihyDobrovsky) se vám připisuje odměna přímo do vaší ZISKLY peněženky.
 
 ### Kolik peněz reálně získá pár, když do toho půjdou oba partneři?
-Pokud si oba partneři založí Raiffeisenbank Chytrý účet (2× až 3 000 Kč), mBank mKonto (2× 1 000 Kč) a Revolut (2× 500 Kč), získají dohromady až 9 000 Kč jen na základních účtech. Přidáním Investownu, Portu nebo RB Podnikatelského účtu u jednoho z partnerů se celková částka přehoupne přes 11 500 až 14 500 Kč.
+Pokud si oba partneři založí Raiffeisenbank Chytrý účet (2× až 3 000 Kč), Revolut (2× 500 Kč) a mBank mKonto + mSpořicí účet Plus (2× až 250 Kč), získají dohromady až 7 500 Kč jen na základních účtech *(dřívější akce mBank na 1 000 Kč již vypršela)*. Přidáním Investownu, Portu nebo RB Podnikatelského účtu u jednoho z partnerů se celková částka přehoupne přes 10 000 až 13 000 Kč.
 
 ### Vyplatí se kreditní karta s bezúročným obdobím na vánoční nákupy?
 Pouze za předpokladu, že celou vyčerpanou částku splatíte najednou v bezúročném období (u RB Kreditní karty STYLE až 55 dnů), kdy zaplatíte 0 Kč na úrocích. Jakmile splatíte jen minimální splátku, naskakují vysoké úroky, které smažou jakýkoli přínos.
@@ -3962,7 +3959,7 @@ Podívejme se na konkrétní modelový příklad českého řidiče, který v pr
 | **Výměna oleje a servisní prohlídka** (3 000 Kč) | 3 000 Kč | [Bestdrive.cz](/nabidky/bestdrive) (balíček od 2 472 Kč + klubová sleva až 10 % + 2,5 % cashback) | **300–600 Kč** |
 | **Autoasistence + cestovní pojištění** (1 800 Kč) | 1 800 Kč | [AXA Assistance](/nabidky/axa-assistance) (-10 % autoasistence, -50 % cestovní online + 9 % cashback) | **500–750 Kč** |
 | **Autokamera, myčka či nářadí pod stromeček** (6 000 Kč) | 6 000 Kč | [KÄRCHER.cz](/nabidky/karcher) (2,5 %), [TIPA.eu](/nabidky/tipa) (až 5 %), [AUTODOC.cz](/nabidky/autodoc) (až 3 %) | **180–300 Kč** |
-| **Úhrada pojistky z bankovního bonusu** | Z běžného účtu | Nový účet u [Raiffeisenbank](/nabidky/raiffeisenbank) (kód \`lWcT2P\`, až 3 000 Kč) nebo [mBank](/nabidky/mbank) (kód \`adamm1863\`, 1 000 Kč) | **1 000–4 000 Kč** |
+| **Úhrada pojistky z bankovního bonusu** | Z běžného účtu | Nový účet u [Raiffeisenbank](/nabidky/raiffeisenbank) (kód \`lWcT2P\`, až 3 000 Kč) nebo [mBank](/nabidky/mbank) (4,41 % p.a. + až 250 Kč) | **250–3 250 Kč** |
 | **CELKEM UŠETŘENO** | — | Kombinace slev, 50/50 cashbacku a bonusů | **4 870–10 850 Kč** |
 
 > **Hlavní lekce před koncem roku:** Největší chybou řidičů je nechat starou smlouvu povinného ručení automaticky protočit na další rok. Pojišťovny stávajícím klientům často zdražují o 8–15 %, zatímco novým klientům přes online kalkulačku nabízejí o **20 až 50 % nižší cenu** — a přes ZISKLY k tomu získáte vysoký cashback zpět.
@@ -4032,7 +4029,7 @@ Hledáte ještě smysluplný dárek pro tátu, partnera nebo kutila do garáže?
 Pokud nechcete platit 8 000 až 12 000 Kč za pojistku a servis ze své vánoční rezervy, využijte **uvítací bankovní bonusy** — nejde o e-shopový cashback, ale o přímou finanční odměnu samotných bank pro nové klienty (kompletní návod popisuje článek [Vánoce bez dluhů 2026](/blog/jak-zaplatit-vanoce-z-bankovnich-bonusu-bez-dluhu-2026)):
 
 1. **[Raiffeisenbank Chytrý účet](/nabidky/raiffeisenbank) (kód \`lWcT2P\`):** Banka vyplácí novým klientům **až 3 000 Kč přímý bonus na účet** za aktivní placení kartou. Vedení účtu je za 0 Kč.
-2. **[mBank mKonto](/nabidky/mbank) (kód \`adamm1863\`):** Banka připíše **1 000 Kč** (100 Kč zpět za každou z prvních 10 plateb kartou — stačí běžné nákupy nebo tankování).
+2. **[mBank mKonto + mSpořicí účet Plus](/nabidky/mbank):** Přes eHUB získáte **cashback až 250 Kč** a spoření **až 4,41 % p.a.** (do 31. 1. 2027) *(dřívější kód na 1 000 Kč již vypršel)*.
 3. **[Revolut](/nabidky/revolut):** Po ověření identity, objednání fyzické karty a 3 platbách min. 100 Kč získáte **ZISKLY odměnu 500 Kč** a k tomu nejlepší kurzy při nákupu zahraničních dálničních známek a paliva mimo ČR.
 
 Přesnou částku podle toho, u kterých bank už účet máte, si během půl minuty spočítáte v naší [Kalkulačce bonusů 2026](/kalkulacka-bonusu).
@@ -4069,7 +4066,7 @@ Sázkou na jistotu je zboží skladem s rychlou expedicí nebo osobním odběrem
 Ano. U partnerů Pneumatiky.cz (cashback 1,9 %), Bestdrive.cz (až 2,5 %), NejlevnějšíPneu.cz (až 1,5 %) a Originálnípneu.cz (1,1 %) se cashback počítá z ceny pneumatik bez DPH a dopravy. Na Pneumatiky.cz navíc do 31. 12. 2026 získáte k vybraným sadám Bridgestone poukázku 500 Kč na palivo.
 
 ### Mohu zaplatit autopojištění kartou z nového účtu kvůli bankovnímu bonusu?
-Ano, je to velmi efektivní postup. Založíte-li si přes ZISKLY Raiffeisenbank Chytrý účet (kód \`lWcT2P\`, bonus až 3 000 Kč) nebo mBank mKonto (kód \`adamm1863\`, bonus 1 000 Kč za 10 plateb kartou), můžete novou kartou uhradit běžné nákupy, tankování, dárky pro řidiče i samotnou pojistku.`,
+Ano, je to velmi efektivní postup. Založíte-li si přes ZISKLY Raiffeisenbank Chytrý účet (kód \`lWcT2P\`, bonus až 3 000 Kč), můžete novou kartou uhradit běžné nákupy, tankování, dárky pro řidiče i samotnou pojistku; rezervu pak uložíte na mBank mSpořicí účet Plus (4,41 % p.a. + cashback až 250 Kč).`,
   },
   {
     slug: "mobilni-tarify-internet-televize-a-streaming-2027-cashback",
@@ -4188,7 +4185,7 @@ Pro platby v cizích měnách bez kurzových přirážek využijte kartu **[Revo
 Nechcete, aby roční předplatné či telefon ukrojily z vánočních úspor? Využijte **přímé uvítací bonusy českých bank** za účet zdarma (nejde o e-shopový cashback, ale o přímou odměnu banky novým klientům):
 
 1. **[Raiffeisenbank Chytrý účet](/nabidky/raiffeisenbank) (kód \`lWcT2P\`):** Banka vyplácí **až 3 000 Kč přímo na účet** za placení kartou (vedení za 0 Kč, založení přes BankID).
-2. **[mBank mKonto](/nabidky/mbank) (kód \`adamm1863\`):** Získáte **1 000 Kč** (100 Kč zpět za prvních 10 běžných plateb kartou).
+2. **[mBank mKonto + mSpořicí účet Plus](/nabidky/mbank):** Získáte **cashback až 250 Kč** přes eHUB a spoření **až 4,41 % p.a.** (do 31. 1. 2027) *(dřívější kód na 1 000 Kč již vypršel)*.
 
 Celkem tak získáte **až 4 000 Kč z bankovních bonusů**, což pokryje celý rok internetu nebo streamování. Podrobný postup popisuje článek [Vánoce bez dluhů 2026: Jak zaplatit dárky z bankovních bonusů](/blog/jak-zaplatit-vanoce-z-bankovnich-bonusu-bez-dluhu-2026).
 
@@ -4354,7 +4351,7 @@ Například na **[Vivantis.cz](/nabidky/vivantis)** je v podmínkách uvedena v�
 Nechcete ukrojit z úspor? Zkombinujte nákup poukazů s **přímými uvítacími bonusy bank** za účet zdarma (nejde o e-shopový cashback, ale o přímou odměnu banky novým klientům):
 
 - **[Raiffeisenbank Chytrý účet](/nabidky/raiffeisenbank) (kód \`lWcT2P\`):** Online přes BankID za 0 Kč měsíčně, po splnění plateb kartou získáte **až 3 000 Kč přímo na účet**.
-- **[mBank mKonto](/nabidky/mbank) (kód \`adamm1863\`):** Za prvních 10 plateb kartou dostanete **1 000 Kč** (10 × 100 Kč).
+- **[mBank mKonto + mSpořicí účet Plus](/nabidky/mbank):** Přes eHUB získáte **cashback až 250 Kč** a spoření **až 4,41 % p.a.** (do 31. 1. 2027) *(dřívější kód na 1 000 Kč již vypršel)*.
 - **[Revolut](/nabidky/revolut):** Noví uživatelé získají přes ZISKLY po splnění podmínek **odměnu 500 Kč** — navíc se hodí pro platbu zahraničních zážitků na KKday či GetYourGuide v cizí měně bez kurzové přirážky.
 
 Více podrobností shrnuje článek [Vánoce bez dluhů 2026: Jak zaplatit dárky z bankovních bonusů](/blog/jak-zaplatit-vanoce-z-bankovnich-bonusu-bez-dluhu-2026).
@@ -4528,7 +4525,7 @@ První den roku 2027 zvládnete mnohem snáz s hořčíkem, vitamíny skupiny B 
 Nechcete, aby oslavy ukrojily z vaší lednové rezervy? Využijte přímé uvítací odměny bank za bezplatné účty online (nejde o e-shopový cashback, ale o přímý bankovní bonus novým klientům):
 
 - **[Raiffeisenbank Chytrý účet](/nabidky/raiffeisenbank) (kód \`lWcT2P\`):** Založíte za 10 minut přes BankID za 0 Kč měsíčně. Po splnění běžných plateb kartou získáte **až 3 000 Kč přímo od banky na účet**.
-- **[mBank mKonto](/nabidky/mbank) (kód \`adamm1863\`):** Za prvních 10 plateb kartou obdržíte **1 000 Kč** (100 Kč za každou z prvních 10 plateb).
+- **[mBank mKonto + mSpořicí účet Plus](/nabidky/mbank):** Přes eHUB získáte **cashback až 250 Kč** a úrok **až 4,41 % p.a.** (do 31. 1. 2027) *(dřívější kód na 1 000 Kč již vypršel)*.
 - **[Revolut](/nabidky/revolut):** Noví uživatelé přes ZISKLY po splnění podmínek získají **odměnu 500 Kč** a v cizině ušetří na směně eur bez kurzové přirážky.
 
 Chcete-li si mezi svátky a v lednu rozpočet naopak aktivně navýšit, přes **[Wolt kurýr](/nabidky/wolt-kuryr)** s kódem **\`CPUCRJAA3\`** získáte **startovací bonus 4 000 Kč + 2 500 Kč ZISKLY odměnu**.
@@ -4566,5 +4563,163 @@ Na Zoohit.cz běží do 31. 12. 2026 akce Silvestr bez stresu se slevou až 20 %
 
 ### Kdy se připíše odměna za silvestrovský pobyt nebo pojištění?
 Transakce se v profilu na ZISKLY zobrazí jako čekající obvykle během hodin až 48 hodin od zaplacení. U e-shopů se schvaluje zpravidla do 14–45 dnů po doručení, zatímco u hotelů a zájezdů (Radisson Hotels, Nev-dama.cz) až po uskutečnění pobytu.`,
+  },
+  {
+    slug: "novorocni-predsevzeti-2027-fitness-zdravi-cashback",
+    title: "Novoroční předsevzetí 2027 levněji: Fitness, imunita, spánek i úspory s cashbackem až 10 %",
+    excerpt:
+      "Leden je nejdražším měsícem pro novoroční předsevzetí. Zjistěte, jak v roce 2027 ušetřit tisíce Kč na fitness výživě, sportovní výbavě, imunitě, zdravém spánku, vzdělávání i spoření díky slevovým kódům až -42 % a 50/50 cashbacku na ZISKLY.",
+    featuredImage: "/blog/novorocni-predsevzeti-2027-fitness-zdravi-cashback.jpg",
+    categorySlug: "krasa-a-zdravi",
+    authorSlug: "adam-macha",
+    offerSlug: "myprotein-cz-sk",
+    publishedAt: "2026-12-24",
+    featured: true,
+    draft: false,
+    keywords: [
+      "novoroční předsevzetí 2027",
+      "hubnutí a fitness slevové kódy 2027",
+      "cashback na fitness a výživu",
+      "doplňky stravy imunita sleva cashback",
+      "myprotein slevový kód 42 %",
+      "zdravý spánek matrace cashback",
+      "jak ušetřit v roce 2027 ziskly",
+    ],
+    seoTitle: "Novoroční předsevzetí 2027: Slevy + cashback 10 %",
+    seoDescription:
+      "Plánujete na rok 2027 cvičení, hubnutí, lepší imunitu, spánek nebo angličtinu? Získejte u ZISKLY slevy až 42 % + cashback až 10 % a ušetřete tisíce Kč.",
+    content: `Každý rok na přelomu prosince a ledna si statisíce Čechů dávají podobná předsevzetí: začít cvičit, zhubnout, posílit imunitu, lépe spát nebo konečně srovnat osobní finance. Start nového režimu (suplementy, sportovní výbava, vitamíny, matrace či knihy) ale snadno vyjde na **8 000 až 20 000 Kč**.
+
+Dobrá zpráva je, že právě na přelomu prosince a ledna běží jedny z nejvyšších slev v roce a přes **ZISKLY.cz** je můžete spojit s naším transparentním **50/50 cashbackem** (polovinu partnerské provize vracíme v korunách přímo do vaší peněženky). Řada silných prosincových kódů platí **do 31. prosince 2026**, zatímco další pokračují hluboko do ledna 2027.
+
+Tady je praktický plán v Kč pro pět nejčastějších předsevzetí — s ověřenými kódy a partnery ZISKLY.cz.
+
+## Kolik ušetříte na novoročním restartu 2027? (Modelový rozpočet v Kč)
+
+Podívejte se na modelový rozpočet jednotlivce pro start roku 2027:
+
+| Oblast předsevzetí 2027 | Běžná cena | Sleva s kupónem / akcí | ZISKLY cashback / bonus | Celková úspora a zisk |
+| --- | --- | --- | --- | --- |
+| **Protein, vitamíny a sportovní výživa** (Myprotein + Kloubus + Avita) | 5 500 Kč | cca **1 650 Kč** (kódy až -42 %) | **220–400 Kč** (4–10 % cashback) | **~1 950 Kč** |
+| **Imunita, hořčík a probiotika** (Lékárna.cz + Vitahit + Blendea) | 2 800 Kč | **320 Kč** (\`STADA15\`, \`vitahit10\`, \`SLEVA10\`) | **110 Kč** (2,5–6 % cashback) | **~430 Kč** |
+| **Domácí cvičení, běh a regenerace** (inSPORTline / Sportby + rehab) | 6 500 Kč | **550 Kč** (kódy \`ex10\`, \`VIV-REHAB7\`) | **200 Kč** (2,25–5 % cashback) | **~750 Kč** |
+| **Zdravý spánek a nová matrace** (Dormeo / Fajnspánek) | 12 000 Kč | **720 Kč** (kód \`AF8542\` -6 % nad 10 tis.) | **360–720 Kč** (3–6 % cashback) | **~1 080–1 440 Kč** |
+| **Audioknihy a vzdělávání** (Audioteka + Albatrosmedia) | 2 400 Kč | **700 Kč** (\`AFFPFSLEVA25\` / zimní výprodej) | **100 Kč** (4–5 % cashback) | **~800 Kč** |
+| **Finanční rezerva a investice** (mSpořicí účet + Portu + Investown) | 0 Kč výdaj | 3 měsíce bez poplatku (\`VYZKOUSEJPORTU\`) | **až 1 950 Kč** (cashback + bonusy) | **~1 950 Kč** |
+| **Celkový efekt novoročního plánu** | **29 200 Kč** | **až 3 940 Kč v košíku** | **až 3 480 Kč zpět** | **~7 400 Kč ušetřeno** |
+
+Svůj přesný potenciál na finančních bonusech a pravidelných nákupech si navíc za 30 sekund spočítáte v interaktivní [Kalkulačce bonusů a cashbacku](/kalkulacka-bonusu).
+
+---
+
+## 1. Předsevzetí: Zhubnout, nabrat kondici a upravit jídelníček (Cashback až 10 %)
+
+Kvalitní protein, kreatin, omega-3 nebo vláknina vyjdou online při kombinaci kupónu a cashbacku o **35 až 45 % levněji** než v kamenných obchodech:
+
+- **[Myprotein CZ SK](/nabidky/myprotein-cz-sk) (cashback 4 % + kód \`MP42EHUB\`):** Vlajková loď pro každého, kdo v lednu najíždí na silový trénink nebo redukční jídelníček. S naším kódem **\`MP42EHUB\`** získáte **42 % slevu** z původních cen (kód platí až do **31. 1. 2027**, s výjimkou vybraných vyloučených položek) a navrch **4 % cashback** do peněženky ZISKLY.
+- **[Maxxwin.cz](/nabidky/maxxwin) (cashback 6 % + kód \`SMARTMW10\`):** Česká značka sportovní výživy. Kód **\`SMARTMW10\`** odečte **10 %** na nezlevněný sortiment (platí celý rok 2027, doprava zdarma nad 1 500 Kč) a přidáte **6 % cashback**.
+- **[Nejlevnějšíprotein.cz](/nabidky/nejlevnejsiprotein) (cashback až 6,5 %) & [Fitness007.cz](/nabidky/fitness007) (cashback až 5 %):** Ideální na srovnání známých světových i českých značek (proteiny, nakopávače, proteinové tyčinky, ořechová másla). Na Fitness007.cz navíc běží do **31. 12. 2026** povánoční výprodejové akce.
+- **[Enervit.cz](/nabidky/enervit) (cashback 4 % + kód \`DOGNET10\`):** Pokud je vaším cílem na rok 2027 půlmaraton, běžky nebo cyklistika, iontové nápoje a gely nakoupíte do **31. 12. 2026** s kódem **\`DOGNET10\`** se **slevou 10 %**.
+- **[Musclesupplements.eu](/nabidky/musclesupplements) (cashback 6 % + kód \`Muscle5\`):** Doplňky pro silový trénink s **5 % slevou** na objednávku a **6 % cashbackem**.
+- **[FastKeto.fit](/nabidky/fastketo) (dietní akce do 31. 12. 2026):** Pro zájemce o strukturovaný nízkosacharidový jídelníček běží do konce prosince akce *Zhubněte s Keto Diet*. *(Poznámka: u této nabídky se podle podmínek programu nepřipisuje cashback, slouží jako přímá akční sleva.)*
+
+> **Tip z praxe:** Nekupujte v lednu deset druhů spalovačů tuků. Základem hubnutí je kalorický deficit, dostatek bílkovin a kvalitní hořčík — ušetřené peníze raději investujte do kvalitních potravin nebo běžeckých bot.
+
+---
+
+## 2. Předsevzetí: Pravidelně sportovat doma i venku (Cashback až 5,5 %)
+
+Přeplněné lednové posilovny odradí spoustu začátečníků už v polovině ledna. Vyšší šanci na úspěch dává domácí základna nebo zimní běh:
+
+- **[HS-sport.cz](/nabidky/hs-sport) (cashback 5,5 %):** Činky, posilovací lavice, rotopedy, běžecké pásy a vybavení pro domácí fitness s jedním z nejvyšších sportovních cashbacků na ZISKLY.
+- **[RehabilitačníPomůcky.cz](/nabidky/rehabilitacnipomucky) (cashback 5 % + kód \`VIV-REHAB7\`):** Masážní válce (foam rollery), balanční podložky, tejpy a pomůcky na zdravá záda při sedavé práci. Do **31. 12. 2026** uplatníte kód **\`VIV-REHAB7\`** (**7 % sleva**).
+- **[Sportby.cz](/nabidky/sportby) (cashback 3 % + kód \`ex10\`):** Funkční oblečení, obuv a sportovní doplňky — s kódem **\`ex10\`** získáte **extra slevu 10 % i na již zlevněné zboží** (doprava zdarma nad 2 000 Kč).
+- **[inSPORTline.cz](/nabidky/insportline) (cashback 2,25 %) & [Sportisimo.cz](/nabidky/sportisimo) (cashback až 3,5 %):** Prověřené české stálice pro domácí trenažéry, zimní běh, termoprádlo i halové sporty.
+- **[Sportano.cz](/nabidky/sportano) (cashback až 2,1 %) & [Eleven-sportswear.cz](/nabidky/eleven-sportswear) (cashback 5,2 %):** Skvělá volba pro běžce, cyklisty a běžkaře hledající české funkční čepice, čelenky a dresy.
+
+Další inspiraci najdete v článcích [Sportovní a fitness vánoční dárky 2026](/blog/sportovni-a-fitness-vanocni-darky-2026-cashback) a [Povánoční a zimní výprodeje 2026/2027](/blog/povanocni-a-zimni-vyprodeje-2026-cashback-navod).
+
+---
+
+## 3. Předsevzetí: Posílit imunitu, klouby a trávení (Cashback až 10 %)
+
+Leden a únor jsou vrcholem respirační sezóny. Pokud chcete méně marodit a při sportu šetřit klouby, vyplatí se doplnit vitamín D3+K2, hořčík, probiotika a kloubní výživu:
+
+- **[Kloubus.cz](/nabidky/kloubus) (cashback 10 %):** Při návratu k běhu nebo silovému tréninku dostávají klouby zabrat. Na Kloubus.cz získáte vysoký **10 % cashback** a při koupi 2 nebo 3 balení máte automaticky dopravu zdarma.
+- **[Nakupzdrave.cz](/nabidky/nakupzdrave) (cashback 10 %):** Chytrý způsob, jak ušetřit dvojnásob — v sekci *Výhodné nákupy před expirací* (běží do **31. 12. 2026**) nakoupíte vitamíny a zdravé potraviny za zlomek ceny a ještě dostanete **10 % zpět**.
+- **[Avita.cz](/nabidky/avita) (cashback 6,5 % + kód \`DOGNET15\`):** Lipozomální vitamíny, minerály a doplňky s lepší vstřebatelností. Kód **\`DOGNET15\`** odečte **15 %** na nezlevněné produkty.
+- **[Vitahit.cz](/nabidky/vitahit) (cashback 6 % + kód \`vitahit10\`):** Zdraví začíná ve střevech — kód **\`vitahit10\`** dává **10 % slevu na všechna probiotika** (až do 31. 12. 2027). Kvalitní probiotické kmeny s **7,5 % cashbackem** nabízí také **[ProbiONE](/nabidky/probione)**.
+- **[Lékárna.cz](/nabidky/lekarna) (cashback až 3 % + kódy do 31. 12. 2026):** Do konce prosince platí slevový kód **\`STADA15\`** (**-15 %** na vybrané doplňky stravy STADA), kód **\`MAGN10\`** (**-10 %** na Magne B6), akce **3 za cenu 2** na vitamíny VITAR a VIRDE a kód **\`DOPRAVA12\`** (doprava zdarma nad 500 Kč).
+- **[Lékárna Lemon](/nabidky/lekarnalemon) (cashback 2 %):** Do **31. 12. 2026** zde běží desítky akcí **3 za 2** (Galmed, Da Vinci Pharma), **1+1 zdarma** na *Lipoxal BodyForm drink* a *DIMizin Gurmar* nebo dermokosmetika La Roche-Posay a Bioderma se slevami až 300 Kč.
+- **[Blendea.cz](/nabidky/blendea) (cashback 2,5 % + kód \`SLEVA10\`):** Zelené superpotraviny, houby a doplňky pro energii se **slevou 10 %** na nezlevněné produkty.
+- **[Ecosupplements.cz](/nabidky/ecosupplements) (cashback 4 % + kód \`AFFIL5\`):** Do **31. 12. 2026** platí kód **\`AFFIL5\`** na **5 % slevu** na celý sortiment včetně zlevněného zboží.
+
+---
+
+## 4. Předsevzetí: Kvalitní spánek a méně stresu (Cashback až 6 %)
+
+Bez 7–8 hodin spánku nefunguje hubnutí ani regenerace. Pokud vás ráno bolí záda, využijte zimní výprodeje matrací:
+
+- **[Dormeo.cz](/nabidky/dormeo) (cashback 6 %):** Anatomické polštáře, přistýlky i matrace se **6 % cashbackem**.
+- **[Fajnspánek.cz](/nabidky/fajnspanek) (cashback 3 % + stupňované kódy):** Čím větší investice do postele a matrace, tím vyšší sleva — kód **\`AF4587\`** odečte **4 %** nad 5 000 Kč, **\`AF8542\`** **6 %** nad 10 000 Kč a **\`AF7854\`** **8 %** nad 20 000 Kč (navíc **3 % cashback**).
+- **[Spíme.cz](/nabidky/spime) (cashback 1,6 %):** České masivní postele a matrace od výrobce.
+- **[E-matrace.com](/nabidky/e-matrace) (cashback 1 %):** Totální výprodej až **-66 %** do **31. 12. 2026**.
+
+---
+
+## 5. Předsevzetí: Vzdělávat se, číst a rozvíjet děti (Cashback až 5 %)
+
+Chcete v roce 2027 víc číst, poslouchat audioknihy při běhu nebo rozvíjet jazyk u dětí? Využijte koncoroční slevy:
+
+- **[Audioteka.cz](/nabidky/audioteka) (cashback až 5 % + PF kupón \`AFFPFSLEVA25\`):** Do **31. 12. 2026** máte k dispozici speciální **PF kupón \`AFFPFSLEVA25\` se slevou 25 %** a také kód **\`AFFSLEVA5\`** (**-5 %** na nezlevněné audioknihy). Ideální parťák k běhu i vaření zdravých krabiček!
+- **[Albatrosmedia.cz](/nabidky/albatrosmedia) (cashback 4 %):** Do **31. 1. 2027** probíhá *Velký zimní výprodej* se slevami **až 70 %** na tištěné knihy pro dospělé i děti (navíc s kódem \`DISNEYVANOCE\` do 31. 12. 2026 sleva 20 % a dárek na Disney tituly).
+- **[Palmknihy.cz](/nabidky/palmknihy) (cashback 3,5 % + kód \`KLUBDIGI10\`):** E-knihy a audioknihy do čtečky se **slevou 10 %** do **31. 12. 2026**.
+- **[Novakid](/nabidky/novakid) (zkušební lekce pro děti):** Plánujete rozhýbat angličtinu u dětí (4–12 let)? Online lekce s rodilým mluvčím si můžete nezávazně vyzkoušet předem. *(Upozornění: u této nabídky se cashback nepřipisuje.)*
+
+---
+
+## 6. Předsevzetí: Dát do pořádku finance, rezervu a investice na rok 2027
+
+První dny nového roku jsou ideální chvílí nastavit automatické spoření, levný investiční účet a nenechat úspory zahálet:
+
+- **[mBank mKonto + mSpořicí účet Plus](/nabidky/mbank) (cashback až 250 Kč):** Do **31. 1. 2027** nabízí úrok **až 4,41 % p.a.** na spořicím účtu — ideální pro vybudování 3–6měsíční železné rezervy na rok 2027.
+- **[Portu.cz](/nabidky/portu) (cashback až 200 Kč + kód \`VYZKOUSEJPORTU\`):** Automatizované investice do globálních ETF od 500 Kč měsíčně i daňově zvýhodněný DIP. S kódem **\`VYZKOUSEJPORTU\`** do **31. 12. 2026** získáte **3 měsíce správy zdarma**. *(Podrobněji v článku [Konec roku 2026 ve financích a daňová úspora na DIP](/blog/konec-roku-2026-danova-uspora-dip-bonusy-a-energie-cashback).)*
+- **[Investown](/nabidky/investown) (kód \`0G1ADBC5\`):** Uvítací bonus **1 000 Kč od Investownu + 500 Kč ZISKLY odměna** pro nové investory.
+- **Uvítací bankovní bonusy (nejde o e-shopový cashback):** Pokud jste ještě nevyužili přímé odměny bank pro nové klienty, s účtem zdarma u **[Raiffeisenbank Chytrý účet](/nabidky/raiffeisenbank)** (kód \`lWcT2P\`) získáte **až 3 000 Kč od banky** *(dřívější doporučovací kód mBank na 1 000 Kč již vypršel; aktuálně platí jen varianta mSpořicí účet Plus výše)* — podrobný návod najdete v článku [Vánoce bez dluhů 2026 z bankovních bonusů](/blog/jak-zaplatit-vanoce-z-bankovnich-bonusu-bez-dluhu-2026).
+- **[Trading 212](/nabidky/trading-212) (akcie zdarma 8–100 EUR):** Pro zkušenější investory bez komise s kódem **\`11PpKcAETf\`** do **14. 1. 2027** *(přímá akční odměna brokera, bez e-shopového cashbacku; investování vždy nese tržní riziko).*
+
+---
+
+## 5 pravidel, aby se vám každý novoroční cashback bezpečně připsal
+
+Princip fungování rozdělení provize popisuje stránka [Jak funguje 50/50 cashback](/jak-funguje-cashback). Před každou objednávkou si pohlídejte těchto pět kroků:
+
+1. **Vždy začínejte proklikem ze ZISKLY.cz** v přihlášeném účtu těsně před nákupem.
+2. **Vypněte AdBlock a povolte cookies** na cílovém e-shopu, aby se objednávka správně spárovala.
+3. **Nákup dokončete v prohlížeči** (nepřepínejte před placením do mobilní aplikace obchodu).
+4. **Používejte pouze ověřené kódy ze ZISKLY** (přehled všech aktivních najdete v sekci [Akce a slevové kódy](/akce-a-kupony)) — cizí kupóny z jiných webů mohou cashback zrušit.
+5. **Pohlídejte si koncoroční uzávěrky:** Kódy jako \`STADA15\`, \`MAGN10\`, \`VIV-REHAB7\`, \`AFFPFSLEVA25\`, \`DOGNET10\`, \`AFFIL5\` nebo \`VYZKOUSEJPORTU\` končí **31. prosince 2026**, zatímco \`MP42EHUB\` na Myproteinu běží až do **31. ledna 2027**.
+
+---
+
+## Často kladené otázky
+
+### Vyplatí se nakoupit výbavu na novoroční předsevzetí už mezi svátky, nebo počkat na leden?
+Vyplatí se nakoupit do 31. prosince 2026 položky s končícími kupóny — doplňky na Lékárna.cz (STADA15, MAGN10), audioknihy na Audioteka.cz (AFFPFSLEVA25 -25 %), rehabilitační pomůcky (VIV-REHAB7) nebo 3 měsíce zdarma na Portu (VYZKOUSEJPORTU). Na Myproteinu pak kód MP42EHUB (-42 %) platí až do 31. 1. 2027.
+
+### Lze zkombinovat slevový kód ze ZISKLY s cashbackem?
+Ano, všechny kódy uvedené na kartách nabídek a v sekci Akce a slevové kódy jsou pro kombinaci s cashbackem schválené. Na Myprotein CZ SK tak spojíte 42 % slevu s kódem MP42EHUB a 4 % cashback z ceny objednávky bez DPH a dopravy.
+
+### Které novoroční nabídky dávají na ZISKLY nejvyšší cashback?
+V kategorii zdraví a sportovní výživy vedou Kloubus.cz (10 %), Nakupzdrave.cz (10 %), ProbiONE (7,5 %), Avita.cz (6,5 % + kód DOGNET15 -15 %), Nejlevnějšíprotein.cz (až 6,5 %) a Maxxwin.cz či Musclesupplements.eu (6 %). U spánku nabízí Dormeo.cz 6 % cashback.
+
+### Proč u některých nabídek jako FastKeto nebo Novakid není cashback?
+Každý partner má vlastní affiliate podmínky — část značek místo procentního cashbacku nabízí přímé slevy, zkušební lekce nebo fixní vstupní odměny. Na ZISKLY to u každé nabídky uvádíme transparentně.
+
+### Jak dlouho trvá připsání cashbacku z lednových nákupů?
+Transakce se v peněžence ZISKLY objeví jako čekající obvykle během hodin až 48 hodin. Ke schválení a uvolnění k výplatě dochází po uplynutí lhůty na vrácení zboží, zpravidla za 14 až 45 dnů.
+
+### Jak si jednoduše nastavit finanční předsevzetí na rok 2027?
+Oddělte rezervu na spořicí účet (například mSpořicí účet Plus až 4,41 % p.a. do 31. 1. 2027) a nastavte si pravidelný vklad do ETF na Portu.cz (kód VYZKOUSEJPORTU do 31. 12. 2026). Cashbacky ze ZISKLY pak posílejte rovnou do rezervy.`,
   },
 ];

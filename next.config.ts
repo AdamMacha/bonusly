@@ -106,6 +106,11 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/nabidky/mbank-sporici-ucet",
+        destination: "/nabidky/mbank",
+        permanent: true,
+      },
+      {
         source: "/blog/jak-si-vydelat-na-gta-6-diky-bonusly",
         destination: "/blog/jak-si-vydelat-na-gta-6-diky-ziskly",
         permanent: true,

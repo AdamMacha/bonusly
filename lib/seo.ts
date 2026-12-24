@@ -76,7 +76,7 @@ export const CURATED_COMPARISONS: CuratedComparison[] = [
     title: "Raiffeisenbank Chytrý účet vs. mBank mKonto",
     category: "Banky & Účty",
     description:
-      "Bonus 3 000 Kč u Raiffeisenbank nebo až 1 000 Kč za platby kartou u mBank? Detailní srovnání poplatků, výběrů a mobilní aplikace.",
+      "Bonus 3 000 Kč u Raiffeisenbank nebo mSpořicí účet 4,41 % p.a. a cashback až 250 Kč u mBank? Detailní srovnání poplatků, výběrů a mobilní aplikace.",
   },
   {
     slug: "raiffeisenbank-vs-air-bank",
@@ -94,7 +94,7 @@ export const CURATED_COMPARISONS: CuratedComparison[] = [
     title: "mBank mKonto vs. Air Bank",
     category: "Banky & Účty",
     description:
-      "Který bezpoplatkový účet je lepší pro každodenní placení? Srovnání mKonta s bonusem 1 000 Kč a běžného účtu Air Bank.",
+      "Který bezpoplatkový účet je lepší pro každodenní placení? Srovnání mKonta se spořením 4,41 % p.a. a cashbackem až 250 Kč proti běžnému účtu Air Bank.",
   },
   {
     slug: "raiffeisenbank-vs-revolut",

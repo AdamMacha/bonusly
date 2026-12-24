@@ -3,6 +3,7 @@ import { prisma } from "@/lib/db";
 import { calculateCashbackSplit } from "@/lib/cashback";
 import { normalizeEhubStatus } from "@/lib/ehub-api";
 import { sendPendingCashbackEmail } from "@/lib/email";
+import { notifyAdminTransactionEvent } from "@/lib/ntfy";
 import { evaluateUserBonusUnlocks } from "@/lib/rewards";
 import { TransactionStatus } from "@prisma/client";
 
@@ -191,7 +192,7 @@ async function handleWebhook(request: NextRequest) {
           },
         });
 
-        return { transaction: updatedTx, action: "updated" };
+        return { transaction: updatedTx, action: "updated" as const, previousStatus: oldStatus };
       }
 
       const newTx = await tx.transaction.create({
@@ -219,8 +220,28 @@ async function handleWebhook(request: NextRequest) {
         });
       }
 
-      return { transaction: newTx, action: "created" };
+      return { transaction: newTx, action: "created" as const, previousStatus: null };
     });
+
+    if (
+      result.action === "created" ||
+      (result.previousStatus && result.previousStatus !== status)
+    ) {
+      await notifyAdminTransactionEvent({
+        event: result.action === "created" ? "created" : "status_changed",
+        source: "eHUB",
+        status,
+        previousStatus: result.previousStatus,
+        offerName: offer?.name || description,
+        grossCommission: result.transaction.grossCommission ?? split.grossCommission,
+        userCashback: result.transaction.amount,
+        platformProfit: result.transaction.platformProfit ?? split.platformProfit,
+        userEmail: user.email,
+        hasAssignedUser: true,
+        orderAmount: orderAmount > 0 ? orderAmount : null,
+        affiliateId,
+      });
+    }
 
     if (status === TransactionStatus.APPROVED && split.userCashback > 0) {
       try {
@@ -246,9 +267,9 @@ async function handleWebhook(request: NextRequest) {
         action: result.action,
         transactionId: result.transaction.id,
         status: result.transaction.status,
-        grossCommission: result.transaction.grossCommission,
+        grossCommission: result.transaction.grossCommission ?? split.grossCommission,
         userCashback: result.transaction.amount,
-        platformProfit: result.transaction.platformProfit,
+        platformProfit: result.transaction.platformProfit ?? split.platformProfit,
         userId: user.id,
       },
       { status: 200 }

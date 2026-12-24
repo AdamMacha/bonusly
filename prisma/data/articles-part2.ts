@@ -3,9 +3,9 @@ import type { ArticleSeed } from "./articles-part1";
 export const ARTICLES_PART_2: ArticleSeed[] = [
   {
     slug: "mbank-mkonto-recenze-bonus-1000",
-    title: "mBank mKonto recenze 2026: Bonus 1 000 Kč, mSpořicí účet 4,41 % a poplatky",
+    title: "mBank mKonto recenze 2026: mSpořicí účet 4,41 %, cashback až 250 Kč a poplatky",
     excerpt:
-      "Kompletní test účtu mKonto od mBank: jak snadno získat 100 Kč za každou z prvních 10 plateb kartou (celkem 1 000 Kč), přehled skrytých poplatků i srovnání s Raiffeisenbank.",
+      "Kompletní test účtu mKonto od mBank v roce 2026: mSpořicí účet Plus až 4,41 % p.a. (do 31. 1. 2027), cashback až 250 Kč přes ZISKLY, přehled poplatků i srovnání s Raiffeisenbank.",
     featuredImage:
       "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=1200&auto=format&fit=crop&q=80",
     categorySlug: "banky",
@@ -14,16 +14,16 @@ export const ARTICLES_PART_2: ArticleSeed[] = [
     featured: true,
     keywords: [
       "mbank mkonto recenze 2026",
-      "mbank bonus 1000 kč",
-      "mbank kód adamm1863",
+      "mbank mspořicí účet plus 4,41",
+      "mbank cashback ziskly",
       "mbank poplatky bankomat",
-      "mspořicí účet plus 4,41",
+      "mbank bonus 1000",
     ],
-    seoTitle: "mBank mKonto recenze 2026: Bonus 1 000 Kč a poplatky",
+    seoTitle: "mBank mKonto recenze 2026: Spoření 4,41 % & cashback",
     seoDescription:
-      "Podrobná recenze mKonto od mBank v roce 2026: návod na bonus 1 000 Kč (10× 100 Kč s kódem adamm1863), mSpořicí účet 4,41 % p.a. a všechny poplatky.",
+      "Podrobná recenze mBank mKonto v roce 2026: mSpořicí účet Plus až 4,41 % p.a. (do 31. 1. 2027), cashback až 250 Kč přes ZISKLY, sazebník a poplatky.",
     content: `
-**mBank mKonto** bylo průkopníkem českého nízkonákladového bankovnictví bez poplatků a dodnes patří mezi nejrozšířenější běžné účty v republice. Kromě nulových poplatků za vedení účtu teď novým klientům nabízí hned dvě velmi atraktivní cesty, jak na účtu vydělat: **1 000 Kč za běžné platby kartou** (100 Kč za každou z prvních 10 plateb s kódem **adamm1863**), případně kombinaci se zvýhodněným **mSpořicím účtem Plus s úrokem až 4,41 % p.a.**
+**mBank mKonto** bylo průkopníkem českého nízkonákladového bankovnictví bez poplatků a dodnes patří mezi nejrozšířenější běžné účty v republice. Novým klientům aktuálně nabízí kombinaci bezpoplatkového účtu se zvýhodněným **mSpořicím účtem Plus s úrokem až 4,41 % p.a.** (akce platí do **31. 1. 2027**) a při založení přes ZISKLY × eHUB navíc **cashback až 250 Kč** *(poznámka: dřívější doporučovací kód na bonus 1 000 Kč již vypršel)*.
 
 V této detailní recenzi projdeme reálný sazebník mBank, ukážeme přesný postup bez jediné chyby a porovnáme mKonto s největšími rivaly na trhu.
 
@@ -38,33 +38,31 @@ V této detailní recenzi projdeme reálný sazebník mBank, ukážeme přesný 
 | **Apple Pay, Google Pay, Garmin Pay** | **0 Kč** | Plná podpora mobilních i hodinkových plateb |
 | **mKarta Svět (cizí měny)** | **0 Kč** (u aktivní karty) | Bez kurzové přirážky při platbě v zahraničí |
 
-*Na co si dát pozor:* Největší pastí pro nové uživatele jsou dva drobné poplatky — výběr z bankomatu **pod 1 500 Kč** (29 Kč) a nepoužívaná plastová karta (pokud neutratíte 1 500 Kč měsíčně). Řešení je jednoduché: vybírejte vždy minimálně 1 500 Kč a kartou plaťte běžné nákupy, případně po získání bonusu plastovou kartu v aplikaci zrušte.
+*Na co si dát pozor:* Největší pastí pro nové uživatele jsou dva drobné poplatky — výběr z bankomatu **pod 1 500 Kč** (29 Kč) a nepoužívaná plastová karta (pokud neutratíte 1 500 Kč měsíčně). Řešení je jednoduché: vybírejte vždy minimálně 1 500 Kč a kartou plaťte běžné nákupy, případně plastovou kartu v aplikaci zrušte.
 
-## Jak získat plný bonus 1 000 Kč s kódem adamm1863 krok za krokem
+## Jak získat mSpořicí účet 4,41 % p.a. a cashback až 250 Kč krok za krokem
 
-Odměna u mBank patří k **nejrychleji splnitelným bankovním bonusům v ČR**, protože nevyžaduje zasílání výplaty ani vysoké částky:
+Aktuální akce pro nové klienty mBank běží přes partnerskou síť eHUB:
 
-1. Přejděte na [detail nabídky mBank mKonto](/nabidky/mbank) a klikněte na tlačítko založení účtu (doporučovací kód **adamm1863** je předvyplněn v odkazu).
-2. Dokončete online žádost přes **BankID** (nejrychlejší cesta za 5 minut z mobilu) nebo kurýrem.
-3. Aktivujte mobilní aplikaci mBank a přidejte si platební kartu do Apple Pay nebo Google Pay.
-4. **Proveďte 10 běžných plateb kartou** (rohlík v pekárně, káva, jízdenka, nákup na e-shopu).
-5. Za každou z prvních 10 plateb získáte **100 Kč** — celkem tedy **1 000 Kč** přímo na vaše nové mKonto!
-
-## Alternativa pro střadatele: mKonto + mSpořicí účet Plus 4,41 % p.a.
-
-Pokud máte volnou finanční rezervu (např. 100 000 až 500 000 Kč), kterou chcete zhodnocovat bez rizika se zákonným pojištěním vkladů, mrkněte na akci **[mBank mKonto + mSpořicí účet Plus 4,41 % p.a.](/nabidky/mbank-sporici-ucet)** platnou do **31. 1. 2027**. Při vkladu 200 000 Kč vám sazba 4,41 % p.a. vynese přibližně **7 500 Kč čistého ročně** (po 15% srážkové dani) s penězi kdykoliv k dispozici — přesný čistý výnos i vliv inflace pro vaši částku si snadno ověříte v [kalkulačce spoření na Praktikátor.cz](https://praktikator.cz/finance/kalkulacky/kalkulacka-sporeni/).
+1. Přihlaste se na ZISKLY a přejděte na [detail nabídky mBank mKonto](/nabidky/mbank).
+2. Vypněte AdBlock, povolte cookies a klikněte na tlačítko založení účtu.
+3. Dokončete online žádost přes **BankID** **ve webovém prohlížeči během jedné relace** *(platnost cookie u partnera je 1 den, neotevírejte žádost v mobilní aplikaci)*.
+4. Aktivujte si k účtu **mSpořicí účet Plus** s úrokem až **4,41 % p.a.** (akce platí do **31. 1. 2027**).
+5. Po reálném otevření účtu a schválení provize partnerem se vám na ZISKLY připíše **cashback až 250 Kč** (50 % z affiliate provize 500 Kč za dospělý účet; u účtu pro děti/mladé až 100 Kč).
 
 ## Modelový výpočet: Kolik s mBank ušetříte a vyděláte za 1. rok?
 
-Podívejme se na konkrétní příklad běžného českého klienta, který si založí mKonto, splní 10 plateb kartou, využije mKartu Svět na jednu dovolenou v zahraničí a odloží si rezervu 150 000 Kč na spořicí účet:
+Podívejme se na konkrétní příklad běžného českého klienta, který si založí mKonto přes ZISKLY, využije mKartu Svět na jednu dovolenou v zahraničí a odloží si rezervu 150 000 Kč na spořicí účet:
 
 | Zdroj přínosu u mBank | Odhadovaná hodnota za 1. rok | Jak podmínku splnit |
 | :--- | :--- | :--- |
-| **Uvítací bonus za 10 plateb kartou** | **+1 000 Kč** | Registrace s kódem adamm1863 + 10 běžných nákupů |
+| **ZISKLY cashback za založení mKonta** | **až +250 Kč** | Online proklik ze ZISKLY × eHUB a otevření účtu |
 | **Úspora na vedení účtu vs. placené tarify** | **+1 200 Kč** | Trvale 0 Kč/měs. za vedení účtu a tuzemské platby |
 | **Úspora na kurzu s mKartou Svět (útrata 40 000 Kč v EUR)** | **+1 000 Kč** | Oproti ~2,5–3 % kurzové přirážce běžných bank |
 | **Čistý úrok na mSpořicím účtu (příklad 150 000 Kč)** | **+5 620 Kč** | Akční sazba mSpořicí účet Plus po 15% srážkové dani |
-| **Celkový přínos za první rok** | **až +8 820 Kč** | Bez rizika a s vklady pojištěnými ze zákona |
+| **Celkový přínos za první rok** | **až +8 070 Kč** | Bez rizika a s vklady pojištěnými ze zákona |
+
+Při vkladu 200 000 Kč vám sazba 4,41 % p.a. vynese přibližně **7 500 Kč čistého ročně** (po 15% srážkové dani) s penězi kdykoliv k dispozici — přesný čistý výnos i vliv inflace pro vaši částku si snadno ověříte v [kalkulačce spoření na Praktikátor.cz](https://praktikator.cz/finance/kalkulacky/kalkulacka-sporeni/).
 
 ## Mobilní aplikace mBank a mKarta Svět na cestách
 
@@ -73,23 +71,23 @@ Mobilní aplikace mBank prošla v posledních letech výrazným zjednodušením 
 - **mKarta Svět:** Pokud cestujete do zahraničí nebo platíte v cizích měnách na e-shopech, mKarta Svět přepočítává transakce výhodným středovým kurzem asociace bez typické 2–3% bankovní marže. Pro cestování je to skvělá česká alternativa vedle [Revolutu](/nabidky/revolut).
 - **Okamžité zablokování a správa limitů:** V aplikaci si během vteřiny upravíte denní limity pro internetové platby nebo kartu dočasně zmrazíte.
 
-## Nejčastější chyby při získávání bonusu 1 000 Kč u mBank
+## Nejčastější chyby při zakládání mKonta přes ZISKLY
 
-1. **Neúplný počet plateb:** Bonus se připisuje po 100 Kč za každou z prvních 10 plateb — udělejte jich raději 11–12 s rezervou, aby se všechny stihly včas zaúčtovat (nejen blokovat).
-2. **Nezapomenout na limit 1 500 Kč u karty:** Po připsání bonusu myslete na to, že fyzická karta je zdarma při měsíční útratě alespoň 1 500 Kč. Pokud mKonto plánujete jen jako záložní účet, kartu v aplikaci jednoduše zrušte a vedení samotného účtu zůstane trvale za 0 Kč.
+1. **Dokončení žádosti v mobilní aplikaci místo prohlížeče:** Pro správné spárování eHUB cashbacku je nutné žádost zahájit proklikem ze ZISKLY a dokončit ji online v prohlížeči během 1 dne (nepřiznané transakce nelze u partnera dodatečně reklamovat).
+2. **Nezapomenout na limit 1 500 Kč u karty:** Myslete na to, že fyzická karta je zdarma při měsíční útratě alespoň 1 500 Kč. Pokud mKonto plánujete jen jako záložní účet nebo ke spoření, kartu v aplikaci jednoduše zrušte a vedení samotného účtu zůstane trvale za 0 Kč.
 3. **Výběr malých částek z bankomatu:** Vybírejte vždy alespoň 1 500 Kč, abyste zbytečně neplatili poplatek 29 Kč.
 
 ## Srovnání mBank s Raiffeisenbank a Air Bank
 
 Hledáte, jak z bankovních bonusů vytěžit v roce 2026 úplné maximum? Podívejte se na naše přímá srovnání:
-- **[Raiffeisenbank vs. mBank](/porovnani/raiffeisenbank-vs-mbank):** Raiffeisenbank nabízí až 3 000 Kč a výběry zdarma od jakékoliv částky, mBank zase nejjednodušší splnění bonusu 1 000 Kč za pouhých 10 libovolných plateb kartou.
-- **[mBank vs. Air Bank](/porovnani/mbank-vs-air-bank):** Air Bank vyniká aplikací My Air a sdílenými bankomaty bez limitu, mBank zase cestovní mKartou Svět.
-- **Chytrý tip:** Nic nebrání mít oba bezpoplatkové účty současně a posbírat oba vstupní bonusy (celkem **4 000 Kč zdarma**)! Přesnou částku pro vaši situaci si spočítáte v naší [kalkulačce bankovních bonusů 2026](/kalkulacka-bonusu).
+- **[Raiffeisenbank vs. mBank](/porovnani/raiffeisenbank-vs-mbank):** Raiffeisenbank nabízí až 3 000 Kč a výběry zdarma od jakékoliv částky, mBank zase mSpořicí účet Plus 4,41 % p.a. (+ cashback až 250 Kč) a cestovní mKartu Svět.
+- **[mBank vs. Air Bank](/porovnani/mbank-vs-air-bank):** Air Bank vyniká aplikací My Air a sdílenými bankomaty bez limitu, mBank zase vysokým úrokem pro nové klienty a mKartou Svět.
+- **Chytrý tip:** Nic nebrání mít oba bezpoplatkové účty současně! Přesnou částku pro vaši situaci si spočítáte v naší [kalkulačce bankovních bonusů 2026](/kalkulacka-bonusu).
 
 ## Často kladené otázky
 
-### Je u mBank stanovena minimální částka jedné platby kartou pro získání 100 Kč?
-Ne, v rámci doporučovacího programu se započítává jakákoliv běžná platba kartou (v obchodě, online i mobilem) — za každou platbu získáte 100 Kč až do limitu 10 plateb, tedy celkem 1 000 Kč.
+### Platí ještě dřívější bonus 1 000 Kč s doporučovacím kódem u mBank?
+Ne, dřívější doporučovací kód na bonus 1 000 Kč již vypršel. Aktuálně můžete přes ZISKLY × eHUB využít kombinaci mKonta zdarma, mSpořicího účtu Plus až 4,41 % p.a. (do 31. 1. 2027) a cashbacku až 250 Kč za otevřený účet.
 
 ### Jak dlouho trvá založení mKonta online?
 Při ověření přes BankID jiné české banky zvládnete kompletní založení z pohodlí domova zhruba za 5 až 10 minut a účet je aktivní tentýž den.
@@ -273,7 +271,7 @@ Uvítací bonus **300 Kč zdarma** připíše Tipsport ihned po dokončení pln�
 
 Program **Tipsport pozvi kamaráda** (Přiveď kamaráda) je skvělý jednorázový bonus pro nové plnoleté uživatele, pokud ale chcete jisté peníze zcela bez rizika a bez nutnosti sázet, kombinujte jej s ověřenými bankovními a investičními odměnami:
 - **[Raiffeisenbank účet zdarma](/nabidky/raiffeisenbank)** — bonus až **3 000 Kč** za aktivní placení kartou.
-- **[mBank mKonto](/nabidky/mbank)** — **1 000 Kč** za 10 běžných plateb kartou.
+- **[mBank mKonto + mSpořicí účet Plus](/nabidky/mbank)** — úrok až **4,41 % p.a.** (do 31. 1. 2027) a ZISKLY cashback **až 250 Kč**.
 - **[Revolut](/nabidky/revolut)** — **500 Kč odměna** do vaší ZISKLY peněženky + kurzy bez přirážky.
 - **[Portu.cz](/nabidky/portu)** nebo **[Vodafone tarify & internet](/nabidky/vodafone)** — až **1 000 Kč cashback** zpět přes ZISKLY.
 

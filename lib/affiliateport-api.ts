@@ -1,6 +1,7 @@
 import { prisma } from "@/lib/db";
 import { calculateCashbackSplit } from "@/lib/cashback";
 import { sendPendingCashbackEmail } from "@/lib/email";
+import { notifyAdminTransactionEvent } from "@/lib/ntfy";
 import { evaluateUserBonusUnlocks } from "@/lib/rewards";
 import { TransactionStatus } from "@prisma/client";
 
@@ -515,7 +516,9 @@ export async function upsertAffiliatePortConversion(params: {
           action: "skipped" as const,
           transactionId: existingTx.id,
           newlyApproved: false,
+          previousStatus: oldStatus,
           targetUserId,
+          amount: existingTx.amount,
         };
       }
 
@@ -543,7 +546,9 @@ export async function upsertAffiliatePortConversion(params: {
         action: "updated" as const,
         transactionId: existingTx.id,
         newlyApproved,
+        previousStatus: oldStatus,
         targetUserId,
+        amount: nextAmount,
       };
     }
 
@@ -579,9 +584,33 @@ export async function upsertAffiliatePortConversion(params: {
       action: "created" as const,
       transactionId: created.id,
       newlyApproved,
+      previousStatus: null,
       targetUserId: user?.id ?? null,
+      amount: split.userCashback,
     };
   });
+
+  if (
+    txResult.action === "created" ||
+    (txResult.action === "updated" &&
+      txResult.previousStatus &&
+      txResult.previousStatus !== status)
+  ) {
+    await notifyAdminTransactionEvent({
+      event: txResult.action === "created" ? "created" : "status_changed",
+      source: "AffiliatePort",
+      status,
+      previousStatus: txResult.previousStatus,
+      offerName: labelName,
+      grossCommission: split.grossCommission,
+      userCashback: txResult.amount,
+      platformProfit: split.platformProfit,
+      userEmail: user?.email,
+      hasAssignedUser: Boolean(txResult.targetUserId),
+      orderAmount: orderAmountCzk,
+      affiliateId: params.affiliateId,
+    });
+  }
 
   if (
     txResult.action === "created" &&

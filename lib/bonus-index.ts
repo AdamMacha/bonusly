@@ -74,9 +74,8 @@ function median(sortedAsc: number[]): number {
 // Ověřené neúvěrové peněžní vstupní odměny pro fyzické osoby (bez půjček a podnikatelských účtů)
 const PERSONAL_BANK_KNOWN_MAX_CZK: Record<string, number> = {
   raiffeisenbank: 3000,
-  mbank: 1000,
   revolut: 500,
-  "mbank-sporici-ucet": 250,
+  mbank: 250,
 };
 
 const INVEST_KNOWN_MIN_CZK: Record<string, number> = {

@@ -44,7 +44,11 @@ export async function GET(
     },
   });
 
-  if (!offer || !offer.active) {
+  // Sloučená kampaň mbank-sporici-ucet má 301 redirect na /nabidky/mbank,
+  // ale staré odkazy na /go/mbank-sporici-ucet necháváme dál přesměrovávat přes eHUB.
+  const ALLOWED_HIDDEN_TRACKING_SLUGS = new Set(["mbank-sporici-ucet"]);
+
+  if (!offer || (!offer.active && !ALLOWED_HIDDEN_TRACKING_SLUGS.has(slug))) {
     return NextResponse.redirect(new URL("/nabidky", request.url));
   }
 

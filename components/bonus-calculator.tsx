@@ -33,14 +33,13 @@ const CALC_ITEMS: CalcItem[] = [
   },
   {
     id: "mbank",
-    name: "mBank mKonto",
+    name: "mBank mKonto + mSpořicí účet Plus",
     slug: "mbank",
     trackingSlug: "mbank",
     category: "Banky",
-    amount: 1000,
+    amount: 250,
     minutes: 8,
-    condition: "100 Kč za každou z prvních 10 plateb kartou (kód adamm1863)",
-    promoCode: "adamm1863",
+    condition: "Cashback až 250 Kč přes ZISKLY + mSpořicí účet Plus až 4,41 % p.a. (do 31. 1. 2027)",
     defaultSelected: true,
   },
   {

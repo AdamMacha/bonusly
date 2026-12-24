@@ -2,6 +2,7 @@ import { prisma } from "@/lib/db";
 import { calculateCashbackSplit } from "@/lib/cashback";
 import { getResendClient } from "@/lib/resend";
 import { sendPendingCashbackEmail } from "@/lib/email";
+import { notifyAdminTransactionEvent } from "@/lib/ntfy";
 import { evaluateUserBonusUnlocks, getMinCashoutAmount } from "@/lib/rewards";
 import { TransactionStatus } from "@prisma/client";
 
@@ -425,7 +426,13 @@ export async function syncCjTransactions(options?: {
             },
           });
 
-          return { action: "updated" as const, newlyApproved, amount: updated.amount };
+          return {
+            action: "updated" as const,
+            newlyApproved,
+            amount: updated.amount,
+            previousStatus: oldStatus,
+            targetUserId,
+          };
         }
 
         const created = await tx.transaction.create({
@@ -456,11 +463,37 @@ export async function syncCjTransactions(options?: {
           newlyApproved = true;
         }
 
-        return { action: "created" as const, newlyApproved, amount: created.amount };
+        return {
+          action: "created" as const,
+          newlyApproved,
+          amount: created.amount,
+          previousStatus: null,
+          targetUserId: user?.id ?? null,
+        };
       });
 
       if (txResult.action === "created") createdCount++;
       else updatedCount++;
+
+      if (
+        txResult.action === "created" ||
+        (txResult.previousStatus && txResult.previousStatus !== status)
+      ) {
+        await notifyAdminTransactionEvent({
+          event: txResult.action === "created" ? "created" : "status_changed",
+          source: "CJ",
+          status,
+          previousStatus: txResult.previousStatus,
+          offerName: offer?.name || row.advertiserName || description,
+          grossCommission: split.grossCommission,
+          userCashback: txResult.amount,
+          platformProfit: split.platformProfit,
+          userEmail: user?.email,
+          hasAssignedUser: Boolean(txResult.targetUserId),
+          orderAmount: orderAmount > 0 ? orderAmount : null,
+          affiliateId,
+        });
+      }
 
       if (user && txResult.newlyApproved && txResult.amount > 0) {
         try {

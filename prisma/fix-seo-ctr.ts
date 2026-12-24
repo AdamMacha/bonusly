@@ -190,9 +190,9 @@ const CURATED_ARTICLE_SEO: Record<string, { seoTitle: string; seoDescription: st
       "Aktuální zkušenosti s Revolut v ČR (2026): jak ušetřit na převodech měn, na co dát pozor o víkendu a jak získat uvítací bonus zdarma přes ZISKLY.cz.",
   },
   "mbank-mkonto-recenze-bonus-1000": {
-    seoTitle: "mBank mKonto recenze 2026: Bonus 1 000 Kč & úrok 4,41 %",
+    seoTitle: "mBank mKonto recenze 2026: Spoření 4,41 % & cashback",
     seoDescription:
-      "Návod na mBank bonus 1 000 Kč v roce 2026 (kód adamm1863): podmínky účtu zdarma, mSpořicí účet 4,41 % p.a. a reálné zkušenosti klientů.",
+      "Podrobná recenze mBank mKonto v roce 2026: mSpořicí účet Plus až 4,41 % p.a. (do 31. 1. 2027), cashback až 250 Kč přes ZISKLY, sazebník a poplatky.",
   },
 };
 

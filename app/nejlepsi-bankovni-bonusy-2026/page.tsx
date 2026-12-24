@@ -16,7 +16,7 @@ const canonical = buildCanonical("/nejlepsi-bankovni-bonusy-2026");
 export const metadata: Metadata = {
   title: "Nejlepší bankovní bonusy za založení účtu 2026",
   description:
-    "Aktuální srovnání českých bank s bonusem za založení účtu v roce 2026: Raiffeisenbank 3 000 Kč, mBank 1 000 Kč, mSpořicí účet 4,41 %, Air Bank a Revolut.",
+    "Aktuální srovnání českých bank s bonusem za založení účtu v roce 2026: Raiffeisenbank 3 000 Kč, mBank mSpořicí účet 4,41 % (+ cashback až 250 Kč), Air Bank a Revolut.",
   alternates: { canonical },
   openGraph: {
     type: "website",
@@ -32,7 +32,7 @@ const bankFaqs = [
   {
     question: "Která banka nabízí nejvyšší bonus za založení účtu v roce 2026?",
     answer:
-      "Nejvyšší jednorázový finanční bonus pro nové klienty aktuálně nabízí Raiffeisenbank Chytrý účet (až 3 000 Kč s kódem lWcT2P), následovaný mBank mKontem (1 000 Kč za 10 libovolných plateb kartou s kódem adamm1863) a podnikatelským účtem Raiffeisenbank (+1 000 Kč pro OSVČ).",
+      "Nejvyšší jednorázový finanční bonus pro nové klienty aktuálně nabízí Raiffeisenbank Chytrý účet (až 3 000 Kč s kódem lWcT2P), následovaný podnikatelským účtem Raiffeisenbank (+1 000 Kč pro OSVČ), Revolutem (+500 Kč od ZISKLY) a mBank mKontem s mSpořicím účtem Plus až 4,41 % p.a. (+ ZISKLY cashback až 250 Kč).",
   },
   {
     question: "Musím kvůli bonusu rušit svůj starý bankovní účet?",
@@ -190,9 +190,9 @@ export default async function NejlepsiBankovniBonusyPage() {
       {/* Strategic Guide + Calculator CTA */}
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-14">
         <div className="lg:col-span-2 prose">
-          <h2>Jak z bankovních bonusů získat 4 500+ Kč bez rizika</h2>
+          <h2>Jak z bankovních bonusů získat 3 750+ Kč bez rizika</h2>
           <p>
-            Založení druhého či třetího bezpoplatkového účtu přes <strong>BankID</strong> dnes trvá méně než 10 minut z gauče. Pokud zkombinujete <strong>Raiffeisenbank Chytrý účet (+3 000 Kč)</strong>, <strong>mBank mKonto (+1 000 Kč)</strong> a cestovatelský <strong>Revolut (+500 Kč od ZISKLY)</strong>, získáte za běžné nákupy, které byste stejně udělali, přes <strong>4 500 Kč čistého navíc</strong> — a živnostníci s IČO mohou přidat dalších 1 000 Kč u podnikatelského účtu.
+            Založení druhého či třetího bezpoplatkového účtu přes <strong>BankID</strong> dnes trvá méně než 10 minut z gauče. Pokud zkombinujete <strong>Raiffeisenbank Chytrý účet (+3 000 Kč)</strong>, <strong>mBank mKonto + mSpořicí účet Plus 4,41 % (+cashback až 250 Kč)</strong> a cestovatelský <strong>Revolut (+500 Kč od ZISKLY)</strong>, získáte za běžné nákupy, které byste stejně udělali, přes <strong>3 750 Kč čistého navíc</strong> — a živnostníci s IČO mohou přidat dalších 1 000 Kč u podnikatelského účtu.
           </p>
           <h3>Na co si dát při sbírání bankovních bonusů pozor</h3>
           <ul>

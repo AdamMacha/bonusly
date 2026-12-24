@@ -413,68 +413,74 @@ Aby vznikl nárok na kompletní kombinovanou odměnu **1 000 + 300 Kč**, vyžad
   },
   {
     slug: "mbank",
-    name: "mBank mKonto",
+    name: "mBank mKonto + mSpořicí účet Plus",
     categorySlug: "banky",
     shortDescription:
-      "Založte si bezpoplatkové mKonto online s kódem adamm1863 a získejte 100 Kč za každou platbu kartou – celkem 1 000 Kč.",
+      "Bezpoplatkové mKonto online s mSpořicím účtem Plus až 4,41 % p.a. (do 31. 1. 2027) a ZISKLY cashbackem až 250 Kč.",
     description: `
-**mKonto od mBank** je dlouhodobě jeden z nejpopulárnějších bezpoplatkových účtů v Česku. Prostřednictvím doporučovacího programu nyní získáte **100 Kč zpět za každou libovolnou platbu kartou** – celkem až za 10 plateb, tedy **1 000 Kč přímo na účet**.
+**mBank mKonto** patří dlouhodobě mezi nejoblíbenější bezpoplatkové účty v Česku. Přes aktuální partnerskou akci **ZISKLY × eHUB** získáte k nově založenému účtu **mSpořicí účet Plus s úrokem až 4,41 % p.a.** (akce platí do **31. 1. 2027**) a po přihlášení na ZISKLY navíc **cashback až 250 Kč**.
 
-### Proč si vybrat mBank mKonto?
-- **Snadný bonus 1 000 Kč:** Stačí 10 běžných nákupů kartou (bez minimální částky!) a za každý dostanete 100 Kč.
-- **0 Kč za vedení účtu i kartu** při aktivním používání.
-- **Výběry ze všech bankomatů zdarma** v ČR i v zahraničí při částce od 1 500 Kč.
-- **Výhodná mKarta Svět** pro placení v cizích měnách bez nevýhodných kurzových přirážek.
+*Poznámka: Dřívější přímý doporučovací kód na bonus 1 000 Kč již vypršel — aktuálně je dostupná výhradně tato zvýhodněná nabídka přes eHUB.*
 
-### Jak získat plných 1 000 Kč krok za krokem
-1. Přejděte přes odkaz níže (obsahuje kód doporučení **adamm1863**).
-2. Založte si účet mKonto online během několika minut.
-3. Zaplaťte kartou v obchodě, přes Apple/Google Pay nebo na internetu.
-4. Za každou z prvních 10 plateb vám mBank připíše **100 Kč**, celkem tedy **1 000 Kč**.
+### Jak získat mSpořicí účet 4,41 % p.a. a cashback až 250 Kč?
+1. Přihlaste se do **ZISKLY** a klikněte na hlavní tlačítko na této stránce (vypněte AdBlock a povolte cookies).
+2. Žádost o nové **mKonto + mSpořicí účet Plus** vyplňte a dokončete **online ve webovém prohlížeči** během jedné relace *(platnost cookie u partnera je 1 den)*.
+3. Po následném otevření účtu a schválení provize partnerem se vám do peněženky ZISKLY připíše **50 % provize** — u dospělého účtu **až 250 Kč** (u účtu pro děti/mladé až 100 Kč).
 
-*Tip: Hledáte spíše vysoké úročení úspor? Podívejte se také na akci [mBank mKonto + mSpořicí účet Plus 4,41 % p.a.](/nabidky/mbank-sporici-ucet).*
+### Proč si vybrat mBank?
+- **Úrok až 4,41 % p.a.** na mSpořicím účtu Plus (do 31. 1. 2027) bez vázací lhůty.
+- **0 Kč za vedení účtu i tuzemské okamžité platby**, dostupné i pro mladé a podnikatele.
+- **Výběry ze všech bankomatů zdarma** v ČR i v zahraničí od 1 500 Kč.
+- **Výhodná mKarta Svět** pro platby v cizích měnách bez nevýhodných kurzových přirážek.
+- **Zákonné pojištění vkladů** až do ekvivalentu 100 000 EUR na vkladatele.
     `.trim(),
     logo: "/logos/mbank.svg",
-    bonus: "1 000 Kč (100 Kč za každou z prvních 10 plateb kartou)",
+    bonus: "mSpořicí účet Plus až 4,41 % p.a. + cashback až 250 Kč",
     bonusDescription:
-      "Odměna 100 Kč za libovolnou platbu kartou po založení mKonta s kódem adamm1863 (limit 10 plateb = 1 000 Kč).",
-    promoCode: "adamm1863",
-    promoCodeNote: "Doporučovací kód se předvyplní automaticky po kliknutí na odkaz.",
-    ctaLabel: "Založit mKonto a získat 1 000 Kč",
+      "K nově založenému účtu mKonto získáte mSpořicí účet Plus s úrokem až 4,41 % p.a. (do 31. 1. 2027) a ZISKLY cashback až 250 Kč (50 % z provize za otevřený účet).",
+    ctaLabel: "Založit mKonto + spoření 4,41 %",
     requirements: [
-      "Nový klient mBank starší 18 let",
-      "Založení účtu mKonto online s doporučovacím kódem adamm1863",
-      "Uskutečnění až 10 libovolných plateb kartou pro maximální bonus 1 000 Kč",
+      "Nový klient mBank (osobní, pro děti/mladé nebo podnikatelský účet)",
+      "Proklik ze ZISKLY v přihlášeném účtu a dokončení žádosti online ve webovém prohlížeči (cookie 1 den)",
+      "Reálně uzavřená smlouva o účtu mKonto a splnění akčních podmínek mSpořicího účtu Plus",
     ],
     pros: [
-      "Velmi snadné splnění podmínek: 100 Kč za každou platbu kartou",
-      "Vedení účtu a tuzemské okamžité platby zcela zdarma",
-      "Výběry od 1 500 Kč ze všech bankomatů v ČR i zahraničí zdarma",
+      "Nadstandardní úrok až 4,41 % p.a. na mSpořicím účtu Plus do 31. 1. 2027",
+      "Cashback až 250 Kč přímo do ZISKLY peněženky (50 % z affiliate provize)",
+      "Vedení účtu mKonto a tuzemské okamžité platby zcela zdarma",
+      "Výběry od 1 500 Kč ze všech bankomatů v ČR i v zahraničí zdarma",
+      "Volný přístup k penězům na spořicím účtu bez výpovědní lhůty",
     ],
     cons: [
-      "Výběry z bankomatu pod 1 500 Kč jsou zpoplatněny",
-      "Nelze kombinovat s jinými akvizicemi u stávajících klientů",
+      "Žádost je nutné dokončit v prohlížeči do 1 dne od prokliku (nikoliv v mobilní aplikaci)",
+      "Výběry z bankomatu pod 1 500 Kč jsou zpoplatněny (29 Kč)",
+      "Zvýhodněná sazba 4,41 % p.a. je časově omezena (do 31. 1. 2027); nepřiznané transakce nelze u partnera reklamovat",
     ],
-    referralUrl: "https://www.mbank.cz/mgm/ucty-mkonto.html?numer=adamm1863.",
+    referralUrl: "https://ehub.cz/system/scripts/click.php?a_aid=2eb84bd5&a_bid=cb64a4ba",
     trackingSlug: "mbank",
-    partnerNetwork: "direct",
+    partnerNetwork: "ehub",
     rating: 4.8,
     featured: true,
     active: true,
     verified: true,
-    seoTitle: "mBank mKonto bonus 1 000 Kč: Kód adamm1863",
+    seoTitle: "mBank mKonto: Spoření 4,41 % p.a. + cashback až 250 Kč",
     seoDescription:
-      "Založte si mBank mKonto zdarma s kódem adamm1863 a získejte 100 Kč za každou z prvních 10 plateb kartou (celkem 1 000 Kč). Návod krok za krokem.",
+      "Založte si mBank mKonto zdarma s mSpořicím účtem Plus až 4,41 % p.a. (do 31. 1. 2027) a získejte přes ZISKLY cashback až 250 Kč. Přehled podmínek i poplatků.",
     faq: [
       {
-        question: "Existuje minimální částka jedné platby kartou pro bonus u mBank?",
+        question: "Funguje ještě doporučovací kód mBank na bonus 1 000 Kč?",
         answer:
-          "V rámci doporučovacího programu získáte 100 Kč za libovolnou platbu kartou až do celkového limitu 10 plateb, tedy 1 000 Kč.",
+          "Ne, dřívější doporučovací kód na bonus 1 000 Kč již vypršel. Aktuálně je dostupná partnerská nabídka přes eHUB: mKonto zdarma + mSpořicí účet Plus s úrokem až 4,41 % p.a. (do 31. 1. 2027) a ZISKLY cashback až 250 Kč.",
       },
       {
-        question: "Počítají se platby mobilem přes Apple Pay a Google Pay?",
+        question: "Kolik dostanu cashbacku za založení mBank mKonto přes ZISKLY?",
         answer:
-          "Ano, platby digitalizovanou kartou v telefonu nebo chytrých hodinkách se standardně počítají jako platby kartou.",
+          "Získáte 50 % ze schválené provize: u běžného účtu mKonto pro dospělé je to až 250 Kč (provize 500 Kč za otevřený účet; u lead žádosti 150 Kč / cashback 75 Kč), u účtu pro děti a mladé až 100 Kč (provize 200 Kč).",
+      },
+      {
+        question: "Do kdy platí akce na mSpořicí účet Plus s úrokem 4,41 % p.a.?",
+        answer:
+          "Zvýhodněná úroková sazba až 4,41 % p.a. na mSpořicím účtu Plus k novému účtu mKonto platí do 31. 1. 2027.",
       },
       {
         question: "Kolik stojí vedení účtu mKonto?",

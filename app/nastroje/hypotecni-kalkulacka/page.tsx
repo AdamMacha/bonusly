@@ -113,7 +113,7 @@ export default function HypotecniKalkulackaPage() {
       <MortgageCalculator />
 
       <ToolPartnerCards
-        slugs={["csob-pojistovna", "mbank-sporici-ucet", "stalynajem"]}
+        slugs={["csob-pojistovna", "mbank", "stalynajem"]}
         title="Užitečné nabídky k hypotéce a nemovitosti"
         subtitle="Pojištění nemovitosti vyžaduje každá banka, spořicí účet zhodnotí vlastní zdroje a Stálýnájem.cz zajistí garantovaný příjem u investičního bytu."
         gaLocation="tool_mortgage_partners"

@@ -2,6 +2,7 @@ import { prisma } from "@/lib/db";
 import { calculateCashbackSplit } from "@/lib/cashback";
 import { getResendClient } from "@/lib/resend";
 import { sendPendingCashbackEmail } from "@/lib/email";
+import { notifyAdminTransactionEvent } from "@/lib/ntfy";
 import { evaluateUserBonusUnlocks, getMinCashoutAmount } from "@/lib/rewards";
 import { TransactionStatus } from "@prisma/client";
 
@@ -144,7 +145,12 @@ export async function upsertEspolupraceConversion(input: EspolupraceConversionIn
         },
       });
 
-      return { action: "updated" as const, transaction: updated, newlyApproved };
+      return {
+        action: "updated" as const,
+        transaction: updated,
+        newlyApproved,
+        previousStatus: oldStatus,
+      };
     }
 
     const created = await tx.transaction.create({
@@ -174,8 +180,33 @@ export async function upsertEspolupraceConversion(input: EspolupraceConversionIn
       newlyApproved = true;
     }
 
-    return { action: "created" as const, transaction: created, newlyApproved };
+    return {
+      action: "created" as const,
+      transaction: created,
+      newlyApproved,
+      previousStatus: null,
+    };
   });
+
+  if (
+    txResult.action === "created" ||
+    (txResult.previousStatus && txResult.previousStatus !== status)
+  ) {
+    await notifyAdminTransactionEvent({
+      event: txResult.action === "created" ? "created" : "status_changed",
+      source: "eSpolupráce",
+      status,
+      previousStatus: txResult.previousStatus,
+      offerName: offer?.name || input.offerName || description,
+      grossCommission: split.grossCommission,
+      userCashback: txResult.transaction.amount,
+      platformProfit: split.platformProfit,
+      userEmail: user?.email,
+      hasAssignedUser: Boolean(txResult.transaction.userId),
+      orderAmount: input.saleAmount && input.saleAmount > 0 ? input.saleAmount : null,
+      affiliateId: input.affiliateId,
+    });
+  }
 
   if (user && txResult.newlyApproved && txResult.transaction.amount > 0) {
     try {

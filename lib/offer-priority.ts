@@ -14,9 +14,8 @@ export const CURATED_OFFER_PRIORITIES: Record<string, number> = {
   // === TIER 1: Banky & účty zdarma (nejvyšší čistý výnos × nejvyšší konverzní poměr) ===
   raiffeisenbank: 1000, // Direct referral + 3 000 Kč bonus pro uživatele (absolutní konverzní lídr)
   revolut: 985, // Referral až 1 750 Kč (čistý zisk ~1 250 Kč), 5 min v mobilu, masová poptávka
-  mbank: 970, // Direct referral + 1 000 Kč bonus za platby kartou, účet zdarma
   "raiffeisenbank-podnikatelsky-ucet": 955, // PPA 1 000 Kč + 1 000 Kč bonus pro OSVČ, vedení zdarma
-  "mbank-sporici-ucet": 940, // PPL 150 Kč / PPS 500 Kč, top úrok 4,41 % p.a., nízké tření
+  mbank: 940, // eHUB PPL 150 Kč / PPS 500 Kč, mSpořicí účet Plus 4,41 % p.a. + cashback až 250 Kč
   "raiffeisenbank-kreditni-karta": 925, // PPA 1 100 Kč (100 % nám — cashback zakázán), 1. rok zdarma
   "air-bank": 910, // Direct referral, nejoblíbenější retailová banka v ČR
   "raiffeisenbank-pujcka": 895, // PPS 2,00 % (100 % nám — až několik tisíc Kč na 1 schválení)

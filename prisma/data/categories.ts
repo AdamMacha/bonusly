@@ -21,7 +21,7 @@ export const CATEGORIES_DATA: CategorySeed[] = [
       "Běžné, spořicí a podnikatelské účty zdarma, kreditní karty s odměnami a výhodné půjčky s bonusem až 3 000 Kč.",
     seoTitle: "Bankovní účty s bonusem 2026: Až 4 000 Kč zdarma",
     seoDescription:
-      "Nejlepší bankovní bonusy v ČR (2026): Raiffeisenbank až 3 000 Kč, mBank 1 000 Kč, Revolut 500 Kč a Air Bank. Účty zdarma za 5 minut přes BankID.",
+      "Nejlepší bankovní bonusy v ČR (2026): Raiffeisenbank až 3 000 Kč, mBank 4,41 % (+ až 250 Kč), Revolut 500 Kč a Air Bank. Účty zdarma přes BankID.",
   },
   {
     slug: "finance",

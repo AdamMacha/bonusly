@@ -2,6 +2,7 @@ import { prisma } from "@/lib/db";
 import { calculateCashbackSplit } from "@/lib/cashback";
 import { getResendClient } from "@/lib/resend";
 import { sendPendingCashbackEmail } from "@/lib/email";
+import { notifyAdminTransactionEvent } from "@/lib/ntfy";
 import { evaluateUserBonusUnlocks, getMinCashoutAmount } from "@/lib/rewards";
 import { TransactionStatus } from "@prisma/client";
 
@@ -355,7 +356,7 @@ export async function syncEhubTransactions(options?: {
           },
         });
 
-        return { action: "updated" as const, newlyApproved };
+        return { action: "updated" as const, newlyApproved, previousStatus: oldStatus, targetUserId };
       }
 
       await tx.transaction.create({
@@ -386,11 +387,31 @@ export async function syncEhubTransactions(options?: {
         newlyApproved = true;
       }
 
-      return { action: "created" as const, newlyApproved };
+      return { action: "created" as const, newlyApproved, previousStatus: null, targetUserId: user?.id ?? null };
     });
 
     if (actionResult.action === "created") createdCount++;
     else updatedCount++;
+
+    if (
+      actionResult.action === "created" ||
+      (actionResult.previousStatus && actionResult.previousStatus !== status)
+    ) {
+      await notifyAdminTransactionEvent({
+        event: actionResult.action === "created" ? "created" : "status_changed",
+        source: "eHUB",
+        status,
+        previousStatus: actionResult.previousStatus,
+        offerName: offer?.name || description,
+        grossCommission: split.grossCommission,
+        userCashback: split.userCashback,
+        platformProfit: split.platformProfit,
+        userEmail: user?.email,
+        hasAssignedUser: Boolean(actionResult.targetUserId),
+        orderAmount: orderAmount > 0 ? orderAmount : null,
+        affiliateId,
+      });
+    }
 
     if (user && actionResult.newlyApproved) {
       try {

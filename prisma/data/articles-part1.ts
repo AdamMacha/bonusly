@@ -99,7 +99,7 @@ Wolt motivuje nové kurýry jedním z nejvyšších náborových bonusů v ČR �
 2. **Sledujte předpověď počasí:** Déšť, sníh nebo chladný nedělní večer zvyšují počet objednávek i bonusové koeficienty až o 30–50 %.
 3. **Zvolte správný dopravní prostředek pro centrum:** V historickém centru Prahy či Brna je elektrokolo nebo 125cc skútr výrazně rychlejší (a levnější na provoz) než auto, se kterým ztrácíte čas parkováním.
 4. **Nezapomínejte na powerbanku a držák na telefon:** GPS navigace a nepřetržitě zapnutý displej vybíjejí telefon překvapivě rychle — kvalitní 20 000 mAh powerbanka je naprostý základ.
-5. **Kombinujte s chytrým bankovním účtem:** Výplaty si nechte posílat na účet bez poplatků — a když si zároveň založíte třeba [Raiffeisenbank Chytrý účet](/nabidky/raiffeisenbank) nebo [mBank mKonto](/nabidky/mbank), získáte snadno další 1 000 až 3 000 Kč bonusu navíc.
+5. **Kombinujte s chytrým bankovním účtem:** Výplaty si nechte posílat na účet bez poplatků — a když si zároveň založíte třeba [Raiffeisenbank Chytrý účet](/nabidky/raiffeisenbank) nebo [mBank mKonto + mSpořicí účet Plus](/nabidky/mbank) (4,41 % p.a.), získáte snadno bonus navíc i lepší úročení úspor.
 
 ## Často kladené otázky
 
@@ -266,7 +266,7 @@ Revolut spustil propracovaný věrnostní program **RevPoints**, ve kterém sbí
 - **Plus (cca 115 Kč / měs.):** Vyšší limity směny a základní pojištění nákupů.
 - **Premium / Metal (od cca 220 / 350 Kč / měs.):** Neomezená směna měn, kvalitní cestovní pojištění, zvýhodněný sběr RevPoints a předplatná partnerů (např. NordVPN, Perplexity, Wolt+ či Financial Times dle aktuální nabídky tarifu).
 
-Hledáte k Revolutu ideální český hlavní účet nebo další ověřené úspory? Podívejte se na srovnání [Raiffeisenbank vs. Revolut](/porovnani/raiffeisenbank-vs-revolut), [Raiffeisenbank účet s bonusem 3 000 Kč](/nabidky/raiffeisenbank), [mBank mKonto +1 000 Kč](/nabidky/mbank), [Air Bank](/nabidky/air-bank) nebo [NordVPN se 20 % cashbackem](/nabidky/nordvpn) pro bezpečné připojení na cestách.
+Hledáte k Revolutu ideální český hlavní účet nebo další ověřené úspory? Podívejte se na srovnání [Raiffeisenbank vs. Revolut](/porovnani/raiffeisenbank-vs-revolut), [Raiffeisenbank účet s bonusem 3 000 Kč](/nabidky/raiffeisenbank), [mBank mKonto + spoření 4,41 %](/nabidky/mbank), [Air Bank](/nabidky/air-bank) nebo [NordVPN se 20 % cashbackem](/nabidky/nordvpn) pro bezpečné připojení na cestách.
 
 ## Přesný návod, jak získat bonus za založení Revolutu
 
