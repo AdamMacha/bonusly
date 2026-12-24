@@ -140,7 +140,7 @@ export function OfferTermsSection({
               <p className="mt-3 text-xs text-slate-500 leading-relaxed">
                 Tip: S{" "}
                 <Link href="/rozsireni" className="font-semibold text-green-dark hover:underline">
-                  rozšířením ZISKLY Asistent
+                  rozšířením ZISKLY Asistent (v Chrome Web Store)
                 </Link>{" "}
                 do Chrome aktivujete cashback 1 kliknutím přímo v košíku. Pokud se transakce nepřipíše,
                 podáte{" "}

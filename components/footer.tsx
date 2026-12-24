@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { SocialLinks } from "./social-links";
 import { TrustpilotWidget } from "./trustpilot-widget";
+import { CHROME_WEB_STORE_URL } from "@/lib/extension-config";
 
 const footerLinks = {
   kategorie: [
@@ -89,6 +90,30 @@ export function Footer() {
                 Sledujte nás
               </span>
               <SocialLinks />
+            </div>
+            <div className="mt-5">
+              <a
+                href={CHROME_WEB_STORE_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-xl border border-green/35 bg-green/10 px-3.5 py-2 text-xs font-bold text-green-light hover:bg-green/20 transition-colors"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth={2}
+                  className="h-4 w-4 shrink-0"
+                  aria-hidden="true"
+                >
+                  <circle cx="12" cy="12" r="10" />
+                  <circle cx="12" cy="12" r="4" />
+                  <path d="M21.17 8H12" />
+                  <path d="M3.95 6.06 8.54 14" />
+                  <path d="M10.88 21.94 15.46 14" />
+                </svg>
+                <span>ZISKLY Asistent v Chrome Store</span>
+              </a>
             </div>
           </div>
 

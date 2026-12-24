@@ -5,6 +5,7 @@ import { Faq } from "@/components/faq";
 import { AffiliateDisclosure } from "@/components/affiliate-disclosure";
 import { JsonLd } from "@/components/json-ld";
 import { PromosHubClient } from "@/components/promos-hub-client";
+import { ExtensionStrip } from "@/components/extension-strip";
 import { buildCanonical, getBaseUrl } from "@/lib/seo";
 import { getCzechMonthYear } from "@/lib/offer-seo";
 
@@ -14,7 +15,7 @@ const canonical = buildCanonical("/akce-a-kupony");
 
 export async function generateMetadata(): Promise<Metadata> {
   const { capitalized: monthYear, lower: monthYearLower } = getCzechMonthYear();
-  const title = `Slevové kódy a kupóny (${monthYear}): 1 200+ ověřených kódů`;
+  const title = `Slevové kódy a kupóny (${monthYear}): 1 200+ akcí`;
   const description = `Dnešní ověřené slevové kódy a akce (${monthYearLower}) pro Samsung, Adidas, LEGO, Allegro, Lidl-shop, Answear a 930+ e-shopů. Navíc cashback + 50 Kč bonus.`;
 
   return {
@@ -167,6 +168,8 @@ export default async function AkceAKuponyPage() {
           Všechny platné partnerské slevové kódy, Black Friday a vánoční slevy, pojištění se slevou 20 %, výhodné tarify i investice bez poplatků na jednom místě.
         </p>
       </header>
+
+      <ExtensionStrip className="mb-8" />
 
       <PromosHubClient promos={serializedPromos} />
 

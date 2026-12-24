@@ -8,6 +8,7 @@ import { JsonLd } from "@/components/json-ld";
 import { OfferLogo } from "@/components/offer-logo";
 import { CopyCodeButton } from "@/components/copy-code-button";
 import { DealRevealButton } from "@/components/deal-reveal-button";
+import { ExtensionStrip } from "@/components/extension-strip";
 import { buildCanonical, getBaseUrl } from "@/lib/seo";
 import { getCzechMonthYear, isFreeShippingPromo } from "@/lib/offer-seo";
 import { formatPromoValidUntil } from "@/lib/date";
@@ -19,7 +20,7 @@ const canonical = buildCanonical("/doprava-zdarma");
 
 export async function generateMetadata(): Promise<Metadata> {
   const { capitalized: monthYear, lower: monthYearLower } = getCzechMonthYear();
-  const title = `Doprava zdarma (${monthYear}) – kódy a poštovné zdarma`;
+  const title = `Doprava zdarma (${monthYear}) – kódy a e-shopy`;
   const description = `Aktuální kódy na dopravu a poštovné zdarma (${monthYearLower}) pro Lidl-shop.cz, Allegro, eObuv, Samsung a 930+ e-shopů. Zkombinujte s cashbackem + 50 Kč bonusem.`;
 
   return {
@@ -148,6 +149,8 @@ export default async function DopravaZdarmaPage() {
           </Link>
         </div>
       </header>
+
+      <ExtensionStrip className="mb-8" />
 
       {freeShippingPromos.length > 0 ? (
         <section aria-label="Aktuální akce s dopravou zdarma" className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">

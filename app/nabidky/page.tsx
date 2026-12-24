@@ -3,6 +3,7 @@ import { prisma } from "@/lib/db";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { JsonLd } from "@/components/json-ld";
 import { OfferCatalogClient } from "@/components/offer-catalog-client";
+import { ExtensionStrip } from "@/components/extension-strip";
 import { buildCanonical, getBaseUrl } from "@/lib/seo";
 
 export const revalidate = 86400;
@@ -124,6 +125,8 @@ export default async function NabidkyPage() {
           Procházejte a filtrujte prověřené bankovní bonusy, investiční platformy, pojištění, energie, slevové kódy a možnosti extra příjmu.
         </p>
       </div>
+
+      <ExtensionStrip className="mb-8" />
 
       <OfferCatalogClient offers={catalogOffers} categories={categoryFilters} />
     </div>

@@ -78,8 +78,10 @@ export default async function ExtensionLandingPage() {
         applicationSubCategory: "Shopping",
         inLanguage: "cs-CZ",
         url: canonical,
-        downloadUrl: `${baseUrl}/downloads/ziskly-asistent-chrome.zip`,
-        softwareVersion: "1.0.1",
+        downloadUrl: CHROME_WEB_STORE_URL,
+        installUrl: CHROME_WEB_STORE_URL,
+        sameAs: CHROME_WEB_STORE_URL,
+        softwareVersion: EXTENSION_VERSION,
         offers: {
           "@type": "Offer",
           price: "0",

@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import { prisma } from "@/lib/db";
 import { OfferCatalogClient } from "@/components/offer-catalog-client";
+import { ExtensionStrip } from "@/components/extension-strip";
 import { ArticleGrid } from "@/components/article-grid";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { JsonLd } from "@/components/json-ld";
@@ -290,6 +291,8 @@ export default async function CategoryPage({ params }: Props) {
           </div>
         </section>
       )}
+
+      <ExtensionStrip className="mt-8" />
 
       <div className="mt-10">
         <div className="mb-6">

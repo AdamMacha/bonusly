@@ -44,7 +44,7 @@ export function ExtensionCtaBanner({ totalOfferCount }: ExtensionCtaBannerProps)
                 {hasStoreUrl ? (
                   <>
                     <a
-                      href={CHROME_WEB_STORE_URL!}
+                      href={CHROME_WEB_STORE_URL}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-2 rounded-xl bg-green px-5 py-3 text-sm font-extrabold text-navy hover:bg-green-light transition-colors shadow-sm"

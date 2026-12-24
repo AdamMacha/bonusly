@@ -13,6 +13,7 @@ import { JsonLd } from "@/components/json-ld";
 import { parseArticleMarkdown } from "@/lib/markdown";
 import { calculateReadingTime } from "@/lib/reading-time";
 import { ArticleOfferHeroCta, ArticleOfferBottomCta } from "@/components/article-offer-cta";
+import { ExtensionStrip } from "@/components/extension-strip";
 import { ArticleStickyBar } from "@/components/article-sticky-bar";
 import {
   buildCanonical,
@@ -42,13 +43,22 @@ const getArticleBySlug = cache(async (slug: string) => {
   });
 });
 
+function trimAtWordBoundary(text: string, maxLen = 62): string {
+  const clean = text.replace(/\s+/g, " ").trim();
+  if (clean.length <= maxLen) return clean;
+  const cut = clean.slice(0, maxLen - 1);
+  const lastSpace = cut.lastIndexOf(" ");
+  return `${(lastSpace > 35 ? cut.slice(0, lastSpace) : cut).replace(/[.,;:\-–+&]+$/, "").trim()}…`;
+}
+
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const article = await getArticleBySlug(slug);
   if (!article || article.draft) return {};
 
   const rawTitle = cleanSeoTitle(article.seoTitle || article.title);
-  const title = rawTitle.length > 52 ? `${rawTitle.slice(0, 49).trim()}...` : rawTitle;
+  const title = trimAtWordBoundary(rawTitle, 62);
+  const fullTitle = title.length > 52 ? title : `${title} | ZISKLY`;
   const description = article.seoDescription || article.excerpt;
   const canonical = article.canonicalUrl || buildCanonical(`/blog/${article.slug}`);
   const baseUrl = getBaseUrl();
@@ -59,14 +69,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     : `${baseUrl}/opengraph-image`;
 
   return {
-    title,
+    title: title.length > 52 ? { absolute: title } : title,
     description,
     keywords: article.keywords.length > 0 ? article.keywords : undefined,
     alternates: { canonical },
     openGraph: {
       type: "article",
       url: canonical,
-      title: `${title} | ZISKLY`,
+      title: fullTitle,
       description,
       publishedTime: article.publishedAt?.toISOString(),
       modifiedTime: article.updatedAt.toISOString(),
@@ -75,7 +85,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     },
     twitter: {
       card: "summary_large_image",
-      title: `${title} | ZISKLY`,
+      title: fullTitle,
       description,
       images: [ogImage],
     },
@@ -373,6 +383,16 @@ export default async function ArticlePage({ params }: Props) {
 
         {/* Bottom Conversion CTA Box */}
         {targetOffer && <ArticleOfferBottomCta offer={targetOffer} />}
+
+        {targetOffer?.cashbackAllowed && (
+          <ExtensionStrip
+            offerName={targetOffer.name}
+            cashbackLabel={targetOffer.userCashbackLabel}
+            mode="cashback"
+            compact
+            className="mt-6"
+          />
+        )}
 
         {/* Author E-E-A-T Bio Card */}
         <aside className="mt-10 rounded-2xl border border-slate-200 bg-white p-6 flex items-start gap-4">

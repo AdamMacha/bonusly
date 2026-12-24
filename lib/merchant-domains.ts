@@ -82,7 +82,38 @@ const EXPLICIT_MERCHANT_DOMAINS: Record<string, string[]> = {
   royalfashion: ["royalfashion.cz"],
   gunsandtuxedos: ["gunsandtuxedos.com"],
   lubiwood: ["lubiwood.com"],
+  // Dec 24 batch (CJ & Dognet & eHUB)
+  sportisimo: ["sportisimo.cz"],
+  dedoles: ["dedoles.cz"],
+  "4camping": ["4camping.cz"],
+  aukro: ["aukro.cz"],
+  sanitino: ["sanitino.cz"],
+  grilykrby: ["grilykrby.cz"],
+  libristo: ["libristo.cz", "nejlevnejsi-knihy.cz"],
+  spa: ["spa.cz"],
+  steelseries: ["steelseries.com"],
+  ezidle: ["ezidle.cz"],
+  musclesupplements: ["musclesupplements.eu"],
+  ecosupplements: ["ecosupplements.cz"],
+  novakid: ["novakidschool.com"],
+  rukahore: ["rukahore.cz"],
+  ploom: ["ploom.cz"],
+  lumories: ["lumories.cz"],
+  applemix: ["applemix.cz"],
+  cheesehouse: ["cheesehouse.cz"],
+  kouzelnesvicky: ["kouzelnesvicky.cz"],
+  lorooro: ["lorooro.cz"],
+  // Dec 24 extra batch (AffiliatePort & Affial)
+  starlink: ["starlink.com"],
+  "shop-telly": ["shop.telly.cz"],
+  hairburst: ["hairburst.com"],
 };
+
+/** Partneři, u kterých podmínky výslovně zakazují prohlížečové pluginy/rozšíření. */
+const NO_EXTENSION_OFFER_SLUGS = new Set([
+  "berserkr",
+  "hotdiamonds",
+]);
 
 function stripAccents(input: string): string {
   return input.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
@@ -176,6 +207,7 @@ export function buildExtensionMerchantPayload(offer: {
     trackingSlug: string;
   }>;
 }): ExtensionMerchantPayload | null {
+  if (NO_EXTENSION_OFFER_SLUGS.has(offer.slug)) return null;
   const domains = extractMerchantDomains(offer);
   if (domains.length === 0) return null;
 

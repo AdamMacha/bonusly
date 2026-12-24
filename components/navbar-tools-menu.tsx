@@ -156,10 +156,15 @@ export function NavbarToolsMenu() {
               <Link
                 href="/rozsireni"
                 onClick={closeMenu}
-                className="flex items-center gap-1.5 rounded-xl bg-slate-50 border border-slate-200/80 px-2.5 py-2 text-xs font-bold text-navy hover:border-green hover:bg-emerald-50/40 transition-colors"
+                className="flex items-center justify-between gap-1.5 rounded-xl bg-emerald-50/70 border border-emerald-200/80 px-2.5 py-2 text-xs font-bold text-navy hover:border-green hover:bg-emerald-50 transition-colors"
               >
-                <span aria-hidden="true">🧩</span>
-                <span className="truncate">Chrome rozšíření</span>
+                <span className="flex items-center gap-1.5 min-w-0">
+                  <span aria-hidden="true">🧩</span>
+                  <span className="truncate">Chrome rozšíření</span>
+                </span>
+                <span className="shrink-0 rounded-full bg-green/20 px-1.5 py-0.5 text-[9px] font-extrabold uppercase text-green-dark">
+                  Nové
+                </span>
               </Link>
               <Link
                 href="/vyzkum/index-bonusu-2026"

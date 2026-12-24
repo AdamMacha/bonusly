@@ -21,6 +21,7 @@ const NON_ESHOP_CATEGORY_SLUGS = new Set([
   "finance",
   "pojisteni-a-sluzby",
   "extra-prijem",
+  "bonusy",
 ]);
 
 /**
@@ -388,29 +389,70 @@ function truncateMeta(text: string, maxLen = 158): string {
   return `${(lastSpace > 100 ? cut.slice(0, lastSpace) : cut).replace(/[.,;:\-–]+$/, "")}…`;
 }
 
+const EDITORIAL_TITLE_SOFT_MAX = 58;
+const ESHOP_TITLE_SOFT_MAX = 58;
+
+function hasMatchingOrNoCashbackPercent(
+  description: string,
+  cashbackShort: string | null
+): boolean {
+  if (!cashbackShort) return true;
+  const expectedMatch = cashbackShort.match(/(\d+(?:[.,]\d+)?)\s*%/);
+  if (!expectedMatch) return true;
+  const expectedVal = parseFloat(expectedMatch[1].replace(",", "."));
+  if (!Number.isFinite(expectedVal)) return true;
+
+  const mentionedMatches = [
+    ...description.matchAll(/(\d+(?:[.,]\d+)?)\s*%\s*(?:cashback|zpět)/gi),
+    ...description.matchAll(/cashback(?:em)?\s+(?:až\s+)?(\d+(?:[.,]\d+)?)\s*%/gi),
+  ];
+  if (mentionedMatches.length === 0) return true;
+
+  return mentionedMatches.every((m) => {
+    const val = parseFloat(m[1].replace(",", "."));
+    return Number.isFinite(val) && Math.abs(val - expectedVal) < 0.01;
+  });
+}
+
 function injectFreshMonthYearIntoEditorialTitle(
   rawTitle: string,
-  monthYearLower: string
+  monthYearLower: string,
+  year: number
 ): string {
   const base = cleanSeoTitle(rawTitle).trim();
   // Pokud už obsahuje aktuální měsíc + rok (např. "prosinec 2026"), neměnit
   if (base.toLowerCase().includes(monthYearLower)) {
     return base;
   }
-  // Nahradí koncové "(2026)" nebo "– 2026" za "– prosinec 2026"
+  const monthSuffix = ` – ${monthYearLower}`;
+  // Nahradí koncové "(2026)" nebo "– 2026" za "– prosinec 2026", jen pokud zůstane čitelná délka
   if (/\s*\(20\d{2}\)\s*$/.test(base)) {
-    return base.replace(/\s*\(20\d{2}\)\s*$/, ` – ${monthYearLower}`);
+    const candidate = base.replace(/\s*\(20\d{2}\)\s*$/, monthSuffix);
+    return candidate.length <= EDITORIAL_TITLE_SOFT_MAX ? candidate : base;
   }
   if (/\s*[–—-]\s*20\d{2}\s*$/.test(base)) {
-    return base.replace(/\s*[–—-]\s*20\d{2}\s*$/, ` – ${monthYearLower}`);
+    const candidate = base.replace(/\s*[–—-]\s*20\d{2}\s*$/, monthSuffix);
+    return candidate.length <= EDITORIAL_TITLE_SOFT_MAX ? candidate : base;
   }
-  // Pokud je rok uvnitř titulku (např. "Airbnb hostitel 2026: ..."), připojíme na konec "– prosinec 2026" a odstraníme duplicitní rok ze začátku jen když by to bylo dlouhé
-  return `${base} – ${monthYearLower}`;
+  // Pokud už titulek aktuální rok obsahuje uvnitř (např. "Revolut výhody 2026: ..."), nedělat duplicitní rok
+  if (new RegExp(`\\b${year}\\b`).test(base)) {
+    return base;
+  }
+  const candidate = `${base}${monthSuffix}`;
+  return candidate.length <= EDITORIAL_TITLE_SOFT_MAX ? candidate : base;
+}
+
+function pickCompactTitle(candidates: string[], maxLen = ESHOP_TITLE_SOFT_MAX): string {
+  for (const candidate of candidates) {
+    if (candidate.length <= maxLen) return candidate;
+  }
+  return candidates[candidates.length - 1];
 }
 
 /**
  * Sestaví high-CTR Tipli-style SEO <title> a <meta description>:
- * Kombinuje "slevový kód" + "sleva" (včetně nejvyšší skutečné slevy / cashbacku) + aktuální český měsíc a rok ("prosinec 2026").
+ * Kombinuje "slevový kód", reálnou slevu i cashback (pokud je aktivní)
+ * a drží délku tak, aby Google titulek neořezával na desktopu ani mobilu.
  */
 export function buildOfferSeoMetadata(
   offer: OfferSeoInput,
@@ -420,6 +462,8 @@ export function buildOfferSeoMetadata(
   const { lower: monthYearLower, year } = getCzechMonthYear(date);
   const cashbackPhrase = getOfferCashbackSentencePhrase(offer);
   const cashbackShort = getOfferCashbackShortValue(offer);
+  const hasCashbackPctTitle =
+    Boolean(cashbackShort) && !isZisklyRewardText(offer.userCashbackLabel || "");
   const bestDiscount = extractBestDiscountHighlight(offer, promos);
   const activeCodeCount =
     promos.filter((p) => Boolean(p.code?.trim())).length +
@@ -430,8 +474,8 @@ export function buildOfferSeoMetadata(
   const freeShippingPromo = findFreeShippingPromo(promos);
   const couponsAllowed = areCouponsAllowedForOffer(offer.slug);
 
-  // Nefinanční / redakční kategorie (banky, finance, pojištění, extra příjem):
-  // Zachováme redakční titulek, ale vždy přidáme dynamický aktuální měsíc a rok ("– prosinec 2026")
+  // Nefinanční / redakční kategorie (banky, finance, pojištění, extra příjem, bonusy):
+  // Zachováme redakční titulek bez duplicitního roku a bez zbytečného přetékání přes ~58 znaků.
   if (!isEshopCategory(offer.category.slug)) {
     const baseTitle = cleanSeoTitle(
       offer.seoTitle ||
@@ -439,32 +483,80 @@ export function buildOfferSeoMetadata(
           ? `${offer.name}: Sleva a bonus ${bestDiscount.phrase}`
           : `${offer.name}: Recenze, sleva a bonus ${year}`)
     );
-    const title = injectFreshMonthYearIntoEditorialTitle(baseTitle, monthYearLower);
+    const title = injectFreshMonthYearIntoEditorialTitle(baseTitle, monthYearLower, year);
     const rawDesc = offer.seoDescription || offer.shortDescription;
+    const hasCurrentFreshness =
+      rawDesc.toLowerCase().includes(monthYearLower) ||
+      new RegExp(`ověřeno\\s+${year}\\b`, "i").test(rawDesc);
     const description = truncateMeta(
-      rawDesc.toLowerCase().includes(monthYearLower)
+      hasCurrentFreshness
         ? rawDesc
         : `${rawDesc.replace(/\.+$/, "")}. Ověřené podmínky pro ${monthYearLower}.`
     );
     return { title, description };
   }
 
-  // E-shopy: Tipli-style vzorec s oběma klíčovými slovy ("slevový kód" + "sleva") + "– prosinec 2026"
+  // E-shopy: kompaktní high-CTR vzorce, které zachovávají "cashback X %" i při existující slevě
+  // a nepřidávají měsíc/rok, pokud by se titulek v SERP ořezával.
   let title: string;
   if (!couponsAllowed) {
-    if (bestDiscount) {
-      title = `${offer.name} sleva ${bestDiscount.phrase} a aktuální akce – ${monthYearLower}`;
-    } else if (cashbackShort) {
-      title = `${offer.name} slevy, akce a cashback ${cashbackShort} – ${monthYearLower}`;
+    if (bestDiscount && hasCashbackPctTitle) {
+      title = pickCompactTitle([
+        `${offer.name} sleva ${bestDiscount.phrase}, cashback ${cashbackShort} – ${monthYearLower}`,
+        `${offer.name} sleva ${bestDiscount.phrase} a cashback ${cashbackShort}`,
+        `${offer.name} cashback ${cashbackShort} a sleva ${bestDiscount.phrase}`,
+      ]);
+    } else if (bestDiscount) {
+      title = pickCompactTitle([
+        `${offer.name} sleva ${bestDiscount.phrase} a akce – ${monthYearLower}`,
+        `${offer.name} sleva ${bestDiscount.phrase} a aktuální akce`,
+      ]);
+    } else if (hasCashbackPctTitle) {
+      title = pickCompactTitle([
+        `${offer.name} slevy a cashback ${cashbackShort} – ${monthYearLower}`,
+        `${offer.name} slevy a cashback ${cashbackShort}`,
+      ]);
     } else {
-      title = `${offer.name} slevy a aktuální akce – ${monthYearLower}`;
+      title = pickCompactTitle([
+        `${offer.name} slevy a aktuální akce – ${monthYearLower}`,
+        `${offer.name} slevy a aktuální akce`,
+      ]);
     }
+  } else if (bestDiscount && hasCashbackPctTitle) {
+    title = pickCompactTitle([
+      `${offer.name} slevový kód ${bestDiscount.phrase}, cashback ${cashbackShort}`,
+      `${offer.name} slevový kód a cashback ${cashbackShort}`,
+      `${offer.name} slevový kód ${bestDiscount.phrase} & cashback`,
+    ]);
   } else if (bestDiscount) {
-    title = `${offer.name} slevový kód a sleva ${bestDiscount.phrase} – ${monthYearLower}`;
-  } else if (cashbackShort && !isZisklyRewardText(offer.userCashbackLabel || "")) {
-    title = `${offer.name} slevový kód, sleva a cashback ${cashbackShort} – ${monthYearLower}`;
+    title = pickCompactTitle([
+      `${offer.name} slevový kód a sleva ${bestDiscount.phrase} – ${monthYearLower}`,
+      `${offer.name} slevový kód a sleva ${bestDiscount.phrase}`,
+    ]);
+  } else if (hasCashbackPctTitle) {
+    title = pickCompactTitle([
+      `${offer.name} slevový kód a cashback ${cashbackShort} – ${monthYearLower}`,
+      `${offer.name} slevový kód a cashback ${cashbackShort}`,
+    ]);
   } else {
-    title = `${offer.name} slevový kód a slevy – ${monthYearLower}`;
+    title = pickCompactTitle([
+      `${offer.name} slevový kód a slevy – ${monthYearLower}`,
+      `${offer.name} slevový kód a slevy`,
+    ]);
+  }
+
+  // Pokud nejsou aktivní kupóny a v DB je kvalitní seoDescription s aktuálním cashback %, použijeme ji
+  // (např. Fielmann zmiňuje brýle i čočky + 3,5 % cashback + 50 Kč bonus místo obecné krátké věty).
+  const curatedDesc = offer.seoDescription?.replace(/\s+/g, " ").trim() || "";
+  if (
+    activeCodeCount === 0 &&
+    curatedDesc.length >= 100 &&
+    hasMatchingOrNoCashbackPercent(curatedDesc, cashbackShort)
+  ) {
+    return {
+      title: cleanSeoTitle(title),
+      description: truncateMeta(curatedDesc, 158),
+    };
   }
 
   const parts: string[] = [];

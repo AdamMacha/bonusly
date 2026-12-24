@@ -4,6 +4,7 @@ import { prisma } from "@/lib/db";
 export const alt = "Detail nabídky na ZISKLY";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
+export const revalidate = 86400;
 
 export default async function OfferOpenGraphImage({
   params,

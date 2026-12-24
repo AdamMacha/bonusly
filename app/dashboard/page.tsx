@@ -3,6 +3,7 @@ import { redirect } from "next/navigation";
 import Link from "next/link";
 import { auth, signOut } from "@/auth";
 import { prisma } from "@/lib/db";
+import { ExtensionStrip } from "@/components/extension-strip";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { TrackSignUp } from "@/components/ga-tracker";
 import { ReferralCard } from "@/components/referral-card";
@@ -481,7 +482,7 @@ export default async function DashboardPage() {
       )}
 
       {/* Stat Cards */}
-      <div className="grid grid-cols-1 sm:grid-cols-3 gap-5 mb-8">
+      <div className="grid grid-cols-1 sm:grid-cols-3 gap-5 mb-6">
         {/* K výběru */}
         <div className="rounded-2xl border-2 border-emerald-500/20 bg-gradient-to-br from-emerald-50/70 via-white to-white p-6 shadow-sm">
           <div className="flex items-center justify-between mb-2">
@@ -534,6 +535,9 @@ export default async function DashboardPage() {
           </p>
         </div>
       </div>
+
+      {/* Chrome Web Store Extension Strip */}
+      <ExtensionStrip className="mb-8" />
 
       {/* Referral Card */}
       <div className="mb-10">

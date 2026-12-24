@@ -21,6 +21,7 @@ const mobileLinks = [
   { href: "/nabidky", label: "Všechny nabídky" },
   ...navLinksBeforeTools,
   ...navLinksAfterTools,
+  { href: "/rozsireni", label: "Rozšíření do Chrome" },
   { href: "/jak-funguje-cashback", label: "Jak funguje cashback" },
 ];
 

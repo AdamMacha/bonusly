@@ -40,19 +40,19 @@ const CURATED_OFFER_SEO: Record<string, { seoTitle?: string; seoDescription?: st
       "Srovnejte dostupnost pevného internetu po celé ČR přes NejPřipojení.cz a získejte po zřízení přípojky odměnu až 625 Kč do peněženky ZISKLY.cz.",
   },
   "leo-express": {
-    seoTitle: "Leo Express slevový kód (-10 %) & cashback až 3 %",
+    seoTitle: "Leo Express slevový kód (-10 %) & cashback 2,5 %",
     seoDescription:
-      "Ušetřete na jízdenkách Leo Express: ověřený slevový kód na 10 % slevu + cashback až 3 % z každé jízdenky zpět přes ZISKLY.cz (+50 Kč bonus).",
+      "Ušetřete na jízdenkách Leo Express: ověřený slevový kód na 10 % slevu + cashback 2,5 % z každé jízdenky zpět přes ZISKLY.cz (+50 Kč bonus).",
   },
   nefertitis: {
-    seoTitle: "Nefertitis.cz slevový kód & cashback 6 % (2026)",
+    seoTitle: "Nefertitis.cz slevový kód & cashback 5 % (2026)",
     seoDescription:
-      "Minerály, šperky, aromaterapie a ezoterika na Nefertitis.cz výhodněji: ověřené akce a 6 % cashback zpět na účet přes ZISKLY.cz (+50 Kč bonus).",
+      "Minerály, šperky, aromaterapie a ezoterika na Nefertitis.cz výhodněji: ověřené akce a 5 % cashback zpět na účet přes ZISKLY.cz (+50 Kč bonus).",
   },
   exalted: {
-    seoTitle: "Exalted.cz slevový kód & cashback 2 % (2026)",
+    seoTitle: "Exalted.com slevový kód & cashback až 7,5 % (2026)",
     seoDescription:
-      "Prémiové fitness a streetwear oblečení Exalted.cz se slevou: ověřené akce a cashback 2 % z nákupu zpět do peněženky ZISKLY.cz (+50 Kč bonus).",
+      "Prémiové fitness a streetwear oblečení Exalted.com se slevou: ověřený kód, akce a cashback až 7,5 % zpět do peněženky ZISKLY.cz (+50 Kč bonus).",
   },
   tipsport: {
     seoTitle: "Tipsport bonus 1 300 Kč (2026): 300 Kč bez vkladu",

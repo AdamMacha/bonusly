@@ -14,6 +14,7 @@ import { CtaButton } from "@/components/cta-button";
 import { renderMarkdown } from "@/lib/markdown";
 import { TipsportLeadForm } from "@/components/tipsport-lead-form";
 import { CashbackBanner } from "@/components/cashback-banner";
+import { ExtensionSidebarCard, ExtensionStrip } from "@/components/extension-strip";
 import { CopyCodeButton } from "@/components/copy-code-button";
 import { ExpiredCouponsCarousel } from "@/components/expired-coupons-carousel";
 import { OfferDealList } from "@/components/offer-deal-list";
@@ -90,15 +91,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   const { title, description } = buildOfferSeoMetadata(offer, offer.promos);
   const canonical = buildCanonical(`/nabidky/${offer.slug}`);
+  const fullTitle = title.length > 52 ? title : `${title} | ZISKLY`;
 
   return {
-    title,
+    title: title.length > 52 ? { absolute: title } : title,
     description,
     alternates: { canonical },
     openGraph: {
       type: "website",
       url: canonical,
-      title: `${title} | ZISKLY`,
+      title: fullTitle,
       description,
       locale: "cs_CZ",
       siteName: "ZISKLY",
@@ -106,7 +108,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     },
     twitter: {
       card: "summary_large_image",
-      title: `${title} | ZISKLY`,
+      title: fullTitle,
       description,
       images: [`${canonical}/opengraph-image`],
     },
@@ -136,7 +138,7 @@ export default async function OfferPage({ params }: Props) {
 
   if (!offer || !offer.active) notFound();
 
-  const ADULT_OFFER_SLUGS = ["eroticcity", "cigaretycajk", "vapoo", "venixvape", "sexicekshop", "deeplove", "vaporism"];
+  const ADULT_OFFER_SLUGS = ["eroticcity", "cigaretycajk", "vapoo", "venixvape", "sexicekshop", "deeplove", "vaporism", "ploom"];
   const excludedRelatedSlugs = ADULT_OFFER_SLUGS.includes(offer.slug)
     ? [offer.slug]
     : [offer.slug, ...ADULT_OFFER_SLUGS];
@@ -295,6 +297,9 @@ export default async function OfferPage({ params }: Props) {
   const baseUrl = getBaseUrl();
   const pageUrl = buildCanonical(`/nabidky/${offer.slug}`);
   const eshopIntent = isEshopCategory(offer.category.slug);
+  const NO_EXTENSION_OFFER_SLUGS = new Set(["berserkr", "hotdiamonds"]);
+  const showExtensionPromo =
+    (offer.cashbackAllowed || eshopIntent) && !NO_EXTENSION_OFFER_SLUGS.has(offer.slug);
   const couponsAllowed = areCouponsAllowedForOffer(offer.slug);
   const freeShippingPromo = findFreeShippingPromo(offer.promos);
   const { lower: monthYearLower } = getCzechMonthYear(now);
@@ -880,6 +885,15 @@ export default async function OfferPage({ params }: Props) {
             className="mt-8"
           />
 
+          {showExtensionPromo && (
+            <ExtensionStrip
+              offerName={offer.name}
+              cashbackLabel={cashbackDisplayLabel}
+              mode={offer.cashbackAllowed ? "cashback" : "coupons"}
+              className="mt-4 lg:hidden"
+            />
+          )}
+
           {/* Tipli-style Expired Codes Carousel ("Starší slevové kódy k vyzkoušení") */}
           {expiredCarouselItems.length > 0 && (
             <ExpiredCouponsCarousel
@@ -1338,6 +1352,14 @@ export default async function OfferPage({ params }: Props) {
                 </p>
               )}
             </div>
+
+            {showExtensionPromo && (
+              <ExtensionSidebarCard
+                offerName={offer.name}
+                cashbackLabel={cashbackDisplayLabel}
+                mode={offer.cashbackAllowed ? "cashback" : "coupons"}
+              />
+            )}
 
             {higherCashbackPeers.length > 0 && (
               <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs">

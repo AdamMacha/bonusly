@@ -8,6 +8,7 @@ import {
 } from "@/lib/offer-seo";
 import { sanitizeCodeFromCopy } from "@/lib/promo-display";
 import { ZISKLY_TOOLS } from "@/lib/tools-data";
+import { CHROME_WEB_STORE_URL } from "@/lib/extension-config";
 
 /**
  * Normalizuje text pro čistý Markdown v llms.txt a odstraní případné zmínky
@@ -271,7 +272,7 @@ function buildCoreNavigationSection(baseUrl: string): string[] {
     `- [Nejlepší bankovní bonusy 2026](${baseUrl}/nejlepsi-bankovni-bonusy-2026): Srovnání běžných a spořicích účtů zdarma s uvítacími bonusy v ČR.`,
     `- [Investiční bonusy a platformy 2026](${baseUrl}/investicni-bonusy-2026): Přehled ETF, DIP a investičních platforem s odměnami za registraci.`,
     `- [Index bankovních a cashbackových bonusů ČR 2026](${baseUrl}/vyzkum/index-bonusu-2026): Vlastní datová studie ZISKLY napříč více než 900 českými programy (průměrný i mediánový cashback, součty bonusů a nejčastější výluky).`,
-    `- [Rozšíření prohlížeče ZISKLY Asistent (Chrome)](${baseUrl}/rozsireni): Bezplatné rozšíření do Chrome/Edge pro automatické upozornění na cashback a kupóny ve více než 900 e-shopech.`,
+    `- [Rozšíření prohlížeče ZISKLY Asistent (Chrome Web Store)](${baseUrl}/rozsireni): Bezplatné oficiální rozšíření ([Chrome Web Store](${CHROME_WEB_STORE_URL})) do Chrome, Edge a Brave pro automatické upozornění na cashback a kupóny ve více než 900 e-shopech.`,
     `- [Jak funguje cashback na ZISKLY](${baseUrl}/jak-funguje-cashback): Návod, jak získat peníze zpět z online nákupů do ZISKLY peněženky.`,
     `- [Kategorie nabídek](${baseUrl}/kategorie): Procházení partnerů podle oborů (móda, elektro, dům a zahrada, banky, finance, krása aj.).`,
     `- [Srovnání produktů a bank](${baseUrl}/porovnani): Přímá redakční srovnání bankovních účtů, investičních platforem a přivýdělků.`,
