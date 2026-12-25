@@ -306,6 +306,15 @@ export async function fetchActiveAffiliatePortCoupons(options?: {
   });
 
   if (!res.ok) {
+    const body = await res.text().catch(() => "");
+    if (
+      res.status === 400 &&
+      /připravujeme|preparing|info@affiliateport\.eu/i.test(body)
+    ) {
+      throw new Error(
+        "AFFILIATEPORT_COUPONS_REF_EXPIRED: Dashboard vrátil 400 (token AFFILIATEPORT_COUPONS_REF vypršel nebo sekce není trvale aktivovaná — obnovte token v admin.affiliateport.eu nebo napište na info@affiliateport.eu)"
+      );
+    }
     throw new Error(`AffiliatePort Coupons dashboard selhal (${res.status})`);
   }
 

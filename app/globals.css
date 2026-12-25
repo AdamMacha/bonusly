@@ -98,8 +98,8 @@ body {
 .prose .table-scroll table {
   width: 100%;
   border-collapse: collapse;
-  font-size: 0.875rem;
-  line-height: 1.5;
+  font-size: 0.8125rem;
+  line-height: 1.45;
   margin: 0;
 }
 .prose .table-scroll th {
@@ -107,12 +107,11 @@ body {
   color: var(--color-navy);
   font-weight: 700;
   text-align: left;
-  padding: 0.75rem 0.875rem;
+  padding: 0.625rem 0.65rem;
   border-bottom: 1px solid var(--color-slate-200);
-  white-space: nowrap;
 }
 .prose .table-scroll td {
-  padding: 0.75rem 0.875rem;
+  padding: 0.625rem 0.65rem;
   border-bottom: 1px solid var(--color-slate-100);
   color: var(--color-slate-700);
   vertical-align: top;

@@ -6,12 +6,14 @@ import { usePathname } from "next/navigation";
 export function MobileBottomNav() {
   const pathname = usePathname();
 
-  // Skrýt v administraci a na detailu nabídky (kde je vlastní sticky CTA lišta)
+  // Skrýt v administraci, na detailu nabídky i v článku (kde je vlastní sticky CTA lišta)
   const isAdmin = pathname === "/admin" || pathname.startsWith("/admin/");
   const isOfferDetail =
     pathname.startsWith("/nabidky/") && pathname !== "/nabidky";
+  const isArticleDetail =
+    pathname.startsWith("/blog/") && pathname !== "/blog";
 
-  if (isAdmin || isOfferDetail) {
+  if (isAdmin || isOfferDetail || isArticleDetail) {
     return null;
   }
 

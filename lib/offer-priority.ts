@@ -128,7 +128,6 @@ export const CURATED_OFFER_PRIORITIES: Record<string, number> = {
   canalplus: 552, // CJ.com: 12 EUR za předplatné streamingu/TV
   "lounge-by-zalando": 550, // PPL 30 Kč za pouhou registraci + silný módní brand
   ecoflow: 548, // CJ.com: prémiové bateriové stanice (vysoký košík)
-  pomelobox: 546, // eHUB: PPS 12 % (prům. 649 Kč!), 100 % schvalovatelnost + kód VITEJ (-20 %)
   "moje-pradlo": 545, // PPS 8 % + známý český brand
   foreo: 544, // CJ.com: prémiová kosmetická technika + kód BLKDROP35
   luxusnipradlo: 542, // PPS 6,4 % + známý český brand

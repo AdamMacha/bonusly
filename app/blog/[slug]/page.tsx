@@ -13,7 +13,8 @@ import { JsonLd } from "@/components/json-ld";
 import { parseArticleMarkdown } from "@/lib/markdown";
 import { calculateReadingTime } from "@/lib/reading-time";
 import { ArticleOfferHeroCta, ArticleOfferBottomCta } from "@/components/article-offer-cta";
-import { ExtensionStrip } from "@/components/extension-strip";
+import { ArticleDealsWidget, type ArticleDealItem } from "@/components/article-deals-widget";
+import { ExtensionStrip, ExtensionSidebarCard } from "@/components/extension-strip";
 import { ArticleStickyBar } from "@/components/article-sticky-bar";
 import {
   buildCanonical,
@@ -116,7 +117,60 @@ export default async function ArticlePage({ params }: Props) {
     });
   }
 
-  const [relatedOffers, relatedArticles] = await Promise.all([
+  // Extrahujeme všechny unikátní obchody odkazované přímo z textu článku (/nabidky/[slug])
+  const linkedSlugs = Array.from(
+    new Set(
+      Array.from(article.content.matchAll(/\/nabidky\/([a-z0-9-]+)/gi)).map((m) =>
+        m[1].toLowerCase()
+      )
+    )
+  );
+  const isRoundupArticle = linkedSlugs.length >= 3;
+  const now = new Date();
+
+  const [linkedOffersWithPromos, categoryRelatedOffers, relatedArticles] = await Promise.all([
+    isRoundupArticle
+      ? prisma.offer.findMany({
+          where: {
+            slug: { in: linkedSlugs },
+            active: true,
+          },
+          select: {
+            id: true,
+            slug: true,
+            name: true,
+            shortDescription: true,
+            logo: true,
+            bonus: true,
+            promoCode: true,
+            trackingSlug: true,
+            cashbackAllowed: true,
+            userCashbackLabel: true,
+            rating: true,
+            verified: true,
+            featured: true,
+            priority: true,
+            category: { select: { name: true, slug: true } },
+            promos: {
+              where: {
+                active: true,
+                OR: [{ validUntil: null }, { validUntil: { gte: now } }],
+              },
+              select: {
+                id: true,
+                title: true,
+                badge: true,
+                code: true,
+                validUntil: true,
+                trackingSlug: true,
+              },
+              orderBy: [{ code: "desc" }, { validUntil: "asc" }, { order: "asc" }],
+              take: 3,
+            },
+          },
+          orderBy: [{ priority: "desc" }, { rating: "desc" }],
+        })
+      : Promise.resolve([]),
     prisma.offer.findMany({
       where: {
         categoryId: article.categoryId,
@@ -155,6 +209,96 @@ export default async function ArticlePage({ params }: Props) {
       take: 3,
     }),
   ]);
+
+  // Pro nákupní průvodce zobrazujeme relevantní cashback e-shopy z článku (ne Tipsport z kategorie bonusy)
+  const linkedCashbackOffers = linkedOffersWithPromos.filter(
+    (o) => o.cashbackAllowed && o.slug !== targetOffer?.slug
+  );
+  const relatedOffers =
+    isRoundupArticle && linkedCashbackOffers.length >= 3
+      ? linkedCashbackOffers.slice(0, 3)
+      : categoryRelatedOffers;
+
+  // Sestavíme interaktivní seznam ověřených kódů a akcí (1 kód / akce na kód, max 12 položek)
+  const seenCodeKeys = new Set<string>();
+  const articleDeals: ArticleDealItem[] = [];
+  if (isRoundupArticle) {
+    const codeDeals: ArticleDealItem[] = [];
+    const saleDeals: ArticleDealItem[] = [];
+    for (const o of linkedOffersWithPromos) {
+      if (!o.cashbackAllowed) continue;
+      for (const p of o.promos) {
+        if (!p.trackingSlug) continue;
+        const codeKey = p.code ? `${o.slug}:${p.code.toLowerCase()}` : null;
+        if (codeKey) {
+          if (seenCodeKeys.has(codeKey)) continue;
+          seenCodeKeys.add(codeKey);
+        }
+        const item: ArticleDealItem = {
+          id: p.id,
+          offerSlug: o.slug,
+          offerName: o.name,
+          offerLogo: o.logo,
+          offerTrackingSlug: o.trackingSlug,
+          categorySlug: o.category.slug,
+          cashbackLabel: o.userCashbackLabel,
+          title: p.title,
+          badge: p.badge,
+          code: p.code,
+          validUntil: p.validUntil,
+          promoTrackingSlug: p.trackingSlug,
+        };
+        if (p.code) codeDeals.push(item);
+        else saleDeals.push(item);
+      }
+    }
+    articleDeals.push(...codeDeals.slice(0, 10), ...saleDeals.slice(0, Math.max(0, 12 - codeDeals.length)));
+  }
+
+  // Sidebar top 5 obchodů pro rychlý proklik (/go/[slug])
+  const sidebarOffers = (
+    isRoundupArticle && linkedOffersWithPromos.some((o) => o.cashbackAllowed)
+      ? [
+          ...(targetOffer && targetOffer.cashbackAllowed
+            ? [
+                {
+                  slug: targetOffer.slug,
+                  name: targetOffer.name,
+                  trackingSlug: targetOffer.trackingSlug,
+                  userCashbackLabel: targetOffer.userCashbackLabel,
+                  categorySlug: targetOffer.category.slug,
+                },
+              ]
+            : []),
+          ...linkedCashbackOffers.map((o) => ({
+            slug: o.slug,
+            name: o.name,
+            trackingSlug: o.trackingSlug,
+            userCashbackLabel: o.userCashbackLabel,
+            categorySlug: o.category.slug,
+          })),
+        ]
+      : [
+          ...(targetOffer
+            ? [
+                {
+                  slug: targetOffer.slug,
+                  name: targetOffer.name,
+                  trackingSlug: targetOffer.trackingSlug,
+                  userCashbackLabel: targetOffer.userCashbackLabel,
+                  categorySlug: targetOffer.category.slug,
+                },
+              ]
+            : []),
+          ...categoryRelatedOffers.map((o) => ({
+            slug: o.slug,
+            name: o.name,
+            trackingSlug: o.slug,
+            userCashbackLabel: o.userCashbackLabel,
+            categorySlug: o.category.slug,
+          })),
+        ]
+  ).slice(0, 5);
 
   const baseUrl = getBaseUrl();
   const pageUrl = buildCanonical(`/blog/${article.slug}`);
@@ -249,7 +393,8 @@ export default async function ArticlePage({ params }: Props) {
         ]}
       />
 
-      <article className="max-w-3xl">
+      <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_320px] xl:grid-cols-[minmax(0,1fr)_340px] gap-10 xl:gap-12 items-start">
+      <article className="min-w-0">
         <header className="mb-8">
           <Link
             href={`/kategorie/${article.category.slug}`}
@@ -346,6 +491,14 @@ export default async function ArticlePage({ params }: Props) {
         {/* Hero Conversion CTA Box */}
         {targetOffer && <ArticleOfferHeroCta offer={targetOffer} />}
 
+        {/* Interactive Promo Codes & Deals Table (auto-populated for roundup articles) */}
+        {articleDeals.length > 0 && (
+          <ArticleDealsWidget
+            deals={articleDeals}
+            title="Ověřené slevové kódy a akce z článku"
+          />
+        )}
+
         <div
           className="prose prose-slate max-w-none text-slate-700 leading-relaxed [&>h2]:scroll-mt-24 [&>h2]:text-2xl [&>h2]:font-bold [&>h2]:text-navy [&>h2]:mt-10 [&>h2]:mb-4 [&>h3]:text-xl [&>h3]:font-bold [&>h3]:text-navy [&>h3]:mt-6 [&>h3]:mb-3 [&>p]:mb-4 [&>ul]:list-disc [&>ul]:pl-5 [&>ul]:space-y-2 [&>ul]:mb-6 [&>ol]:list-decimal [&>ol]:pl-5 [&>ol]:space-y-2 [&>ol]:mb-6 [&>table]:w-full [&>table]:text-sm [&>table]:border-collapse [&>table]:my-6 [&>table_th]:bg-slate-50 [&>table_th]:text-left [&>table_th]:p-3 [&>table_th]:border [&>table_th]:border-slate-200 [&>table_td]:p-3 [&>table_td]:border [&>table_td]:border-slate-200 [&>blockquote]:border-l-4 [&>blockquote]:border-green [&>blockquote]:pl-4 [&>blockquote]:italic [&>blockquote]:text-slate-600 [&>strong]:text-navy [&>strong]:font-semibold"
           dangerouslySetInnerHTML={{ __html: html }}
@@ -386,11 +539,11 @@ export default async function ArticlePage({ params }: Props) {
 
         {targetOffer?.cashbackAllowed && (
           <ExtensionStrip
-            offerName={targetOffer.name}
-            cashbackLabel={targetOffer.userCashbackLabel}
-            mode="cashback"
+            offerName={isRoundupArticle ? undefined : targetOffer.name}
+            cashbackLabel={isRoundupArticle ? undefined : targetOffer.userCashbackLabel}
+            mode={isRoundupArticle ? "general" : "cashback"}
             compact
-            className="mt-6"
+            className="mt-6 lg:hidden"
           />
         )}
 
@@ -421,6 +574,98 @@ export default async function ArticlePage({ params }: Props) {
           </div>
         </aside>
       </article>
+
+      {/* Desktop Sticky Right Sidebar */}
+      <aside
+        aria-label="Rychlé akce a rozšíření"
+        className="hidden lg:block sticky top-24 space-y-5"
+      >
+        <ExtensionSidebarCard
+          offerName={targetOffer?.name || "partnerských e-shopech"}
+          cashbackLabel={targetOffer?.userCashbackLabel}
+          mode={targetOffer?.cashbackAllowed ? "cashback" : "coupons"}
+          customTitle={
+            isRoundupArticle
+              ? "Cashback automaticky v každém e-shopu"
+              : undefined
+          }
+          customDescription={
+            isRoundupArticle
+              ? "Nakupujete ve výprodeji na více obchodech? ZISKLY Asistent vás jedním kliknutím upozorní na 50/50 cashback i platné kódy v 950+ e-shopech."
+              : undefined
+          }
+        />
+
+        {sidebarOffers.length > 0 && (
+          <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-xs">
+            <p className="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-3">
+              {isRoundupArticle ? "Top akce k aktivaci" : "Rychlý přehled"}
+            </p>
+            <ul className="divide-y divide-slate-100">
+              {sidebarOffers.map((item) => (
+                <li key={item.slug} className="flex items-center justify-between gap-2.5 py-2.5 first:pt-0 last:pb-0">
+                  <div className="min-w-0">
+                    <Link
+                      href={`/nabidky/${item.slug}`}
+                      className="block text-sm font-bold text-navy hover:text-green-dark truncate transition-colors"
+                    >
+                      {item.name}
+                    </Link>
+                    {item.userCashbackLabel && (
+                      <span className="text-[11px] font-semibold text-green-dark">
+                        {item.userCashbackLabel}
+                      </span>
+                    )}
+                  </div>
+                  <a
+                    href={`/go/${item.trackingSlug}`}
+                    target="_blank"
+                    rel="nofollow sponsored noopener"
+                    data-ga-offer={item.slug}
+                    data-ga-category={item.categorySlug}
+                    data-ga-location="article_sidebar_cta"
+                    className="shrink-0 rounded-lg bg-green hover:bg-green-light px-3 py-1.5 text-[11px] font-extrabold text-navy transition-colors whitespace-nowrap"
+                  >
+                    Aktivovat →
+                  </a>
+                </li>
+              ))}
+            </ul>
+            {articleDeals.length > 0 && (
+              <a
+                href="#overene-kody"
+                className="mt-3 block w-full rounded-xl bg-slate-50 border border-slate-200 py-2 text-center text-xs font-bold text-navy hover:border-green/40 hover:text-green-dark transition-colors"
+              >
+                Zobrazit všechny kódy ({articleDeals.length}) ↓
+              </a>
+            )}
+          </div>
+        )}
+
+        {toc.length >= 3 && (
+          <nav
+            aria-label="Rychlá navigace článkem"
+            className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4"
+          >
+            <p className="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-2.5">
+              V tomto článku
+            </p>
+            <ol className="space-y-1.5 text-xs">
+              {toc.slice(0, 7).map((item) => (
+                <li key={item.id}>
+                  <a
+                    href={`#${item.id}`}
+                    className="block text-slate-600 hover:text-green-dark font-medium leading-snug transition-colors"
+                  >
+                    {item.text}
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </nav>
+        )}
+      </aside>
+      </div>
 
       {targetOffer && <ArticleStickyBar offer={targetOffer} />}
 

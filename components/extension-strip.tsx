@@ -120,12 +120,16 @@ interface ExtensionSidebarCardProps {
   offerName: string;
   cashbackLabel?: string | null;
   mode: "cashback" | "coupons";
+  customTitle?: string;
+  customDescription?: string;
 }
 
 export function ExtensionSidebarCard({
   offerName,
   cashbackLabel,
   mode,
+  customTitle,
+  customDescription,
 }: ExtensionSidebarCardProps) {
   const hasCashback = mode === "cashback" && Boolean(cashbackLabel);
   const normalizedCashback = cashbackLabel
@@ -163,11 +167,16 @@ export function ExtensionSidebarCard({
         </div>
 
         <h2 className="text-sm font-extrabold text-white leading-snug">
-          {hasCashback ? `Nepropásněte odměnu u ${offerName}` : `Hlídejte si slevy na ${offerName}`}
+          {customTitle ||
+            (hasCashback
+              ? `Nepropásněte odměnu u ${offerName}`
+              : `Hlídejte si slevy na ${offerName}`)}
         </h2>
 
         <p className="mt-1 text-xs text-slate-300 leading-relaxed">
-          {hasCashback && normalizedCashback ? (
+          {customDescription ? (
+            customDescription
+          ) : hasCashback && normalizedCashback ? (
             <>
               <strong className="text-white">ZISKLY Asistent</strong> vám připomene{" "}
               <strong className="text-amber-300">{normalizedCashback}</strong> přímo v e-shopu 1

@@ -521,7 +521,6 @@ Velký chyták cashback portálů bývá v tom, že když použijete náhodný s
 | **[Gorenje.cz](/nabidky/gorenje)** | \`MALESPOTREBICE30-AFF\` | **30 % sleva** na malé spotřebiče | 31. 12. 2026 | + 1,5 % |
 | **[Trenýrkárna.cz](/nabidky/trenyrkarna)** | \`SNEHULAK26\` | **26 % sleva** na celý sortiment | 31. 12. 2026 | + až 7,5 % |
 | **[Nefertitis.cz](/nabidky/nefertitis)** | \`NCZ20AF\` | **20 % sleva** na vše | 31. 12. 2026 | + 5 % |
-| **[Pomelobox.cz](/nabidky/pomelobox)** | \`VITEJ\` | **20 % sleva** pro nové zákazníky | 31. 10. 2028 | + 6 % |
 | **[Vivantis.cz](/nabidky/vivantis)** | \`10VIVA\` | **10 % extra** sleva | 31. 1. 2027 | + až 5,5 % |
 | **[iPhoneMarket.cz](/nabidky/iphonemarket)** | \`SLEVA400\` | **400 Kč sleva** nad 2 000 Kč | 31. 12. 2026 | + 2 % |
 
@@ -3666,7 +3665,7 @@ Největší chyba, kterou většina nakupujících dělá, je spokojit se jen se
 
 České e-shopy spouštějí zimní výprodeje ve třech vlnách, podle kterých se vyplatí nákup načasovat:
 
-1. **Předvánoční a vánoční doprodeje (18.–24. prosince 2026):** Někteří prodejci zlevňují dárkové balíčky a zimní kolekce ještě před Štědrým dnem. Například [Answear.cz](/nabidky/answear) drží XMAS SALE až 50 % do 22. 12., [Douglas.cz](/nabidky/douglas) má slevy až 30 % do 27. 12. a Teta drogerie sráží ceny vánočních balíčků až o 50 % do 31. 12.
+1. **Předvánoční doprodeje (18.–24. prosince 2026 — proběhlo):** První vlnu dárkových balíčků odstartovaly obchody ještě před Štědrým dnem. Z těch, které pokračují i po Vánocích, drží [Douglas.cz](/nabidky/douglas) slevy až 30 % do 27. 12. a [Teta drogerie](/nabidky/teta-drogerie) vánoční balíčky až o 50 % do 31. 12.
 2. **Hlavní vlna povánočních výprodejů (25.–31. prosince 2026):** Hned po Štědrém dni startuje doprodej zásob u elektroniky, spotřebičů, hodinek i zimního vybavení. Právě mezi Vánoci a Silvestrem končí většina prosincových kódů (do **31. 12. 2026**).
 3. **Lednový zimní výprodej (1.–31. ledna 2027):** Nejhlubší slevy na módu, knihy, batohy a fitness doplňky. Platnost dlouhých akcí u partnerů jako Vivantis.cz, Albatrosmedia.cz, JBL.cz, CCC.eu nebo Myprotein pokračuje až do konce ledna 2027.
 
@@ -3680,13 +3679,13 @@ Podívejte se na modelový povánoční rozpočet domácnosti, která chytře ut
 
 | Kategorie nákupu | Partner přes ZISKLY | Běžná cena | Výprodej / akční kód | Cashback ZISKLY | Celková úspora |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Velký spotřebič (trouba / pračka) | **Gorenje.cz** | 15 000 Kč | Kód \`TROUBY30-AFF\` (**-30 %**) → 10 500 Kč | **1,5 %** (158 Kč) | **4 658 Kč** |
-| Televize nebo soundbar | **LG.cz** | 22 000 Kč | Vánoční sleva **až 40 %** (např. -25 %) → 16 500 Kč | **1,65 %** (272 Kč) | **5 772 Kč** |
-| Značkové hodinky | **Hodinky.cz** | 6 000 Kč | Velký výprodej **až -70 %** (např. -40 %) → 3 600 Kč | **až 5,5 %** (198 Kč) | **2 598 Kč** |
-| Parfém a luxusní kosmetika | **Vivantis.cz** | 3 200 Kč | Kód \`10VIVA\` (**-10 %**) → 2 880 Kč | **až 5,5 %** (158 Kč) | **478 Kč** |
-| Zimní sportovní výbava | **Swix.cz** | 5 000 Kč | Zimní výprodej **až -60 %** (např. -40 %) → 3 000 Kč | **2,5 %** (75 Kč) | **2 075 Kč** |
-| Novoroční fitness balíček | **Myprotein CZ SK** | 3 000 Kč | Kód \`MP42EHUB\` (**-42 %**) → 1 740 Kč | **4 %** (70 Kč) | **1 330 Kč** |
-| Knihy na zimní večery | **Albatrosmedia.cz** | 1 800 Kč | Zimní výprodej **až -70 %** (např. -50 %) → 900 Kč | **4 %** (36 Kč) | **936 Kč** |
+| Velký spotřebič (trouba / pračka) | **[Gorenje.cz](/nabidky/gorenje)** | 15 000 Kč | Kód \`TROUBY30-AFF\` (**-30 %**) → 10 500 Kč | **1,5 %** (158 Kč) | **4 658 Kč** |
+| Televize nebo soundbar | **[LG.cz](/nabidky/lg-cz)** | 22 000 Kč | Vánoční sleva **až 40 %** (např. -25 %) → 16 500 Kč | **1,65 %** (272 Kč) | **5 772 Kč** |
+| Značkové hodinky | **[Hodinky.cz](/nabidky/hodinky)** | 6 000 Kč | Velký výprodej **až -70 %** (např. -40 %) → 3 600 Kč | **až 5,5 %** (198 Kč) | **2 598 Kč** |
+| Parfém a luxusní kosmetika | **[Vivantis.cz](/nabidky/vivantis)** | 3 200 Kč | Kód \`10VIVA\` (**-10 %**) → 2 880 Kč | **až 5,5 %** (158 Kč) | **478 Kč** |
+| Zimní sportovní výbava | **[Swix.cz](/nabidky/swix)** | 5 000 Kč | Zimní výprodej **až -60 %** (např. -40 %) → 3 000 Kč | **2,5 %** (75 Kč) | **2 075 Kč** |
+| Novoroční fitness balíček | **[Myprotein CZ SK](/nabidky/myprotein-cz-sk)** | 3 000 Kč | Kód \`MP42EHUB\` (**-42 %**) → 1 740 Kč | **4 %** (70 Kč) | **1 330 Kč** |
+| Knihy na zimní večery | **[Albatrosmedia.cz](/nabidky/albatrosmedia)** | 1 800 Kč | Zimní výprodej **až -70 %** (např. -50 %) → 900 Kč | **4 %** (36 Kč) | **936 Kč** |
 | **Celkem pro domácnost** | **7 povánočních objednávek** | **56 000 Kč** | **Výprodejové ceny + kódy** | **967 Kč zpět** | **17 847 Kč** |
 
 Na stejném nákupním seznamu ušetříte téměř **18 000 Kč** a téměř tisícovka se vám vrátí v hotovosti do ZISKLY peněženky.
@@ -3701,7 +3700,8 @@ Elektronika a bílá technika přinášejí v povánočních akcích nejvyšší
 - **[LG.cz](/nabidky/lg-cz) (cashback 1,65 %):** Do **31. 12. 2026** platí vánoční slevy **až 40 %** na vybrané modely a akce *Čím více, tím levněji* (15–20 % dolů + doprava zdarma).
 - **[JBL.cz](/nabidky/jbl) (cashback 2,4 %):** Na nezlevněná sluchátka a reproduktory uplatníte kód **\`if2w4t\`** se **slevou 15 %** až do **31. 1. 2027**.
 - **[FotoŠkoda.cz](/nabidky/fotoskoda) (cashback až 4 %):** Slevy na techniku Nikon běží do **25. 1. 2027**, na Canon s kódem **\`RF7500\`** (sleva 7 500 Kč do **3. 1. 2027**) a na objektiv Sony s kódem **\`SA5L\`** (-5 000 Kč do **31. 12. 2026**).
-- **Počítače24.cz (cashback 2 %):** Na repasované notebooky a PC platí do **31. 12. 2026** kupóny **\`mamslevu200\`** (od 2 000 Kč), **\`mamslevu400\`** (od 5 000 Kč) a **\`mamslevu600\`** (nad 10 000 Kč).
+- **[Počítače24.cz](/nabidky/pocitace24) (cashback 2 %):** Na repasované notebooky a PC platí do **31. 12. 2026** kupóny **\`mamslevu200\`** (od 2 000 Kč), **\`mamslevu400\`** (od 5 000 Kč) a **\`mamslevu600\`** (nad 10 000 Kč).
+- **[Samsung.cz](/nabidky/samsung) (cashback až 0,8 %):** Povánoční výkupní bonusy i akce na telefony Galaxy, chytré hodinky a spotřebiče přímo u výrobce.
 - **[iPhoneMarket.cz](/nabidky/iphonemarket) (cashback 2 %):** Při nákupu zánovního iPhonu nad 2 000 Kč získáte do **31. 12. 2026** s kódem **\`SLEVA400\`** okamžitou slevu 400 Kč + cashback.
 
 ---
@@ -3713,7 +3713,8 @@ Po Vánocích obchody vyklízejí zimní sklady a přidávají slevy i na parfé
 - **[Lounge by Zalando](/nabidky/lounge-by-zalando) (cashback 0,4 %):** Bleskové výprodejové kampaně značkové módy se slevami **až 75 %** běží průběžně celé svátky i v lednu.
 - **[CCC.eu](/nabidky/ccc) (cashback až 3,5 %):** Až do **31. 1. 2027** platí **sleva 40 % na tašky, batohy a kufry**, ideální k zimním bundám i na cesty.
 - **[Trenýrkárna.cz](/nabidky/trenyrkarna) (cashback až 7,5 %):** Vysoký cashback zkombinujete do **31. 12. 2026** s kódem **\`SNEHULAK26\`** (**26 % sleva na vše**).
-- **Lelosi.cz (cashback 2,5 %):** Do **31. 12. 2026** uplatníte kód **\`AFFCJ15\`** (**15 % sleva na vše**).
+- **[Lelosi.cz](/nabidky/lelosi) (cashback 2,5 %):** Do **31. 12. 2026** uplatníte kód **\`AFFCJ15\`** (**15 % sleva na vše**).
+- **[Adidas.cz](/nabidky/adidas) (cashback až 2,1 %):** Sezónní výprodej tenisek, zimního oblečení i sportovních souprav přímo v oficiálním e-shopu značky.
 - **[Hodinky.cz](/nabidky/hodinky) (cashback až 5,5 %):** Do **31. 12. 2026** běží *Velký výprodej* se slevami **až -70 %** na klasické i chytré hodinky.
 - **[Klenoty Aurum](/nabidky/klenoty-aurum) (cashback 3,5 %):** Do konce prosince platí klubová sleva **20 % na vše**, **40 % na vybrané hodinky** a **50 % na kolekci ICON**; až do **31. 1. 2027** pak **30 % na sety laboratorních diamantů**.
 - **[Vivantis.cz](/nabidky/vivantis) (cashback až 5,5 %):** Do **31. 12. 2026** funguje kód **\`OUTLET30\`** v outletu parfémů a až do **31. 1. 2027** kód **\`10VIVA\`** na extra slevu **10 %**.
@@ -3725,11 +3726,12 @@ Po Vánocích obchody vyklízejí zimní sklady a přidávají slevy i na parfé
 
 Povánoční týden je také ideální chvílí pro mimosezónní nákup kola, lyžařského oblečení, novoroční výživy nebo knih na dlouhé večery:
 
+- **[Sportisimo.cz](/nabidky/sportisimo) (cashback až 3,5 %)** a **[4camping.cz](/nabidky/4camping) (cashback až 2,5 %):** Široký výběr zimního oblečení, lyžařského vybavení, outdoorových bund, bot i termoprádla s povánočními slevami.
 - **[Swix.cz](/nabidky/swix) (cashback 2,5 %):** *Zimní výprodej* běžeckého oblečení, rukavic a vosků se slevami **až 60 %** běží do **31. 12. 2026**.
 - **[Kola-radotin.cz](/nabidky/kola-radotin) (cashback 1 %):** *Velký výprodej kol a cyklo vybavení* sráží ceny **až o 70 %** do **31. 12. 2026**.
 - **[Myprotein CZ SK](/nabidky/myprotein-cz-sk) (cashback 4 %):** Pro novoroční fitness předsevzetí platí až do **31. 1. 2027** kód **\`MP42EHUB\`** se **slevou 42 %** z původních cen.
-- **[Albatrosmedia.cz](/nabidky/albatrosmedia) (cashback 4 %)** a **KnihyDobrovsky.cz (cashback až 5 %):** Na Albatrosmedia běží *Velký zimní výprodej* **až -70 %** až do **31. 1. 2027** (plus kód **\`DISNEYVANOCE\`** -20 % do 31. 12.), na Knihy Dobrovský výprodejová sekce *Dobro.blešák*.
-- **Lidl-shop.cz (cashback 1,5 %)** a **[Allegro.cz](/nabidky/allegro) (cashback až 2 %):** Pravidelné povánoční akce na nářadí Parkside, domácí spotřebiče Silvercrest i vybavení bytu s dopravou zdarma (na Lidlu nad 1 300 Kč do 31. 12., na Allegru přes program Smart!).
+- **[Albatrosmedia.cz](/nabidky/albatrosmedia) (cashback 4 %)** a **[KnihyDobrovsky.cz](/nabidky/knihydobrovsky) (cashback až 5 %):** Na Albatrosmedia běží *Velký zimní výprodej* **až -70 %** až do **31. 1. 2027** (plus kód **\`DISNEYVANOCE\`** -20 % do 31. 12.), na Knihy Dobrovský výprodejová sekce *Dobro.blešák*.
+- **[Lidl-shop.cz](/nabidky/lidl) (cashback 1,5 %)**, **[Allegro.cz](/nabidky/allegro) (cashback až 2 %)** a **[LEGO.com](/nabidky/lego) (cashback až 2,45 %):** Pravidelné povánoční akce na nářadí Parkside, domácí spotřebiče Silvercrest, stavebnice LEGO i vybavení bytu (na Lidlu doprava zdarma nad 1 300 Kč do 31. 12., na Allegru přes program Smart!).
 
 ---
 
@@ -3738,8 +3740,8 @@ Povánoční týden je také ideální chvílí pro mimosezónní nákup kola, l
 Chcete si v povánočních akcích pořídit dražší elektroniku, ale hotovost z obálky nestačí? Nikdy si na výprodeje neberte spotřebitelský úvěr — úroky by celou slevu rychle vymazaly. Místo toho využijte **uvítací bonusy českých bank** za založení účtu zdarma:
 
 - **[Raiffeisenbank Chytrý účet](/nabidky/raiffeisenbank):** Přímý uvítací bonus banky **až 3 000 Kč** pro nové klienty při registraci s kódem \`lWcT2P\` a splnění podmínek plateb kartou (vedení účtu je za 0 Kč).
-- **[mBank mKonto + mSpořicí účet Plus](/nabidky/mbank):** Přes eHUB získáte úrok **až 4,41 % p.a.** (do 31. 1. 2027) a **ZISKLY cashback až 250 Kč** *(dřívější kód na 1 000 Kč již vypršel)*.
-- **Revolut:** Po založení účtu, objednání fyzické karty a 3 platbách kartou získáte **ZISKLY odměnu 500 Kč** — a navíc výhodný směnný kurz při nákupech v eurech.
+- **[mBank mKonto + mSpořicí účet Plus](/nabidky/mbank):** Přes eHUB získáte úrok **až 4,41 % p.a.** (do 31. 1. 2027) a **ZISKLY cashback až 250 Kč**.
+- **[Revolut](/nabidky/revolut):** Po založení účtu, objednání fyzické karty a 3 platbách kartou získáte **ZISKLY odměnu 500 Kč** — a navíc výhodný směnný kurz při nákupech v eurech.
 
 Všechny bankovní a investiční odměny, na které máte nárok, si spočítáte během 30 sekund v [Kalkulačce bonusů 2026](/kalkulacka-bonusu). Další přehled kupónů a tipů najdete v článcích [Vánoční slevové kódy prosinec 2026](/blog/vanocni-slevove-kody-prosinec-2026-cashback), [Velké srovnání cashback e-shopů](/blog/srovnani-nejlepsich-cashback-eshopu-na-vanocni-darky-2026) a [Konec roku 2026 ve financích](/blog/konec-roku-2026-danova-uspora-dip-bonusy-a-energie-cashback).
 

@@ -10,6 +10,8 @@ interface ArticleStickyBarProps {
     trackingSlug: string;
     logo?: string | null;
     bonus?: string | null;
+    cashbackAllowed?: boolean;
+    userCashbackLabel?: string | null;
   };
 }
 
@@ -18,8 +20,10 @@ export function ArticleStickyBar({ offer }: ArticleStickyBarProps) {
 
   if (dismissed) return null;
 
+  const isCashback = Boolean(offer.cashbackAllowed && offer.userCashbackLabel);
+
   return (
-    <div className="fixed bottom-0 inset-x-0 z-40 p-3 sm:p-4 bg-white/95 backdrop-blur-md border-t border-slate-200 shadow-2xl transition-all animate-in slide-in-from-bottom duration-300">
+    <div className="fixed bottom-0 inset-x-0 z-40 px-3 pt-2.5 pb-[max(0.75rem,env(safe-area-inset-bottom,0px))] sm:p-4 bg-white/95 backdrop-blur-md border-t border-slate-200 shadow-2xl transition-all animate-in slide-in-from-bottom duration-300">
       <div className="max-w-5xl mx-auto flex items-center justify-between gap-2.5 sm:gap-6">
         {/* Left: Offer info */}
         <div className="flex items-center gap-2.5 sm:gap-3 min-w-0">
@@ -35,14 +39,14 @@ export function ArticleStickyBar({ offer }: ArticleStickyBarProps) {
           <div className="min-w-0">
             <div className="flex items-center gap-2">
               <span className="text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-green-dark">
-                Bonus k článku
+                {isCashback ? "Cashback k článku" : "Bonus k článku"}
               </span>
             </div>
             <p className="text-xs sm:text-sm font-bold text-navy truncate">
               {offer.name}
-              {offer.bonus && (
+              {(isCashback ? offer.userCashbackLabel : offer.bonus) && (
                 <span className="hidden sm:inline font-normal text-slate-500 ml-2">
-                  — {offer.bonus}
+                  — {isCashback ? offer.userCashbackLabel : offer.bonus}
                 </span>
               )}
             </p>
@@ -59,8 +63,8 @@ export function ArticleStickyBar({ offer }: ArticleStickyBarProps) {
             data-ga-location="article_sticky_bar"
             className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-green px-3.5 sm:px-6 py-2 sm:py-2.5 text-xs sm:text-sm font-bold text-navy shadow-md shadow-green/20 hover:bg-green-light hover:shadow-lg transition-all whitespace-nowrap active:scale-95"
           >
-            <span className="sm:hidden">Získat bonus</span>
-            <span className="hidden sm:inline">Aktivovat bonus</span>
+            <span className="sm:hidden">{isCashback ? "Aktivovat CB" : "Získat bonus"}</span>
+            <span className="hidden sm:inline">{isCashback ? "Aktivovat cashback" : "Aktivovat bonus"}</span>
             <svg
               className="w-4 h-4"
               fill="none"

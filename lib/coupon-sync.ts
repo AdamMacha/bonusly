@@ -15,6 +15,7 @@ const DEFAULT_CJ_WEBSITE_ID = "101942549";
 export interface NetworkCouponSyncStats {
   configured: boolean;
   success: boolean;
+  skipped?: boolean;
   fetchedCount: number;
   matchedCount: number;
   createdCount: number;
@@ -153,10 +154,19 @@ function parseEndDate(raw?: string | null): Date | null {
 }
 
 function extractBadge(text: string, hasCode: boolean): string {
-  const pctMatch = text.match(/(až\s*)?(\d{1,2})\s*%/i);
+  const interestMatch = text.match(
+    /(?:úrok\w*\s*(?:až\s*)?|sazb\w*\s*(?:až\s*)?)(\d{1,2}(?:[,.]\d{1,2})?)\s*%/i
+  );
+  if (interestMatch || /\bp\.?\s*a\.?\b/i.test(text)) {
+    const rateMatch = interestMatch || text.match(/(\d{1,2}(?:[,.]\d{1,2})?)\s*%/i);
+    if (rateMatch) {
+      return `Úrok ${rateMatch[1].replace(".", ",")} % p.a.`;
+    }
+  }
+  const pctMatch = text.match(/(až\s*)?(\d{1,2}(?:[,.]\d{1,2})?)\s*%/i);
   if (pctMatch) {
     const prefix = pctMatch[1] ? "Až -" : "Sleva ";
-    return `${prefix}${pctMatch[2]} %`;
+    return `${prefix}${pctMatch[2].replace(".", ",")} %`;
   }
 
   const czkMatch = text.match(/(\d{1,3}(?:[\s\u00a0.]?\d{3})*)\s*(?:Kč|CZK)/i);
@@ -1256,6 +1266,21 @@ async function syncAffiliatePortCoupons(
       touchedOfferSlugs: Array.from(touchedOfferSlugs),
     };
   } catch (err) {
+    const msg =
+      err instanceof Error ? err.message : "Neznámá chyba AffiliatePort Coupons";
+    if (msg.startsWith("AFFILIATEPORT_COUPONS_REF_EXPIRED:")) {
+      return {
+        configured: true,
+        success: true,
+        skipped: true,
+        fetchedCount: 0,
+        matchedCount: 0,
+        createdCount: 0,
+        updatedCount: 0,
+        skippedCount: 0,
+        error: msg.replace("AFFILIATEPORT_COUPONS_REF_EXPIRED:", "").trim(),
+      };
+    }
     return {
       configured: true,
       success: false,
@@ -1264,7 +1289,7 @@ async function syncAffiliatePortCoupons(
       createdCount: 0,
       updatedCount: 0,
       skippedCount: 0,
-      error: err instanceof Error ? err.message : "Neznámá chyba AffiliatePort Coupons",
+      error: msg,
     };
   }
 }
@@ -1356,9 +1381,11 @@ export async function syncAllCoupons(options?: {
   }
   if (affiliateport.configured) {
     parts.push(
-      affiliateport.success
-        ? `AffiliatePort: +${affiliateport.createdCount} nových / ${affiliateport.updatedCount} akt. (z ${affiliateport.matchedCount} spárovaných)`
-        : `AffiliatePort chyba: ${affiliateport.error}`
+      affiliateport.skipped
+        ? `AffiliatePort přeskočen (${affiliateport.error})`
+        : affiliateport.success
+          ? `AffiliatePort: +${affiliateport.createdCount} nových / ${affiliateport.updatedCount} akt. (z ${affiliateport.matchedCount} spárovaných)`
+          : `AffiliatePort chyba: ${affiliateport.error}`
     );
   }
 
