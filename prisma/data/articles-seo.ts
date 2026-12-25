@@ -3634,9 +3634,9 @@ Kdykoli vám končí smlouva na dobu určitou nebo máte nevýhodný ceník na d
   {
     slug: "povanocni-a-zimni-vyprodeje-2026-cashback-navod",
     title: "Povánoční a zimní výprodeje 2026/2027: Kde ušetřit až 70 % + získat cashback",
-    seoTitle: "Povánoční výprodeje 2026/2027: Až -70 % + cashback",
+    seoTitle: "Povánoční výprodeje 2026: Kdy začínají? 25. 12., až -70 %",
     seoDescription:
-      "Kdy začínají povánoční výprodeje 2026/2027 a jak utratit peníze od Ježíška chytře? Slevy až 70 %, ověřené kódy do ledna 2027 a 50/50 cashback na ZISKLY.",
+      "Kdy začínají povánoční slevy a výprodeje 2026/2027? První vlna startuje 25. 12., hlavní slevy až -70 % v lednu. Přehled obchodů, kódů a 50/50 cashbacku.",
     excerpt:
       "Povánoční a zimní výprodeje startují už mezi 25. prosincem a začátkem ledna a přinášejí slevy až 70 %. Podívejte se, které české e-shopy mají výprodeje i platné kódy až do ledna 2027 a jak je zkombinovat s 50/50 cashbackem na ZISKLY.",
     featuredImage: "/blog/povanocni-a-zimni-vyprodeje-2026-cashback-navod.jpg",
@@ -4723,5 +4723,313 @@ Transakce se v peněžence ZISKLY objeví jako čekající obvykle během hodin 
 
 ### Jak si jednoduše nastavit finanční předsevzetí na rok 2027?
 Oddělte rezervu na spořicí účet (například mSpořicí účet Plus až 4,41 % p.a. do 31. 1. 2027) a nastavte si pravidelný vklad do ETF na Portu.cz (kód VYZKOUSEJPORTU do 31. 12. 2026). Cashbacky ze ZISKLY pak posílejte rovnou do rezervy.`,
+  },
+  {
+    slug: "prispevky-zdravotnich-pojistoven-2027-prehled-cashback",
+    title: "Příspěvky zdravotních pojišťoven 2027: Přehled novinek a jak ušetřit navíc s cashbackem",
+    seoTitle: "Příspěvky zdravotních pojišťoven 2027: VZP, ČPZP, OZP, ZPMV",
+    seoDescription:
+      "Přehled příspěvků zdravotních pojišťoven 2027 (VZP, VoZP, ČPZP, OZP, ZP Škoda, ZP MV ČR, RBP), novinky i jak ušetřit navíc s cashbackem na ZISKLY.",
+    excerpt:
+      "Fondy prevence zdravotních pojišťoven pro rok 2027 navyšují rozpočty a přidávají nové bonusy — od 500 Kč za očkování proti chřipce u VZP až po 3 000 Kč na onkologický screening u VoZP. Podívejte se na přehled všech 7 pojišťoven, novinku v daňovém zákoně od 1. 1. 2027 i jak ušetřit na optice, lékárně a sportu díky cashbacku.",
+    featuredImage: "/blog/prispevky-zdravotnich-pojistoven-2027-prehled-cashback.jpg",
+    categorySlug: "krasa-a-zdravi",
+    authorSlug: "adam-macha",
+    offerSlug: "lekarna",
+    publishedAt: "2026-12-25T22:00:00Z",
+    featured: true,
+    draft: false,
+    keywords: [
+      "příspěvky zdravotních pojišťoven 2027",
+      "příspěvky vzp 2027",
+      "čpzp příspěvky 2027",
+      "ozp benefitní účet 2027",
+      "zp mv čr fond prevence 2027",
+      "vozp rbp zp škoda příspěvky 2027",
+      "fielmann sleva brýle čočky cashback",
+      "lékárna cashback doplňky stravy 2027",
+    ],
+    content: `Začátek nového roku je momentem, kdy se resetují **fondy prevence zdravotních pojišťoven**. Tisíce pojištěnců nechávají každoročně propadnout stovky až tisíce korun jen proto, že netuší o nových bonusech, nebo zapomenou na podmínku preventivní prohlídky u praktického lékaře.
+
+V tomto přehledu najdete **ověřené novinky všech 7 českých zdravotních pojišťoven pro rok 2027**, důležitou legislativní změnu pro zaměstnance od **1. ledna 2027** a praktické tipy, jak si ušetřit peníze i u nákupů, na které fond prevence běžně nepřispívá (například dioptrické brýle, kontaktní čočky, vitamíny, probiotika nebo sportovní výbava) díky [50/50 cashbacku na ZISKLY](/jak-funguje-cashback).
+
+> **Důležité upozornění:** U řady zaměstnaneckých pojišťoven (ČPZP, ZP Škoda, RBP a část programů ZP MV ČR) vycházejí kompletní aktualizované sazebníky a přesné limity pro nový rok tradičně **na přelomu prosince a v průběhu ledna**. Než uhradíte konkrétní vyšetření či službu, vždy si aktuální podmínky ověřte přímo v klientské aplikaci své pojišťovny.
+
+---
+
+## Rychlý přehled: Co je potvrzeno u všech 7 pojišťoven pro rok 2027
+
+| Pojišťovna (kód) | Klíčové novinky a potvrzený směr pro rok 2027 | Kde žádat o příspěvek | Stav publikace podmínek |
+| :--- | :--- | :--- | :--- |
+| **VZP ČR (111)** | Rozpočet **2,595 mld. Kč**; nový bonus **500 Kč za očkování proti chřipce** (18+), až **3 000 Kč** na projekt *Bez obav* (duševní zdraví dětí), nízkobílkovinná dieta až **24 000 Kč** | Aplikace / portál **Moje VZP** | Hlavní novinky oznámeny, žádosti od ledna 2027 |
+| **VoZP (201)** | Nový příspěvek až **3 000 Kč** na komplexní preventivní vyšetření rakoviny (od 30 let, 1× ročně) | Klientský portál / aplikace VoZP | Novinka oznámena, detaily na začátku roku |
+| **ČPZP (205)** | Pokračuje důraz na absolvování preventivních prohlídek v zákonné lhůtě (zpravidla 24 měsíců); doklady z předchozího roku nelze přenést | Aplikace **Zdraví v mobilu** | Kompletní sazebník tradičně **1. týden v lednu** |
+| **OZP (207)** | Nový flexibilní **Benefitní účet** ve VITAKARTĚ s možností čerpání kreditů dle potřeb a zhodnocováním nevyužitých kreditů | Aplikace **VITAKARTA** | Nová koncepce oznámena pro rok 2027 |
+| **ZP Škoda (209)** | Doběh uplatnění dokladů za rok 2026 (vybrané programy) do **22. ledna 2027**; nadále sport, stomatologie, prevence i duševní zdraví | Aplikace **Karta mého srdce** | Inovované limity postupně na přelomu roku |
+| **ZP MV ČR (211)** | Navýšení fondu prevence zhruba na **440 mil. Kč**; nový příspěvek až **500 Kč pro tatínky novorozenců** | Klientský portál ZP MV ČR | Kompletní nabídka tradičně v průběhu ledna |
+| **RBP (213)** | Mírné navýšení rozpočtu fondu prevence; zachována podmínka preventivní prohlídky u praktika za poslední 2 roky u vybraných benefitů | Aplikace **my213** | Podrobné sazebníky začátkem ledna |
+
+---
+
+## Detailní přehled pojišťoven a novinek pro rok 2027
+
+### 1. VZP ČR (kód 111)
+Největší česká zdravotní pojišťovna navyšuje fond prevence na rekordních **2,595 miliardy Kč** (přes 300 mil. Kč navíc oproti předchozímu roku):
+
+- **Bonus 500 Kč za očkování proti chřipce (18+):** Dospělí pojištěnci, kteří se nechají naočkovat proti chřipce (počítají se i vakcíny aplikované od **1. září 2026**), mohou od ledna 2027 získat bonus **500 Kč** na sport/pohyb, dentální hygienu nebo vybrané rehabilitační procedury. Doklad o úhradě služby musí být datován v roce 2027.
+- **Pohyb a dentální hygiena:** Dospělí mají standardně nárok na **500 Kč** (u splnění vybraných preventivních/screeningových podmínek až na vyšší částku dle pravidel fondu), děti jsou podporovány samostatnými dětskými balíčky. Žádosti v aplikaci **Moje VZP** automaticky kontrolují účast na preventivní prohlídce za poslední 2 roky.
+- **Duševní zdraví:** Pokračuje program podpory terapií až **5 000 Kč** (500 Kč na sezení pro klienty od 7 let) a nově přibývá až **3 000 Kč** pro rodiče dětí trpících úzkostmi v rámci projektu *Bez obav* (NUDZ).
+- **Speciální diety a odvykání kouření:** Nízkobílkovinná dieta až **24 000 Kč** ročně pro děti do 18 let a nezaopatřené studenty do 26 let. Příspěvek **2 500 Kč** na léčivé přípravky k odvykání kouření nově **1× za 3 roky** (místo dřívějších 5 let).
+
+### 2. VoZP (kód 201)
+Vojenská zdravotní pojišťovna pro rok 2027 představila výraznou preventivní novinku:
+- **Komplexní vyšetření rakoviny až 3 000 Kč** jednou ročně pro pojištěnce od 30 let bez příznaků.
+- Čerpání většiny bonusů zůstává navázáno na doloženou preventivní prohlídku u praktického lékaře.
+
+### 3. ČPZP (kód 205)
+Česká průmyslová zdravotní pojišťovna zveřejňuje aktualizované limity jednotlivých programů (děti, ženy, muži, dárci krve, dentální hygiena, pohyb) pravidelně v **prvním týdnu ledna**. Důležité pravidlo: **účtenky z roku 2026 nelze přenášet do roku 2027** a u klíčových programů je vyžadována preventivní prohlídka za posledních 24 měsíců.
+
+### 4. OZP (kód 207)
+Oborová zdravotní pojišťovna přichází v roce 2027 s novou koncepcí **Benefitního účtu** v aplikaci **VITAKARTA**. Klienti tak mohou čerpat kredity pružněji na preventivní programy podle aktuálních potřeb a nevyužité kredity se dále převádějí a zhodnocují.
+
+### 5. ZP Škoda (kód 209)
+- **Pozor na doběh za rok 2026:** U většiny standardních zdravotních programů (mimo dříve uzavřené sportovní programy) lze účtenky za rok 2026 uplatnit ještě **do 22. ledna 2027** (doklady nesmí být starší než 3 měsíce).
+- Tradičně podporuje oblasti sportu (SPORT, SPORT junior, SENIOR), dentální hygieny, onkologické prevence i psychologického poradenství.
+
+### 6. ZP MV ČR (kód 211)
+Fond prevence roste přibližně o 100 mil. Kč na zhruba **440 milionů Kč**. Potvrzenou novinkou je příspěvek až **500 Kč pro tatínky novorozenců**, využitelný například na předporodní kurz pro partnerku, kurz první pomoci, služby porodní asistentky nebo očkování novorozence.
+
+### 7. RBP (kód 213)
+Revírní bratrská pokladna navyšuje objem fondu prevence o několik milionů korun a žádosti se pohodlně podávají přes aplikaci **my213**. I zde platí podmínka preventivní prohlídky u praktického lékaře v posledních 2 letech pro vybrané benefity.
+
+---
+
+## Novinka od 1. ledna 2027: Zdravotní prevence od zaměstnavatele bez daně a bez limitu
+
+Spolu s příspěvky zdravotních pojišťoven startuje od **1. 1. 2027** novela zákona o daních z příjmů (č. 180/2026 Sb.). Vybraná **zdravotní prevence hrazená zaměstnavatelem** — například nadstandardní preventivní prohlídky, screeningy diabetu, vyšetření srdce a cév, onkologické screeningy nebo vybraná očkování — je nově **osvobozena od daně bez limitu** a **nezapočítává se** do ročního limitu nepeněžních benefitů (**51 663 Kč** pro rok 2027).
+
+V praxi to znamená, že váš zaměstnavatel může pokrýt dražší preventivní prohlídky zvlášť a celý běžný limit benefitů (lékárna, optika, rehabilitace) vám zůstane volný.
+
+---
+
+## Jak ušetřit i tam, kde pojišťovna nepřispívá (50/50 cashback na ZISKLY)
+
+Je důležité rozlišovat dvě věci: **fond prevence pojišťovny** proplácí zpravidla konkrétní preventivní služby (očkování, dentální hygienu, terapii, sportovní kroužek nebo permanentku), **ne** běžné nákupy doplňků stravy, kosmetiky či většiny optiky. Přesně tyto výdaje si ale snadno snížíte přes ověřené partnery na ZISKLY.cz (vždy transparentně 50/50 z partnerské provize) — aktuální kupóny najdete i v sekci [Akce a slevové kódy](/akce-a-kupony).
+
+### 1. Brýle a kontaktní čočky (tip pro nositele dioptrií)
+Zdravotní pojišťovny plošně přispívají na dioptrické brýle dospělých jen výjimečně a v omezeném rozsahu. Pokud kupujete nové obroučky, sluneční dioptrické brýle nebo zásobu kontaktních čoček a roztoků, vyplatí se sledovat sezónní akce a přidat cashback:
+
+- **[Fielmann.cz](/nabidky/fielmann) — Cashback 3,5 %:** Silná optika s brýlemi, kontaktními čočkami i roztoky. Při roční zásobě čoček za 4 000 Kč vám nákup přes ZISKLY vrátí 140 Kč zpět — bez ohledu na to, jakou máte pojišťovnu.
+- **[Lentiamo.cz](/nabidky/lentiamo) — Cashback až 3 %:** Oblíbená specializovaná optika zaměřená hlavně na kontaktní čočky, oční kapky a sluneční brýle.
+
+> **Tip ke slevám na čočky:** Pokud hledáte *Fielmann slevový kód* nebo *akci na čočky*, vždy nejdříve porovnejte konečnou cenu po započtení **3,5 % cashbacku** na [kartě Fielmann.cz](/nabidky/fielmann) — často vyjde výhodněji než krátkodobý slevový kupón, který navíc někdy blokuje kombinaci s dalšími slevami.
+
+### 2. Lékárny, vitamíny a imunita
+
+| Partner přes ZISKLY | Cashback ZISKLY | Kód / výhoda (ověřená dostupnost) | Na co se hodí |
+| :--- | :--- | :--- | :--- |
+| [Lékárna.cz](/nabidky/lekarna) | **až 3 %** | Pravidelné akce a kódy do 31. 12. 2026 (\`STADA15\`, \`BABY60\`) i průběžně v lednu | Vitamíny, léky bez předpisu, dermokosmetika, péče o děti |
+| [Alphega.cz](/nabidky/alphega) | **2,5 %** | Doprava zdarma do Alphega lékárny nad 399 Kč | Domácí lékárnička, sezónní doplňky |
+| [Lékárna Lemon](/nabidky/lekarnalemon) | **2 %** | Pravidelné akce 3 za 2 a slevy na dermokosmetiku | Kosmetika, vitamíny, péče o pleť |
+| [PřírodníLékárna.cz](/nabidky/prirodnilekarna) | **3,2 %** | Přírodní a bylinné doplňky | Podpora imunity a šetrná péče |
+| [Vitahit.cz](/nabidky/vitahit) | **6 %** | Kód **\`vitahit10\`** (−10 % na probiotika, platí do **31. 12. 2027**) | Probiotika a cílená suplementace |
+| [Tozax.cz](/nabidky/tozax) | **10 %** | Kód **\`Afi13\`** (−13 % na vše) | Vitamíny, minerály a imunita |
+| [Vegmart.cz](/nabidky/vegmart) | **7,5 %** | Kód **\`GOODFORLIFE\`** (−10 % na nezlevněné) | Rostlinné doplňky stravy |
+| [ProbiONE](/nabidky/probione) | **7,5 %** | Zaměření na mikrobiom | Probiotické kúry |
+| [Puravia.cz](/nabidky/puravia) | **4 %** | Čisté složení doplňků | Kvalitní suplementy bez zbytečných aditiv |
+| [Blendea.cz](/nabidky/blendea) | **2,5 %** | Kód **\`SLEVA10\`** (−10 % na nezlevněné) | Superpotraviny a vitamíny |
+| [KlubZdraví.cz](/nabidky/klubzdravi) | **3 %** | Pravidelné akce na doplňky | Doplňky pro celou rodinu |
+
+### 3. Dentální hygiena a péče o chrup
+Samotnou návštěvu dentální hygienistky vám může částečně proplatit pojišťovna (např. z bonusu VZP), ale na **domácí výbavu** (sonické kartáčky, hlavice, mezizubní kartáčky, ústní sprchy) pojišťovny obvykle nepřispívají:
+
+- **[Nazuby.cz](/nabidky/nazuby) — Cashback až 2,5 %** (největší český specialista na mezizubní péči a kartáčky)
+- **[Hellococo.cz](/nabidky/hellococo) — Cashback 10 %** (péče o zuby a ústní hygienu)
+- **[Nanosmile.cz](/nabidky/nanosmile) — Cashback 5 %** (zubní hygiena a bělení)
+
+### 4. Pohyb, fitness a sportovní výbava
+Když vyčerpáte příspěvek na permanentku nebo kroužek, zbytek výbavy na rok 2027 levněji pořídíte u těchto partnerů (a mrkněte i na náš související přehled [povánočních a zimních výprodejů 2026/2027](/blog/povanocni-a-zimni-vyprodeje-2026-cashback-navod)):
+
+- **[Sportisimo.cz](/nabidky/sportisimo) — Cashback až 3,5 %** (oblečení, boty i zimní výbava)
+- **[inSPORTline.cz](/nabidky/insportline) — Cashback 2,25 %** (domácí fitness stroje a pomůcky)
+- **[Sportano.cz](/nabidky/sportano) — Cashback až 2,1 %** (sportovní značky)
+- **[Myprotein CZ SK](/nabidky/myprotein-cz-sk) — Cashback 4 %** (kód **\`MP42EHUB\`** na **−42 %** platí až do **31. 1. 2027**)
+- **[Enervit.cz](/nabidky/enervit) — Cashback 4 %** (vytrvalostní sportovní výživa)
+- **[Fitness007.cz](/nabidky/fitness007) — Cashback až 5 %** (suplementy a vybavení)
+- **[Kloubus.cz](/nabidky/kloubus) — Cashback 10 %** (kloubní výživa, doprava zdarma na 2 a 3 balení)
+- **[KolagenDrink.cz](/nabidky/kolagendrink) — Cashback 9,5 %** (kolagenové kúry)
+
+### 5. Rehabilitace, fyzioterapie, duševní pohoda a životní styl
+- **[Svetfyzioterapie.cz](/nabidky/svetfyzioterapie) — Cashback 4 %** (pomůcky pro cvičení a zdravá záda)
+- **[RehabilitačníPomůcky.cz](/nabidky/rehabilitacnipomucky) — Cashback 5 %** (pomůcky pro rehabilitaci i seniory)
+- **[Unizdrav.cz](/nabidky/unizdrav) — Cashback 2,5 %** (zdravotnické potřeby a tlakoměry)
+- **[Zdravá obuv](/nabidky/zdrava-obuv) — Cashback až 3 %** (kód **\`viva4\`** −4 % na vše až do **30. 12. 2027**)
+- **[Stressfix.cz](/nabidky/stressfix) — Cashback 8 %** (kód **\`dusevnezdravi\`** −5 % na celou objednávku)
+- **[MentisLab.cz](/nabidky/mentislab) — Cashback až 10 %** (nootropika, soustředění a spánek)
+- **[Mutumutu životní pojištění](/nabidky/mutumutu) — bez ZISKLY cashbacku, přímá výhoda:** vrací až **30 % pojistného zpět** za zdravý životní styl (pohyb, preventivní prohlídky, nekouření).
+
+---
+
+## Checklist: Jak z roku 2027 vytěžit maximum pro své zdraví i peněženku
+
+1. **Zkontrolujte termín poslední preventivní prohlídky** u praktického lékaře — bez ní u řady programů (např. VZP, ČPZP, RBP, VoZP) nárok na příspěvek propadne.
+2. **Stáhněte si aplikaci své pojišťovny** (Moje VZP, Zdraví v mobilu, VITAKARTA, Karta mého srdce, my213) a pohlídejte si případný doběh účtenek z roku 2026 (u ZP Škoda do **22. 1. 2027**).
+3. **Zeptejte se HR v práci na preventivní benefity pro rok 2027** — díky novele č. 180/2026 Sb. může firma hradit vybranou prevenci zvlášť bez daně mimo limit 51 663 Kč.
+4. **Neplaťte plnou cenu za optiku, vitamíny a sportovní výbavu** — před nákupem se vždy proklikněte přes ZISKLY (můžete také vyzkoušet [rozšíření do prohlížeče](/rozsireni)) a získejte polovinu provize zpět.
+
+---
+
+## Časté dotazy (FAQ)
+
+### Kdy zdravotní pojišťovny zveřejňují všechny příspěvky na rok 2027?
+VZP, VoZP, OZP a ZP MV ČR už oznámily klíčové novinky a směrování rozpočtů na rok 2027. Kompletní detailní sazebníky a všechny nové formuláře (hlavně u ČPZP, ZP Škoda a RBP) se tradičně zpřístupňují **na začátku ledna**.
+
+### Musím mít preventivní prohlídku u praktika, abych dostal příspěvek?
+U většiny klíčových programů (například pohyb a dentální hygiena u VZP, vybrané programy ČPZP, RBP a bonusy VoZP) ano — pojišťovny obvykle vyžadují preventivní prohlídku absolvovanou v posledních 24 měsících.
+
+### Můžu si v roce 2027 proplatit ještě účtenky z roku 2026?
+Záleží na konkrétní pojišťovně. Například **ČPZP** účtenky z minulého roku do nového nepřevádí, zatímco **ZP Škoda** u většiny standardních zdravotních programů (mimo sport) přijímá doklady za rok 2026 ještě do **22. ledna 2027** (ne starší než 3 měsíce).
+
+### Přispívají pojišťovny na nákup dioptrických brýlí a kontaktních čoček?
+U dospělých pojišťovny z fondu prevence na běžné dioptrické brýle a kontaktní čočky plošně nepřispívají (existují jen dílčí výjimky z veřejného pojištění či specifické balíčky). Nejjednodušší cestou k úspoře je proto využít slevy a cashback u optik jako [Fielmann.cz](/nabidky/fielmann) (3,5 %) nebo [Lentiamo.cz](/nabidky/lentiamo) (až 3 %).
+
+### Dostanu cashback i na produkty v akci nebo se slevovým kódem z tohoto článku?
+Ano — pokud kód pochází z nabídky na ZISKLY (např. \`vitahit10\`, \`MP42EHUB\`, \`viva4\`, \`SLEVA10\`, \`dusevnezdravi\`), kombinace s cashbackem je podporována. U cizích kupónů z internetu může dojít k zamítnutí cashbacku.`,
+  },
+  {
+    slug: "jarni-prazdniny-2027-terminy-podle-okresu-cashback",
+    title: "Jarní prázdniny 2027: Termíny podle okresů (MŠMT) a jak ušetřit na horách i pojištění",
+    seoTitle: "Jarní prázdniny 2027: Termíny podle okresů + slevy na hory",
+    seoDescription:
+      "Kompletní termíny jarních prázdnin 2027 podle okresů (MŠMT), návaznost na pololetní volno 29. 1. i jak ušetřit na horách, výbavě a pojištění s cashbackem.",
+    excerpt:
+      "Podívejte se na oficiální termíny jarních prázdnin 2027 podle MŠMT pro všechny okresy i pražské obvody (1. února až 14. března 2027). Poradíme i kdy navazují na pololetní volno 29. ledna a jak ušetřit tisíce Kč na lyžařských zájezdech, zimní výbavě, cestovním pojištění a dopravě díky cashbacku.",
+    featuredImage: "/blog/jarni-prazdniny-2027-terminy-podle-okresu-cashback.jpg",
+    categorySlug: "nakupy-a-volny-cas",
+    authorSlug: "adam-macha",
+    offerSlug: "nev-dama",
+    publishedAt: "2026-12-25T22:30:00Z",
+    featured: true,
+    draft: false,
+    keywords: [
+      "jarní prázdniny 2027",
+      "jarní prázdniny 2027 termíny podle okresů",
+      "jarní prázdniny 2027 mšmt",
+      "pololetní prázdniny 2027",
+      "lyžařské zájezdy jarní prázdniny 2027 sleva",
+      "cestovní pojištění na hory sleva axa",
+      "cashback dovolená lyžování ziskly",
+    ],
+    content: `**Jarní prázdniny ve školním roce 2026/2027** proběhnou v šesti týdenních turnusech od **1. února do 14. března 2027**. Rodiny z prvního turnusu mají navíc bonus: hned před nimi jsou v **pátek 29. ledna 2027 pololetní prázdniny**, takže děti mají **10 dní volna v kuse**.
+
+Níže najdete **kompletní oficiální přehled podle MŠMT pro všechny okresy i obvody Prahy**, zbytek prázdnin ve školním roce 2026/2027 a praktický návod, jak z dovolené na horách (nebo v teple) ukrojit tisíce korun na zájezdu, cestovním pojištění, zimním oblečení, autě i mobilních datech přes [50/50 cashback na ZISKLY](/jak-funguje-cashback).
+
+---
+
+## Oficiální termíny jarních prázdnin 2027 podle okresů (MŠMT)
+
+Termín se řídí **sídlem školy**, kterou dítě navštěvuje (nikoli trvalým bydlištěm).
+
+| Turnus | Termín (2027) | Okresy a městské obvody |
+| :--- | :--- | :--- |
+| **1. turnus** *(navazuje na pololetní volno 29. 1.)* | **1. února – 7. února 2027** | Česká Lípa, Jablonec nad Nisou, Liberec, Semily, Havlíčkův Brod, Jihlava, Pelhřimov, Třebíč, Žďár nad Sázavou, Kladno, Kolín, Kutná Hora, Písek, Náchod, Bruntál |
+| **2. turnus** | **8. února – 14. února 2027** | Mladá Boleslav, Příbram, Tábor, Prachatice, Strakonice, Ústí nad Labem, Chomutov, Most, Jičín, Rychnov nad Kněžnou, Olomouc, Šumperk, Opava, Jeseník |
+| **3. turnus** | **15. února – 21. února 2027** | Benešov, Beroun, Rokycany, České Budějovice, Český Krumlov, Klatovy, Trutnov, Pardubice, Chrudim, Svitavy, Ústí nad Orlicí, Ostrava-město, Prostějov |
+| **4. turnus** | **22. února – 28. února 2027** | **Praha 1 až 5**, Blansko, Brno-město, Brno-venkov, Břeclav, Hodonín, Vyškov, Znojmo, Domažlice, Tachov, Louny, Karviná |
+| **5. turnus** | **1. března – 7. března 2027** | **Praha 6 až 10**, Cheb, Karlovy Vary, Sokolov, Nymburk, Jindřichův Hradec, Litoměřice, Děčín, Přerov, Frýdek-Místek |
+| **6. turnus** | **8. března – 14. března 2027** | Kroměříž, Uherské Hradiště, Vsetín, Zlín, Praha-východ, Praha-západ, Mělník, Rakovník, Plzeň-město, Plzeň-sever, Plzeň-jih, Hradec Králové, Teplice, Nový Jičín |
+
+> **Tip pro plánování:** Největší nával na českých i alpských sjezdovkách bývá během **4. a 5. turnusu** (Praha + Brno) a u **1. turnusu** díky prodlouženému volnu od pátku 29. ledna. Pokud chcete lepší ceny i méně front u lanovek, pobyty i výbavu řešte s předstihem hned koncem prosince a začátkem ledna — aktuálně běží i [povánoční a zimní výprodeje 2026/2027](/blog/povanocni-a-zimni-vyprodeje-2026-cashback-navod).
+
+### Další školní prázdniny ve školním roce 2026/2027 (MŠMT)
+- **Pololetní prázdniny:** pátek **29. ledna 2027** (vysvědčení ve čtvrtek 28. ledna 2027)
+- **Velikonoční prázdniny:** čtvrtek **25. března 2027** (navazuje Velký pátek 26. 3. a Velikonoční pondělí 29. 3. 2027)
+- **Hlavní (letní) prázdniny:** **1. července – 31. srpna 2027** (nový školní rok začne ve středu **1. září 2027**)
+
+---
+
+## Modelový rozpočet 4členné rodiny: Kolik vrátí cashback na jarních prázdninách
+
+Příkladná ukázka rodiny, která jede na týden do hor (reálná úspora vždy závisí na konkrétní objednávce a podmínkách partnera):
+
+| Položka | Partner přes ZISKLY | Příkladná cena | Sazba cashbacku | Orientační cashback zpět |
+| :--- | :--- | :--- | :--- | :--- |
+| Lyžařský zájezd / ubytování | [Nev-dama.cz](/nabidky/nev-dama) | 38 000 Kč | 2 % | **760 Kč** |
+| Cestovní pojištění na hory | [AXA Assistance](/nabidky/axa-assistance) | 1 800 Kč *(už po 50% online slevě)* | 9 % | **162 Kč** |
+| Zimní bundy, kalhoty a termoprádlo | [Kilpi.cz](/nabidky/kilpi) | 8 000 Kč | 4 % | **320 Kč** |
+| Lyžařská výbava / rukavice / brýle | [Sportisimo.cz](/nabidky/sportisimo) | 5 000 Kč | až 3,5 % | **až 175 Kč** |
+| Cestovní kufr / taška | [Nejkufry.cz](/nabidky/nejkufry) | 3 000 Kč | 4 % | **120 Kč** |
+| eSIM data mimo EU (např. Švýcarsko / Andorra) | [eSIMania](/nabidky/esimania) | 600 Kč | 5,25 % | **32 Kč** |
+| **Celkem orientačně zpět** | — | **56 400 Kč** | — | **až ~1 569 Kč** |
+
+*(Uvedené sazby jsou převzaté z aktuálního katalogu ZISKLY; cashback se počítá standardně z ceny objednávky bez DPH, dopravy a případných místních tax.)*
+
+---
+
+## Kde nakoupit jarní prázdniny 2027 chytře a s cashbackem
+
+### 1. Lyžařské zájezdy, pobyty v ČR i dovolená u moře
+Ne každý chce na sníh — v únoru a březnu roste i zájem o teplejší destinace a wellness pobyty.
+
+- **[Nev-dama.cz](/nabidky/nev-dama) — Cashback 2 %:** Specialista na lyžařské zájezdy do Itálie, Rakouska, Francie i Švýcarska.
+- **[Čedok.cz](/nabidky/cedok) — Cashback 1,9 %:** Lyžařské zájezdy i exotika/teplo přes zimu.
+- **[TUI.cz](/nabidky/tui) — Cashback 2 %:** Letecké zájezdy pro ty, kdo chtějí utéct ze zimy za sluncem.
+- **[SkveleCesko.cz](/nabidky/skvelecesko) — Cashback 4 %:** Wellness, únikovky a rodinné aktivity po celé ČR (pokud trávíte prázdniny doma nebo na chalupě).
+- **[Atis.cz](/nabidky/atis) — Cashback 2,4 %:** Pobyty po ČR i Slovensku.
+- **[Spa.cz](/nabidky/spa) — Cashback 2 %:** Lázeňské a wellness pobyty.
+- **[Radisson Hotels](/nabidky/radisson-hotels) — Cashback 2,8 %:** Hotely v evropských městech i střediscích.
+- **[GetYourGuide](/nabidky/getyourguide) — Cashback 2,8 %:** Výlety, vstupenky a zážitky na místě bez front.
+- **Letenky samostatně:** [Kiwi.com](/nabidky/kiwi) (**1,5 %**), [MyTrip.com](/nabidky/mytrip) (**1,2 %**), [Gotogate.com](/nabidky/gotogate) (**1,05 %**).
+- *Přímé Last Minute slevy (bez ZISKLY cashbacku):* Pro srovnání cen se vyplatí mrknout i na [Blue-style.cz](/nabidky/blue-style), [FISCHER.cz](/nabidky/fischer) nebo [EXIM tours](/nabidky/eximtours) (podívejte se také na naše srovnání [Čedok vs. FISCHER](/porovnani/cedok-vs-fischer)).
+
+### 2. Cestovní pojištění na hory (pozor na zimní sporty a zásah horské služby)
+Úraz na sjezdovce v Rakousku nebo Itálii se bez kvalitního pojištění může vyšplhat do statisíců korun. Právě u cestovního pojištění je kombinace **online slevy + cashbacku** mimořádně silná:
+
+- **[AXA Assistance](/nabidky/axa-assistance) — Cashback 9 % + online sleva 50 %:** Cestovní pojištění s výraznou online slevou a k tomu vysoký 9% cashback. Navíc nabízí i **10 % slevu na autoasistenci** po ČR a Evropě (hodí se při jízdě do Alp).
+- **[ePojištění.cz](/nabidky/epojisteni) — Cashback až 325 Kč nebo 7,5 % z cestovního pojištění:** Rychlé srovnání více pojišťoven na jednom místě.
+- **[ČSOB Pojišťovna](/nabidky/csob-pojistovna) — Cashback až 32 %:** Další silná varianta pro pojistky; u majetkového i životního pojištění navíc běží Alza poukázka 500 Kč do **28. 2. 2027**. (Mrkněte na podrobné porovnání [AXA Assistance vs. ČSOB Pojišťovna](/porovnani/axa-assistance-vs-csob-pojistovna).)
+
+### 3. Zimní výbava, oblečení, lyže a kufry
+Po Vánocích bývají zimní kolekce ve slevách — spojte výprodejovou cenu s cashbackem:
+
+- **[Kilpi.cz](/nabidky/kilpi) — Cashback 4 %:** Lyžařské bundy, kalhoty i dětské kombinézy.
+- **[Swix.cz](/nabidky/swix) — Cashback 2,5 %:** Výbava na běžky, sjezd i vosky (probíhá i zimní výprodej).
+- **[Sportisimo.cz](/nabidky/sportisimo) — Cashback až 3,5 %:** Široký výběr lyží, helem, brýlí a dětského zimního oblečení.
+- **[Sportano.cz](/nabidky/sportano) — Cashback až 2,1 %:** Značkové vybavení pro sjezd, skialp i snowboard.
+- **[inSPORTline.cz](/nabidky/insportline) — Cashback 2,25 %:** Sportovní potřeby, saně, helmy i zimní doplňky.
+- **[4camping.cz](/nabidky/4camping) — Cashback až 2,5 %:** Outdoorové oblečení, rukavice a batohy.
+- **[Merinoobchod.cz](/nabidky/merinoobchod) — Cashback 2,5 %** a **[Merinoshop.cz](/nabidky/merinoshop) — Cashback 2 %:** Funkční merino termoprádlo pro děti i dospělé.
+- **[Nejoutdoor.cz](/nabidky/nejoutdoor) — Cashback 2,4 %:** Termo vrstvy a zimní doplňky.
+- **[Lyze-radotin.cz](/nabidky/lyze-radotin) — Cashback 1 %:** Specialista na lyže a lyžáky.
+- **[Nejkufry.cz](/nabidky/nejkufry) — Cashback 4 %:** Kufry, cestovní tašky a obaly na výbavu.
+
+### 4. Doprava, příprava auta a mobilní data (eSIM)
+- **[Leo Express](/nabidky/leo-express) — Cashback 2,5 %:** Vlakem na hory i za hranice bez stresu z parkování.
+- **[AutoRentals.com](/nabidky/autorentals) — Cashback 3,2 %:** Pronájem auta po příletu do zahraničí.
+- **[Bestdrive.cz](/nabidky/bestdrive) — Cashback až 2,5 %** (+ až 10 % sleva v BestDrive klubu na servis a pneu).
+- **[Pneu-kvalitně.cz](/nabidky/pneu-kvalitne) — Cashback 1,25 %** a **[Originálnípneu.cz](/nabidky/originalnipneu) — Cashback 1,1 %:** Pokud potřebujete před odjezdem obout čerstvé zimní pneumatiky.
+- **[AUTODOC.cz](/nabidky/autodoc) — Cashback až 3 %:** Sněhové řetězy, stěrače, zimní kapaliny a autodoplňky.
+- **Data mimo EU (Švýcarsko, Andorra, Egypt, exotika):** [eSIMania](/nabidky/esimania) (**5,25 %**), [Nomad eSIM](/nabidky/nomad-esim) (**až 4 %**), [ByteSIM](/nabidky/bytesim) (**4 %**).
+
+Aktuální slevové kódy pro všechny zmiňované partnery pravidelně sbíráme v sekci [Akce a slevové kódy](/akce-a-kupony).
+
+---
+
+## Časté dotazy (FAQ)
+
+### Řídí se jarní prázdniny 2027 místem bydliště, nebo sídlem školy?
+Vždy podle **sídla školy** (konkrétního okresu nebo pražského obvodu), kterou dítě navštěvuje. Pokud bydlíte třeba v Praze-západ, ale dítě chodí do školy v Praze 6, má prázdniny v termínu **1.–7. března 2027**.
+
+### Kdy jsou pololetní prázdniny v roce 2027?
+Pololetní prázdniny připadají na **pátek 29. ledna 2027** (vysvědčení za 1. pololetí se vydává ve čtvrtek 28. ledna). Přímo tak navazují na 1. turnus jarních prázdnin (1.–7. února 2027).
+
+### Co musí obsahovat cestovní pojištění na hory?
+Zkontrolujte, že smlouva kryje **rekreační lyžování a snowboarding na vyznačených sjezdovkách** (včetně zásahu horské služby) a má dostatečné limity léčebných výloh i pojištění odpovědnosti (např. v Itálii je pojištění odpovědnosti na sjezdovce povinné).
+
+### Platí cashback u AXA Assistance i na 50% online slevu?
+Ano, při prokliku přes [AXA Assistance na ZISKLY](/nabidky/axa-assistance) kombinujete 50% online slevu na cestovní pojištění s **9% cashbackem** z uhrazené částky (podle podmínek partnera).
+
+### Kdy koupit lyžařské oblečení a výbavu na jarní prázdniny nejlevněji?
+Největší výběr velikostí v kombinaci se slevami bývá **mezi 26. prosincem a polovinou ledna** v rámci povánočních a zimních výprodejů. V únoru už bývají nejžádanější dětské velikosti vyprodané.`,
   },
 ];
